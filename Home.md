@@ -1,1 +1,1 @@
-Welcome to the threadfix wiki!
+Welcome to the ThreadFix wiki! We're working on migrating to GitHub and we hope to have a wiki up soon.
