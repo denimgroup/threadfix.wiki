@@ -1,5 +1,3 @@
-#summary Windows and OS X setup of the ThreadFix project development environment
-
 #  Introduction 
 
 Environment setup for !ThreadFix in a Windows environment with notes on Mac OS X setup. Linux environments should be similar to OS X, but has not been tested with this set of steps.
