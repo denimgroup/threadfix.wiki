@@ -17,7 +17,7 @@ See also : StaticScanners, DynamicScanners
 
 # Scanners 
 
-## !QualysGuard WAS 
+## QualysGuard WAS 
 
 !QualysGuard WAS integration has been improved and will now import all of the scans that the application has. The vulnerability mappings should also now be up to date.
 
@@ -25,7 +25,7 @@ To use the !QualysGuard integration, follow the steps below using your !QualysGu
 
 http://www.qualys.com/products/qg_suite/was/
 
-## !WhiteHat Sentinel 
+## WhiteHat Sentinel 
 
 When a request is made for a Sentinel update, the current state of the application's vulnerabilities will be imported as a new scan. In the future we will probably support more time-accurate vulnerability imports.
 
