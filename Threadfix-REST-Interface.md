@@ -1,3 +1,5 @@
+Describes the ThreadFix REST interface
+
 #  Introduction 
 
 The ThreadFix REST interface includes a subset of the full !ThreadFix functionality intended to allow scripting of some simple tasks. It uses Jackson serialization to return JSON representations of !ThreadFix objects. It does not use HTTP verbs such as PUT and DELETE like some REST interfaces, instead using the URL to communicate the desired action.
