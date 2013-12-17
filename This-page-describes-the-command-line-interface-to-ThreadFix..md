@@ -1,0 +1,72 @@
+# Introduction 
+
+This page describes the !ThreadFix command line interface. The backend can be included as a library by copying the code in util/command-line-interface/ and using the methods in !ThreadFixRestClient.java.
+
+The compiled version is included with the zip distribution under command-line-interface and its use is described below.
+
+# Details 
+
+In order to use most of the methods, you must set your API key and potentially your URL too, if you aren't using
+
+http://localhost:8080/threadfix/
+
+In order to do that, issue these commands, substituting your ThreadFix API key and URL:
+
+`java -jar tfcli.jar --set key {apiKey}`
+
+`java -jar tfcli.jar --set url {url}`
+
+Be sure to include /rest at the end of the URL, or it will not work. 
+
+All of the rest of the commands should be prefaced with java -jar tfcli.jar.
+
+##  Create 
+
+  * `--create-team {team name}`
+Use the name you want for your team.
+
+  * `--create-app {organization id} {application name} {url}`
+Get the organization ID either by looking at the returned JSON from the create team method, your browser's URL after organization/ or by using the lookup method.
+
+  * `--create-waf {name} {type name}`
+Type name should be one of "mod_security", "Snort", "Imperva !SecureSphere", "!DenyAll rWeb", or "BIG-IP ASM"
+
+## Search 
+
+  * `--search-team id {id}`
+  * `--search-team name {name}`
+These methods allow team lookup by id or name.
+
+  * `--search-application id {id}`
+  * `--search-application name {name}`
+These methods allow application lookup by id or name.
+
+  * `--search-waf id {id}`
+  * `--search-waf name {name}`
+These methods allow waf lookup by id or name.
+
+  * `search application-channel {appId} {channelType}`
+This method allows searching for an application channel by its corresponding application name and channel type id.
+
+## Upload  
+
+  * `--upload {appId} {filePath}`
+This method allows the upload of a scan file to an application.
+
+## Rules 
+
+  * `--rules {wafId}`
+This method allows the retrieval of rules corresponding to a WAF.
+
+# Notes 
+
+All commands except for set can be reduced to their first letter, and all object names can as well. Application Channel is reduced to `ac` to prevent collision with `a` from Application. So,
+
+  * `-ct "Team 1"`
+  * `-u 3 results.xml`
+
+are all valid commands.
+
+# Scripting 
+
+A common task may be to automate a scan at a specific time each day and then upload the results to !ThreadFix. This can be accomplished by finding the ID of the correct Application Channel and using it with the upload method. To find the ID of your Application channel, either look at the JSON as you create the object from the command line, or search by type and application id using the search application-channel method.
