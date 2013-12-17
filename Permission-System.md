@@ -1,3 +1,5 @@
+This page explains how to use and configure the ThreadFix permissions system
+
 #  Introduction 
 
 ThreadFix 1.1 includes a new system that allows for finer-grained control of users and permissions. First we'll talk about global permissions, then explain team and application-level permissions.
