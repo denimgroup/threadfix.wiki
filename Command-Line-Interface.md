@@ -2,7 +2,7 @@ This page describes the command line interface to ThreadFix.
 
 # Introduction 
 
-This page describes the !ThreadFix command line interface. The backend can be included as a library by copying the code in util/command-line-interface/ and using the methods in !ThreadFixRestClient.java.
+This page describes the ThreadFix command line interface. The backend can be included as a library by copying the code in util/command-line-interface/ and using the methods in ThreadFixRestClient.java.
 
 The compiled version is included with the zip distribution under command-line-interface and its use is described below.
 
@@ -31,7 +31,7 @@ Use the name you want for your team.
 Get the organization ID either by looking at the returned JSON from the create team method, your browser's URL after organization/ or by using the lookup method.
 
   * `--create-waf {name} {type name}`
-Type name should be one of "mod_security", "Snort", "Imperva !SecureSphere", "!DenyAll rWeb", or "BIG-IP ASM"
+Type name should be one of "mod_security", "Snort", "Imperva SecureSphere", "DenyAll rWeb", or "BIG-IP ASM"
 
 ## Search 
 
@@ -71,4 +71,4 @@ are all valid commands.
 
 # Scripting 
 
-A common task may be to automate a scan at a specific time each day and then upload the results to !ThreadFix. This can be accomplished by finding the ID of the correct Application Channel and using it with the upload method. To find the ID of your Application channel, either look at the JSON as you create the object from the command line, or search by type and application id using the search application-channel method.
+A common task may be to automate a scan at a specific time each day and then upload the results to ThreadFix. This can be accomplished by finding the ID of the correct Application Channel and using it with the upload method. To find the ID of your Application channel, either look at the JSON as you create the object from the command line, or search by type and application id using the search application-channel method.
