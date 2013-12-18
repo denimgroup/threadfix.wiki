@@ -130,7 +130,7 @@ For more information on support for importing data from Qualys WAS, please see t
 
 For more information on support for importing data from Veracode, please see the [RemoteProviders#Veracode Veracode] section on the [RemoteProviders] wiki page.
 
-## !WhiteHat 
+## WhiteHat 
 
 For more information on support for importing data from !WhiteHat, please see the [RemoteProviders#WhiteHat_Sentinel WhiteHat] section on the [RemoteProviders] wiki page.
 
