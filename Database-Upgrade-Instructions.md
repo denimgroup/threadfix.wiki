@@ -8,7 +8,7 @@ This page currently describes how to transition a ThreadFix installation from 1.
 
 # Details 
 
-## Upgrading to ThreadFix 1.2 
+## Upgrading to ThreadFix? 1.2 
 
 ### Zip Package Upgrade 
 
