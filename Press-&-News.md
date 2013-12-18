@@ -1,0 +1,32 @@
+# 2013 
+
+* April 30, 2013
+
+[http://www.darkreading.com/vulnerability/building-a-detente-between-developers-an/240153878 Building A Detente Between Developers And Security] 
+by Robert Lemos, Dark Reading
+
+* March 17. 2013
+
+[http://blog.uncommonsensesecurity.com/2013/03/threadfix-open-source-tool-for-software.html ThreadFix, an Open Source tool for software vulnerability management] by [http://www.blogger.com/profile/01726214044058904036 Jack Daniel] of Uncommon Sense Security
+
+# 2012 
+
+* Oct 11, 2012
+
+[http://www.sdtimes.com/content/article.aspx?ArticleID=37067&page=1 Security practices take focus off programmers and onto systems] by Alex Handy of SD Times
+
+* Sept 18, 2012
+
+[http://www.computerweekly.com/blogs/open-source-insider/2012/09/too-many-vulnerability-analysis-tools-spoils-the-broth.html Too many vulnerability analysis tools spoils the broth] by Adrian Bridgwater of Open Source Insider
+
+[http://www.net-security.org/secworld.php?id=13612 Open source vulnerability management platform] Net-Security.org
+
+[http://www.networkworld.com/community/node/81421 Denim Group's ThreadFix: Open Source Application Vulnerability Management] by Alan Shimel of NetworkWorld
+
+* Sept 17, 2012
+
+[http://www.cio.com/article/716358/Open_Source_Vulnerability_Management_Software_Threadfix_Ready_for_Production_Use?taxonomyId=3089 Open Source Vulnerability Management Software Threadfix Ready for Production Use] by Lucian Constantin of CIO.com
+
+[http://searchsoftwarequality.techtarget.com/news/2240163371/ThreadFix-Open-source-defect-management-tool-speeds-security-vulnerability-fixes ThreadFix: Open source defect management tool speeds security vulnerability fixes] by Jan Stafford/Melanie Webb of Software Software Quality
+
+[http://www.toolsjournal.com/integrations-articles/item/865-threadfix-is-new-opensource-way-to-fix-application-vulnerabilities ThreadFix Is New OpenSource Way To Fix Application Vulnerabilities] by [http://www.toolsjournal.com/itemlist/user/71-sudheerraju Sudheer Raju] of Tools Journal
