@@ -6,11 +6,11 @@ This page describes the currently supported dynamic scanners.
 
 A dynamic or black-box scanner does not have access to the source code of the target application. Instead, it finds vulnerabilities by interacting with the program as a user would and conducting various tests.
 
-For information on importing data from SaaS providers such as Veracode or WhiteHat please see the [RemoteProviders] page.
+For information on importing data from SaaS providers such as Veracode or WhiteHat please see the [RemoteProviders] (https://github.com/denimgroup/threadfix/wiki/Remote-Providers) page.
 
 Since none of the importers are perfect, feedback on any of them would be very helpful.
 
-See also : [StaticScanners], [RemoteProviders]
+See also : [StaticScanners] (https://github.com/denimgroup/threadfix/wiki/Static-Scanners), [RemoteProviders] (https://github.com/denimgroup/threadfix/wiki/Remote-Providers)
 
 ## Support Table 
 
@@ -72,7 +72,7 @@ https://download.hpsmartupdate.com/webinspect/
 
 We have made a list of 2002 AppScan vulnerabilities. It should be a complete set but may not include any vulnerabilities from AppScan updates. It was sufficient for the scan files that we have but may need to be expanded.
 
-The AppScan importer works with results from the 8.0-8.6 versions of AppScan.
+The AppScan importer works with results from the 8.0-8.7 versions of AppScan.
 
 The AppScan importer accepts the XML output as input. Click File -> Export -> Scan Results as XML.
 
