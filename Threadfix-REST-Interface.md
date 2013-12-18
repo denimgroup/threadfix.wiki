@@ -2,7 +2,7 @@ Describes the ThreadFix REST interface
 
 #  Introduction 
 
-The ThreadFix REST interface includes a subset of the full !ThreadFix functionality intended to allow scripting of some simple tasks. It uses Jackson serialization to return JSON representations of !ThreadFix objects. It does not use HTTP verbs such as PUT and DELETE like some REST interfaces, instead using the URL to communicate the desired action.
+The ThreadFix REST interface includes a subset of the full ThreadFix functionality intended to allow scripting of some simple tasks. It uses Jackson serialization to return JSON representations of ThreadFix objects. It does not use HTTP verbs such as PUT and DELETE like some REST interfaces, instead using the URL to communicate the desired action.
 
 This interface is still under development and may change at any time.
 
@@ -14,7 +14,7 @@ We would love to hear any feedback!
 
 #  Methods 
 
-All of these paths are meant to be added to your !ThreadFix installation path. For instance, with an installation at
+All of these paths are meant to be added to your ThreadFix installation path. For instance, with an installation at
 
 http://localhost:8080/threadfix/
 
@@ -48,13 +48,13 @@ See also: CommandLineInterface
 || Add Manual Finding || POST || /rest/teams/{teamId}/applications/{appId}/addFinding || isStatic, vulnType, severity, nativeId, parameter, filePath, column, lineText, lineNumber, fullUrl, path || JSON for the new Finding ||
 # Sample Code 
 
-There are many more examples in the REST test files, found in com.denimgroup.threadfix.webservices.tests, and a more developer-friendly interface suitable for use as a library in the util/command-line-interface/client folder with the name !ThreadFixRestClient.java. It requires the !HttpRestUtils.java file under util/command-line-interface/util folder.
+There are many more examples in the REST test files, found in com.denimgroup.threadfix.webservices.tests, and a more developer-friendly interface suitable for use as a library in the util/command-line-interface/client folder with the name ThreadFixRestClient.java. It requires the HttpRestUtils.java file under util/command-line-interface/util folder.
 
-##  Bypass the self-signed SSL !ThreadFix certificate 
+##  Bypass the self-signed SSL ThreadFix certificate 
 
-The !ThreadFix SSL certificate is a problem for the standard !TrustManagers used by the Apache Commons !HttpClient. Here's an example !TrustManager / !TrustFactory pair that will allow access to the !ThreadFix REST interface despite the self-signed certificate.
+The !ThreadFix SSL certificate is a problem for the standard TrustManagers used by the Apache Commons HttpClient. Here's an example TrustManager / TrustFactory pair that will allow access to the ThreadFix REST interface despite the self-signed certificate.
 
-A better solution would be to add the !ThreadFix certificate to a legitimate !TrustManager.
+A better solution would be to add the ThreadFix certificate to a legitimate TrustManager.
 
 {{{
 public class AcceptAllTrustManager implements X509TrustManager {
@@ -213,7 +213,7 @@ public class RestTest {
 ##  Upload a Scan 
 
 This function takes an Application Channel ID, Team ID, Application ID, 
-and a scan file, uploads the scan, and prints the number of Findings !ThreadFix parsed.
+and a scan file, uploads the scan, and prints the number of Findings ThreadFix parsed.
 
 {{{
 package com.denimgroup.threadfix.webservices.tests;
