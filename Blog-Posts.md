@@ -44,7 +44,7 @@
 
 * Apr 26, 2013
 
- [WEBINAR RECORDING ONLINE: RUNNING A WEB SECURITY TESTING PROGRAM WITH OWASP ZAP AND THREADFIX]
+ [Webinar: Runing a Web Security Testing Program with OWASP ZAP & ThreadFix]
 (http://blog.denimgroup.com/denim_group/2013/04/webinar-recording-online-running-a-web-security-testing-program-with-owasp-zap-and-threadfix.html)
 
 * Mar 25, 2013
@@ -54,53 +54,62 @@
 
 * Mar 19, 2013
 
- [UNCOMMON SENSE SECURITY LOOKS AT THREADFIX]
+ [Uncommon Sense Security Looks at ThreadFix]
 (http://blog.denimgroup.com/denim_group/2013/03/uncommon-sense-security-takes-a-look-at-threadfix.html)
 
 * Feb 20, 2013
 
- [SECURITY SNAFU ON THREADFIX: DON'T CODE YOUR OWN VULNERABILITY MANAGEMENT SYSTEM]
+ [Security Snafu on ThreadFix : Don't Code Your Own Vulnerability Management System]
 (http://blog.denimgroup.com/denim_group/2013/02/security-snafu-on-threadfix-dont-write-your-own-vulnerability-tracker.html)
 
 * Feb 18, 2013
 
-[THREADFIX 1.1 RC2 NOW AVAILABLE]
+ [ThreadFix 1.1 RC2 Now Available]
 (http://blog.denimgroup.com/denim_group/2013/02/threadfix-11-rc2-now-available.html)
 
 * Jan 30, 2013
 
-[http://blog.denimgroup.com/denim_group/2013/01/owasp-phoenix-using-threadfix-to-manage-application-vulnerabilities.html OWASP PHOENIX: USING THREADFIX TO MANAGE APPLICATION VULNERABILITIES]
+ [OWASP Phoenix: Using ThreadFix To Manage Application Vulnerabilities]
+(http://blog.denimgroup.com/denim_group/2013/01/owasp-phoenix-using-threadfix-to-manage-application-vulnerabilities.html)
 
 * Jan 29, 2013
 
-[http://blog.denimgroup.com/denim_group/2013/01/threadfix-11-release-candidate-now-available.html THREADFIX 1.1 RELEASE CANDIDATE NOW AVAILABLE]
+ [ThreadFix 1.1 Release Candidate Now Available]
+(http://blog.denimgroup.com/denim_group/2013/01/threadfix-11-release-candidate-now-available.html)
 
 # 2012 
 
 * Nov 20, 2012
 
-[http://blog.denimgroup.com/denim_group/2012/11/hey-security-teams-developers-dont-speak-pdf.html HEY SECURITY TEAMS: DEVELOPERS DON'T SPEAK PDF]
+ [Hey Security Teams: Developers Don't Speak PDF]
+(http://blog.denimgroup.com/denim_group/2012/11/hey-security-teams-developers-dont-speak-pdf.html)
 
 * Oct 2, 2012
 
-[http://blog.denimgroup.com/denim_group/2012/10/please-stop-managing-vulnerabilities-in-excel-spreadsheets.html PLEASE STOP MANAGING VULNERABILITIES IN EXCEL SPREADSHEETS]
+ [Please Stop Managing Vulnerabilities in Excel Spreadsheets]
+(http://blog.denimgroup.com/denim_group/2012/10/please-stop-managing-vulnerabilities-in-excel-spreadsheets.html)
 
 * Sept 24, 2012
 
-[http://blog.denimgroup.com/denim_group/2012/09/threadfix-release-in-the-news.html THREADFIX IN THE NEWS]
+ [ThreadFix In The News]
+(http://blog.denimgroup.com/denim_group/2012/09/threadfix-release-in-the-news.html)
 
 * Sept 17, 2012
 
-[http://blog.denimgroup.com/denim_group/2012/09/threadfix-100-now-available-.html THREADFIX 1.0.0 NOW AVAILABLE]
+ [ThreadFix 1.0 Now Available]
+(http://blog.denimgroup.com/denim_group/2012/09/threadfix-100-now-available-.html)
 
 * Aug 31, 2012
 
-[http://blog.denimgroup.com/denim_group/2012/08/threadfix-no-plans-for-labor-day-take-threadfix-for-a-test-drive.html THREADFIX - NO PLANS FOR LABOR DAY? TAKE THREADFIX FOR A TEST DRIVE!]
+ [No Plans For Labor Day? Take ThreadFix For A Test Drive!]
+(http://blog.denimgroup.com/denim_group/2012/08/threadfix-no-plans-for-labor-day-take-threadfix-for-a-test-drive.html)
 
 * Aug 1, 2012
 
-[http://blog.denimgroup.com/denim_group/2012/08/fear-loathing-and-threadfix-2012-blackhat-and-bsideslv-recap.html FEAR, LOATHING AND THREADFIX: 2012 BLACKHAT AND BSIDES LAS VEGAS RECAP]
+ [Fear, Loathing & ThreadFix: 2012 BlackHat AND BSides Las Vegas Recap]
+(http://blog.denimgroup.com/denim_group/2012/08/fear-loathing-and-threadfix-2012-blackhat-and-bsideslv-recap.html )
 
 * Jul 15, 2012
 
-[http://blog.denimgroup.com/denim_group/2012/07/owasp-appseceu-2012-athens-recap-scanner-benchmarking-and-database-user-security.html SCANNER BENCHMARKING AND DATABASE USER SECURITY]
+ [Scanner Benchmarking & Database User Security]
+(http://blog.denimgroup.com/denim_group/2012/07/owasp-appseceu-2012-athens-recap-scanner-benchmarking-and-database-user-security.html )
