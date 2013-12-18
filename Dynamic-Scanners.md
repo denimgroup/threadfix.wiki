@@ -112,7 +112,7 @@ http://code.google.com/p/skipfish/
 
 ## Tenable Nessus 
 
-For the Nessus channel vulnerabilities, only about 45 of the plugins that Nessus uses are recognized. Nessus finds a lot of product-specific flaws that don't make sense in the !ThreadFix context, so the importer focuses on generic web application flaws. Many bugs will not show up. We didn't take an exhaustive look at all the possible Nessus plugins and their output so there could be some relevant plugins that are being ignored. 
+For the Nessus channel vulnerabilities, only about 45 of the plugins that Nessus uses are recognized. Nessus finds a lot of product-specific flaws that don't make sense in the ThreadFix context, so the importer focuses on generic web application flaws. Many bugs will not show up. We didn't take an exhaustive look at all the possible Nessus plugins and their output so there could be some relevant plugins that are being ignored. 
 
 Nessus gives its information about path and parameter in a variety of formats inside text fields instead of a more easily parsed attribute in a tag, so there could be formats that we haven't seen that will not parse correctly. The only way to get over this problem is to hit the importer with a lot of scans and make sure it can handle all of them or ask Tenable for a list of formats.
 
