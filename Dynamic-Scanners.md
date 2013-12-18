@@ -138,6 +138,6 @@ For more information on support for importing data from !WhiteHat, please see th
 
 In beta version 2, we scanned through all the w3af plugin files to try to find all of the vulnerability text. We got a lot of them, but not all of the text is stored as static strings, so this list might need to be improved. We currently have 41 w3af vulnerability types.
 
-To get !ThreadFix-compatible XML from w3af, specify XML as an output option in the configuration file. More information can be found on the site.
+To get ThreadFix-compatible XML from w3af, specify XML as an output option in the configuration file. More information can be found on the site.
 
 http://w3af.sourceforge.net/
