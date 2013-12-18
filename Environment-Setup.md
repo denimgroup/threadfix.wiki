@@ -2,7 +2,7 @@ Windows and OS X setup of the ThreadFix project development environment
 
 #  Introduction 
 
-Environment setup for !ThreadFix in a Windows environment with notes on Mac OS X setup. Linux environments should be similar to OS X, but has not been tested with this set of steps.
+Environment setup for ThreadFix in a Windows environment with notes on Mac OS X setup. Linux environments should be similar to OS X, but has not been tested with this set of steps.
 
 <wiki:toc max_depth="2" />
 
@@ -80,14 +80,14 @@ In a web browser, navigate to
 
 http://localhost:8080/threadfix/login.jsp
 
-If you don't see a login screen with the !ThreadFix logo, something went wrong.
+If you don't see a login screen with the ThreadFix logo, something went wrong.
 
 Try to log in with the credentials:
 
   * Username : user
   * Password : password
 
-If you don't get an error message, then your database is also set up correctly and you have set up !ThreadFix correctly. The first item of business is to delete the "user" account and create one for yourself and anyone else who is using the system. To add a new user, click the “Configuration” link in the header bar, then “Manage Users,” then “Add User,” pick a name and password, and submit the form. To delete the user “user”, click the “Configuration” link in the header bar, then “Manage Users,” then the name in table “user,” then “Delete." 
+If you don't get an error message, then your database is also set up correctly and you have set up ThreadFix correctly. The first item of business is to delete the "user" account and create one for yourself and anyone else who is using the system. To add a new user, click the “Configuration” link in the header bar, then “Manage Users,” then “Add User,” pick a name and password, and submit the form. To delete the user “user”, click the “Configuration” link in the header bar, then “Manage Users,” then the name in table “user,” then “Delete." 
 
 For more discussion on user management, see the PermissionsSystem article
 
@@ -100,5 +100,5 @@ GettingStarted
 Good luck! Please log any bugs to the Google Code issue tracker:
 https://code.google.com/p/threadfix/issues/list
 
-And please join the !ThreadFix Google Group to post issues and request technical support:
-https://groups.google.com/forum/#!forum/threadfix
+And please join the ThreadFix Google Group to post issues and request technical support:
+https://groups.google.com/forum/#forum/threadfix
