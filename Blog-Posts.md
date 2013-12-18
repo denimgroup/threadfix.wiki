@@ -2,57 +2,70 @@
 
 * Sept 4, 2013
 
-[http://blog.denimgroup.com/denim_group/2013/09/press-coverage-of-threadfix-and-hybrid-analysis-mapping-ham.html Press Coverage of ThreadFix And Hybrid Analysis Mapping (HAM)]
+ [Press Coverage of ThreadFix And Hybrid Analysis Mapping (HAM)](http://blog.denimgroup.com/denim_group/2013/09/press-coverage-of-threadfix-and-hybrid-analysis-mapping-ham.html)
 
 * Aug 14, 2013
 
-[http://blog.denimgroup.com/denim_group/2013/08/ntospider-support-in-threadfix-getting-the-most-from-your-web-testing-results.html NTO Spider Support In ThreadFix, Getting The Most From Your Web Testing Results]
+ [NTO Spider Support In ThreadFix, Getting The Most From Your Web Testing Results]
+(http://blog.denimgroup.com/denim_group/2013/08/ntospider-support-in-threadfix-getting-the-most-from-your-web-testing-results.html)
 
 * Aug 13, 2013
 
-[http://blog.denimgroup.com/denim_group/2013/08/dhs-funding-research-for-threadfix-hybrid-analysis-mapping-ham.html DHS Funding Research For ThreadFix Hybrid Analysis Mapping (HAM)]
+ [DHS Funding Research For ThreadFix Hybrid Analysis Mapping (HAM]
+(http://blog.denimgroup.com/denim_group/2013/08/dhs-funding-research-for-threadfix-hybrid-analysis-mapping-ham.html)
 
 * July 24, 2013
 
-[http://blog.denimgroup.com/denim_group/2013/07/threadfix-12-rc2-now-available.html ThreadFix 1.2 RC2 Now Available]
+ [ThreadFix 1.2 RC2 Now Available]
+(http://blog.denimgroup.com/denim_group/2013/07/threadfix-12-rc2-now-available.html)
 
 * Jul 18, 2013
 
-[http://blog.denimgroup.com/denim_group/2013/07/denim-group-at-owasp-appseceu-2013-scanning-programs-and-the-open-source-showcase.html Denim Group At OWASP AppSecEU 2013: Scanning Programs And The Open Source Showcase]
+ [Denim Group At OWASP AppSecEU 2013: Scanning Programs And The Open Source Showcase]
+(http://blog.denimgroup.com/denim_group/2013/07/denim-group-at-owasp-appseceu-2013-scanning-programs-and-the-open-source-showcase.html)
 
-[http://blog.denimgroup.com/denim_group/2013/07/concise-courseshacker-hotshot-the-magic-of-symbiotic-security.html Concise Course/Hacker Hotshot: The Magic of Symbiotic Security]
+ [Concise Course/Hacker Hotshot: The Magic of Symbiotic Security]
+(http://blog.denimgroup.com/denim_group/2013/07/concise-courseshacker-hotshot-the-magic-of-symbiotic-security.html)
 
 * Jul 2, 2013
 
-[http://blog.denimgroup.com/denim_group/2013/07/denim-group-at-blackhat-2013-threadfix-and-the-blackhat-arsenal.html Denim Group At BlackHat 2013: ThreadFix And The BlackHat Arsenal]
+ [Denim Group At BlackHat 2013: ThreadFix And The BlackHat Arsenal]
+(http://blog.denimgroup.com/denim_group/2013/07/denim-group-at-blackhat-2013-threadfix-and-the-blackhat-arsenal.html)
 
 * Jun 11, 2013
 
-[http://blog.denimgroup.com/denim_group/2013/06/pre-lascon-training-running-a-software-security-program-with-open-source-tools.html Pre-LasCon Training: Running A Software Security Program With Open Source Tools]
+ [Pre-LasCon Training: Running A Software Security Program With Open Source Tools]
+(http://blog.denimgroup.com/denim_group/2013/06/pre-lascon-training-running-a-software-security-program-with-open-source-tools.html )
 
 * Jun 10, 2013
 
-[http://blog.denimgroup.com/denim_group/2013/06/threadfix-12-rc1-now-available.html ThreadFix 1.2 RC1 Now Available]
+ [ThreadFix 1.2 RC1 Now Available]
+(http://blog.denimgroup.com/denim_group/2013/06/threadfix-12-rc1-now-available.html)
 
 * Apr 26, 2013
 
-[http://blog.denimgroup.com/denim_group/2013/04/webinar-recording-online-running-a-web-security-testing-program-with-owasp-zap-and-threadfix.html WEBINAR RECORDING ONLINE: RUNNING A WEB SECURITY TESTING PROGRAM WITH OWASP ZAP AND THREADFIX]
+ [WEBINAR RECORDING ONLINE: RUNNING A WEB SECURITY TESTING PROGRAM WITH OWASP ZAP AND THREADFIX]
+(http://blog.denimgroup.com/denim_group/2013/04/webinar-recording-online-running-a-web-security-testing-program-with-owasp-zap-and-threadfix.html)
 
 * Mar 25, 2013
 
-[http://blog.denimgroup.com/denim_group/2013/03/threadfix-11-released.html ThreadFix 1.1 Released]
+ [ThreadFix 1.1 Released]
+(http://blog.denimgroup.com/denim_group/2013/03/threadfix-11-released.html)
 
 * Mar 19, 2013
 
-[http://blog.denimgroup.com/denim_group/2013/03/uncommon-sense-security-takes-a-look-at-threadfix.html UNCOMMON SENSE SECURITY LOOKS AT THREADFIX]
+ [UNCOMMON SENSE SECURITY LOOKS AT THREADFIX]
+(http://blog.denimgroup.com/denim_group/2013/03/uncommon-sense-security-takes-a-look-at-threadfix.html)
 
 * Feb 20, 2013
 
-[http://blog.denimgroup.com/denim_group/2013/02/security-snafu-on-threadfix-dont-write-your-own-vulnerability-tracker.html SECURITY SNAFU ON THREADFIX: DON'T CODE YOUR OWN VULNERABILITY MANAGEMENT SYSTEM]
+ [SECURITY SNAFU ON THREADFIX: DON'T CODE YOUR OWN VULNERABILITY MANAGEMENT SYSTEM]
+(http://blog.denimgroup.com/denim_group/2013/02/security-snafu-on-threadfix-dont-write-your-own-vulnerability-tracker.html)
 
 * Feb 18, 2013
 
-[http://blog.denimgroup.com/denim_group/2013/02/threadfix-11-rc2-now-available.html THREADFIX 1.1 RC2 NOW AVAILABLE]
+[THREADFIX 1.1 RC2 NOW AVAILABLE]
+(http://blog.denimgroup.com/denim_group/2013/02/threadfix-11-rc2-now-available.html)
 
 * Jan 30, 2013
 
