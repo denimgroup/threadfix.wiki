@@ -56,23 +56,23 @@ The Burp importer accepts the XML output as input. After you are done scanning, 
 
 http://portswigger.net/burp/
 
-## HP !WebInspect 
+## HP WebInspect 
 
-We have made a list of 4291 !WebInspect vulnerabilities, most of them with mappings. This set has been sufficient for all of the test scans that we have, but newer vulnerabilities introduced by !WebInspect updates may not be included.
+We have made a list of 4291 WebInspect vulnerabilities, most of them with mappings. This set has been sufficient for all of the test scans that we have, but newer vulnerabilities introduced by WebInspect updates may not be included.
 
-This importer was built using results from the 9.10 version of !WebInspect.
+This importer was built using results from the 9.10 version of WebInspect.
 
-The !WebInspect importer accepts the XML output as input. Click Export -> Details -> Full to get the right format.
+The WebInspect importer accepts the XML output as input. Click Export -> Details -> Full to get the right format.
 
 https://download.hpsmartupdate.com/webinspect/
 
 ## IBM Rational !AppScan 
 
-We have made a list of 2002 !AppScan vulnerabilities. It should be a complete set but may not include any vulnerabilities from !AppScan updates. It was sufficient for the scan files that we have but may need to be expanded.
+We have made a list of 2002 AppScan vulnerabilities. It should be a complete set but may not include any vulnerabilities from AppScan updates. It was sufficient for the scan files that we have but may need to be expanded.
 
-The !AppScan importer works with results from the 8.0-8.6 versions of !AppScan.
+The AppScan importer works with results from the 8.0-8.6 versions of AppScan.
 
-The !AppScan importer accepts the XML output as input. Click File -> Export -> Scan Results as XML.
+The AppScan importer accepts the XML output as input. Click File -> Export -> Scan Results as XML.
 
 http://www-01.ibm.com/software/info/esd/esdsearch/index2.jsp
 
