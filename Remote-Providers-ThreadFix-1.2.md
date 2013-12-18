@@ -4,14 +4,14 @@ This page describes the ThreadFix remote providers which allow import of scans.
 
 # Introduction 
 
-Remote Providers are an interface that !ThreadFix uses to import scans from SaaS platforms such as QualysGuard WAS, Veracode, !WhiteHat Sentinel. The interface is accessible through the Configuration menu under Remote Providers. More setup information is available below.
+Remote Providers are an interface that ThreadFix uses to import scans from SaaS platforms such as QualysGuard WAS, Veracode, WhiteHat Sentinel. The interface is accessible through the Configuration menu under Remote Providers. More setup information is available below.
 
 See also : StaticScanners, DynamicScanners
 
 ## Support Table 
 || Scanner Name || Alpha || Beta || Stable || Vendor-supported ||
 || QualysGuard WAS || || ✔ || || ||
-|| !WhiteHat Sentinel || ✔ || || || ||
+|| WhiteHat Sentinel || ✔ || || || ||
 || Veracode || || ✔ || || ||
 
 
@@ -19,9 +19,9 @@ See also : StaticScanners, DynamicScanners
 
 ## QualysGuard WAS 
 
-!QualysGuard WAS integration has been improved and will now import all of the scans that the application has. The vulnerability mappings should also now be up to date.
+QualysGuard WAS integration has been improved and will now import all of the scans that the application has. The vulnerability mappings should also now be up to date.
 
-To use the !QualysGuard integration, follow the steps below using your !QualysGuard username and password.
+To use the QualysGuard integration, follow the steps below using your QualysGuard username and password.
 
 http://www.qualys.com/products/qg_suite/was/
 
@@ -29,7 +29,7 @@ http://www.qualys.com/products/qg_suite/was/
 
 When a request is made for a Sentinel update, the current state of the application's vulnerabilities will be imported as a new scan. In the future we will probably support more time-accurate vulnerability imports.
 
-To use the Sentinel integration, follow the steps below using your !WhiteHat supplied API key.
+To use the Sentinel integration, follow the steps below using your WhiteHat supplied API key.
 
 https://www.whitehatsec.com/sentinel_services/sentinel_services.html
 
@@ -41,11 +41,11 @@ Veracode support works fairly well and we should have mappings for all of the vu
 
 http://www.veracode.com/
 
-# Configuring !QualysGuard 
+# Configuring QualysGuard 
 
 ### 1. Click the Gear Icon   icon in the top navigation.
 ### 2. Select ‘Remote Providers’ from the drop down menu.
-### 3. Click the ‘Configure’ button for !QualysGuard.
+### 3. Click the ‘Configure’ button for QualysGuard.
 
 ![Image1.jpg](http://wiki.threadfix.googlecode.com/git/RP1.2_Image1.jpg)
 
@@ -79,11 +79,11 @@ NOTE: If you enter invalid credentials, you will receive the following error mes
 
 Linking application from your remote provider accounts to ThreadFix applications is accomplished in a few quick steps.
 
-# Configuring !WhiteHat 
+# Configuring WhiteHat 
 
 ### 1. Click the Gear Icon   icon in the top navigation.
 ### 2. Select ‘Remote Providers’ from the drop down menu.
-### 3. Click the ‘Configure’ button for !WhiteHat Sentinel.
+### 3. Click the ‘Configure’ button for WhiteHat Sentinel.
 
 ![Image7.jpg](http://wiki.threadfix.googlecode.com/git/RP1.2_Image7.jpg)
 
