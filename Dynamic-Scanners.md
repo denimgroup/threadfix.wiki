@@ -66,7 +66,7 @@ The WebInspect importer accepts the XML output as input. Click Export -> Details
 
 https://download.hpsmartupdate.com/webinspect/
 
-## IBM Rational !AppScan 
+## IBM Rational AppScan 
 
 We have made a list of 2002 AppScan vulnerabilities. It should be a complete set but may not include any vulnerabilities from AppScan updates. It was sufficient for the scan files that we have but may need to be expanded.
 
@@ -76,7 +76,7 @@ The AppScan importer accepts the XML output as input. Click File -> Export -> Sc
 
 http://www-01.ibm.com/software/info/esd/esdsearch/index2.jsp
 
-## IBM Rational !AppScan Enterprise 
+## IBM Rational AppScan Enterprise 
 
 IBM Rational AppScan Enterprise was released with Release Candidate 2 and contains a full list of vulnerabilities. 
 
