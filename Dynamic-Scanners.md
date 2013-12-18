@@ -21,7 +21,7 @@ See also : [StaticScanners], [RemoteProviders]
 | Burp Suite    | 1.4           |                   |      |    ✔    |                  |
 | HP WebInspect | 9.10          |                   |      |    ✔    |                  |
 | IBM Rational AppScan Std. | 8.0 - 8.7 |           |      |    ✔    |                  |
-| IBM Rational AppScan Enterprise | 8.6 | | ✔ | |  |
+| IBM Rational AppScan Enterprise | 8.7 | | ✔ | |  |
 | Mavituna Security Netsparker | | |  | ✔ |  |
 | NTO Spider | 5.4 | |  | ✔  |  |
 | OWASP Zed Attack Proxy | 1.3.2  | |  | ✔ |  |
