@@ -17,9 +17,9 @@ See also : [StaticScanners], [RemoteProviders]
 || Acunetix WVS || || ||  ||  ✔ ||  ||
 || Arachni || 0.4.x || ||  || ✔ ||  ||
 || Burp Suite || 1.4 || ||  || ✔ ||  ||
-|| HP !WebInspect || 9.10 || ||  || ✔ ||  ||
-|| IBM Rational !AppScan Std. || 8.0 - 8.6 || ||  || ✔ ||  ||
-|| IBM Rational !AppScan Enterprise || 8.6 || || ✔ || ||  ||
+|| HP WebInspect || 9.10 || ||  || ✔ ||  ||
+|| IBM Rational AppScan Std. || 8.0 - 8.6 || ||  || ✔ ||  ||
+|| IBM Rational AppScan Enterprise || 8.6 || || ✔ || ||  ||
 || Mavituna Security Netsparker || || ||  || ✔ ||  ||
 || NTO Spider || 5.4 || ||  || ✔  ||  ||
 || OWASP Zed Attack Proxy || 1.3.2  || ||  || ✔ ||  ||
@@ -27,7 +27,7 @@ See also : [StaticScanners], [RemoteProviders]
 || Tenable Nessus || 4.4 || ||  || ✔ ||  ||
 || Qualys WAS || || ||  || ✔ ||  ||
 || Veracode || || ||  || ✔ ||  ||
-|| !WhiteHat Sentinel || || || ✔ || ||  ||
+|| WhiteHat Sentinel || || || ✔ || ||  ||
 || w3af || || ||  || ✔ ||  ||
 
 # Scanners 
@@ -132,7 +132,7 @@ For more information on support for importing data from Veracode, please see the
 
 ## WhiteHat 
 
-For more information on support for importing data from !WhiteHat, please see the [RemoteProviders#WhiteHat_Sentinel WhiteHat] section on the [RemoteProviders] wiki page.
+For more information on support for importing data from WhiteHat, please see the [RemoteProviders#WhiteHat_Sentinel WhiteHat] section on the [RemoteProviders] wiki page.
 
 ## w3af 
 
