@@ -4,7 +4,7 @@ Describes setup and rule generation for Imperva SecureSphere.
 
 # Introduction 
 
-ThreadFix allows users to generate !SecureSphere policies from any ThreadFix supported scanner (StaticScanners DynamicScanners RemoteProviders).To get an instance of ThreadFix running in your environment, try the [http://code.google.com/p/threadfix/downloads/list Downloads] page or the [ThreadFixVMAppliance].For more about the Imperva SecureSphere WAF, visit their site [http://www.imperva.com/products/wsc_web-application-firewall.html here].
+ThreadFix allows users to generate SecureSphere policies from any ThreadFix supported scanner (StaticScanners DynamicScanners RemoteProviders).To get an instance of ThreadFix running in your environment, try the [http://code.google.com/p/threadfix/downloads/list Downloads] page or the [ThreadFixVMAppliance].For more about the Imperva SecureSphere WAF, visit their site [http://www.imperva.com/products/wsc_web-application-firewall.html here].
 
 # ThreadFix Configuration 
 
@@ -68,7 +68,7 @@ NOTE: prior to configuring a WAF, please make sure you have configured at least 
 # Rule Imports and Mitigation 
 
   * Click "Download Rules" and save the file somewhere
-  * Open the !SecureSphere web interface
+  * Open the SecureSphere web interface
   * Navigate to Main / Risk Management / Web Scanner Integration. 
   * Under "Path to local report" upload the file saved in step 1
   * Click Save
