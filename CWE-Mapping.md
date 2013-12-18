@@ -1,7 +1,7 @@
 This page provide a listing of all supported CWE identifiers, and walks users through the steps of locating and filtering vulnerabilities by CWE Identifier.
 
 # Supported CWE identifiers 
-A complete listing of the CWE identifiers supported by ThreadFix v1.2 (and the current set of integrated scanners) can be found by viewing [http://cwe.mitre.org/data/index.html CWE 2.5]. ThreadFix allows for manual entry of vulnerabilities, allowing for complete coverage/support of all CWE identifiers found in [http://cwe.mitre.org/data/index.html CWE 2.5]. 
+A complete listing of the CWE identifiers supported by ThreadFix v1.2 (and the current set of integrated scanners) can be found by viewing [CWE 2.5] (http://cwe.mitre.org/data/index.html). ThreadFix allows for manual entry of vulnerabilities, allowing for complete coverage/support of all CWE identifiers found in [CWE 2.5] (http://cwe.mitre.org/data/index.html). 
 
 ## Identified vulnerabilities are mapped to CWE identifiers
 
