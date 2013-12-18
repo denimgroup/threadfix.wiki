@@ -13,22 +13,24 @@ Since none of the importers are perfect, feedback on any of them would be very h
 See also : [StaticScanners], [RemoteProviders]
 
 ## Support Table 
-|| Scanner Name || Version || Under Development || Beta || Release || Vendor Certified ||
-|| Acunetix WVS || || ||  ||  ✔ ||  ||
-|| Arachni || 0.4.x || ||  || ✔ ||  ||
-|| Burp Suite || 1.4 || ||  || ✔ ||  ||
-|| HP WebInspect || 9.10 || ||  || ✔ ||  ||
-|| IBM Rational AppScan Std. || 8.0 - 8.6 || ||  || ✔ ||  ||
-|| IBM Rational AppScan Enterprise || 8.6 || || ✔ || ||  ||
-|| Mavituna Security Netsparker || || ||  || ✔ ||  ||
-|| NTO Spider || 5.4 || ||  || ✔  ||  ||
-|| OWASP Zed Attack Proxy || 1.3.2  || ||  || ✔ ||  ||
-|| Skipfish || 2.08 || ||  || ✔ ||  ||
-|| Tenable Nessus || 4.4 || ||  || ✔ ||  ||
-|| Qualys WAS || || ||  || ✔ ||  ||
-|| Veracode || || ||  || ✔ ||  ||
-|| WhiteHat Sentinel || || || ✔ || ||  ||
-|| w3af || || ||  || ✔ ||  ||
+
+| Scanner Name  | Version       | Under Development | Beta | Release | Vendor Certified |
+| ------------- |:-------------:| -----------------:| ----:| -------:| ----------------:|
+| Acunetix      |               |                   |      |    ✔    |                  |
+| Arachni       |               | 0.4.x             |      |    ✔    |                  |
+| Burp Suite    | 1.4           |                   |      |    ✔    |                  |
+| HP WebInspect | 9.10          |                   |      |    ✔    |                  |
+| IBM Rational AppScan Std. | 8.0 - 8.7 |           |      |    ✔    |                  |
+| IBM Rational AppScan Enterprise | 8.6 | | ✔ | |  |
+| Mavituna Security Netsparker | | |  | ✔ |  |
+| NTO Spider | 5.4 | |  | ✔  |  |
+| OWASP Zed Attack Proxy | 1.3.2  | |  | ✔ |  |
+| Skipfish | 2.08 | |  | ✔ |  |
+| Tenable Nessus | 4.4 | |  | ✔ |  |
+| Qualys WAS | | |  | ✔ |  |
+| Veracode | | |  | ✔ |  |
+| WhiteHat Sentinel | | | ✔ | |  |
+| w3af | | |  | ✔ |  |
 
 # Scanners 
 
