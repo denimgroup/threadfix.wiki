@@ -126,15 +126,15 @@ http://www.tenable.com/products/nessus
 
 ## Qualys WAS
 
-For more information on support for importing data from Qualys WAS, please see the [RemoteProviders#QualysGuard_WAS Qualys] section on the [RemoteProviders] wiki page.
+For more information on support for importing data from Qualys WAS, please see the QualysGuard_WAS section on the [RemoteProviders] (https://github.com/denimgroup/threadfix/wiki/Remote-Providers) wiki page.
 
 ## Veracode 
 
-For more information on support for importing data from Veracode, please see the [RemoteProviders#Veracode Veracode] section on the [RemoteProviders] wiki page.
+For more information on support for importing data from Veracode, please see the Veracode section on the [RemoteProviders] (https://github.com/denimgroup/threadfix/wiki/Remote-Providers) wiki page.
 
 ## WhiteHat 
 
-For more information on support for importing data from WhiteHat, please see the [RemoteProviders#WhiteHat_Sentinel WhiteHat] section on the [RemoteProviders] wiki page.
+For more information on support for importing data from WhiteHat, please see the WhiteHat Sentinel section on the [RemoteProviders] (https://github.com/denimgroup/threadfix/wiki/Remote-Providers) wiki page.
 
 ## w3af 
 
