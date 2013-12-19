@@ -50,27 +50,27 @@ In Spring Source:
 
 ##  Set up the database 
 
-  # In Spring, select the file src/main/resources/threadfix-backup.script. Copy it. 
-  # Find the location on your filesystem where Spring is installed. On our Windows installation, it was C:\Program Files\springsource\sts-3.1.0.RELEASE. On our Mac OS X installation, it was /Applications/springsource/sts-3.1.0.RELEASE/STS.app/Contents/MacOS
-  # Create a folder named database in the sts-3.1.0.RELEASE folder.
-  # Copy the threadfix-backup.script file into that folder, then rename it to threadfix.script.
+* In Spring, select the file src/main/resources/threadfix-backup.script. Copy it. 
+* Find the location on your filesystem where Spring is installed. On our Windows installation, it was C:\Program Files\springsource\sts-3.1.0.RELEASE. On our Mac OS X installation, it was /Applications/springsource/sts-3.1.0.RELEASE/STS.app/Contents/MacOS
+* Create a folder named database in the sts-3.1.0.RELEASE folder.
+* Copy the threadfix-backup.script file into that folder, then rename it to threadfix.script.
 
-If these steps don't work or you aren't on a Windows machine, try these steps:
+**If these steps don't work or you aren't on a Windows machine, try these steps:**
 
-  # Open src/main/resources/jdbc.properties
-  # Edit line 10 and replace “update” with “create”
-  # Start the server
+* Open src/main/resources/jdbc.properties
+* Edit line 10 and replace “update” with “create”
+* Start the server
 
 You may need to edit the time limit for starting the server if it doesn’t finish. You’ll also want to change it back to update after this initial creation.
 
 ##  Importing / starting the server 
 
 Only a few more steps:
-  # In the Server window on the bottom left, Right Click and and Select New Server
-  # Select Apache/Tomcat v7.0 Server, select Next
-  # Next Select the server and add to configured
-  # Then click Finish
-  # Select the Tomcat server and click the play button in the server bar.
+* In the Server window on the bottom left, Right Click and and Select New Server
+* Select Apache/Tomcat v7.0 Server, select Next
+* Next Select the server and add to configured
+* Then click Finish
+* Select the Tomcat server and click the play button in the server bar.
 
 #  Post-Configuration 
 
@@ -95,10 +95,10 @@ For more discussion on user management, see the PermissionsSystem article
 
 Here's the Getting Started Guide Guide. Skip to the Demo header to skip the package configuration section.
 
-GettingStarted 
+[GettingStarted] (https://github.com/denimgroup/threadfix/wiki/Getting-Started) 
 
-Good luck! Please log any bugs to the Google Code issue tracker:
-https://code.google.com/p/threadfix/issues/list
+Good luck! Please log any bugs to the GitHub issue tracker:
+https://github.com/denimgroup/threadfix/issues?state=open
 
 And please join the ThreadFix Google Group to post issues and request technical support:
 https://groups.google.com/forum/#forum/threadfix
