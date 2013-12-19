@@ -4,13 +4,13 @@ Describes one method for getting a working copy of development ThreadFix.
 
 # Disclaimer 
 
-* Code here has not necessarily gone through our full software testing process. These steps may produce an unstable build and could also produce databases that will be incompatible with future releases, so use at your own risk. In the case of any unforeseen issues, please make sure to backup your ThreadFix data prior to any upgrade.*
+**Code here has not necessarily gone through our full software testing process. These steps may produce an unstable build and could also produce databases that will be incompatible with future releases, so use at your own risk. In the case of any unforeseen issues, please make sure to backup your ThreadFix data prior to any upgrade.**
 
 # Instructions
 
 ## Setup 
 
-You will need to have Maven and Git installed and available. Downloads can be found at these links: [http://maven.apache.org/download.cgi Maven] and [http://git-scm.com/downloads Git].
+You will need to have Maven and Git installed and available. Downloads can be found at these links: [Maven] (http://maven.apache.org/download.cgi) and [Git] (http://git-scm.com/downloads Git).
 
 ## Build the WAR
 
@@ -26,12 +26,12 @@ You will then have the new WAR file in threadfix/target/threadfix-0.0.1-SNAPSHOT
 
 ## Update the Package 
 
-  # Download the 1.1rc2 zip from http://code.google.com/p/threadfix/downloads/list
-  # Unzip
-  # Replace the war in the tomcat/webapps folder with the war we made earlier. If there's a threadfix folder, delete that too.
-  # Follow the instructions for updating the database [DatabaseUpgradeInstructions  here] under Zip Package Upgrade. *This step is not necessary if you are not importing data.*
-  # Start tomcat with threadfix.bat / sh as usual.
+* Download the 1.1rc2 zip from http://code.google.com/p/threadfix/downloads/list
+* Unzip
+* Replace the war in the tomcat/webapps folder with the war we made earlier. If there's a threadfix folder, delete that too.
+* Follow the instructions for updating the database [DatabaseUpgradeInstructions  here] under Zip Package Upgrade. *This step is not necessary if you are not importing data.*
+* Start tomcat with threadfix.bat / sh as usual.
 
 ## Conclusion 
 
-ThreadFix should now be running with the latest code at localhost, port 8080. Feedback on these instructions or bugs in development ThreadFix would be much appreciated. Please file bugs (with a revision number if possible) at http://code.google.com/p/threadfix/issues/list and we'll look at it as soon as we can.
+ThreadFix should now be running with the latest code at localhost, port 8080. Feedback on these instructions or bugs in development ThreadFix would be much appreciated. Please file bugs (with a revision number if possible) at https://github.com/denimgroup/threadfix/issues and we'll look at it as soon as we can.
