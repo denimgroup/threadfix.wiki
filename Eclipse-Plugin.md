@@ -6,16 +6,15 @@ This page is a simple demo that walks through basic Eclipse Plugin for Threadfix
 
 If you're interested in another topic, here are some links:
 
-Types of Threadfix importers:
-DynamicScanners, StaticScanners, RemoteProviders
+Supported Threadfix [Dynamic Scanners] (https://github.com/denimgroup/threadfix/wiki/Dynamic-Scanners), [Static Scanners] (https://github.com/denimgroup/threadfix/wiki/Static-Scanners), [Remote Providers] (https://github.com/denimgroup/threadfix/wiki/Remote-Providers)
 
-Types of Threadfix Defect Trackers: DefectTrackers
+Supported Threadfix [Software Defect Trackers] (https://github.com/denimgroup/threadfix/wiki/Software-Defect-Trackers)
 
-Types of Threadfix WAFs: WafTypes
+Supported Threadfix [WAF Types] (https://github.com/denimgroup/threadfix/wiki/WAF-Types)
 
-Threadfix Vulnerability Merging: VulnerabilityMerging
+Threadfix [Vulnerability Merging] (https://github.com/denimgroup/threadfix/wiki/Vulnerability-Merging)
 
-Threadfix Vulnerability format: ThreadfixVulnerabilityFormat
+Threadfix [Vulnerability Format] (https://github.com/denimgroup/threadfix/wiki/Vulnerability-Format)
 
 ----------------------------------------
 
@@ -35,13 +34,13 @@ In order to use the Eclipse Plugin make sure to have the following requisites se
 
 # Installing Threadfix Eclipse Plugin 
 
-*Windows:
+## For Windows:
 
 ![1_eclipseLoadPlug.png](http://wiki.threadfix.googlecode.com/git/1_eclipseLoadPlug.png)
 
 To install the Threadfix Plugin Navigate to your IDE's location in the file system. The location depends on where you install Eclipse. Locate the Plugins folder and move the Eclipse Plugin Jar file into this folder
 
-*Mac:
+## For Macs: 
 
 ![1_eclipseLoadPlug.png](http://wiki.threadfix.googlecode.com/git/1_eclipseLoadPlug.png)
 
@@ -57,11 +56,9 @@ Startup Eclipse and you should see a Threadfix Menu containing:
  * Import Threadfix Results
  * Show View
 
-
 ---------------------------------------------
 
 # Configure 
-
 
 ![3_eclipseConfig.png](http://wiki.threadfix.googlecode.com/git/3_eclipseConfig.png)
 
@@ -72,7 +69,6 @@ Once that is done select the Team and Application you are working on
 -----------------------------------------------
 
 # Import Vulnerabilities 
-
 
 ![4_eclipseImport.png](http://wiki.threadfix.googlecode.com/git/4_eclipseImport.png)
 
