@@ -2,7 +2,7 @@ This page describes instructions to upgrade existing installations to the latest
 
 # Introduction 
 
-This page currently describes how to transition a ThreadFix installation from 1.0.1 or a release candidate version to 1.1. It will be expanded as more releases are made.
+This page currently describes how to transition a ThreadFix installation from 1.0.1 or a release candidate version to 1.2. It will be expanded as more releases are made.
 
 *Please file an issue if anything goes wrong and we'll work with you to address the problem.*
 
