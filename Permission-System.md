@@ -22,27 +22,27 @@ The second is a role drop-down. If the checkbox is checked, this field controls 
 
 In this case, we'll walk through configuring a user to perform administrative functions, but only for a team and its associated applications.
 
-  # First, create a new role (we'll call it Team Manager). We probably don't want this user to be able to reconfigure the entire system, so we won't just use Administrator for this task.
-  # Check all the boxes you want.  Manage Users, Manage API Keys, View Error Logs, and Manage Roles should probably stay unchecked.
-  # Go to the user edit screen.
-  # Uncheck Global Access.
-  # Click Add Permissions.
-  # Select the desired team.
-  # Select Team Manager in the role drop-down.
-  # Click Add Mapping
-  # Click Update User.
+* First, create a new role (we'll call it Team Manager). We probably don't want this user to be able to reconfigure the entire system, so we won't just use Administrator for this task.
+* Check all the boxes you want.  Manage Users, Manage API Keys, View Error Logs, and Manage Roles should probably stay unchecked.
+* Go to the user edit screen.
+* Uncheck Global Access.
+* Click Add Permissions.
+* Select the desired team.
+* Select Team Manager in the role drop-down.
+* Click Add Mapping
+* Click Update User.
 
 ##  Case 2: Single-Application Scan Uploader 
 
 I want to configure a user that can only see and upload scans to a single application.
 
-  # Create a role (call it something like Upload Only) in the configure Roles screens. Check the box next to Upload Scans.
-  # Edit the user (Manage Users / Edit). 
-  # Uncheck Global Access.
-  # Click Add Permissions
-  # Select the Team containing the application in the Team drop-down.
-  # Uncheck the All Apps checkbox.
-  # Check the box next to the desired application.
-  # Under Role, select Upload Only.
-  # Click Add Mapping.
-  # Click Update User.
+* Create a role (call it something like Upload Only) in the configure Roles screens. Check the box next to Upload Scans.
+* Edit the user (Manage Users / Edit). 
+* Uncheck Global Access.
+* Click Add Permissions
+* Select the Team containing the application in the Team drop-down.
+* Uncheck the All Apps checkbox.
+* Check the box next to the desired application.
+* Under Role, select Upload Only.
+* Click Add Mapping.
+* Click Update User.
