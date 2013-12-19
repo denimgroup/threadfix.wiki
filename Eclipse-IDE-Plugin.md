@@ -2,7 +2,7 @@ Eclipse Plugin Walkthrough
 
 # Introduction 
 
-This page is a simple demo that walks through basic Eclipse Plugin for Threadfix
+This page is a simple demo that walks through basic Eclipse IDE Plugin for Threadfix
 
 If you're interested in another topic, here are some links:
 
