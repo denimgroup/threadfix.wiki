@@ -4,16 +4,15 @@ This page is a simple demo that walks through basic ThreadFix functionality.
 
 If you're interested in another topic, here are some links:
 
-Types of Threadfix importers:
-DynamicScanners, StaticScanners, RemoteProviders
+Supported Threadfix [Dynamic Scanners] (https://github.com/denimgroup/threadfix/wiki/Dynamic-Scanners), [Static Scanners] (https://github.com/denimgroup/threadfix/wiki/Static-Scanners), [Remote Providers] (https://github.com/denimgroup/threadfix/wiki/Remote-Providers)
 
-Types of Threadfix Defect Trackers: DefectTrackers
+Supported Threadfix [Software Defect Trackers] (https://github.com/denimgroup/threadfix/wiki/Software-Defect-Trackers)
 
-Types of Threadfix WAFs: WafTypes
+Supported Threadfix [WAF Types] (https://github.com/denimgroup/threadfix/wiki/WAF-Types)
 
-Threadfix Vulnerability Merging: VulnerabilityMerging
+Threadfix [Vulnerability Merging] (https://github.com/denimgroup/threadfix/wiki/Vulnerability-Merging)
 
-Threadfix Vulnerability format: ThreadfixVulnerabilityFormat
+Threadfix [Vulnerability Format] (https://github.com/denimgroup/threadfix/wiki/Vulnerability-Format)
 
 # First steps 
 
@@ -27,15 +26,18 @@ Once Threadfix is up and running, go to http://localhost:8080/threadfix in a web
 
 ![firefox-untrusted-connection.PNG](http://wiki.threadfix.googlecode.com/git/firefox-untrusted-connection.PNG)
 
-Firefox : Click “I understand the risks,” click “Add Exception…”, click “Confirm Security Exception”
+### For Firefox : 
+**Click “I understand the risks,” click “Add Exception…”, click “Confirm Security Exception”**
 
 ![ie-untrusted-connection.PNG](http://wiki.threadfix.googlecode.com/git/ie-untrusted-connection.PNG)
 
-Internet Explorer : Click “Continue to this website.” There will be a red address bar but you can ignore it.
+### For Internet Explorer : 
+**Click “Continue to this website.” There will be a red address bar but you can ignore it.**
 
 ![chrome-untrusted-connection.PNG](http://wiki.threadfix.googlecode.com/git/chrome-untrusted-connection.PNG)
 
-Chrome: Click “Proceed Anyway” and ignore the red line through https.
+### For Chrome: 
+**Click “Proceed Anyway” and ignore the red line through https.**
 
 ## Create a new User 
 
@@ -86,7 +88,7 @@ For the Defect Tracker, pick the correct name from the drop-down, then fill in a
 Pick one, then pick the WAF from the WAF drop down, and submit the form.
 
 ![8appwaf.png](http://wiki.threadfix.googlecode.com/git/8appwaf.png)
-*Note that Bugzilla requires the selected product to have a component. Information about adding a component to a project can be found [http://www.bugzilla.org/docs/3.6/en/html/components.html here for version 3.6] and [http://www.bugzilla.org/docs/4.4/en/html/products.html#comps-vers-miles-products here for version 4.4].*
+*Note that Bugzilla requires the selected product to have a component. Information about adding a component to a project can be found [here for version 3.6] (http://www.bugzilla.org/docs/3.6/en/html/components.html) and [here for version 4.4] (http://www.bugzilla.org/docs/4.4/en/html/products.html#comps-vers-miles-products).*
 
 ## Uploading First Round of Scans 
 
@@ -96,14 +98,15 @@ Now that we have an Application, we need to add some Application Channels so tha
 You should be redirected to the Application page with a notice about the scan processing. Now it’s time to upload the first w3af scan. The process is identical. Click “Upload Scan”, then “Add Another Channel” link to add the w3af channel, then pick w3af-demo-site.xml and “Upload Scan”. Once that scan is also uploaded, the Application page should look like this:
 
 ![9.5.png](http://wiki.threadfix.googlecode.com/git/9.5.png)
+
 ## Generating WAF Rules
 
 Now let’s generate some WAF rules. Click the Configuration in the header bar. Click the WAF selection, pick a WAF directive and click “Rules”. Alert or pass are the least intrusive options, but drop and deny will block requests that match the rule instead of allowing them to get to your application. Refer to the Defect Tracker section for more information. Once you’ve decided on one, click “Generate WAF Rules”. 
 
-![10.5.png](http://wiki.threadfix.googlecode.com/git/10.5.png)
+![10.5.png] (http://wiki.threadfix.googlecode.com/git/10.5.png)
 After the rules generate, the “WAF Rules:” section should look like this. To put these rules into a WAF rules file, copy and paste the text, or click the “Download WAF Rules” button.
 
-![10.75.png](http://wiki.threadfix.googlecode.com/git/10.75.png)
+![10.75.png] (http://wiki.threadfix.googlecode.com/git/10.75.png)
 
 ## Uploading WAF Log 
 
