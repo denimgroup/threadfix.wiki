@@ -4,19 +4,21 @@ Endpoint Command Line Interface Walkthrough
 
 Below is a basic introductory walkthrough of the new beta feature Endpoint CLI (Command Line Interface). 
  _More detailed walkthroughs will be added as development continues._
+
 ----
+
 If you're interested in another topic, here are some links:
 
-Types of Threadfix importers:
-DynamicScanners, StaticScanners, RemoteProviders
+Supported Threadfix [Dynamic Scanners] (https://github.com/denimgroup/threadfix/wiki/Dynamic-Scanners), [Static Scanners] (https://github.com/denimgroup/threadfix/wiki/Static-Scanners), [Remote Providers] (https://github.com/denimgroup/threadfix/wiki/Remote-Providers)
 
-Types of Threadfix Defect Trackers: DefectTrackers
+Supported Threadfix [Software Defect Trackers] (https://github.com/denimgroup/threadfix/wiki/Software-Defect-Trackers)
 
-Types of Threadfix WAFs: WafTypes
+Supported Threadfix [WAF Types] (https://github.com/denimgroup/threadfix/wiki/WAF-Types)
 
-Threadfix Vulnerability Merging: VulnerabilityMerging
+Threadfix [Vulnerability Merging] (https://github.com/denimgroup/threadfix/wiki/Vulnerability-Merging)
 
-Threadfix Vulnerability format: ThreadfixVulnerabilityFormat
+Threadfix [Vulnerability Format] (https://github.com/denimgroup/threadfix/wiki/Vulnerability-Format)
+
 ----
 # Usage 
 
