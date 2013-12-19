@@ -148,6 +148,6 @@ This link redirects to the Open Jobs page. Click back to the Application and bac
 ## Conclusion
 
 That was a walkthrough of most of the basic functionality of Threadfix. There were a few areas that weren’t shown:
-  #  Reporting
-  # [ThreadfixRESTInterface REST interface]
-  #  [PermissionsSystem User management]
+* Reporting
+* [Threadfix REST interface] (https://github.com/denimgroup/threadfix/wiki/Threadfix-REST-Interface)
+* [User management] (https://github.com/denimgroup/threadfix/wiki/Permission-System) 
