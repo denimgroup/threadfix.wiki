@@ -1,4 +1,4 @@
-Welcome to the ThreadFix wiki!
+# Welcome to the ThreadFix wiki!
 
  * **User Guide**
   * [Getting Started](https://github.com/denimgroup/threadfix/wiki/Getting-Started)
@@ -30,7 +30,7 @@ Welcome to the ThreadFix wiki!
   * [VM Appliance] (https://github.com/denimgroup/threadfix/wiki/VM-Appliance)
   * [Get Latest Code] (https://github.com/denimgroup/threadfix/wiki/Latest-Development-Version)
   * [Database Upgrade Instructions] (https://github.com/denimgroup/threadfix/wiki/Database-Upgrade-Instructions)
- * **FAQ**
+ * **FAQ** < _**Coming Soon**_
  * **Buzz**
   * [Blog Posts] (https://github.com/denimgroup/threadfix/wiki/Blog-Posts)
   * [Press & News] (https://github.com/denimgroup/threadfix/wiki/Press-&-News)
