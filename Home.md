@@ -28,7 +28,7 @@ Welcome to the ThreadFix wiki! We're working on migrating to GitHub and we hope
  * Download ThreadFix
   * [Latest Version] (https://code.google.com/p/threadfix/downloads/list)
   * [VM Appliance] (https://github.com/denimgroup/threadfix/wiki/VM-Appliance)
-  * [Get Latest Code] ()
+  * [Get Latest Code] (https://github.com/denimgroup/threadfix/wiki/Latest-Development-Version)
   * [Database Upgrade Instructions] (https://github.com/denimgroup/threadfix/wiki/Database-Upgrade-Instructions)
  * FAQ
  * Buzz
