@@ -1,39 +1,39 @@
 Welcome to the ThreadFix wiki! We're working on migrating to GitHub and we hope to have a wiki up soon.
 
  * User Guide
-  * [GettingStartedV2 Getting Started]
-   * [EnvironmentSetup Environment Setup]
-   * [PermissionsSystem Permissions System]
-   * [ThreadfixRESTInterface ThreadFix REST Interface]
-   * [CommandLineInterface Command Line Interface]
-   * [UsingMySQL Using MySQL]
-  * Supported Tools 
-   * Remote Providers
-     * [RemoteProviders Remote Providers - ThreadFix 1.2]
-   * [WafTypes WAF Types]
-     * [ImpervaSupport Imperva Support - ThreadFix 1.2]
-   * [DynamicScanners Dynamic Scanners]
-   * [StaticScanners Static Scanners]
-   * [DefectTrackers Software Defect Trackers]
-     * [CustomDefectTrackerGuide Custom Defect Tracker Guide]
-     * [ImportingSelfSignedCertificates Importing Self Signed Certificates]
-  * [VulnerabilityMerging Vulnerability Merging]
-   * [ThreadfixVulnerabilityFormat Vulnerability Format]
-  * [CommonWeaknessEnumeration CWE Mapping]
-  * Beta Features
-   * [EndpointCLIWalkthough Endpoint CLI]
-   * [ScanAgentGettingStarted Scan Agent]
-   * [OWASP_ZAP_Walkthrough Zap Plugin]
-   * [EclipsePluginWalkthrough Eclipse Plugin]
- * Download !ThreadFix
-  * [http://code.google.com/p/threadfix/downloads/list Latest Version]
-  * [ThreadFixVMAppliance VM Appliance]
-  * [GettingLatestDevelopmentVersion Get Latest Code]
-  * [DatabaseUpgradeInstructions Database Upgrade Instructions]
+  * [Getting Started](https://github.com/denimgroup/threadfix/wiki/Getting-Started)
+   * [Environment Setup] (https://github.com/denimgroup/threadfix/wiki/Environment-Setup)
+   * [Configuring Permissions] (https://github.com/denimgroup/threadfix/wiki/Permission-System)
+   * [ThreadFix REST Interface] (https://github.com/denimgroup/threadfix/wiki/Threadfix-REST-Interface)
+   * [Command Line Interface] (https://github.com/denimgroup/threadfix/wiki/Command-Line-Interface)
+   * [Using MySQL] (https://github.com/denimgroup/threadfix/wiki/Using-MySQL)
+ * Supported Tools 
+   * [Remote Providers] (https://github.com/denimgroup/threadfix/wiki/Remote-Providers)
+   * [WAF Types] (https://github.com/denimgroup/threadfix/wiki/Waf-Types)
+     * [Setup & Rule Generation for Imperva Secure Sphere] (https://github.com/denimgroup/threadfix/wiki/Imperva-SecureSphere-Support)
+   * [Dynamic Scanners] (https://github.com/denimgroup/threadfix/wiki/Dynamic-Scanners)
+   * [Static Scanners] (https://github.com/denimgroup/threadfix/wiki/Static-Scanners)
+   * [Software Defect Trackers] (https://github.com/denimgroup/threadfix/wiki/Software-Defect-Trackers)
+     * [Custom Defect Tracker Guide] (https://github.com/denimgroup/threadfix/wiki/Custom-Defect-Tracker-Guide)
+     * [Importing Self Signed Certificates] (https://github.com/denimgroup/threadfix/wiki/Importing-Self-Signed-Certificates)
+ * How ThreadFix Handles Vulnerabilties
+   * [Vulnerability Merging] (https://github.com/denimgroup/threadfix/wiki/Vulnerability-Merging)
+   * [Vulnerability Format] (https://github.com/denimgroup/threadfix/wiki/Vulnerability-Format)
+  * [CWE Mapping] (https://github.com/denimgroup/threadfix/wiki/CWE-Mapping)
+ * Beta Features
+   * [Endpoint CLI] (https://github.com/denimgroup/threadfix/wiki/Endpoint-CLI)
+   * [Scan Agent] (https://github.com/denimgroup/threadfix/wiki/Scan-Agent)
+   * [Zap Plugin] (https://github.com/denimgroup/threadfix/wiki/Zap-Plugin)
+   * [Eclipse IDE Plugin] (https://github.com/denimgroup/threadfix/wiki/Eclipse-IDE-Plugin)
+ * Download ThreadFix
+  * [Latest Version] (https://code.google.com/p/threadfix/downloads/list)
+  * [VM Appliance] (https://github.com/denimgroup/threadfix/wiki/VM-Appliance)
+  * [Get Latest Code] ()
+  * [Database Upgrade Instructions] (https://github.com/denimgroup/threadfix/wiki/Database-Upgrade-Instructions)
  * FAQ
  * Buzz
-  * [BlogPosts Blog Posts]
-  * [Press_News Press & News]
+  * [Blog Posts] (https://github.com/denimgroup/threadfix/wiki/Blog-Posts)
+  * [Press & News] (https://github.com/denimgroup/threadfix/wiki/Press-&-News)
  * Getting Involved
-  * [ReportingBugsAndFeedback Report Bugs & Feedback]
-  * [ProjectContributors Project Contributors]
+  * [Report Bugs & Feedback] (https://github.com/denimgroup/threadfix/wiki/Report-Bugs-&-Feedback)
+  * [Project Contributors] (https://github.com/denimgroup/threadfix/wiki/Project-Contributors)
