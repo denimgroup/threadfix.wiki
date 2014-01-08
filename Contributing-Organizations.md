@@ -1,4 +1,4 @@
-# ThreadFix Project Contributors. WE THANK YOU!
+# ThreadFix Contributing Organizations. WE THANK YOU!
 
 Denim Group would like recognize the following organizations for their continued support of the ThreadFix project:
 
