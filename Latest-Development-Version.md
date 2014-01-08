@@ -2,7 +2,7 @@ This page Describes one method for getting a working copy of development ThreadF
 
 # Disclaimer #
 
-The code here has not necessarily gone through our full software testing process. These steps may produce an unstable build and could also produce databases that will be incompatible with future releases, so use at your own risk. In the case of any unforeseen issues, please make sure to backup your !ThreadFix data prior to any upgrade.*
+The code here has not necessarily gone through our full software testing process. These steps may produce an unstable build and could also produce databases that will be incompatible with future releases, so use at your own risk. In the case of any unforeseen issues, please make sure to backup your ThreadFix data prior to any upgrade.*
 
 # Instructions 
 
@@ -29,7 +29,7 @@ You will then have the new WAR file in threadfix/target/threadfix-0.0.1-SNAPSHOT
   * Download the 2.0M1 zip [here] (https://code.google.com/p/threadfix/downloads/detail?name=ThreadFix_2_0M1.zip&can=2&q=#makechanges)
   * Unzip
   * Replace the war in the tomcat/webapps folder with the war we made earlier. If there's a threadfix folder, delete that too.
-  * Follow the instructions for updating the database [DatabaseUpgradeInstructions  here] under Zip Package Upgrade. *This step is not necessary if you are not importing data.*
+  * Follow the instructions for updating the database [DatabaseUpgradeInstructions here] under Zip Package Upgrade. *This step is not necessary if you are not importing data.*
   * Start tomcat with threadfix.bat / sh as usual.
 
 ## Conclusion ##
