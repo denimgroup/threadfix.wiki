@@ -16,11 +16,11 @@ You will need to have Maven and Git installed and available. Downloads can be fo
 
 Once those tools are installed, execute:
 
-**{{{**
-**git clone –b 1.2 https://code.google.com/p/threadfix**
-**cd threadfix/threadfix-main/**
-**mvn package –DskipTests**
-**}}}**
+```
+git clone https://github.com/denimgroup/threadfix.git -b 2.0M2
+cd threadfix/threadfix-main/
+mvn package –DskipTests
+```
 
 You will then have the new WAR file in threadfix/target/threadfix-0.0.1-SNAPSHOT.war. The name needs to be updated and will not change the 1.1 code inside. Rename threadfix-0.0.1-SNAPSHOT.war to threadfix.war.
 
