@@ -1,39 +1,39 @@
 Welcome to the ThreadFix wiki! We're working on migrating to GitHub and we hope to have a wiki up soon.
 
- * User Guide
+ * **User Guide**
   * [Getting Started](https://github.com/denimgroup/threadfix/wiki/Getting-Started)
    * [Environment Setup] (https://github.com/denimgroup/threadfix/wiki/Environment-Setup)
    * [Configuring Permissions] (https://github.com/denimgroup/threadfix/wiki/Permission-System)
    * [ThreadFix REST Interface] (https://github.com/denimgroup/threadfix/wiki/Threadfix-REST-Interface)
    * [Command Line Interface] (https://github.com/denimgroup/threadfix/wiki/Command-Line-Interface)
    * [Using MySQL] (https://github.com/denimgroup/threadfix/wiki/Using-MySQL)
- * Supported Tools 
+ * **Supported Tools**
    * [Remote Providers] (https://github.com/denimgroup/threadfix/wiki/Remote-Providers)
    * [WAF Types] (https://github.com/denimgroup/threadfix/wiki/Waf-Types)
-     * [Setup & Rule Generation for Imperva Secure Sphere] (https://github.com/denimgroup/threadfix/wiki/Imperva-SecureSphere-Support)
+     * [_Setup & Rule Generation for Imperva Secure Sphere_] (https://github.com/denimgroup/threadfix/wiki/Imperva-SecureSphere-Support)
    * [Dynamic Scanners] (https://github.com/denimgroup/threadfix/wiki/Dynamic-Scanners)
    * [Static Scanners] (https://github.com/denimgroup/threadfix/wiki/Static-Scanners)
    * [Software Defect Trackers] (https://github.com/denimgroup/threadfix/wiki/Software-Defect-Trackers)
-     * [Custom Defect Tracker Guide] (https://github.com/denimgroup/threadfix/wiki/Custom-Defect-Tracker-Guide)
-     * [Importing Self Signed Certificates] (https://github.com/denimgroup/threadfix/wiki/Importing-Self-Signed-Certificates)
- * How ThreadFix Handles Vulnerabilties
+     * [_Custom Defect Tracker Guide_] (https://github.com/denimgroup/threadfix/wiki/Custom-Defect-Tracker-Guide)
+     * [_Importing Self Signed Certificates_] (https://github.com/denimgroup/threadfix/wiki/Importing-Self-Signed-Certificates)
+ * **Vulnerability Management**
    * [Vulnerability Merging] (https://github.com/denimgroup/threadfix/wiki/Vulnerability-Merging)
    * [Vulnerability Format] (https://github.com/denimgroup/threadfix/wiki/Vulnerability-Format)
   * [CWE Mapping] (https://github.com/denimgroup/threadfix/wiki/CWE-Mapping)
- * Beta Features
+ * **Beta Features**
    * [Endpoint CLI] (https://github.com/denimgroup/threadfix/wiki/Endpoint-CLI)
    * [Scan Agent] (https://github.com/denimgroup/threadfix/wiki/Scan-Agent)
    * [Zap Plugin] (https://github.com/denimgroup/threadfix/wiki/Zap-Plugin)
    * [Eclipse IDE Plugin] (https://github.com/denimgroup/threadfix/wiki/Eclipse-IDE-Plugin)
- * Download ThreadFix
+ * **Downloading ThreadFix**
   * [Latest Version] (https://code.google.com/p/threadfix/downloads/list)
   * [VM Appliance] (https://github.com/denimgroup/threadfix/wiki/VM-Appliance)
   * [Get Latest Code] (https://github.com/denimgroup/threadfix/wiki/Latest-Development-Version)
   * [Database Upgrade Instructions] (https://github.com/denimgroup/threadfix/wiki/Database-Upgrade-Instructions)
- * FAQ
- * Buzz
+ * **FAQ**
+ * **Buzz**
   * [Blog Posts] (https://github.com/denimgroup/threadfix/wiki/Blog-Posts)
   * [Press & News] (https://github.com/denimgroup/threadfix/wiki/Press-&-News)
- * Getting Involved
+ * **Getting Involved**
   * [Report Bugs & Feedback] (https://github.com/denimgroup/threadfix/wiki/Report-Bugs-&-Feedback)
   * [Project Contributors] (https://github.com/denimgroup/threadfix/wiki/Project-Contributors)
