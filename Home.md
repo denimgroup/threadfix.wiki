@@ -1,6 +1,5 @@
 Welcome to the ThreadFix wiki! We're working on migrating to GitHub and we hope to have a wiki up soon.
 
- * Introduction
  * User Guide
   * [GettingStartedV2 Getting Started]
    * [EnvironmentSetup Environment Setup]
