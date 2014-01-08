@@ -1,4 +1,4 @@
-Welcome to the ThreadFix wiki! We're working on migrating to GitHub and we hope to have a wiki up soon.
+Welcome to the ThreadFix wiki!
 
  * **User Guide**
   * [Getting Started](https://github.com/denimgroup/threadfix/wiki/Getting-Started)
