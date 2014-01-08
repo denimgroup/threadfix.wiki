@@ -1,13 +1,13 @@
 # 2013 
 
-* April 30, 2013
+**April 30, 2013**
 
-[http://www.darkreading.com/vulnerability/building-a-detente-between-developers-an/240153878 Building A Detente Between Developers And Security] 
+ * [Building A Detente Between Developers And Security] (http://www.darkreading.com/vulnerability/building-a-detente-between-developers-an/240153878)
 by Robert Lemos, Dark Reading
 
-* March 17. 2013
+**March 17. 2013**
 
-[http://blog.uncommonsensesecurity.com/2013/03/threadfix-open-source-tool-for-software.html ThreadFix, an Open Source tool for software vulnerability management] by [http://www.blogger.com/profile/01726214044058904036 Jack Daniel] of Uncommon Sense Security
+ * [ThreadFix, an Open Source tool for software vulnerability management] (http://blog.uncommonsensesecurity.com/2013/03/threadfix-open-source-tool-for-software.html) by [Jack Daniel] (http://www.blogger.com/profile/01726214044058904036) of Uncommon Sense Security
 
 # 2012 
 
