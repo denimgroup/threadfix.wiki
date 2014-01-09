@@ -12,4 +12,11 @@ If you're interested in another topic, here are some links:
 ------------------------------------------
 
 Setting up an application to take advantage of HAM involves pointing ThreadFix toward the source code and (optionally) telling ThreadFix what language and framework the application uses:
-[[/docs/wiki/img/ThreadFix_HAM_Configuration.png]]
+
+[[/img/ThreadFix_HAM_Configuration.png]]
+
+The fields are as follows:
+
+* Application Type - What type (language and framework) is this? The "Detect" option is preferable because ThreadFix will look at the project folder and attempt to detect the language and framework. If there are detection issues, the specific language and framework can be selected. Please note that currently only Java/JSP and Java/Spring applications are supported by ThreadFix's HAM engine.
+* Source Code URL: This is the git URL where the application's source code can be found. Currently only anonymous git access is supported and this is a known issue.
+* Source Code Folder: This is the folder (from the perspective of the ThreadFix server) where the application source code can be found if the application is not available via unauthenticated git.
