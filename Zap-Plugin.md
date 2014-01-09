@@ -1,5 +1,3 @@
-One-sentence summary of this page.
-
 # Introduction 
 
 This will be a walkthrough of the Threadfix Plugin for OWASP ZAP.
