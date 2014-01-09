@@ -9,6 +9,9 @@ ThreadFix Hybrid Analysis Mapping (HAM) currently works for Java/JSP and Java/Sp
 
 If you're interested in another topic, here are some links:
 
+* [OWASP ZAP Plugin](Zap-Plugin)
+* [Eclipse IDE Plugin](Eclipse-IDE-Plugin)
+
 ------------------------------------------
 
 Setting up an application to take advantage of HAM involves pointing ThreadFix toward the source code and (optionally) telling ThreadFix what language and framework the application uses:
