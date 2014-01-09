@@ -23,4 +23,4 @@ The fields are as follows:
 
 Providing ThreadFix with access to the application source code will allow the server to perform a lightweight static analysis of the source code and build an internal database of the application's attack surface and the source code elements responsible for each piece of attack surface. This attack surface database allows for the advanced interactions both inside of ThreadFix and with external tools that was mentioned above.
 
-HAM technology in ThreadFix is still in development - please feel free to ask questions on the (Google Group)[https://groups.google.com/forum/?fromgroups#!forum/threadfix] or to submit bugs or features requests to the (GitHub issue tracker)[https://github.com/denimgroup/threadfix/issues]
+HAM technology in ThreadFix is still in development - please feel free to ask questions on the [Google Group](https://groups.google.com/forum/?fromgroups#!forum/threadfix) or to submit bugs or feature requests to the [GitHub issue tracker](https://github.com/denimgroup/threadfix/issues).
