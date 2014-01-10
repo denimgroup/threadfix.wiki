@@ -3,6 +3,7 @@ Please use the below links to find out more information about ThreadFix, obtain 
 
  * **User Guide**
   * [Getting Started](https://github.com/denimgroup/threadfix/wiki/Getting-Started)
+  * [**FAQ**](https://github.com/denimgroup/threadfix/wiki/FAQ)
    * [Environment Setup] (https://github.com/denimgroup/threadfix/wiki/Environment-Setup)
    * [Configuring Permissions] (https://github.com/denimgroup/threadfix/wiki/Permission-System)
    * [ThreadFix REST Interface] (https://github.com/denimgroup/threadfix/wiki/Threadfix-REST-Interface)
@@ -35,7 +36,6 @@ Please use the below links to find out more information about ThreadFix, obtain 
   * [ThreadFix 1.2 VM Appliance] (https://github.com/denimgroup/threadfix/wiki/VM-Appliance)
   * [Get Latest Code] (https://github.com/denimgroup/threadfix/wiki/Latest-Development-Version)
   * [Database Upgrade Instructions] (https://github.com/denimgroup/threadfix/wiki/Database-Upgrade-Instructions)
- * [**FAQ**](https://github.com/denimgroup/threadfix/wiki/FAQ)
  * **Buzz**
   * [Blog Posts] (https://github.com/denimgroup/threadfix/wiki/Blog-Posts)
   * [Press & News] (https://github.com/denimgroup/threadfix/wiki/Press-&-News)
