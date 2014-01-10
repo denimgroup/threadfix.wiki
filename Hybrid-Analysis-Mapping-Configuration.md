@@ -1,3 +1,5 @@
+This is a walkthrough on configuring application in ThreadFix to take advantage of ThreadFix's Hybrid Analysis Mapping (HAM) capabilities
+
 -----
 If you're interested in another topic, here are some links:   
 
