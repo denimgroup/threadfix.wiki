@@ -41,6 +41,10 @@ Here are instructions on how to set up and get started with various parts of Thr
 
 * [**ThreadFix Server**](Getting-Started)
 
+* [**Scan Agent**](Scan-Agent)
+
+* [**Command-line HAM Client**](Endpoint-CLI)
+
 * **Scanner Plugins**
 
   * [_OWASP ZAP Plugin_](Zap-Plugin)
@@ -52,7 +56,3 @@ Here are instructions on how to set up and get started with various parts of Thr
  * [_Eclipse_](Eclipse-IDE-Plugin)
 
  * _IntelliJ_ (coming soon)
-
-* [**Scan Agent**](Scan-Agent)
-
-* [**Command-line HAM Client**](Endpoint-CLI)
