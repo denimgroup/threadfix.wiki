@@ -27,12 +27,11 @@ Links:
 | Scanner Name  | Version       | Under Development | Beta | Release | Vendor Certified |
 | ------------- |:-------------:| -----------------:| ----:| -------:| ----------------:|
 | Acunetix      |               |                   |      |    ✔    |                  |
-|| Scanner Name || Version || Beta || Release || Vendor Certified ||
-|| DenyAll rWeb || || || ✔ || ||
-|| F5 BIG-IP ASM || || || ✔ || ||
-|| Imperva SecureSphere || || || ✔ || ✔ || 
-|| mod_security || 2.6.1 || || ✔ || ||
-|| Snort || || || ✔ || ||
+| DenyAll rWeb | | | ✔ | |
+| F5 BIG-IP ASM | | | ✔ | |
+| Imperva SecureSphere | | | ✔ | ✔ | 
+| mod_security | 2.6.1 | | ✔ | |
+| Snort | | | ✔ | |
 
 # DenyAll rWeb 
 
