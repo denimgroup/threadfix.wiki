@@ -11,7 +11,5 @@ Rackspace® is the global leader in hybrid cloud and founder of OpenStack®, the
 
 ![logo_intellij_idea.gif] (http://wiki.threadfix.googlecode.com/git/logo_intellij_idea.gif)]
 
-## ThreadFix Contributing Organizations. WE THANK YOU!
-
 # Becoming a Project Contributor
 If you, or your organization would like get involved in the ThreadFix project, please contact our Product Manager Brian Mather at brian@denimgroup.com or 210-572-4400 for more details.
