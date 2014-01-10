@@ -1,4 +1,4 @@
-ThreadFix is available as a pre-installed virtual machine (VM) image that can be used as an appliance to avoid hassles associated with deploying and configuring the various components of the system.
+ThreadFix 1.2 is available as a pre-installed virtual machine (VM) image that can be used as an appliance to avoid hassles associated with deploying and configuring the various components of the system.
 
 ----
 ## If you're interested in another topic, here are some links:   
