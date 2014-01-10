@@ -4,12 +4,12 @@
 We're really excited about some of the new features and are looking forward to the feedback you can provide. This document is meant to provide a starting point for those wishing to beta test and provide feedback on the new features in ThreadFix 2.0.
 
 Exciting new features in ThreadFix 2.0 include:
-*** Hybrid Analysis Mapping**
-*** Scan agents**
-*** Scanner plugins**
-*** IDE plugins**
+ * **Hybrid Analysis Mapping**
+ * **Scan agents**
+ * **Scanner plugins**
+ * **IDE plugins**
 
-We have two types of plugins we've created for ThreadFix: **scanner plugins** and **IDE plugins**:
+There are two types of plugins we've created for ThreadFix: **scanner plugins** and **IDE plugins**:
 
 * **Scanner plugins** provide two main capabilities:
 
