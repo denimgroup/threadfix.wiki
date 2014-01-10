@@ -4,7 +4,8 @@ This is a walkthrough of the Threadfix Plugin for Burp Suite.
 
 ## First Steps
 
-Download the latest build of Burp Suite application from http://portswigger.net/burp/   
+Download the latest build of Burp Suite application from http://portswigger.net/burp/  
+ 
 Install and launch the application.
 
 [[https://raw2.github.com/denimgroup/threadfix/2.0M2/docs/wiki/img/burp-plugin1.JPG]]
