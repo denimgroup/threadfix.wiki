@@ -25,6 +25,7 @@
    * [Hybrid Analysis Mapping (HAM) Configuration](https://github.com/denimgroup/threadfix/wiki/Hybrid-Analysis-Mapping-Configuration)
    * [Endpoint CLI] (https://github.com/denimgroup/threadfix/wiki/Endpoint-CLI)
    * [Zap Plugin] (https://github.com/denimgroup/threadfix/wiki/Zap-Plugin)
+   * [Burp Plugin] (https://github.com/denimgroup/threadfix/wiki/Burp-Plugin)
    * [Eclipse IDE Plugin] (https://github.com/denimgroup/threadfix/wiki/Eclipse-IDE-Plugin)
    * [Scan Agent] (https://github.com/denimgroup/threadfix/wiki/Scan-Agent)
  * **Downloading ThreadFix**
