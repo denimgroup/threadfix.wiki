@@ -31,7 +31,7 @@
    * [Scan Agent] (https://github.com/denimgroup/threadfix/wiki/Scan-Agent)
  * **Downloading ThreadFix**
   * [Latest Version] (https://code.google.com/p/threadfix/downloads/list)
-  * [VM Appliance] (https://github.com/denimgroup/threadfix/wiki/VM-Appliance)
+  * [ThreadFix 1.2 VM Appliance] (https://github.com/denimgroup/threadfix/wiki/VM-Appliance)
   * [Get Latest Code] (https://github.com/denimgroup/threadfix/wiki/Latest-Development-Version)
   * [Database Upgrade Instructions] (https://github.com/denimgroup/threadfix/wiki/Database-Upgrade-Instructions)
  * **FAQ** < _**Coming Soon**_
