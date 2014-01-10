@@ -18,7 +18,7 @@ Threadfix [Vulnerability Format] (https://github.com/denimgroup/threadfix/wiki/V
 
 # Introduction 
 
-This will be a walkthrough on configuring application in ThreadFix to take advantage of ThreadFix's Hybrid Analysis Mapping (HAM) capabilities. This allows for interactions such as:
+This walkthrough on configuring application in ThreadFix to take advantage of ThreadFix's Hybrid Analysis Mapping (HAM) capabilities allows for interactions such as:
 * Better static-dynamic vulnerability merging
 * Allowing scanners (OWASP ZAP and BurpSuite) to import application attack surface from ThreadFix prior to starting a spider/scan for increased coverage
 * Allowing IDEs to import dynamic scan results as well as likely code locations into Integrated Development Environments (IDEs) (Eclipse and IntelliJ)
