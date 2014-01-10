@@ -5,7 +5,7 @@ This will be a walkthrough on configuring application in ThreadFix to take advan
 * Allowing scanners (OWASP ZAP and BurpSuite) to import application attack surface from ThreadFix prior to starting a spider/scan for increased coverage
 * Allowing IDEs to import dynamic scan results as well as likely code locations into Integrated Development Environments (IDEs) (Eclipse and IntelliJ)
 
-ThreadFix Hybrid Analysis Mapping (HAM) currently works for Java/JSP and Java/Spring applications. Support for additional languages and frameworks is planned. Source code can be imported from public git repositories or from local or network folder locations with additional source code access methods planned.
+_**ThreadFix Hybrid Analysis Mapping (HAM) currently works for Java/JSP and Java/Spring applications.**_ Support for additional languages and frameworks is planned. Source code can be imported from public git repositories or from local or network folder locations with additional source code access methods planned.
 
 If you're interested in another topic, here are some links:
 
