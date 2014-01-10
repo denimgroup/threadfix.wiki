@@ -1,4 +1,4 @@
-**ThreadFix Intellij Plugin**
+**ThreadFix IntelliJ Plugin**
 
 -----
 If you're interested in another topic, here are some links:   
@@ -17,7 +17,7 @@ Threadfix [Vulnerability Format] (https://github.com/denimgroup/threadfix/wiki/V
 
 **First steps**
 
-In order to use the Intellij Plugin make sure to have the following requisites setup.
+In order to use the IntelliJ Plugin make sure to have the following requisites setup.
 * 	Have Team/Application setup in ThreadFix
 * 	Have source code for an Application linked in ThreadFix
 * 	Have a vulnerability scan for the Application in ThreadFix
@@ -25,31 +25,31 @@ In order to use the Intellij Plugin make sure to have the following requisites s
 **In order to install on mac:**
 
 **Go to: Applications **
-* 	Right Click on Intellij 
+* 	Right Click on IntelliJ 
 * 	Choose “Show Package Contents” in the drop down menu 
 * 	Locate the “plugins” folder 
 * 	Drop the ThreadFix Folder into the plugins
 
-Restart Intellij
+Restart IntelliJ
 
-“ThreadFix” will now show up in the menu bar at the top of the Intellij application
+“ThreadFix” will now show up in the menu bar at the top of the IntelliJ application
 
 **In order to install on windows:**
 
 Go to: Program Files
 * 	Double Click “JetBrains”
-* 	Double Click Intellij Application folder
+* 	Double Click IntelliJ Application folder
 *	Locate the “plugins” folder
 * 	Drop ThreadFix folder into the plugins
 
-Restart Intellij
+Restart IntelliJ
 
-“ThreadFix” will now show up in the menu bar at the top of the Intellij application
+“ThreadFix” will now show up in the menu bar at the top of the IntelliJ application
 
 Click the menu and you should see
 
 
-1
+![intelliJPlugin1.png](http://wiki.threadfix.googlecode.com/git/intelliJPlugin1.png)
 
 **Configure:**
 
@@ -59,7 +59,7 @@ In order to configure ThreadFix click the ThreadFix Menu and Select Import Marke
 
 * 	Select the location ThreadFix is running at
 * 	Use your API key to access ThreadFix
-* 	Choose the application from the drop down menu that you have open in Intellij
+* 	Choose the application from the drop down menu that you have open in IntelliJ
 
 3
 
@@ -79,5 +79,5 @@ It will look similar to this:
 
 5
 
-*If you happen to close Intellij ThreadFix will get a query on startup of Intellij in order to keep vulnerability information up to date. 
+*If you happen to close IntelliJ ThreadFix will get a query on startup of IntelliJ in order to keep vulnerability information up to date. 
 
