@@ -6,7 +6,7 @@ This will be a walkthrough of the Threadfix Plugin for OWASP ZAP. To get the mos
 
 # First Steps 
 
-Download the latest build of OWASP ZAP application from https://code.google.com/p/zaproxy/downloads/list
+Download the latest build of OWASP ZAP application from https://sourceforge.net/projects/zaproxy/files/
 
 Install and Launch
 
