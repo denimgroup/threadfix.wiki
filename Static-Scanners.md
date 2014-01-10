@@ -18,15 +18,12 @@ See also : DynamicScanners, RemoteProviders
 
 | Scanner Name  | Version       | Under Development | Beta | Release | Vendor Certified |
 | ------------- |:-------------:| -----------------:| ----:| -------:| ----------------:|
-| Acunetix      |               |                   |      |    ✔    |                  |
-
-|| Scanner Name || Version || Beta || Release || Vendor Certified ||
-|| Brakeman || 1.9.3 || ✔ || || ||
-|| FindBugs || 1.3.9 || || ✔ || ||
-|| HP Fortify || 3.5 || || ✔ || ||
-|| IBM Rational AppScan Source Edition || 8.6 || ✔ || || ||
-|| Microsoft CAT.NET || 1.1.1.9 || || ✔ || ||
-|| Veracode || || || ✔ || ||
+| Brakeman | 1.9.3 | ✔ | | |
+| FindBugs | 1.3.9 | | ✔ | |
+| HP Fortify | 3.5 | | ✔ | |
+| IBM Rational AppScan Source Edition | 8.6 | ✔ | | |
+| Microsoft CAT.NET | 1.1.1.9 | | ✔ | |
+| Veracode | | | ✔ | |
 
 # Scanners 
 
