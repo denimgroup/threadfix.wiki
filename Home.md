@@ -21,6 +21,7 @@
    * [Vulnerability Format] (https://github.com/denimgroup/threadfix/wiki/Vulnerability-Format)
   * [CWE Mapping] (https://github.com/denimgroup/threadfix/wiki/CWE-Mapping)
  * **Beta Features**
+   * [Beta Overview](https://github.com/denimgroup/threadfix/wiki/ThreadFix-2.0-Beta-Information)
    * [Hybrid Analysis Mapping (HAM) Configuration](https://github.com/denimgroup/threadfix/wiki/Hybrid-Analysis-Mapping-Configuration)
    * [Endpoint CLI] (https://github.com/denimgroup/threadfix/wiki/Endpoint-CLI)
    * [Zap Plugin] (https://github.com/denimgroup/threadfix/wiki/Zap-Plugin)
