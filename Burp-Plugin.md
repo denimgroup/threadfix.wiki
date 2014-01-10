@@ -1,4 +1,4 @@
-This will be a walkthrough of the Threadfix Plugin for Burp Suite.
+This is a walkthrough of the Threadfix Plugin for Burp Suite.
 
 -----
 
