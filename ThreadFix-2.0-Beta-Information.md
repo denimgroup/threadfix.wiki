@@ -29,7 +29,7 @@ Here are some important notes and links (please keep an eye on this space as we 
 
 * **Where do I download the software?** Currently downloads are hosted at the old [Google Code downloads page](https://code.google.com/p/threadfix/downloads/list). In a week or so these will be moving to a new download facility, but for now this is where they live. We will have the latest/greatest for the main ThreadFix server and the associated plugins and the file naming should indicate the version. Currently the "2.0M1" builds are up there, but we will start releasing more frequent (daily or weekly) builds to reflect changes based on folks' feedback.
 
-* **Where do I ask questions?** Please join the [ThreadFix Google Group](https://groups.google.com/forum/?fromgroups#!forum/threadfix) and post questions to that list. If you have questions that are sensitive in nature, please email me directly (dan _at_ denimgroup _dot_ com) and I can work with the team to get them addressed.
+* **Where do I ask questions?** Please join the [ThreadFix Google Group](https://groups.google.com/forum/?fromgroups#!forum/threadfix) and post questions to that list. If you have questions that are sensitive in nature, please email Dan Cornell directly (dan@denimgroup.com) and those items will can be addressed offline. 
 
 * **Where do I file bugs?** Please file them in the [GitHub issue tracker](https://github.com/denimgroup/threadfix/issues?state=open). Again - if there are sensitivity concerns, please feel free to email me directly (dan _at_ denimgroup _dot_ com) and I can work with the team to get them addressed.
 
