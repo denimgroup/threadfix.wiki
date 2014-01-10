@@ -27,7 +27,7 @@
    * [Zap Plugin] (https://github.com/denimgroup/threadfix/wiki/Zap-Plugin)
    * [Burp Plugin] (https://github.com/denimgroup/threadfix/wiki/Burp-Plugin)
    * [Eclipse IDE Plugin] (https://github.com/denimgroup/threadfix/wiki/Eclipse-IDE-Plugin)
-   * [IntelliJ IDEA Plugin] (IntelliJ-Plugin)
+   * [IntelliJ IDEA Plugin] (IntelliJ-IDEA-Plugin)
    * [Scan Agent] (https://github.com/denimgroup/threadfix/wiki/Scan-Agent)
  * **Downloading ThreadFix**
   * [Latest Version] (https://code.google.com/p/threadfix/downloads/list)
