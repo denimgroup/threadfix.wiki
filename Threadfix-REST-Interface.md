@@ -1,7 +1,6 @@
 Describes the ThreadFix REST interface
 
 ----
-
 ## If you're interested in another topic, here are some links:   
 
 Supported Threadfix [Dynamic Scanners] (https://github.com/denimgroup/threadfix/wiki/Dynamic-Scanners), [Remote Providers] (https://github.com/denimgroup/threadfix/wiki/Remote-Providers)
