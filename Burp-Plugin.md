@@ -17,18 +17,18 @@ Description of ThreadFix vulnerability format: [Threadfix Vulnerability Format](
 Download the latest build of Burp Suite application from http://portswigger.net/burp/   
 Install and launch the application.
 
-*PLACE HOLDER FOR IMG1*
+[[https://raw2.github.com/denimgroup/threadfix/2.0M2/docs/wiki/img/burp-plugin1.JPG]]
 
 ## Install Threadfix Plugin
 
-*PLACE HOLDER FOR IMG2*
+[[https://raw2.github.com/denimgroup/threadfix/2.0M2/docs/wiki/img/burp-plugin2.JPG]]
 
 Go to Extender tab > Add > choose threadfix-release-1.jar   
 New ThreadFix tab will be presented and there are two buttons:
 + Threadfix: Import Endpoints   
 + Threadfix: Export Scan 
 
-*PLACE HOLDER FOR IMG3*
+[[https://raw2.github.com/denimgroup/threadfix/2.0M2/docs/wiki/img/burp-plugin3.JPG]]
 
 ## ThreadFix: Import Endpoints 
 **Please ensure that the following are set up correctly in ThreadFix before continuing.**   
@@ -37,16 +37,16 @@ New ThreadFix tab will be presented and there are two buttons:
 + API key is present  
 If you are unsure about any of the above please visit the [Getting Started](https://github.com/denimgroup/threadfix/wiki/Getting-Started) page for more information.
 
-*PLACE HOLDER FOR IMG4*
+[[https://raw2.github.com/denimgroup/threadfix/2.0M2/docs/wiki/img/burp-plugin4.JPG]]
 
 Choose ThreadFix: Import Endpoints   
 The menu above should be displayed. Fill in the URL for ThreadFix and a corresponding API Key from ThreadFix. Choose the application from ThreadFix you would like to get endpoints from. Provide the URL for the application.  
 
-*PLACE HOLDER FOR IMG5*
+[[https://raw2.github.com/denimgroup/threadfix/2.0M2/docs/wiki/img/burp-plugin5.JPG]]
 
 Burp will import endpoints from the source code, begin the spider by choosing Spider from Target tab.
 
-*PLACE HOLDER FRO IMG6*
+[[https://raw2.github.com/denimgroup/threadfix/2.0M2/docs/wiki/img/burp-plugin6.JPG]]
 
 Burp will begin scanning, when the spider has finished scanning the host, and will show progress while scanning.   
 Once the scan is complete you will be able to export this scan to ThreadFix.
@@ -56,12 +56,12 @@ Once the scan is complete you will be able to export this scan to ThreadFix.
 Select ThreadFix(tab) -> Export Scan(button).  
 Enter the correct URL and API key.  
 Choose the application from those on ThreadFix.   
-*PLACE HOLDER FOR IMG7*
+[[https://raw2.github.com/denimgroup/threadfix/2.0M2/docs/wiki/img/burp-plugin7.JPG]]
 
 A pop up should be displayed informing you that the export was successful.
 
-*PLACE HOLDER FOR IMG8*
+[[https://raw2.github.com/denimgroup/threadfix/2.0M2/docs/wiki/img/burp-plugin8.JPG]]
 
 Check ThreadFix to verify that the scan was uploaded.
 
-*PLACE HOLDER FOR IMG9* 
+[[https://raw2.github.com/denimgroup/threadfix/2.0M2/docs/wiki/img/burp-plugin9.JPG]] 
