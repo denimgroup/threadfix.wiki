@@ -1,19 +1,6 @@
 **ThreadFix IntelliJ Plugin**
 
 -----
-If you're interested in another topic, here are some links:   
-
-Supported Threadfix [Dynamic Scanners] (https://github.com/denimgroup/threadfix/wiki/Dynamic-Scanners), [Static Scanners] (https://github.com/denimgroup/threadfix/wiki/Static-Scanners), [Remote Providers] (https://github.com/denimgroup/threadfix/wiki/Remote-Providers)
-
-Supported Threadfix [Software Defect Trackers] (https://github.com/denimgroup/threadfix/wiki/Software-Defect-Trackers)
-
-Supported Threadfix [WAF Types] (https://github.com/denimgroup/threadfix/wiki/WAF-Types)
-
-ThreadFix Plugins: [Zap Plugin](Zap-Plugin), [Eclipse IDE Plugin] (Eclipse-IDE-Plugin)   
-
-Threadfix [Vulnerability Merging] (https://github.com/denimgroup/threadfix/wiki/Vulnerability-Merging)
-
-Threadfix [Vulnerability Format] (https://github.com/denimgroup/threadfix/wiki/Vulnerability-Format)
 
 **First steps**
 
@@ -55,13 +42,13 @@ Click the menu and you should see
 
 In order to configure ThreadFix click the ThreadFix Menu and Select Import Markers.
 
-2
+![intellijPlugin2.png](http://wiki.threadfix.googlecode.com/git/intellijPlugin2.png)
 
 * 	Select the location ThreadFix is running at
 * 	Use your API key to access ThreadFix
 * 	Choose the application from the drop down menu that you have open in IntelliJ
 
-3
+![intellijPlugin13.png](http://wiki.threadfix.googlecode.com/git/intellijPlugin3.png)
 
 **Tool Window:**
 
@@ -69,7 +56,7 @@ In order to see the Tool Menu hit the ThreadFix Menu and select Show ThreadFix T
 
 A menu will pop up showing Vulnerabilities from ThreadFix similar to this:
 
-4
+![intellijPlugin4.png](http://wiki.threadfix.googlecode.com/git/intellijPlugin4.png)
 
 **Markers**
 
@@ -77,7 +64,22 @@ Double click on Vulnerability in the tool window in order to bring up a marker o
 
 It will look similar to this:
 
-5
+![intellijPlugin5.png](http://wiki.threadfix.googlecode.com/git/intellijPlugin5.png)
 
 *If you happen to close IntelliJ ThreadFix will get a query on startup of IntelliJ in order to keep vulnerability information up to date. 
 
+------
+
+If you're interested in another topic, here are some links:   
+
+Supported Threadfix [Dynamic Scanners] (https://github.com/denimgroup/threadfix/wiki/Dynamic-Scanners), [Static Scanners] (https://github.com/denimgroup/threadfix/wiki/Static-Scanners), [Remote Providers] (https://github.com/denimgroup/threadfix/wiki/Remote-Providers)
+
+Supported Threadfix [Software Defect Trackers] (https://github.com/denimgroup/threadfix/wiki/Software-Defect-Trackers)
+
+Supported Threadfix [WAF Types] (https://github.com/denimgroup/threadfix/wiki/WAF-Types)
+
+ThreadFix Plugins: [Zap Plugin](Zap-Plugin), [Eclipse IDE Plugin] (Eclipse-IDE-Plugin)   
+
+Threadfix [Vulnerability Merging] (https://github.com/denimgroup/threadfix/wiki/Vulnerability-Merging)
+
+Threadfix [Vulnerability Format] (https://github.com/denimgroup/threadfix/wiki/Vulnerability-Format)
