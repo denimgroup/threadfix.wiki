@@ -26,7 +26,6 @@ Links:
 
 | Scanner Name  | Version       | Under Development | Beta | Release | Vendor Certified |
 | ------------- |:-------------:| -----------------:| ----:| -------:| ----------------:|
-| Acunetix      |               |                   |      |    ✔    |                  |
 | DenyAll rWeb | | | ✔ | |
 | F5 BIG-IP ASM | | | ✔ | |
 | Imperva SecureSphere | | | ✔ | ✔ | 
