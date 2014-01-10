@@ -24,7 +24,7 @@ In order to use the IntelliJ Plugin make sure to have the following requisites s
 
 **In order to install on mac:**
 
-**Go to: Applications **
+*       Go to: Applications
 * 	Right Click on IntelliJ 
 * 	Choose “Show Package Contents” in the drop down menu 
 * 	Locate the “plugins” folder 
