@@ -1,23 +1,8 @@
 This page Describes one method for getting a working copy of development ThreadFix.
 
-----
-### If you're interested in another topic, here are some links:   
-
-Supported Threadfix [Dynamic Scanners] (https://github.com/denimgroup/threadfix/wiki/Dynamic-Scanners), [Static Scanners] (https://github.com/denimgroup/threadfix/wiki/Static-Scanners), [Remote Providers] (https://github.com/denimgroup/threadfix/wiki/Remote-Providers)
-
-Supported Threadfix [Software Defect Trackers] (https://github.com/denimgroup/threadfix/wiki/Software-Defect-Trackers)
-
-Supported Threadfix [WAF Types] (https://github.com/denimgroup/threadfix/wiki/WAF-Types)
-
-ThreadFix Plugins: [Zap Plugin](Zap-Plugin), [Burp Plugin] (Burp-Plugin), [Eclipse IDE Plugin] (Eclipse-IDE-Plugin), [IntelliJ IDEA Plugin] (IntelliJ-IDEA-Plugin)   
-
-Threadfix [Vulnerability Merging] (https://github.com/denimgroup/threadfix/wiki/Vulnerability-Merging)
-
-Threadfix [Vulnerability Format] (https://github.com/denimgroup/threadfix/wiki/Vulnerability-Format)
-
 # Disclaimer #
 
-The code here has not necessarily gone through our full software testing process. These steps may produce an unstable build and could also produce databases that will be incompatible with future releases, so use at your own risk. In the case of any unforeseen issues, please make sure to backup your ThreadFix data prior to any upgrade.*
+The code here has not gone through our full software testing process. These steps may produce an unstable build and could also produce databases that will be incompatible with future releases, so **please use at your own risk**. In the case of any unforeseen issues, **please make sure to backup copy your ThreadFix data prior to any upgrade**.
 
 # Instructions 
 
