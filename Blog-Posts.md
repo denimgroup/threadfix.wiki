@@ -81,7 +81,7 @@
 
 **Nov 20, 2012**
 
- [Hey Security Teams: Developers Don't Speak PDF]
+ * [Hey Security Teams: Developers Don't Speak PDF]
 (http://blog.denimgroup.com/denim_group/2012/11/hey-security-teams-developers-dont-speak-pdf.html)
 
 **Oct 2, 2012**
