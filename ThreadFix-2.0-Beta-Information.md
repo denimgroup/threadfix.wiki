@@ -2,6 +2,12 @@
 
 We're really excited about some of the new features and are looking forward to the feedback you can provide. This document is meant to provide a starting point for those wishing to beta test and provide feedback on the new features in ThreadFix 2.0.
 
+The main exciting new things in ThreadFix 2.0 include:
+* Hybrid Analysis Mapping
+* Scan agents
+* Scanner plugins
+* IDE plugins
+
 We have two types of plugins we've created for ThreadFix: **scanner plugins** and **IDE plugins**:
 
 * **Scanner plugins** provide two main capabilities:
@@ -26,4 +32,26 @@ Here are some important notes and links (please keep an eye on this space as we 
 
 * **Where do I file bugs?** Please file them in the [GitHub issue tracker](https://github.com/denimgroup/threadfix/issues?state=open). Again - if there are sensitivity concerns, please feel free to email me directly (dan _at_ denimgroup _dot_ com) and I can work with the team to get them addressed.
 
-* **But I want to build the software myself and submit pull requests.** First of all - you're my new favorite person. Thanks so much for your commitment to the [ThreadFix community](https://github.com/denimgroup/threadfix/wiki/Contributing-Organizations). Second of all, there is a little bit of housekeeping because we need to get a contributor agreement from folks contributing code (similar to contributing to MySQL or OpenStack). This is hopefully a pretty non-controversial document, but makes sure that everything is on the up and up so folks don't run into trouble later. Shoot me an email (dan _at_ denimgroup _dot_ com) and we can address any questions/concerns and get you set up. We have some documentation about [how to set up the ThreadFix server development environment](https://github.com/denimgroup/threadfix/wiki/Environment-Setup) and are working on more. And if you have questions about environment setup please post them to the Google Group.
+* **But I want to build the software myself and submit pull requests!** First of all - you're my new favorite person. Thanks so much for your commitment to the [ThreadFix community](https://github.com/denimgroup/threadfix/wiki/Contributing-Organizations). Second of all, there is a little bit of housekeeping because we need to get a contributor agreement in place for folks contributing code (similar to contributing to MySQL or OpenStack). This is hopefully a pretty non-controversial document, but makes sure that everything is on the up and up so folks don't run into trouble later. Shoot me an email (dan _at_ denimgroup _dot_ com) and we can address any questions/concerns and get you set up. We have some documentation about [how to set up the ThreadFix server development environment](https://github.com/denimgroup/threadfix/wiki/Environment-Setup) and are working on more. And if you have questions about environment setup please post them to the [Google Group](https://groups.google.com/forum/?fromgroups#!forum/threadfix).
+
+# Setup Instructions
+
+Here are instructions on how to set up and get started with various parts of ThreadFix. We will be evolving and improving these documents as we go along so if you have questions or suggestions please post them to the Google Group. If you get stuck on something please let us know because that is most likely a bug or a failure on our part to create good documentation. Feedback is the breakfast of champions.
+
+* [ThreadFix Server](https://github.com/denimgroup/threadfix/wiki/Getting-Started)
+
+* Scanner Plugins
+
+  * [OWASP ZAP Plugin](https://github.com/denimgroup/threadfix/wiki/Zap-Plugin)
+
+  * Burp Plugin (coming soon)
+
+* IDE Plugins
+
+ * [Eclipse](https://github.com/denimgroup/threadfix/wiki/Eclipse-IDE-Plugin)
+
+ * IntelliJ (coming soon)
+
+* [Command-line HAM Client](https://github.com/denimgroup/threadfix/wiki/Endpoint-CLI)
+
+* [Scan Agent](https://github.com/denimgroup/threadfix/wiki/Scan-Agent)
