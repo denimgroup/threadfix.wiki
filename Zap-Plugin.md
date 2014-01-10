@@ -1,19 +1,6 @@
 # Introduction 
 
-This will be a walkthrough of the Threadfix Plugin for OWASP ZAP.
-
-If you're interested in another topic, here are some links:
-
-Types of Threadfix importers:
-DynamicScanners, StaticScanners, RemoteProviders
-
-Types of Threadfix Defect Trackers: DefectTrackers
-
-Types of Threadfix WAFs: WafTypes
-
-Threadfix Vulnerability Merging: VulnerabilityMerging
-
-Threadfix Vulnerability format: ThreadfixVulnerabilityFormat
+This will be a walkthrough of the Threadfix Plugin for OWASP ZAP. To get the most out of the OWASP ZAP plugin, you must first configure applications in ThreadFix for Hybrid Analysis Mapping. For more information about configuring applications for HAM, see the [HAM configuaration page](https://github.com/denimgroup/threadfix/wiki/Hybrid-Analysis-Mapping-Configuration)
 
 ------------------------------------------
 

@@ -21,10 +21,11 @@
    * [Vulnerability Format] (https://github.com/denimgroup/threadfix/wiki/Vulnerability-Format)
   * [CWE Mapping] (https://github.com/denimgroup/threadfix/wiki/CWE-Mapping)
  * **Beta Features**
+   * [Hybrid Analysis Mapping (HAM) Configuration](https://github.com/denimgroup/threadfix/wiki/Hybrid-Analysis-Mapping-Configuration)
    * [Endpoint CLI] (https://github.com/denimgroup/threadfix/wiki/Endpoint-CLI)
-   * [Scan Agent] (https://github.com/denimgroup/threadfix/wiki/Scan-Agent)
    * [Zap Plugin] (https://github.com/denimgroup/threadfix/wiki/Zap-Plugin)
    * [Eclipse IDE Plugin] (https://github.com/denimgroup/threadfix/wiki/Eclipse-IDE-Plugin)
+   * [Scan Agent] (https://github.com/denimgroup/threadfix/wiki/Scan-Agent)
  * **Downloading ThreadFix**
   * [Latest Version] (https://code.google.com/p/threadfix/downloads/list)
   * [VM Appliance] (https://github.com/denimgroup/threadfix/wiki/VM-Appliance)

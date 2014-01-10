@@ -1,0 +1,57 @@
+# Introduction 
+
+We're really excited about some of the new features and are looking forward to the feedback you can provide. This document is meant to provide a starting point for those wishing to beta test and provide feedback on the new features in ThreadFix 2.0.
+
+The main exciting new things in ThreadFix 2.0 include:
+* Hybrid Analysis Mapping
+* Scan agents
+* Scanner plugins
+* IDE plugins
+
+We have two types of plugins we've created for ThreadFix: **scanner plugins** and **IDE plugins**:
+
+* **Scanner plugins** provide two main capabilities:
+
+  * **Import application attack surface from ThreadFix** to seed spider/scan operations and hopefully allow the scanner to provide more thorough analysis. Please note that this requires the application to be configured in ThreadFix to allow for Hybrid Analysis Mapping (HAM) and is currently only available for Java/JSP and Java/Spring applications.
+
+  * **Export the results of a scan directly into ThreadFix** This means that you do not have to save the file from the scanner to disk and then manually upload it to ThreadFix. This will work for any type of application you scan (independent of language or framework), although you have to pre-create the application in ThreadFix prior to scanning and uploading results.
+
+* **IDE plugins** import results from ThreadFix and display markers at the lines of code where developers should look to start remediating identified vulnerabilities. Static scan results that are stored in ThreadFix come with built-in line-of-code information (because they were found by a static scanner). Dynamic scan results can also be mapped to source code locations by using the Hybrid Analysis Mapping (HAM) capabilities build into ThreadFix 2.0. Please note that HAM currently only supports Java/JSP and Java/Spring applications.
+
+Currently scanner plugins are available for [OWASP ZAP](https://github.com/denimgroup/threadfix/wiki/Zap-Plugin) and for BurpSuite.
+
+Currently IDE plugins are available for [Eclipse](https://github.com/denimgroup/threadfix/wiki/Eclipse-IDE-Plugin) and for IntelliJ.
+
+# Housekeeping / FAQ
+
+Here are some important notes and links (please keep an eye on this space as we may move some things around as the beta develops):
+
+* **Where do I download the software?** Currently downloads are hosted at the old [Google Code downloads page](https://code.google.com/p/threadfix/downloads/list). In a week or so these will be moving to a new download facility, but for now this is where they live. We will have the latest/greatest for the main ThreadFix server and the associated plugins and the file naming should indicate the version. Currently the "2.0M1" builds are up there, but we will start releasing more frequent (daily or weekly) builds to reflect changes based on folks' feedback.
+
+* **Where do I ask questions?** Please join the [ThreadFix Google Group](https://groups.google.com/forum/?fromgroups#!forum/threadfix) and post questions to that list. If you have questions that are sensitive in nature, please email me directly (dan _at_ denimgroup _dot_ com) and I can work with the team to get them addressed.
+
+* **Where do I file bugs?** Please file them in the [GitHub issue tracker](https://github.com/denimgroup/threadfix/issues?state=open). Again - if there are sensitivity concerns, please feel free to email me directly (dan _at_ denimgroup _dot_ com) and I can work with the team to get them addressed.
+
+* **But I want to build the software myself and submit pull requests!** First of all - you're my new favorite person. Thanks so much for your commitment to the [ThreadFix community](https://github.com/denimgroup/threadfix/wiki/Contributing-Organizations). Second of all, there is a little bit of housekeeping because we need to get a contributor agreement in place for folks contributing code (similar to contributing to MySQL or OpenStack). This is hopefully a pretty non-controversial document, but makes sure that everything is on the up and up so folks don't run into trouble later. Shoot me an email (dan _at_ denimgroup _dot_ com) and we can address any questions/concerns and get you set up. We have some documentation about [how to set up the ThreadFix server development environment](https://github.com/denimgroup/threadfix/wiki/Environment-Setup) and are working on more. And if you have questions about environment setup please post them to the [Google Group](https://groups.google.com/forum/?fromgroups#!forum/threadfix).
+
+# Setup Instructions
+
+Here are instructions on how to set up and get started with various parts of ThreadFix. We will be evolving and improving these documents as we go along so if you have questions or suggestions please post them to the Google Group. If you get stuck on something please let us know because that is most likely a bug or a failure on our part to create good documentation. Feedback is the breakfast of champions.
+
+* [ThreadFix Server](https://github.com/denimgroup/threadfix/wiki/Getting-Started)
+
+* Scanner Plugins
+
+  * [OWASP ZAP Plugin](https://github.com/denimgroup/threadfix/wiki/Zap-Plugin)
+
+  * Burp Plugin (coming soon)
+
+* IDE Plugins
+
+ * [Eclipse](https://github.com/denimgroup/threadfix/wiki/Eclipse-IDE-Plugin)
+
+ * IntelliJ (coming soon)
+
+* [Scan Agent](https://github.com/denimgroup/threadfix/wiki/Scan-Agent)
+
+* [Command-line HAM Client](https://github.com/denimgroup/threadfix/wiki/Endpoint-CLI)
