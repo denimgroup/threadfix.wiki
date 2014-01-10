@@ -5,6 +5,8 @@ Denim Group would like recognize the following organizations for their continued
 ## [Rackspace] (http://www.rackspace.com) 
 Rackspace® is the global leader in hybrid cloud and founder of OpenStack®, the open-source operating system for the cloud.
 
+![rackspace_logo_08_07_20122.jpg] (http://wiki.threadfix.googlecode.com/git/rackspace_logo_08_07_20122.jpg)
+
 ## [Automation Domination] (https://github.com/automationdomination)
 
 ### Vendor Partners
