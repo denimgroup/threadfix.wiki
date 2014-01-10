@@ -1,4 +1,4 @@
-This page is a simple demo that walks through basic ThreadFix functionality.
+This page is a simple demo that walks through basic ThreadFix functionality and initial setup.
 
 -----
 If you're interested in another topic, here are some links:   
