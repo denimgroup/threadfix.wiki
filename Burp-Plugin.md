@@ -5,7 +5,7 @@ This will be a walkthrough of the Threadfix Plugin for Burp Suite.
 
 -----
 If you're interested in another topic, here are some links:   
-ThreadFix Plugins: [Zap Plugin](https://github.com/denimgroup/threadfix/wiki/Zap-Plugin)   
+ThreadFix Plugins: [Zap Plugin](Zap-Plugin)   
 Importers supported by ThreadFix: [Dynamic Scanners](https://github.com/denimgroup/threadfix/wiki/Dynamic-Scanners), [Static Scanners](https://github.com/denimgroup/threadfix/wiki/Static-Scanners), [Remote Providers](https://github.com/denimgroup/threadfix/wiki/Remote-Providers)   
 Types of Threadfix Defect Trackers: DefectTrackers   
 WAFs supported by ThreadFix: [WafTypes](https://github.com/denimgroup/threadfix/wiki/Waf-Types)   
