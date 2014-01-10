@@ -49,7 +49,7 @@ Restart IntelliJ
 Click the menu and you should see
 
 
-![intelliJPlugin1.png](http://wiki.threadfix.googlecode.com/git/intelliJPlugin1.png)
+![intelliPlugin1.png](http://wiki.threadfix.googlecode.com/git/intelliPlugin1.png)
 
 **Configure:**
 
