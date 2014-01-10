@@ -1,5 +1,6 @@
 Describes one method for getting a working copy of development ThreadFix.
 
+----
 ### If you're interested in another topic, here are some links:   
 
 Supported Threadfix [Dynamic Scanners] (https://github.com/denimgroup/threadfix/wiki/Dynamic-Scanners), [Static Scanners] (https://github.com/denimgroup/threadfix/wiki/Static-Scanners), [Remote Providers] (https://github.com/denimgroup/threadfix/wiki/Remote-Providers)
