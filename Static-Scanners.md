@@ -30,6 +30,11 @@ Since none of the importers are perfect, feedback on any of them would be very h
 See also : DynamicScanners, RemoteProviders
 
 ## Support Table 
+
+| Scanner Name  | Version       | Under Development | Beta | Release | Vendor Certified |
+| ------------- |:-------------:| -----------------:| ----:| -------:| ----------------:|
+| Acunetix      |               |                   |      |    ✔    |                  |
+
 || Scanner Name || Version || Beta || Release || Vendor Certified ||
 || Brakeman || 1.9.3 || ✔ || || ||
 || FindBugs || 1.3.9 || || ✔ || ||
