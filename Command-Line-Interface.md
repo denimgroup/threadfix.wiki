@@ -1,5 +1,6 @@
 This page describes the ThreadFix command line interface. 
 
+----
 The backend can be included as a library by copying the code in util/command-line-interface/ and using the methods in ThreadFixRestClient.java.
 
 The compiled version is included with the zip distribution under command-line-interface and its use is described below.
