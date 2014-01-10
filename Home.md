@@ -3,7 +3,7 @@ Please use the below links to find out more information about ThreadFix, obtain 
 
  * **User Guide**
   * [Getting Started](https://github.com/denimgroup/threadfix/wiki/Getting-Started)
-  * [**FAQ**](https://github.com/denimgroup/threadfix/wiki/FAQ)
+  * [FAQ](https://github.com/denimgroup/threadfix/wiki/FAQ)
    * [Environment Setup] (https://github.com/denimgroup/threadfix/wiki/Environment-Setup)
    * [Configuring Permissions] (https://github.com/denimgroup/threadfix/wiki/Permission-System)
    * [ThreadFix REST Interface] (https://github.com/denimgroup/threadfix/wiki/Threadfix-REST-Interface)
