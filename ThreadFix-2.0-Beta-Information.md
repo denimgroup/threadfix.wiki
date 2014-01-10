@@ -19,7 +19,7 @@ There are two types of plugins we've created for ThreadFix: **scanner plugins** 
 
 * **IDE plugins** import results from ThreadFix and display markers at the lines of code where developers should look to start remediating identified vulnerabilities. Static scan results that are stored in ThreadFix come with built-in line-of-code information (because they were found by a static scanner). Dynamic scan results can also be mapped to source code locations by using the Hybrid Analysis Mapping (HAM) capabilities build into ThreadFix 2.0. Please note that HAM currently only supports Java/JSP and Java/Spring applications.
 
-Currently scanner plugins are available for [OWASP ZAP](https://github.com/denimgroup/threadfix/wiki/Zap-Plugin) and for BurpSuite (Burp-Plugin).
+Currently scanner plugins are available for [OWASP ZAP](https://github.com/denimgroup/threadfix/wiki/Zap-Plugin) and for [BurpSuite] (Burp-Plugin).
 
 Currently IDE plugins are available for [Eclipse](https://github.com/denimgroup/threadfix/wiki/Eclipse-IDE-Plugin) and for IntelliJ.
 
