@@ -1,13 +1,13 @@
 Denim Group would like recognize the following organizations for their continued support of the ThreadFix project:
 
-# Code Contributors
+### Code Contributors
 
 ## [Rackspace] (http://www.rackspace.com) 
 Rackspace® is the global leader in hybrid cloud and founder of OpenStack®, the open-source operating system for the cloud.
 
 ## [Automation Domination] (https://github.com/automationdomination)
 
-# Vendor Partners
+### Vendor Partners
 
 ## [Jet Brains] (http://www.jetbrains.com/idea) 
 *Creators of IntelliJ IDEA, a premier IDE for Java, Groovy and other programming languages.*
