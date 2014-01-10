@@ -1,4 +1,5 @@
 # Welcome to the ThreadFix wiki!
+Please use the below links to find out more information about ThreadFix, obtain step-by-step setup instructions for various features, find out if your organization uses one or more of the 20+ supported tools, test drive our latest beta features, file a bug or feature requests, or become a project contributor. We welcome all input and feedback.  
 
  * **User Guide**
   * [Getting Started](https://github.com/denimgroup/threadfix/wiki/Getting-Started)
