@@ -39,20 +39,20 @@ Here are some important notes and links (please keep an eye on this space as we 
 
 Here are instructions on how to set up and get started with various parts of ThreadFix. We will be evolving and improving these documents as we go along so if you have questions or suggestions please post them to the Google Group. If you get stuck on something please let us know because that is most likely a bug or a failure on our part to create good documentation. Feedback is the breakfast of champions.
 
-* [ThreadFix Server](https://github.com/denimgroup/threadfix/wiki/Getting-Started)
+* [**ThreadFix Server**](Getting-Started)
 
-* Scanner Plugins
+* **Scanner Plugins**
 
-  * [OWASP ZAP Plugin](https://github.com/denimgroup/threadfix/wiki/Zap-Plugin)
+  * [_OWASP ZAP Plugin_](Zap-Plugin)
 
-  * Burp Plugin (coming soon)
+  * [_Burp Plugin_] (Burp-Plugin)
 
-* IDE Plugins
+* **IDE Plugins**
 
- * [Eclipse](https://github.com/denimgroup/threadfix/wiki/Eclipse-IDE-Plugin)
+ * [_Eclipse_](Eclipse-IDE-Plugin)
 
- * IntelliJ (coming soon)
+ * _IntelliJ_ (coming soon)
 
-* [Scan Agent](https://github.com/denimgroup/threadfix/wiki/Scan-Agent)
+* [**Scan Agent**](Scan-Agent)
 
-* [Command-line HAM Client](https://github.com/denimgroup/threadfix/wiki/Endpoint-CLI)
+* [**Command-line HAM Client**](Endpoint-CLI)
