@@ -1,5 +1,7 @@
 This page describes the currently supported dynamic scanners.
+
 -----
+
 ### If you're interested in another topic, here are some links:   
 
 Supported Threadfix [Static Scanners] (https://github.com/denimgroup/threadfix/wiki/Static-Scanners), [Remote Providers] (https://github.com/denimgroup/threadfix/wiki/Remote-Providers)
