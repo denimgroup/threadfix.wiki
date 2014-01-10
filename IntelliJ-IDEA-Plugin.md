@@ -48,7 +48,7 @@ In order to configure ThreadFix click the ThreadFix Menu and Select Import Marke
 * 	Use your API key to access ThreadFix
 * 	Choose the application from the drop down menu that you have open in IntelliJ
 
-![intellijPlugin13.png](http://wiki.threadfix.googlecode.com/git/intellijPlugin3.png)
+![intellijPlugin132.png](http://wiki.threadfix.googlecode.com/git/intellijPlugin32.png)
 
 **Tool Window:**
 
