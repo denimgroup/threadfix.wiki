@@ -1,3 +1,4 @@
+[[/img/ThreadFix_logo_col.gif]]
 # Introduction 
 
 We're really excited about some of the new features and are looking forward to the feedback you can provide. This document is meant to provide a starting point for those wishing to beta test and provide feedback on the new features in ThreadFix 2.0.
