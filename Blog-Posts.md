@@ -89,9 +89,9 @@
  * [Please Stop Managing Vulnerabilities in Excel Spreadsheets]
 (http://blog.denimgroup.com/denim_group/2012/10/please-stop-managing-vulnerabilities-in-excel-spreadsheets.html)
 
-Sept 24, 2012
+**Sept 24, 2012**
 
- [ThreadFix In The News]
+ * [ThreadFix In The News]
 (http://blog.denimgroup.com/denim_group/2012/09/threadfix-release-in-the-news.html)
 
 **Sept 17, 2012**
@@ -101,7 +101,7 @@ Sept 24, 2012
 
 Aug 31, 2012
 
- [No Plans For Labor Day? Take ThreadFix For A Test Drive!]
+ * [No Plans For Labor Day? Take ThreadFix For A Test Drive!]
 (http://blog.denimgroup.com/denim_group/2012/08/threadfix-no-plans-for-labor-day-take-threadfix-for-a-test-drive.html)
 
 **Aug 1, 2012**
