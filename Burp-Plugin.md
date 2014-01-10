@@ -55,7 +55,7 @@ Once the scan is complete you will be able to export this scan to ThreadFix.
 
 Select ThreadFix(tab) -> Export Scan(button).  
 Enter the correct URL and API key.  
-Choose the application from those on ThreadFix.
+Choose the application from those on ThreadFix.   
 *PLACE HOLDER FOR IMG7*
 
 A pop up should be displayed informing you that the export was successful.
