@@ -139,7 +139,7 @@ That was a walkthrough of most of the basic functionality of Threadfix. There we
 * [User management] (https://github.com/denimgroup/threadfix/wiki/Permission-System) 
 
 -----
-If you're interested in another topic, here are some links:   
+##If you're interested in another topic, here are some links:   
 
 Supported Threadfix [Dynamic Scanners] (https://github.com/denimgroup/threadfix/wiki/Dynamic-Scanners), [Static Scanners] (https://github.com/denimgroup/threadfix/wiki/Static-Scanners), [Remote Providers] (https://github.com/denimgroup/threadfix/wiki/Remote-Providers)
 
