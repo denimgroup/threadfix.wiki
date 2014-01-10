@@ -36,7 +36,7 @@ There are two types of plugins we've created for ThreadFix: **scanner plugins** 
 
 Currently scanner plugins are available for [**OWASP ZAP**](https://github.com/denimgroup/threadfix/wiki/Zap-Plugin) and for [**BurpSuite**] (Burp-Plugin).
 
-Currently IDE plugins are available for [**Eclipse**](https://github.com/denimgroup/threadfix/wiki/Eclipse-IDE-Plugin) and for **IntelliJ**.
+Currently IDE plugins are available for [**Eclipse**](https://github.com/denimgroup/threadfix/wiki/Eclipse-IDE-Plugin) and for [**IntelliJ**](https://github.com/denimgroup/threadfix/wiki/Intellij-ThreadFix-Plugin).
 
 # Housekeeping / FAQ
 
@@ -70,4 +70,4 @@ Here are instructions on how to set up and get started with various parts of Thr
 
  * [_Eclipse_](Eclipse-IDE-Plugin)
 
- * _IntelliJ_ (coming soon)
+ * [_IntelliJ_](https://github.com/denimgroup/threadfix/wiki/Intellij-ThreadFix-Plugin)
