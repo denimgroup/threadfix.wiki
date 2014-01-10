@@ -35,7 +35,7 @@ Please use the below links to find out more information about ThreadFix, obtain 
   * [ThreadFix 1.2 VM Appliance] (https://github.com/denimgroup/threadfix/wiki/VM-Appliance)
   * [Get Latest Code] (https://github.com/denimgroup/threadfix/wiki/Latest-Development-Version)
   * [Database Upgrade Instructions] (https://github.com/denimgroup/threadfix/wiki/Database-Upgrade-Instructions)
- * [**FAQ**](FAQ)
+ * [**FAQ**](/FAQ)
  * **Buzz**
   * [Blog Posts] (https://github.com/denimgroup/threadfix/wiki/Blog-Posts)
   * [Press & News] (https://github.com/denimgroup/threadfix/wiki/Press-&-News)
