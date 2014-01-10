@@ -5,12 +5,18 @@ This will be a walkthrough of the Threadfix Plugin for Burp Suite.
 
 -----
 If you're interested in another topic, here are some links:   
-ThreadFix Plugins: [Zap Plugin](Zap-Plugin)   
-Importers supported by ThreadFix: [Dynamic Scanners](https://github.com/denimgroup/threadfix/wiki/Dynamic-Scanners), [Static Scanners](https://github.com/denimgroup/threadfix/wiki/Static-Scanners), [Remote Providers](https://github.com/denimgroup/threadfix/wiki/Remote-Providers)   
-Types of Threadfix Defect Trackers: DefectTrackers   
-WAFs supported by ThreadFix: [WafTypes](https://github.com/denimgroup/threadfix/wiki/Waf-Types)   
-Description of ThreadFix vulnerability merging: [Vulnerability Merging](https://github.com/denimgroup/threadfix/wiki/Vulnerability-Merging)   
-Description of ThreadFix vulnerability format: [Threadfix Vulnerability Format](https://github.com/denimgroup/threadfix/wiki/Vulnerability-Format)
+
+Supported Threadfix [Dynamic Scanners] (https://github.com/denimgroup/threadfix/wiki/Dynamic-Scanners), [Static Scanners] (https://github.com/denimgroup/threadfix/wiki/Static-Scanners), [Remote Providers] (https://github.com/denimgroup/threadfix/wiki/Remote-Providers)
+
+Supported Threadfix [Software Defect Trackers] (https://github.com/denimgroup/threadfix/wiki/Software-Defect-Trackers)
+
+Supported Threadfix [WAF Types] (https://github.com/denimgroup/threadfix/wiki/WAF-Types)
+
+ThreadFix Plugins: [Zap Plugin](Zap-Plugin), [Burp Plugin] (Burp-Plugin), [Eclipse IDE Plugin] (Eclipse-IDE-Plugin), [IntelliJ IDEA Plugin] (IntelliJ-IDEA-Plugin)   
+
+Threadfix [Vulnerability Merging] (https://github.com/denimgroup/threadfix/wiki/Vulnerability-Merging)
+
+Threadfix [Vulnerability Format] (https://github.com/denimgroup/threadfix/wiki/Vulnerability-Format)
 
 ## First Steps
 
