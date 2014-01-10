@@ -4,7 +4,7 @@ This walk through describes one method for getting a working copy of development
 
 # Disclaimer 
 
-**Code here has not necessarily gone through our full software testing process. These steps may produce an unstable build and could also produce databases that will be incompatible with future releases, so use at your own risk. In the case of any unforeseen issues, please make sure to backup your ThreadFix data prior to any upgrade.**
+**This code here has not gone through our full software testing process. These steps may produce an unstable build and could also produce databases that will be incompatible with future releases, **please use at your own risk**. In the case of any unforeseen issues, **please make sure to backup copy of your ThreadFix data prior to any upgrade**.**
 
 # Instructions
 
