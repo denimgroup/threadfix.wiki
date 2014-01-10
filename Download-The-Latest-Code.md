@@ -1,4 +1,4 @@
-Describes one method for getting a working copy of development ThreadFix.
+This walk through describes one method for getting a working copy of development ThreadFix.
 
 ----
 ### If you're interested in another topic, here are some links:   
