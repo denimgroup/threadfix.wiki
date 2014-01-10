@@ -10,6 +10,8 @@ ThreadFix Hybrid Analysis Mapping (HAM) currently works for Java/JSP and Java/Sp
 If you're interested in another topic, here are some links:
 
 * [OWASP ZAP Plugin](Zap-Plugin)
+* [Burp Plugin]
+* [IntelliJ IDEA Plugin]
 * [Eclipse IDE Plugin](Eclipse-IDE-Plugin)
 
 ------------------------------------------
