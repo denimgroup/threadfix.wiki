@@ -6,7 +6,7 @@ Here are some important notes and links
 
 * **Where do I file bugs?** Please file them in the [GitHub issue tracker](https://github.com/denimgroup/threadfix/issues?state=open). Again - if there are sensitivity concerns, please feel free to email Dan Cornell directly (dan@denimgroup.com) and those items will can be addressed offline
 
-* **What if I find a security issue?**
+* **What if I find a security issue?** Obviously with ThreadFix we take security very seriously. Any security issues should be reported directly to Dan Cornell dan@denimgroup.com and will be handled promptly.
 
 * **But I want to build the software myself and submit pull requests!** First of all - you're my new favorite person. Thanks so much for your commitment to the [ThreadFix community](https://github.com/denimgroup/threadfix/wiki/Contributing-Organizations). Second of all, there is a little bit of housekeeping because we need to get a contributor agreement in place for folks contributing code (similar to contributing to MySQL or OpenStack). This is hopefully a pretty non-controversial document, but makes sure that everything is on the up and up so folks don't run into trouble later. Shoot me an please email Dan Cornell directly (dan@denimgroup.com) and we can address any questions/concerns and get you set up. We have some documentation about [how to set up the ThreadFix server development environment](https://github.com/denimgroup/threadfix/wiki/Environment-Setup) and are working on more. And if you have questions about environment setup please post them to the [Google Group](https://groups.google.com/forum/?fromgroups#!forum/threadfix).
 
