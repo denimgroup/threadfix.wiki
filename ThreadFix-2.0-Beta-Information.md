@@ -3,7 +3,7 @@
 
 We're really excited about some of the new features and are looking forward to the feedback you can provide. This document is meant to provide a starting point for those wishing to beta test and provide feedback on the new features in ThreadFix 2.0.
 
-The main exciting new things in ThreadFix 2.0 include:
+Exciting new features in ThreadFix 2.0 include:
 * Hybrid Analysis Mapping
 * Scan agents
 * Scanner plugins
