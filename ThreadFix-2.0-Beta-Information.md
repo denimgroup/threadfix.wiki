@@ -56,7 +56,7 @@ Here are instructions on how to set up and get started with various parts of Thr
 
  * [_Eclipse_](Eclipse-IDE-Plugin)
 
- * [_IntelliJ_](https://github.com/denimgroup/threadfix/wiki/Intellij-ThreadFix-Plugin)
+ * [_IntelliJ IDEA_](https://github.com/denimgroup/threadfix/wiki/Intellij-IDEA-Plugin)
 
 ----
 ## If you're interested in another topic, here are some links:   
