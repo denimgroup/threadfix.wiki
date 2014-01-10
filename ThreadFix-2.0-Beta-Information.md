@@ -52,6 +52,6 @@ Here are instructions on how to set up and get started with various parts of Thr
 
  * IntelliJ (coming soon)
 
-* [Command-line HAM Client](https://github.com/denimgroup/threadfix/wiki/Endpoint-CLI)
-
 * [Scan Agent](https://github.com/denimgroup/threadfix/wiki/Scan-Agent)
+
+* [Command-line HAM Client](https://github.com/denimgroup/threadfix/wiki/Endpoint-CLI)
