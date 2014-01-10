@@ -1,5 +1,3 @@
-# Introduction 
-
 This page is a simple demo that walks through basic ThreadFix functionality.
 
 -----
