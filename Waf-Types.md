@@ -23,6 +23,10 @@ Links:
 [GettingStarted#Uploading_WAF_Log Upload WAF Log]
 
 ##  Support Table 
+
+| Scanner Name  | Version       | Under Development | Beta | Release | Vendor Certified |
+| ------------- |:-------------:| -----------------:| ----:| -------:| ----------------:|
+| Acunetix      |               |                   |      |    ✔    |                  |
 || Scanner Name || Version || Beta || Release || Vendor Certified ||
 || DenyAll rWeb || || || ✔ || ||
 || F5 BIG-IP ASM || || || ✔ || ||
