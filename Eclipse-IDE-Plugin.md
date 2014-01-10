@@ -1,5 +1,20 @@
 Eclipse Plugin Walkthrough
 
+-----
+If you're interested in another topic, here are some links:   
+
+Supported Threadfix [Dynamic Scanners] (https://github.com/denimgroup/threadfix/wiki/Dynamic-Scanners), [Static Scanners] (https://github.com/denimgroup/threadfix/wiki/Static-Scanners), [Remote Providers] (https://github.com/denimgroup/threadfix/wiki/Remote-Providers)
+
+Supported Threadfix [Software Defect Trackers] (https://github.com/denimgroup/threadfix/wiki/Software-Defect-Trackers)
+
+Supported Threadfix [WAF Types] (https://github.com/denimgroup/threadfix/wiki/WAF-Types)
+
+ThreadFix Plugins: [Zap Plugin](Zap-Plugin), [IntelliJ IDEA Plugin] (IntelliJ-IDEA-Plugin)   
+
+Threadfix [Vulnerability Merging] (https://github.com/denimgroup/threadfix/wiki/Vulnerability-Merging)
+
+Threadfix [Vulnerability Format] (https://github.com/denimgroup/threadfix/wiki/Vulnerability-Format)
+
 # Introduction 
 
 This page is a simple demo that walks through basic Eclipse IDE Plugin for Threadfix. To get the most out of the Eclipse IDE plugin, you must first configure applications in ThreadFix for Hybrid Analysis Mapping. For more information about configuring applications for HAM, see the [HAM configuaration page](https://github.com/denimgroup/threadfix/wiki/Hybrid-Analysis-Mapping-Configuration)
