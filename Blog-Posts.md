@@ -114,6 +114,8 @@
  [Scanner Benchmarking & Database User Security]
 (http://blog.denimgroup.com/denim_group/2012/07/owasp-appseceu-2012-athens-recap-scanner-benchmarking-and-database-user-security.html )
 
+-----
+
 ## If you're interested in another topic, here are some links:   
 
 Supported Threadfix [Dynamic Scanners] (https://github.com/denimgroup/threadfix/wiki/Dynamic-Scanners), [Static Scanners] (https://github.com/denimgroup/threadfix/wiki/Static-Scanners), [Remote Providers] (https://github.com/denimgroup/threadfix/wiki/Remote-Providers)
