@@ -41,7 +41,7 @@ You will then have the new WAR file in threadfix/target/threadfix-0.0.1-SNAPSHOT
 
 ## Update the Package 
 
-* Download the 1.1rc2 zip from http://code.google.com/p/threadfix/downloads/list
+* Download the 1.2 zip from http://code.google.com/p/threadfix/downloads/list
 * Unzip
 * Replace the war in the tomcat/webapps folder with the war we made earlier. If there's a threadfix folder, delete that too.
 * Follow the instructions for updating the database [DatabaseUpgradeInstructions  here] under Zip Package Upgrade. *This step is not necessary if you are not importing data.*
