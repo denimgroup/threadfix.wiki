@@ -16,20 +16,18 @@ In order to use the IntelliJ Plugin make sure to have the following requisites s
 * 	Choose “Show Package Contents” in the drop down menu 
 * 	Locate the “plugins” folder 
 * 	Drop the ThreadFix Folder into the plugins
-
-Restart IntelliJ
+*	Restart IntelliJ
 
 “ThreadFix” will now show up in the menu bar at the top of the IntelliJ application
 
 **In order to install on windows:**
 
-Go to: Program Files
+* 	Go to: Program Files
 * 	Double Click “JetBrains”
 * 	Double Click IntelliJ Application folder
 *	Locate the “plugins” folder
 * 	Drop ThreadFix folder into the plugins
-
-Restart IntelliJ
+* 	Restart IntelliJ
 
 “ThreadFix” will now show up in the menu bar at the top of the IntelliJ application
 
