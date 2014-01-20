@@ -35,7 +35,7 @@ In order to continue make sure of the following:
  * The application is linked to its source code
  * API key is present 
 
-If not check the [getting started](https://github.com/denimgroup/threadfix/wiki/GettingStartedV2) document in order to get the application setup.
+If not check the [getting started](https://github.com/denimgroup/threadfix/wiki/Getting-Started) document in order to get the application setup.
 
 ![2_zapimportEnd.png](http://wiki.threadfix.googlecode.com/git/2_zapimportEnd.png)
 
