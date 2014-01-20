@@ -1,4 +1,4 @@
-This will be a walkthrough of the Threadfix Plugin for OWASP ZAP. To get the most out of the OWASP ZAP plugin, you must first configure applications in ThreadFix for Hybrid Analysis Mapping. For more information about configuring applications for HAM, see the [HAM configuaration page](https://github.com/denimgroup/threadfix/wiki/Hybrid-Analysis-Mapping-Configuration)
+This will be a walkthrough of the Threadfix Plugin for OWASP ZAP. To get the most out of the OWASP ZAP plugin, you must first configure applications in ThreadFix for Hybrid Analysis Mapping. For more information about configuring applications for HAM, see the [HAM configuration page](https://github.com/denimgroup/threadfix/wiki/Hybrid-Analysis-Mapping-Configuration)
 
 -----
 
