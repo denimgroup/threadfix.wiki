@@ -21,7 +21,7 @@ Notice under the Tools menu there are two new Threadfix options:
  * Threadfix: Export Scan
  * Threadfix: Import Endpoints
 
-*If Threadfix menus are not present, restart Zap.
+If Threadfix menus are not present, restart Zap.
 
 ![10_zaptools.png](http://wiki.threadfix.googlecode.com/git/10_zaptools.png)
 
@@ -35,7 +35,7 @@ In order to continue make sure of the following:
  * The application is linked to its source code
  * API key is present 
 
-If not check the [GettingStartedV2 getting started] document in order to get the application setup.
+If not check the [getting started](https://github.com/denimgroup/threadfix/wiki/GettingStartedV2) document in order to get the application setup.
 
 ![2_zapimportEnd.png](http://wiki.threadfix.googlecode.com/git/2_zapimportEnd.png)
 
