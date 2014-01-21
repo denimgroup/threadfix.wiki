@@ -2,7 +2,7 @@ Describes switching the ThreadFix database to MySQL
 
 #  Introduction 
 
-*These instructions apply to version 2.0M1 and 1.1 of ThreadFix only. They are likely to change in later releases.*
+*These instructions apply to version 2.0M1 and 1.2 of ThreadFix only. They are likely to change in later releases.*
 
 To switch ThreadFix to use MySQL instead of HSQL, you'll need to have a couple things ready:
 
