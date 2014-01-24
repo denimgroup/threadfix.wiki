@@ -12,7 +12,7 @@ The VM should now work with VMware Player, Fusion, and ESXi.
 
 More detailed installation instructions will be forthcoming. For the moment, know this:
   * The VM appliance is a VMWare image
-  * You might get a couple of errors about missing disks - those are artifacts of the Vagrant script we use to build this and will be addressed shortly. Shouldn't impact the actual running system.
+  * You might get a couple of errors about missing disks - those are artifacts of the Vagrant script we use to build this and will be addressed shortly. This message houldn't impact the actual running system.
   * The default user and password are "tfuser" and "tfpassword" Obviously you should change these if this is going to be network-attached and you plan to store any sensitive info in there. We'll be releasing a more thorough "Getting Started" guide for the VM here shortly.
   * ThreadFix will be available on port 80 after following this guide, not port 8080 like the release package.
 
@@ -21,24 +21,24 @@ More detailed installation instructions will be forthcoming. For the moment, kno
   * Change the network setting to "Bridged (Autodetect)" if on VMware Fusion
 
 ## Importing to ESXi 
-  # Unzip the above download
-  # Open the datastore (on Host, select the Summary tab, then right click on the desired datastore and click Browse Datastore)
-  # Make a new folder and import the ThreadFix VMDK file
-  # Exit the datastore menu
-  # Click "New Virtual Machine"
-  # Choose Custom configuration, then click Next
-  # Pick a name for the VM, then click Next
-  # On the datastore page, pick the datastore with the VMDK file in it, then click Next
-  # On the VM Version page, pick version 7, then click next
-  # On the Guest Operating System page, choose Ubuntu 32 bit Linux, then click Next
-  # On the CPU page, pick one processor, then click Next
-  # On the Memory page, select at least 2 gigs of memory, or 4 if available, then click Next
-  # On the Network page, use the default and click Next
-  # on the SCSI Controller page, use the default and click Next
-  # On the Select a Disk page, select Use An Existing Disk and click Next
-  # On the Select Existing Disk page, pick the VMDK file from step 3
-  # On the Advanced page, use the defaults and click Next
-  # Click Finish
+  * Unzip the above download
+  * Open the datastore (on Host, select the Summary tab, then right click on the desired datastore and click Browse Datastore)
+  * Make a new folder and import the ThreadFix VMDK file
+  * Exit the datastore menu
+  * Click "New Virtual Machine"
+  * Choose Custom configuration, then click Next
+  * Pick a name for the VM, then click Next
+  * On the datastore page, pick the datastore with the VMDK file in it, then click Next
+  * On the VM Version page, pick version 7, then click next
+  * On the Guest Operating System page, choose Ubuntu 32 bit Linux, then click Next
+  * On the CPU page, pick one processor, then click Next
+  * On the Memory page, select at least 2 gigs of memory, or 4 if available, then click Next
+  * On the Network page, use the default and click Next
+  * on the SCSI Controller page, use the default and click Next
+  * On the Select a Disk page, select Use An Existing Disk and click Next
+  * On the Select Existing Disk page, pick the VMDK file from step 3
+  * On the Advanced page, use the defaults and click Next
+  * Click Finish
 
 ## After Importing   
   * Log in with the default credentials "tfuser" and "tfpassword"
