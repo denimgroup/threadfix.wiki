@@ -1,7 +1,5 @@
 Windows and OS X setup of the ThreadFix project development environment
 
-
-
 #  Introduction 
 
 Environment setup for ThreadFix in a Windows environment with notes on Mac OS X setup. Linux environments should be similar to OS X, but has not been tested with this set of steps.
@@ -39,16 +37,16 @@ Vanilla settings for all of these programs should work.
 
 ##  Importing the code to Spring 
 
-In Spring Source: 
-  # Click File/Import... and select Git / Projects from Git
-  # Click Next, select URI, click Next
-  # Enter https://code.google.com/p/threadfix/ into the URI field, then click Next
-  # Select the 1.2 branch, then click Next
-  # Pick a save directory that you will remember, then click Next
-  # Wait for the progress bar to finish, then click Cancel
-  # Pick File/Import... and then General/Existing Projects
-  # Pick the repository from step 5, select the subfolder threadfix-main, then click Next
-  # Click Finish
+In Spring Source Toolsuite: 
+  * Click File/Import... and select Git / Projects from Git
+  * Click Next, select URI, click Next
+  * Enter https://code.google.com/p/threadfix/ into the URI field, then click Next
+  * Select the 1.2 branch, then click Next
+  * Pick a save directory that you will remember, then click Next
+  * Wait for the progress bar to finish, then click Cancel
+  * Pick File/Import... and then General/Existing Projects
+  * Pick the repository from step 5, select the subfolder threadfix-main, then click Next
+  * Click Finish
 
 ##  Set up the database 
 
