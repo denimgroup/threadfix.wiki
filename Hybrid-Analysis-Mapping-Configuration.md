@@ -13,7 +13,7 @@ If you're interested in another topic, here are some links:
 
 * [OWASP ZAP Plugin](Zap-Plugin)
 * [Burp Plugin] (Burp-Plugin)
-* [IntelliJ IDEA Plugin]
+* [IntelliJ IDEA Plugin](IntelliJ-IDEA-Plugin)
 * [Eclipse IDE Plugin](Eclipse-IDE-Plugin)
 
 ------------------------------------------
