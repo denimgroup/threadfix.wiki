@@ -13,9 +13,9 @@ http://localhost:8080/threadfix/
 
 In order to do that, issue these commands, substituting your ThreadFix API key and URL:
 
-`java -jar tfcli.jar --set key {apiKey}`
+`java -jar tfcli.jar --set key <apikey>`
 
-`java -jar tfcli.jar --set url {url}`
+`java -jar tfcli.jar --set url <url>`
 
 Be sure to include /rest at the end of the URL, or it will not work. 
 
