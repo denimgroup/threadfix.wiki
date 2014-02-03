@@ -34,24 +34,24 @@ Type name should be one of "mod_security", "Snort", "Imperva SecureSphere", "Den
 
 ## Search 
 
-  * `--search-team id {id}`
-  * `--search-team name {name}`
+  * `--search-team id <id>`
+  * `--search-team name <name>`
 These methods allow team lookup by id or name.
 
-  * `--search-application id {id}`
-  * `--search-application name {name}`
+  * `--search-application id <id>`
+  * `--search-application name <name>`
 These methods allow application lookup by id or name.
 
-  * `--search-waf id {id}`
-  * `--search-waf name {name}`
+  * `--search-waf id <id>`
+  * `--search-waf name <name>`
 These methods allow waf lookup by id or name.
 
-  * `search application-channel {appId} {channelType}`
+  * `search application-channel <appId> <channelType>`
 This method allows searching for an application channel by its corresponding application name and channel type id.
 
 ## Upload  
 
-  * `--upload {appId} {filePath}`
+  * `--upload <appId> <filePath>`
 This method allows the upload of a scan file to an application.
 
 ## Rules 
