@@ -23,13 +23,13 @@ All of the rest of the commands should be prefaced with java -jar tfcli.jar.
 
 ##  Create 
 
-  * `--create-team {team name}`
+  * `--create-team <team name>`
 Use the name you want for your team.
 
-  * `--create-app {organization id} {application name} {url}`
+  * `--create-app <organization id> <application name> <application url>`
 Get the organization ID either by looking at the returned JSON from the create team method, your browser's URL after organization/ or by using the lookup method.
 
-  * `--create-waf {name} {type name}`
+  * `--create-waf <name> <type name>`
 Type name should be one of "mod_security", "Snort", "Imperva SecureSphere", "DenyAll rWeb", or "BIG-IP ASM"
 
 ## Search 
