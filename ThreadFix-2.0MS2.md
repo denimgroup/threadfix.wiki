@@ -12,3 +12,5 @@ The ThreadFix development team has been hard at work since our last official pro
   * _Add the ability to set up recurring Scan Agent jobs in ThreadFix_ [**Issue #139**] (https://github.com/denimgroup/threadfix/issues/139)
 
 * For a complete list of items included in today's 2.0MS2 build, [**click here**] (https://github.com/denimgroup/threadfix/issues?milestone=1&page=1&state=closed)
+
+[**Click Here**] (Latest-Plugins) to download the latest plugins compatible with 2.0MS2
