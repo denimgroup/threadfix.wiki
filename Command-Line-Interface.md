@@ -56,7 +56,7 @@ This method allows the upload of a scan file to an application.
 
 ## Rules 
 
-  * `--rules {wafId}`
+  * `--rules <wafId>`
 This method allows the retrieval of rules corresponding to a WAF.
 
 # Notes 
