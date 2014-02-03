@@ -11,4 +11,4 @@ The ThreadFix development team has been hard at work since our last official pro
   * _Improve Veracode-HAM interaction_ [**Issue #137**] (https://github.com/denimgroup/threadfix/issues/137)
   * _Add the ability to set up recurring Scan Agent jobs in ThreadFix_ [**Issue #139**] (https://github.com/denimgroup/threadfix/issues/139)
 
-*For a complete list of items included in today's 2.0MS2 build, [**click here**] (https://github.com/denimgroup/threadfix/issues?milestone=1&page=1&state=closed)
+* For a complete list of items included in today's 2.0MS2 build, [**click here**] (https://github.com/denimgroup/threadfix/issues?milestone=1&page=1&state=closed)
