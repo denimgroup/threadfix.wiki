@@ -32,6 +32,7 @@ Please use the below links to find out more information about ThreadFix, obtain 
    * [IntelliJ IDEA Plugin] (https://github.com/denimgroup/threadfix/wiki/IntelliJ-IDEA-Plugin)
    * [Scan Agent] (https://github.com/denimgroup/threadfix/wiki/Scan-Agent)
  * **Downloading ThreadFix**
+  * **[DOWNLOAD ThreadFix 2.0 Milestone 2] (https://www.hightail.com/download/elNLWmd1cTJRR2ZOUjhUQw)**
   * [Latest Version] (https://code.google.com/p/threadfix/downloads/list)
   * [ThreadFix 1.2 VM Appliance] (https://github.com/denimgroup/threadfix/wiki/VM-Appliance)
   * [Get Latest Code] (https://github.com/denimgroup/threadfix/wiki/Latest-Development-Version)
