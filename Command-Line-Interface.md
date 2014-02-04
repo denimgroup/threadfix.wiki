@@ -21,30 +21,33 @@ Be sure to include /rest at the end of the URL, or it will not work.
 
 All of the rest of the commands should be prefaced with java -jar tfcli.jar.
 
+For the help menu simply type:
+`java -jar tfcli.jar -help`
+
 ##  Create 
 
-  * `--create-team <team name>`
+  * `-ct, --create-team <Team Name>`
 Use the name you want for your team.
 
-  * `--create-app <organization id> <application name> <application url>`
-Get the organization ID either by looking at the returned JSON from the create team method, your browser's URL after organization/ or by using the lookup method.
+  * `-ca, --create-app <Team ID> <Application Name> <Application Url>`
+Get the Team ID either by looking at the returned JSON from the create team method, your browser's URL after organization/ or by using the search-team method.
 
-  * `--create-waf <name> <type name>`
+  * `cw, --create-waf <name> <type name>`
 Type name should be one of "mod_security", "Snort", "Imperva SecureSphere", "DenyAll rWeb", or "BIG-IP ASM"
 
 ## Search 
 
-  * `--search-team id <id>`
-  * `--search-team name <name>`
+  * `-st, --search-team id <Team ID>`
+  * `-st, --search-team name <Team Name>`
 These methods allow team lookup by id or name.
 
-  * `--search-application id <id>`
-  * `--search-application name <name>`
+  * `-sa, --search-application id <Application ID>`
+  * `-sa, --search-application name <Application Name>`
 These methods allow application lookup by id or name.
 
-  * `--search-waf id <id>`
-  * `--search-waf name <name>`
-These methods allow waf lookup by id or name.
+  * `-sw, --search-waf id <WAF ID>`
+  * `-sw, --search-waf name <WAF Name>`
+These methods allow WAF lookup by id or name.
 
   * `search application-channel <appId> <channelType>`
 This method allows searching for an application channel by its corresponding application name and channel type id.
