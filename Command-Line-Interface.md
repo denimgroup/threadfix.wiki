@@ -54,12 +54,10 @@ This method allows the retrieval of rules corresponding to a WAF.
   * `-r, --rules <WAF ID>`
 
 # Notes 
-All commands except for set can be reduced to their first letter, and all object names can as well. Application Channel is reduced to `ac` to prevent collision with `a` from Application. So,
+All commands except for set can be reduced to their first letter, and all object names can as well. Application Channel is reduced to `ac` to prevent collision with `a` from Application. The following commands are both valid.
 
   * `java -jar tfcli.jar -ct TestTeam`
   * `java -jar tfcli.jar -u 3 results.xml`
-
-are all valid commands.
 
 For the help menu and the full list of commands simply type:
   * `java -jar tfcli.jar -help`
