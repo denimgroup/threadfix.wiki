@@ -55,9 +55,12 @@ This method allows the retrieval of rules corresponding to a WAF.
 
 # Notes 
 All commands except for set can be reduced to their first letter, and all object names can as well. Application Channel is reduced to `ac` to prevent collision with `a` from Application. The following commands are both valid.
-
   * `java -jar tfcli.jar -ct TestTeam`
   * `java -jar tfcli.jar -u 3 results.xml`
+
+If you wish to create a team that has the name "Big Team", or any team that is comprised of multiple words make sure that you enclose the team name in single quotes.
+  * `java -jar tfcli.jar -ct New Team` , this will create a team called "New"
+  * `java -jar tfcli.jar -ct 'New Team'` , this will create a team called "New Team"
 
 For the help menu and the full list of commands simply type:
   * `java -jar tfcli.jar -help`
