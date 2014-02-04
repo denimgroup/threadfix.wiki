@@ -19,10 +19,7 @@ In order to do that, issue these commands, substituting your ThreadFix API key a
 
 Be sure to include /rest at the end of the URL, or it will not work. 
 
-All of the rest of the commands should be prefaced with java -jar tfcli.jar.
-
-For the help menu and the full list of commands simply type:
-`java -jar tfcli.jar -help`
+All of the rest of the commands should be prefaced with **java -jar tfcli.jar**.
 
 ##  Create 
 
@@ -59,10 +56,13 @@ This method allows the retrieval of rules corresponding to a WAF.
 # Notes 
 All commands except for set can be reduced to their first letter, and all object names can as well. Application Channel is reduced to `ac` to prevent collision with `a` from Application. So,
 
-  * `-ct "Team 1"`
-  * `-u 3 results.xml`
+  * `java -jar tfcli.jar -ct TestTeam`
+  * `java -jar tfcli.jar -u 3 results.xml`
 
 are all valid commands.
+
+For the help menu and the full list of commands simply type:
+  * `java -jar tfcli.jar -help`
 
 # Scripting 
 
