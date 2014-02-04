@@ -21,7 +21,7 @@ Be sure to include /rest at the end of the URL, or it will not work.
 
 All of the rest of the commands should be prefaced with java -jar tfcli.jar.
 
-For the help menu simply type:
+For the help menu and the full list of commands simply type:
 `java -jar tfcli.jar -help`
 
 ##  Create 
@@ -36,34 +36,27 @@ Get the Team ID either by looking at the returned JSON from the create team meth
 Type name should be one of "mod_security", "Snort", "Imperva SecureSphere", "DenyAll rWeb", or "BIG-IP ASM"
 
 ## Search 
-
+These methods allow team lookup by id or name.
   * `-st, --search-team id <Team ID>`
   * `-st, --search-team name <Team Name>`
-These methods allow team lookup by id or name.
 
-  * `-sa, --search-application id <Application ID>`
-  * `-sa, --search-application name <Application Name>`
 These methods allow application lookup by id or name.
+  * `-sa, --search-application id <Application ID>`
+  * `-sa, --search-application name <Application Name> <Team Name>`
 
+These methods allow WAF lookup by id or name.
   * `-sw, --search-waf id <WAF ID>`
   * `-sw, --search-waf name <WAF Name>`
-These methods allow WAF lookup by id or name.
-
-  * `search application-channel <appId> <channelType>`
-This method allows searching for an application channel by its corresponding application name and channel type id.
 
 ## Upload  
-
-  * `--upload <appId> <filePath>`
 This method allows the upload of a scan file to an application.
+  * `-u, --upload <Application ID> <File Path>`
 
 ## Rules 
-
-  * `--rules <wafId>`
 This method allows the retrieval of rules corresponding to a WAF.
+  * `-r, --rules <WAF ID>`
 
 # Notes 
-
 All commands except for set can be reduced to their first letter, and all object names can as well. Application Channel is reduced to `ac` to prevent collision with `a` from Application. So,
 
   * `-ct "Team 1"`
