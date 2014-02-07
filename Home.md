@@ -43,4 +43,4 @@ Please use the below links to find out more information about ThreadFix, obtain 
   * [Press & News] (https://github.com/denimgroup/threadfix/wiki/Press-&-News)
  * **Getting Involved**
   * [Report Bugs & Feedback] (https://github.com/denimgroup/threadfix/wiki/Report-Bugs-&-Feedback)
-  * [Project Contributors] (https://github.com/denimgroup/threadfix/wiki/Contributing-Organizations)
+  * [Development Community] (https://github.com/denimgroup/threadfix/wiki/ThreadFix-Development-Community)
