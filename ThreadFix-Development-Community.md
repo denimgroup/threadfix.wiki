@@ -2,16 +2,15 @@ Denim Group would like recognize the following organizations and individuals for
 
 ## Code Contributors
 
-### [Automation Domination] (https://github.com/automationdomination)
+ * Brandon Spruth, [**Automation Domination**] (https://github.com/automationdomination)
 
-### [Rackspace] (http://www.rackspace.com) 
-Rackspace® is the global leader in hybrid cloud and founder of OpenStack®, the open-source operating system for the cloud.
+ * [**Rackspace®**] ((http://www.rackspace.com)) is the global leader in hybrid cloud and founder of OpenStack®, the open-source operating system for the cloud.
 
 ![rackspace_logo.jpeg] (http://wiki.threadfix.googlecode.com/git/rackspace_logo.jpeg)
 
 ## Vendor Partners
 
-### [Jet Brains] (http://www.jetbrains.com/idea) 
+ * [Jet Brains] (http://www.jetbrains.com/idea) 
 *Creators of IntelliJ IDEA, a premier IDE for Java, Groovy and other programming languages.*
 
 ![logo_intellij_idea.gif] (http://wiki.threadfix.googlecode.com/git/logo_intellij_idea.gif)]
@@ -23,14 +22,9 @@ If you, or your organization would like get involved in the ThreadFix project, p
 
 ### If you're interested in another topic, here are some links:   
 
-Supported Threadfix [Dynamic Scanners] (https://github.com/denimgroup/threadfix/wiki/Dynamic-Scanners), [Static Scanners] (https://github.com/denimgroup/threadfix/wiki/Static-Scanners), [Remote Providers] (https://github.com/denimgroup/threadfix/wiki/Remote-Providers)
-
-Supported Threadfix [Software Defect Trackers] (https://github.com/denimgroup/threadfix/wiki/Software-Defect-Trackers)
-
-Supported Threadfix [WAF Types] (https://github.com/denimgroup/threadfix/wiki/WAF-Types)
-
-ThreadFix Plugins: [Zap Plugin](Zap-Plugin), [Burp Plugin] (Burp-Plugin), [Eclipse IDE Plugin] (Eclipse-IDE-Plugin), [IntelliJ IDEA Plugin] (IntelliJ-IDEA-Plugin)   
-
-Threadfix [Vulnerability Merging] (https://github.com/denimgroup/threadfix/wiki/Vulnerability-Merging)
-
-Threadfix [Vulnerability Format] (https://github.com/denimgroup/threadfix/wiki/Vulnerability-Format)
+ * Supported Threadfix [Dynamic Scanners] (https://github.com/denimgroup/threadfix/wiki/Dynamic-Scanners), [Static Scanners] (https://github.com/denimgroup/threadfix/wiki/Static-Scanners), [Remote Providers] (https://github.com/denimgroup/threadfix/wiki/Remote-Providers)
+ * Supported Threadfix [Software Defect Trackers] (https://github.com/denimgroup/threadfix/wiki/Software-Defect-Trackers)
+ * Supported Threadfix [WAF Types] (https://github.com/denimgroup/threadfix/wiki/WAF-Types)
+ * ThreadFix Plugins: [Zap Plugin](Zap-Plugin), [Burp Plugin] (Burp-Plugin), [Eclipse IDE Plugin] (Eclipse-IDE-Plugin), [IntelliJ IDEA Plugin] (IntelliJ-IDEA-Plugin)   
+ * Threadfix [Vulnerability Merging] (https://github.com/denimgroup/threadfix/wiki/Vulnerability-Merging)
+ * Threadfix [Vulnerability Format] (https://github.com/denimgroup/threadfix/wiki/Vulnerability-Format)
