@@ -1,4 +1,4 @@
-Denim Group would like recognize the following organizations for their continued support of the ThreadFix project:
+Denim Group would like recognize the following organizations and individuals for their continued support of the ThreadFix project:
 
 ### Code Contributors
 
