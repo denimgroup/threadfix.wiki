@@ -10,7 +10,7 @@ Denim Group would like recognize the following organizations and individuals for
 
 ## Vendor Partners
 
- * [Jet Brains] (http://www.jetbrains.com/idea) 
+ * [**Jet Brains**] (http://www.jetbrains.com/idea) 
 *Creators of IntelliJ IDEA, a premier IDE for Java, Groovy and other programming languages.*
 
 ![logo_intellij_idea.gif] (http://wiki.threadfix.googlecode.com/git/logo_intellij_idea.gif)]
