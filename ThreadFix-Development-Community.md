@@ -2,15 +2,15 @@ Denim Group would like recognize the following organizations and individuals for
 
 ## Code Contributors
 
- * Brandon Spruth, [**Automation Domination**] (https://github.com/automationdomination)
+  * Brandon Spruth, [**Automation Domination**] (https://github.com/automationdomination)
 
- * [**Rackspace®**] ((http://www.rackspace.com)) is the global leader in hybrid cloud and founder of OpenStack®, the open-source operating system for the cloud.
+  * [**Rackspace®**] ((http://www.rackspace.com)) is the global leader in hybrid cloud and founder of OpenStack®, the open-source operating system for the cloud.
 
 ![rackspace_logo.jpeg] (http://wiki.threadfix.googlecode.com/git/rackspace_logo.jpeg)
 
 ## Vendor Partners
 
- * [**Jet Brains**] (http://www.jetbrains.com/idea) 
+  * [**Jet Brains**] (http://www.jetbrains.com/idea) 
 *Creators of IntelliJ IDEA, a premier IDE for Java, Groovy and other programming languages.*
 
 ![logo_intellij_idea.gif] (http://wiki.threadfix.googlecode.com/git/logo_intellij_idea.gif)]
