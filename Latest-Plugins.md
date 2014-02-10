@@ -1,6 +1,6 @@
 Below you will find the latest versions of the ThreadFix plugins. These plugins work ONLY with the latest ThreadFix 2.0MS2 build. If you are currently running 2.0MS1, you will need to [**download the latest milestone build 2.0MS2 here**] (ThreadFix-2.0MS2)  
 
-| Plugin  | Uploaded       | Size | Version | 
+| Plugin  | Uploaded       | Size | Compatible Version | 
 | :-------------: |:-------------:| -----------------:| ----:|
 | [Burp Suite Plugin] (https://www.hightail.com/e?phi_action=app/directDownload&fl=SWhZekZucHZRYTlqQStXaXJ3UHVnVE9yZWt5UmdteDRsUjJuWENHRzVZbz0)      |  Feb 3rd              |    5.9MB               | 2.0MS2 Beta    |
 | [Endpoint CLI] (https://www.hightail.com/e?phi_action=app/directDownload&fl=SWhZekZucHZRYTlqQTBPNmFURU1Eak9yZWt5UmdteDRsUjJuWENHRzVZbz0)      |  Feb 3rd              |    5.5MB               | 2.0MS2 Beta    |
