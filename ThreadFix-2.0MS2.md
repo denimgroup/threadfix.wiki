@@ -1,6 +1,6 @@
 The ThreadFix development team has been hard at work since our last official product release (v1.2) in October.  Today we have released our latest milestone build leading up to our ThreadFix 2.0 Official release on THURS Feb 21st.
 
-* _**Disclaimer**_: This build has not necessarily gone through our full software testing process, so use at your own risk. In the case of any unforeseen issues, please make sure to back up your !ThreadFix data prior to any upgrade.   
+* _**Disclaimer**_: This build has not necessarily gone through our full software testing process, so use at your own risk. In the case of any unforeseen issues, please make sure to back up your ThreadFix data.   
 
 * Please [**download here**] (https://www.hightail.com/e?phi_action=app/directDownload&fl=SWhZekZucHZRYThpR01xK2g4blFIVE9yZWt5UmdteDRsUjJuWENHRzVZbz0) and test drive today!  
 
