@@ -2,9 +2,9 @@ ThreadFix 1.2 is available as a pre-installed virtual machine (VM) image that ca
 
 # Introduction 
 
-To download the latest official version (1.2) of the ThreadFix VM appliance, click [https://www.hightail.com/download/OGhmYURDOC9veE1UWThUQw here].
+To download the latest official version (1.2) of the ThreadFix VM appliance, click [here] (https://www.hightail.com/download/OGhmYURDOC9veE1UWThUQw).
 
-For instructions on upgrading an existing VM to the latest production build 1.2, see [http://code.google.com/p/threadfix/wiki/DatabaseUpgradeInstructions this page].
+For instructions on upgrading an existing VM to the latest production build 1.2, see [this page] (http://code.google.com/p/threadfix/wiki/DatabaseUpgradeInstructions this page).
 
 The VM should now work with VMware Player, Fusion, and ESXi.
 
