@@ -15,4 +15,4 @@ The ThreadFix development team has been hard at work since our last official pro
 
 * For a complete list of items included in today's 2.0MS2 build, [**click here**] (https://github.com/denimgroup/threadfix/issues?milestone=1&page=1&state=closed)
 
-[**Click Here**] (Latest-Plugins) to download the latest plugins compatible with 2.0MS2
+[**Click Here**] (Plugin-Downloads) to download the latest plugins compatible with 2.0MS2
