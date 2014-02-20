@@ -15,11 +15,10 @@ This is a brief introduction to the new feature, Scan Agent, for ThreadFix Enter
 
 # Supported Scanners
 
-OWASP Zed Attack Proxy 
- * https://code.google.com/p/zaproxy/
-
-Acunetix Web Vulnerability Scanner
- * http://www.acunetix.com/vulnerability-scanner/
+ * [IBM Security AppScan Standard] (http://www-03.ibm.com/software/products/en/appscan-standard/)
+ * [Burp Suite] (http://portswigger.net/burp/)
+ * [OWASP Zed Attack Proxy] (https://code.google.com/p/zaproxy/)
+ * [Acunetix Web Vulnerability Scanner] (http://www.acunetix.com/vulnerability-scanner/)
 
 # Details
 
