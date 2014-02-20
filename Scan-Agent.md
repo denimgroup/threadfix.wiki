@@ -3,7 +3,6 @@ This page walks you through getting started with the ThreadFix Scan Agent, a bra
 # Introduction 
 
 This is a brief introduction to the new feature, Scan Agent, for ThreadFix Enterprise. Below are details describing the basics of getting started and what is required for the feature. 
- _This will be updated as development continues. Check back here for updates pertaining to Scan Agent_
 
 # Requirements
  * ThreadFix
@@ -44,14 +43,14 @@ _Note: All three components must be in the same directory for the scan agent to 
 
 ### OWASP Zed Attack Proxy
 
-*{{{java -jar scanagent.jar -cs zap}}}*
+`java -jar scanagent.jar -cs zap`
 
 ![scan_agent_zap_config.png](http://wiki.threadfix.googlecode.com/git/scan_agent_zap_config.png)
  * When prompted "Input OWASP Zed Attack Proxy port" enter the port that is located at Tools->Options->Local Proxy. 
 
 ### Acunetix
 
-*{{{java -jar scanagent.jar -cs acunetix}}}*
+`java -jar scanagent.jar -cs acunetix`
 ![ScanAgentAcunetixConfig.PNG]( http://wiki.threadfix.googlecode.com/git/ScanAgentAcunetixConfig.PNG)
 
 ## Queue Scan
@@ -71,7 +70,7 @@ Choose the scanner type
 
 ## Run scan agent
 
-java -jar scanagent.jar -r
+`java -jar scanagent.jar -r`
 
 #Settings
 
