@@ -6,13 +6,13 @@ Describes setup and rule generation for Imperva SecureSphere.
 
 ThreadFix allows users to generate SecureSphere policies from any ThreadFix supported [Static Scanners] (https://github.com/denimgroup/threadfix/wiki/Static-Scanners) [Dynamic Scanners] (https://github.com/denimgroup/threadfix/wiki/Dynamic-Scanners) and [Remote Providers] (https://github.com/denimgroup/threadfix/wiki/Remote-Providers).To get an instance of ThreadFix running in your environment, try the [Downloads](http://code.google.com/p/threadfix/downloads/list) page or the [ThreadFix VMAppliance] (https://github.com/denimgroup/threadfix/wiki/VM-Appliance).For more about the Imperva SecureSphere WAF, visit their site [here](http://www.imperva.com/products/wsc_web-application-firewall.html).
 
-# ThreadFix Configuration 
+## ThreadFix Configuration 
 
 ThreadFix needs the following items configured to generate a SecureSphere policy:
 
 NOTE: prior to configuring a WAF, please make sure you have configured at least 1 team, 1 application and uploaded at least 1 scan (with vulnerability data) to the target application, if not, please review our [getting started guide] (https://github.com/denimgroup/threadfix/wiki/Getting-Started) for step by step instructions for adding teams, applications, and uploading scan files. 
 
-# Configuring a SecureSphere WAF 
+## Configuring a SecureSphere WAF 
 
  1. Click the white Gear icon in the top navigation (next to your username)
 
@@ -29,7 +29,7 @@ NOTE: prior to configuring a WAF, please make sure you have configured at least 
 
  ![Image2.jpg](http://wiki.threadfix.googlecode.com/git/Imperva1.2_Image2.jpg)
 
-# Adding a SecureSphere WAF to an Application 
+## Adding a SecureSphere WAF to an Application 
 
  1. From the Applications tab, select the target application.
  
@@ -49,7 +49,7 @@ NOTE: prior to configuring a WAF, please make sure you have configured at least 
 
  ![Image5.jpg](http://wiki.threadfix.googlecode.com/git/Imperva1.2_Image5.jpg)
 
-# Rule Generation
+## Rule Generation
 
  1. Near the top of the application page, next to the application name, please click the ‘Edit / Delete’ button. 
 
@@ -65,7 +65,7 @@ NOTE: prior to configuring a WAF, please make sure you have configured at least 
 
  ![Image8.jpg](http://wiki.threadfix.googlecode.com/git/Imperva1.2_Image8.jpg)
 
-# Rule Imports and Mitigation 
+## Rule Imports and Mitigation 
 
  * Click "Download Rules" and save the file somewhere
  * Open the SecureSphere web interface
@@ -81,12 +81,12 @@ NOTE: prior to configuring a WAF, please make sure you have configured at least 
 
  ![imperva-mitigated.png](http://wiki.threadfix.googlecode.com/git/imperva-mitigated.png)
 
-# Conclusion 
+## Conclusion 
 
 If you run into any problems using this guide, please let us know [here] (https://github.com/denimgroup/threadfix/wiki/Report-Bugs-&-Feedback)!
 
 -----
-##If you're interested in another topic, here are some links:   
+## If you're interested in another topic, here are some links:   
  * Supported Threadfix [Dynamic Scanners] (https://github.com/denimgroup/threadfix/wiki/Dynamic-Scanners), [Static Scanners] (https://github.com/denimgroup/threadfix/wiki/Static-Scanners), [Remote Providers] (https://github.com/denimgroup/threadfix/wiki/Remote-Providers)
  * Supported Threadfix [Software Defect Trackers] (https://github.com/denimgroup/threadfix/wiki/Software-Defect-Trackers)
  * Supported Threadfix [WAF Types] (https://github.com/denimgroup/threadfix/wiki/WAF-Types)
