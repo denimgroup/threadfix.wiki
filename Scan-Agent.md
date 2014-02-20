@@ -1,4 +1,4 @@
-This page walks you through getting started with the ThreadFix Scan Agent feature available in the ThreadFix Enterprise Edition.
+This page walks you through getting started with the ThreadFix Scan Agent, a brand new feature available in our ThreadFix Enterprise Edition.
 
 # Introduction 
 
