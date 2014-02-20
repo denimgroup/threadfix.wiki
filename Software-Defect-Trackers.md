@@ -9,10 +9,12 @@ This support currently includes two functions. The first is to bundle and export
 For more information on how to use a ThreadFix Defect Tracker visit the Configuration, Export Bugs and Import Defect Status from the Tracker sections of our [Getting Started Guide] (Getting-Started):
 
 ## Support Table 
-|| Scanner Name || Version || Under Development || Beta || Release || Vendor Certified ||
-|| Bugzilla || 4.2.1 || ||  || ✔ || ||
-|| Jira || || ||  || ✔ || ||
-|| Microsoft Team Foundation Server || || || ✔ || || ||
+| Scanner Name | Version | Under Development | Beta | Release | Vendor Certified |
+| :----------- |:-------:| :----------------:| :---:| :------:| :---------------:|
+| Bugzilla | 4.2.1 | |  | ✔ | |
+| Jira OnDemand | | |  | ✔ | |
+| Jira Download | | |  | ✔ | |
+| Microsoft Team Foundation Server | | | ✔ | | |
 
 
 # Bugzilla 
