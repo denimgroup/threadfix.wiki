@@ -8,3 +8,13 @@ Below you will find the latest versions of the ThreadFix plugins. These are beta
 | Eclipse Plugin - BETA|  Coming Soon              |                   |   |
 | [Scan Agent - BETA] (https://www.hightail.com/e?phi_action=app/directDownload&fl=SWhZekZucHYzS285WS9keE9UNXhkak9yZWt5UmdteDRsUjJuWENHRzVZbz0)      |  Feb 3rd              |    12.2MB               | ThreadFix 2.0MS2    |
 | [Zap Plugin - BETA] (https://www.hightail.com/e?phi_action=app/directDownload&fl=SWhZekZucHZRYTlqQXhqQXpTNE1Eak9yZWt5UmdteDRsUjJuWENHRzVZbz0)      |  Feb 3rd              |    5.7MB               | ThreadFix 2.0MS2      |
+
+-----
+##If you're interested in another topic, here are some links:   
+
+ * Supported Threadfix [Dynamic Scanners] (https://github.com/denimgroup/threadfix/wiki/Dynamic-Scanners), [Static Scanners] (https://github.com/denimgroup/threadfix/wiki/Static-Scanners), [Remote Providers] (https://github.com/denimgroup/threadfix/wiki/Remote-Providers)
+ * Supported Threadfix [Software Defect Trackers] (https://github.com/denimgroup/threadfix/wiki/Software-Defect-Trackers)
+ * Supported Threadfix [WAF Types] (https://github.com/denimgroup/threadfix/wiki/WAF-Types)
+ * ThreadFix Plugins: [Zap Plugin](Zap-Plugin), [Burp Plugin] (Burp-Plugin), [Eclipse IDE Plugin] (Eclipse-IDE-Plugin), [IntelliJ IDEA Plugin] (IntelliJ-IDEA-Plugin)   
+ * Threadfix [Vulnerability Merging] (https://github.com/denimgroup/threadfix/wiki/Vulnerability-Merging)
+ * Threadfix [Vulnerability Format] (https://github.com/denimgroup/threadfix/wiki/Vulnerability-Format)
