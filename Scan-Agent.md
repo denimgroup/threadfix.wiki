@@ -5,8 +5,8 @@ This page walks you through getting started with the ThreadFix Scan Agent, a bra
 This is a brief introduction to the new feature, Scan Agent, for ThreadFix Enterprise. Below are details describing the basics of getting started and what is required for the feature. 
 
 # Requirements
- * ThreadFix
-  * Setup guide can be found [Getting Started] (Getting-Started)
+ * Running ThreadFix (2.0 or newer)
+  * Setup instructions can be found in our [Getting Started Guide] (Getting-Started)
   * Application with URL set
   * API key generated
  * ThreadFix Scan Agent
