@@ -8,29 +8,21 @@ To test the rule generation, we created a small network with an Ubuntu box runni
 
 Once we had the environment running, the testing loop was as follows:
 
-  # Scan the site with w3af and skipfish
-  # Upload the results to Threadfix and generate WAF rules
-  # Put those WAF rules into the WAF and restart it
-  # Scan the site again with the same scanners
-  # Upload the second round  of scans to ThreadFix and (hopefully) close out the vulnerabilities that had WAF rules generated.
-
-Links:
-
-[GettingStarted#Configuring_an_Application WAF Configuration]
-
-[GettingStarted#Generating_WAF_Rules Generate WAF Rules]
-
-[GettingStarted#Uploading_WAF_Log Upload WAF Log]
+ 1. Scan the site with w3af and skipfish
+ 2. Upload the results to Threadfix and generate WAF rules
+ 3. Put those WAF rules into the WAF and restart it
+ 4. Scan the site again with the same scanners
+ 5. Upload the second round  of scans to ThreadFix and (hopefully) close out the vulnerabilities that had WAF rules generated.
 
 ##  Support Table 
 
 | Scanner Name  | Version       | Under Development | Beta | Release | Vendor Certified |
-| ------------- |:-------------:| -----------------:| ----:| -------:| ----------------:|
-| DenyAll rWeb | | | ✔ | |
-| F5 BIG-IP ASM | | | ✔ | |
-| Imperva SecureSphere | | | ✔ | ✔ | 
-| mod_security | 2.6.1 | | ✔ | |
-| Snort | | | ✔ | |
+| ------------- |:-------------:| :-----------------:| :----:| :-------:| :----------------:|
+| DenyAll rWeb | | |  |✔ | |
+| F5 BIG-IP ASM | | |  |✔ | |
+| Imperva SecureSphere | | |  | ✔ |✔ | 
+| mod_security | 2.6.1 | |  |✔ | |
+| Snort | | |  |✔ | |
 
 # DenyAll rWeb 
 
@@ -79,12 +71,8 @@ http://www.snort.org/
 ----
 ## If you're interested in another topic, here are some links:   
 
-Supported Threadfix [Dynamic Scanners] (https://github.com/denimgroup/threadfix/wiki/Dynamic-Scanners), [Static Scanners] (https://github.com/denimgroup/threadfix/wiki/Static-Scanners), [Remote Providers] (https://github.com/denimgroup/threadfix/wiki/Remote-Providers)
-
-Supported Threadfix [Software Defect Trackers] (https://github.com/denimgroup/threadfix/wiki/Software-Defect-Trackers)
-
-ThreadFix Plugins: [Zap Plugin](Zap-Plugin), [Burp Plugin] (Burp-Plugin), [Eclipse IDE Plugin] (Eclipse-IDE-Plugin), [IntelliJ IDEA Plugin] (IntelliJ-IDEA-Plugin)   
-
-Threadfix [Vulnerability Merging] (https://github.com/denimgroup/threadfix/wiki/Vulnerability-Merging)
-
-Threadfix [Vulnerability Format] (https://github.com/denimgroup/threadfix/wiki/Vulnerability-Format)
+ * Supported Threadfix [Dynamic Scanners] (https://github.com/denimgroup/threadfix/wiki/Dynamic-Scanners), [Static Scanners] (https://github.com/denimgroup/threadfix/wiki/Static-Scanners), [Remote Providers] (https://github.com/denimgroup/threadfix/wiki/Remote-Providers)
+ * Supported Threadfix [Software Defect Trackers] (https://github.com/denimgroup/threadfix/wiki/Software-Defect-Trackers)
+ * ThreadFix Plugins: [Zap Plugin](Zap-Plugin), [Burp Plugin] (Burp-Plugin), [Eclipse IDE Plugin] (Eclipse-IDE-Plugin), [IntelliJ IDEA Plugin] (IntelliJ-IDEA-Plugin)   
+ * Threadfix [Vulnerability Merging] (https://github.com/denimgroup/threadfix/wiki/Vulnerability-Merging)
+ * Threadfix [Vulnerability Format] (https://github.com/denimgroup/threadfix/wiki/Vulnerability-Format)
