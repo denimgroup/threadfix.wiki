@@ -56,7 +56,7 @@ http://www.veracode.com/
 
      ![Image2b.jpg](http://wiki.threadfix.googlecode.com/git/RP1.2_Image2b.jpg)
 
- 5. Once you have successfully configured the target remote provider, you will receive an “Applications successfully updated” success message (shown below) and the page will populate with applications available from the associated remote provider account.
+ 5. 5.Once you have successfully configured the target remote provider, you will receive an “Applications successfully updated” success message (shown below) and the page will populate with applications available from the associated remote provider account.
 
  ![Image3.jpg](http://wiki.threadfix.googlecode.com/git/RP1.2_Image3.jpg)
 
@@ -74,7 +74,7 @@ http://www.veracode.com/
 
 NOTE: If you enter invalid credentials, you will receive the following error message: “We were unable to retrieve a list of applications using these credentials. Please ensure that the credentials are valid and that there are applications available in the account.” Verify your credentials are correct, re-enter, and save changes. 
 
- 5. **Once you have successfully configured the target remote provider, you will receive an “Applications successfully updated” success message (shown below) and the page will populate with applications available from the associated remote provider account.**
+ 5. **5. Once you have successfully configured the target remote provider, you will receive an “Applications successfully updated” success message (shown below) and the page will populate with applications available from the associated remote provider account.**
 
 ![Image6.jpg](http://wiki.threadfix.googlecode.com/git/RP1.2_Image6.jpg)
 
@@ -94,7 +94,7 @@ Linking application from your remote provider accounts to ThreadFix applications
 
 NOTE: If you enter an invalid API key, you will receive the following error message: “We were unable to retrieve a list of applications using these credentials. Please ensure that the credentials are valid and that there are applications available in the account.” Verify your credentials are correct, re-enter, and save changes. 
 
- 5. **Once you have successfully configured the target remote provider, you will receive an “Applications successfully updated” success message (shown below) and the page will populate with all applications available from the associated remote provider account.**
+ 5. **5. Once you have successfully configured the target remote provider, you will receive an “Applications successfully updated” success message (shown below) and the page will populate with all applications available from the associated remote provider account.**
 
 ![Image9.jpg](http://wiki.threadfix.googlecode.com/git/RP1.2_Image9.jpg)
 
