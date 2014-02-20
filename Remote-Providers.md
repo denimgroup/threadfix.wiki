@@ -48,15 +48,15 @@ http://www.veracode.com/
  2. **Select ‘Remote Providers’ from the drop down menu.**
  3. **Click the ‘Configure’ button for QualysGuard.**
 
- ![Image1.jpg](http://wiki.threadfix.googlecode.com/git/RP1.2_Image1.jpg)
+     ![Image1.jpg](http://wiki.threadfix.googlecode.com/git/RP1.2_Image1.jpg)
 
  4. **Input your QualysGuard username and password, select the appropriate region and click ‘Save Changes.’**
 
-  ![Image2b.jpg](http://wiki.threadfix.googlecode.com/git/RP1.2_Image2b.jpg)
+ * NOTE: If you enter invalid credentials, you will receive the following error message: “We were unable to retrieve a list of applications using these credentials. Please ensure that the credentials are valid and that there are applications available in the account.” Verify your credentials are correct, re-enter, and save changes.
 
-**NOTE:** If you enter invalid credentials, you will receive the following error message: “We were unable to retrieve a list of applications using these credentials. Please ensure that the credentials are valid and that there are applications available in the account.” Verify your credentials are correct, re-enter, and save changes.
+     ![Image2b.jpg](http://wiki.threadfix.googlecode.com/git/RP1.2_Image2b.jpg)
 
- 5. **Once you have successfully configured the target remote provider, you will receive an “Applications successfully updated” success message (shown below) and the page will populate with applications available from the associated remote provider account.**
+ 5. Once you have successfully configured the target remote provider, you will receive an “Applications successfully updated” success message (shown below) and the page will populate with applications available from the associated remote provider account.
 
  ![Image3.jpg](http://wiki.threadfix.googlecode.com/git/RP1.2_Image3.jpg)
 
@@ -86,11 +86,11 @@ Linking application from your remote provider accounts to ThreadFix applications
  2. **Select ‘Remote Providers’ from the drop down menu.**
  3. **Click the ‘Configure’ button for WhiteHat Sentinel.**
 
-![Image7.jpg](http://wiki.threadfix.googlecode.com/git/RP1.2_Image7.jpg)
+ ![Image7.jpg](http://wiki.threadfix.googlecode.com/git/RP1.2_Image7.jpg)
 
  4. **Input your Veracode username and password, click ‘Save Changes’**
 
-![Image8.jpg](http://wiki.threadfix.googlecode.com/git/RP1.2_Image8.jpg)
+ ![Image8.jpg](http://wiki.threadfix.googlecode.com/git/RP1.2_Image8.jpg)
 
 NOTE: If you enter an invalid API key, you will receive the following error message: “We were unable to retrieve a list of applications using these credentials. Please ensure that the credentials are valid and that there are applications available in the account.” Verify your credentials are correct, re-enter, and save changes. 
 
