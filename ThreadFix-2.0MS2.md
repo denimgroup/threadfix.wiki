@@ -1,4 +1,4 @@
-The ThreadFix development team has been hard at work since our last official product release (v1.2) in October.  Today we have released our latest milestone build leading up to our ThreadFix 2.0 Official release on THURS Feb 21st.
+The ThreadFix development team has been hard at work since our last official product release (v1.2) in October.  Today we have released our latest milestone build leading up to our (**updated**) ThreadFix 2.0 Official release on MON Feb 24th.
 
 * _**Disclaimer**_: This build has not necessarily gone through our full software testing process, so use at your own risk. In the case of any unforeseen issues, please make sure to back up your ThreadFix data.   
 
