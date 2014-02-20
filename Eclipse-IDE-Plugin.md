@@ -63,6 +63,7 @@ Once that is done select the Team and Application you are working on
 Now we are ready to import vulnerabilities for the application you selected. Make sure the application is in your workspace and go to Threadfix > Import Threadfix Results
 
 Eclipse will ask you to verify the URL and API key, once that is done it will prompt you letting you know it is importing Threadfix findings
+
 ![5_eclipseImportDone.png]( http://wiki.threadfix.googlecode.com/git/5_eclipseImportDone.png)
 
 Threadfix will display the vulnerability information from the application you selected and if you have the applications scan defects sent to a defect tracker, the URL will show as well
@@ -74,15 +75,9 @@ You can double click on a vulnerability and it will take you to a "DG" marker in
 -----
 
 ## If you're interested in another topic, here are some links:   
-
-Supported Threadfix [Dynamic Scanners] (https://github.com/denimgroup/threadfix/wiki/Dynamic-Scanners), [Static Scanners] (https://github.com/denimgroup/threadfix/wiki/Static-Scanners), [Remote Providers] (https://github.com/denimgroup/threadfix/wiki/Remote-Providers)
-
-Supported Threadfix [Software Defect Trackers] (https://github.com/denimgroup/threadfix/wiki/Software-Defect-Trackers)
-
-Supported Threadfix [WAF Types] (https://github.com/denimgroup/threadfix/wiki/WAF-Types)
-
-ThreadFix Plugins: [Zap Plugin](Zap-Plugin), [Burp Plugin] (Burp-Plugin), [IntelliJ IDEA Plugin] (IntelliJ-IDEA-Plugin)   
-
-Threadfix [Vulnerability Merging] (https://github.com/denimgroup/threadfix/wiki/Vulnerability-Merging)
-
-Threadfix [Vulnerability Format] (https://github.com/denimgroup/threadfix/wiki/Vulnerability-Format)
+ * Supported Threadfix [Dynamic Scanners] (https://github.com/denimgroup/threadfix/wiki/Dynamic-Scanners), [Static Scanners] (https://github.com/denimgroup/threadfix/wiki/Static-Scanners), [Remote Providers] (https://github.com/denimgroup/threadfix/wiki/Remote-Providers)
+ * Supported Threadfix [Software Defect Trackers] (https://github.com/denimgroup/threadfix/wiki/Software-Defect-Trackers)
+ * Supported Threadfix [WAF Types] (https://github.com/denimgroup/threadfix/wiki/WAF-Types)
+ * ThreadFix Plugins: [Zap Plugin](Zap-Plugin), [Burp Plugin] (Burp-Plugin), [IntelliJ IDEA Plugin] (IntelliJ-IDEA-Plugin)   
+ * Threadfix [Vulnerability Merging] (https://github.com/denimgroup/threadfix/wiki/Vulnerability-Merging)
+ * Threadfix [Vulnerability Format] (https://github.com/denimgroup/threadfix/wiki/Vulnerability-Format)
