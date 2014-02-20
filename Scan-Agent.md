@@ -9,7 +9,7 @@ This is a brief introduction to the new feature, Scan Agent, for ThreadFix Enter
   * Setup guide can be found [Getting Started] (Getting-Started]
   * Application with URL set
   * API key generated
- * Scan Agent v2.0M1
+ * ThreadFix Scan Agent
  * Supported Scanner
 
 # Supported Scanners
