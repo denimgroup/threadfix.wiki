@@ -8,7 +8,7 @@ Describes how to implement a custom Defect Tracker and add it to ThreadFix
 
 ### Implementing the Java class 
 
-The easiest way to develop an extension is inside the normal ThreadFix environment. Code completion will work and there are other handy examples of Defect Trackers. Instructions to set this up are here: EnvironmentSetup
+The easiest way to develop an extension is inside the normal ThreadFix environment. Code completion will work and there are other handy examples of Defect Trackers. Instructions to set this up are here: [Environment Setup] (Environment-Setup)
 
 After the environment is set up, copy the code at the bottom of the page, change its name, and start implementing! The code will compile and run in ThreadFix but won't do much. The comments and sample code should help with each method that you can implement.
 
