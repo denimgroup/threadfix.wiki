@@ -102,23 +102,23 @@ NOTE: If you enter an invalid API key, you will receive the following error mess
 
  1. **After configuring the target remote provider, click the ‘Edit Mapping’ button to select the target application to link to the corresponding application in ThreadFix.**
 
-![Image10.jpg](http://wiki.threadfix.googlecode.com/git/RP1.2_Image10.jpg)
+ ![Image10.jpg](http://wiki.threadfix.googlecode.com/git/RP1.2_Image10.jpg)
 
  2. **Select a Team and an Application, and then hit the ‘Update Application’ button.**
 
-![Image11.jpg](http://wiki.threadfix.googlecode.com/git/RP1.2_Image11.jpg)
+ ![Image11.jpg](http://wiki.threadfix.googlecode.com/git/RP1.2_Image11.jpg)
 
  3. **Once you update the application, the associated team and application will be shown next to the remote providers application (name / ID), as shown below:**
 
-![Image12.jpg](http://wiki.threadfix.googlecode.com/git/RP1.2_Image12.jpg)
+ ![Image12.jpg](http://wiki.threadfix.googlecode.com/git/RP1.2_Image12.jpg)
 
 #  Importing Scan Results from Remote Providers 
 
  1. **Click Import. The results will be imported into the system (NOTE: this may take up to 20 seconds depending on the number of applications in your remote provider account), and you will be redirected to the application page for the associated application.**
 
-![Image13.jpg](http://wiki.threadfix.googlecode.com/git/RP1.2_Image13.jpg)
+ ![Image13.jpg](http://wiki.threadfix.googlecode.com/git/RP1.2_Image13.jpg)
 
-![Image14.jpg](http://wiki.threadfix.googlecode.com/git/RP1.2_Image14.jpg)
+ ![Image14.jpg](http://wiki.threadfix.googlecode.com/git/RP1.2_Image14.jpg)
 
 # Conclusion 
 
