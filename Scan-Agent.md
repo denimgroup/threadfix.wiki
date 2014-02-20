@@ -6,7 +6,7 @@ This is a brief introduction to the new feature, Scan Agent, for ThreadFix Enter
 
 # Requirements
  * ThreadFix
-  * Setup guide can be found [Getting Started] (Getting-Started]
+  * Setup guide can be found [Getting Started] (Getting-Started)
   * Application with URL set
   * API key generated
  * ThreadFix Scan Agent
