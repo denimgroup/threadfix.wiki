@@ -3,15 +3,15 @@ This page walks you through getting started with the ThreadFix Scan Agent.
 # Introduction 
 
 This is a brief introduction to the new feature, Scan Agent, for ThreadFix. Below are details describing the basics of getting started and what is required for the feature. 
- _This will be updated as development continues. Look here for updates pertaining to Scan Agent_
+ _This will be updated as development continues. Check back here for updates pertaining to Scan Agent_
 
 # Requirements
  * ThreadFix
   * Setup guide can be found [GettingStartedV2 here]
   * Application with URL set
   * API key generated
- * Scan Agent
-  * [https://code.google.com/p/threadfix/downloads/detail?name=ThreadFix-ScanAgent-Beta-2.0M1.zip Download]
+ * Scan Agent v2.0M1
+  * [Download] (https://code.google.com/p/threadfix/downloads/detail?name=ThreadFix-ScanAgent-Beta-2.0M1.zip)
  * Supported Scanner
 
 # Supported Scanners
