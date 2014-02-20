@@ -67,7 +67,7 @@ For the help menu and the full list of commands simply type:
 
 # Scripting 
 
-A common task may be to automate a scan at a specific time each day and then upload the results to ThreadFix. This can be accomplished by finding the ID of the correct Application Channel and using it with the upload method. To find the ID of your Application channel, either look at the JSON as you create the object from the command line, or search by type and application id using the search application-channel method.
+A common task may be to automate a scan at a specific time each day and then upload the results to ThreadFix. This can be accomplished by finding the ID of the correct Application and using it with the upload method. To find the ID of your Application, either look at the JSON as you create the object from the command line, or search by type name using the search application method.
 
 ----
 ### If you're interested in another topic, here are some links:   
