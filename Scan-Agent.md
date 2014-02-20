@@ -19,6 +19,7 @@ This is a brief introduction to the new feature, Scan Agent, for ThreadFix Enter
  * [Burp Suite] (http://portswigger.net/burp/)
  * [OWASP Zed Attack Proxy] (https://code.google.com/p/zaproxy/)
  * [Acunetix Web Vulnerability Scanner] (http://www.acunetix.com/vulnerability-scanner/)
+ * Support for additional scanners will be available later this year, sign up for our ThreadFix Newsletter [here] () to stay up to date on all the latest news and new features. 
 
 # Details
 
