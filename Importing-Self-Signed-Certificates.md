@@ -9,11 +9,12 @@ Some TFS and JIRA installations may use self-signed certificates. If they do, th
 ### Using Firefox 
 
 First, you need to obtain the certificate. The easiest way to do this is to open a link to the Defect Tracker server in Firefox, then click
-  # "I Understand the Risks" text
-  # "Add Exception..." button
-  # "View..." button
-  # "Details" tab
-  # "Export..." button
+ 1. "I Understand the Risks" text
+ 2. "Add Exception..." button
+ 3. "View..." button
+ 4. "Details" tab
+ 5. "Export..." button
+
 Pick a location on your file system and you should be done.
 
 ### Using OpenSSL 
@@ -24,7 +25,7 @@ openssl s_client -connect ${HOST}:${PORT} > certfile
 
 ### Root Certificate Authorities (CAs) 
 
-For some root or intermediate CAs the steps may vary. On our Active Directory Certificate Services server, the root CA was found at http://{server address}/certsrv/certcarc.asp and there was a link to download the .cer file with the text "Download CA certificate".
+For some root or intermediate CAs the steps may vary. On our Active Directory Certificate Services server, the root CA was found at [http://{server address}/certsrv/certcarc.asp] (http://{server address}/certsrv/certcarc.asp) and there was a link to download the .cer file with the text "Download CA certificate".
 
 Root CAs will allow ThreadFix to talk to all sites with certificates pointing to the root CA. So if your company has a root CA that all of its internal servers use, import that root CA to the Java keystore with the steps below and ThreadFix shouldn't run into this problem for any of your servers.
 
@@ -46,15 +47,9 @@ You may also need to restart tomcat if you have already started it.
 
 -----
 ##If you're interested in another topic, here are some links:   
-
-Supported Threadfix [Dynamic Scanners] (https://github.com/denimgroup/threadfix/wiki/Dynamic-Scanners), [Static Scanners] (https://github.com/denimgroup/threadfix/wiki/Static-Scanners), [Remote Providers] (https://github.com/denimgroup/threadfix/wiki/Remote-Providers)
-
-Supported Threadfix [Software Defect Trackers] (https://github.com/denimgroup/threadfix/wiki/Software-Defect-Trackers)
-
-Supported Threadfix [WAF Types] (https://github.com/denimgroup/threadfix/wiki/WAF-Types)
-
-ThreadFix Plugins: [Zap Plugin](Zap-Plugin), [Burp Plugin] (Burp-Plugin), [Eclipse IDE Plugin] (Eclipse-IDE-Plugin), [IntelliJ IDEA Plugin] (IntelliJ-IDEA-Plugin)   
-
-Threadfix [Vulnerability Merging] (https://github.com/denimgroup/threadfix/wiki/Vulnerability-Merging)
-
-Threadfix [Vulnerability Format] (https://github.com/denimgroup/threadfix/wiki/Vulnerability-Format)
+ * Supported Threadfix [Dynamic Scanners] (https://github.com/denimgroup/threadfix/wiki/Dynamic-Scanners), [Static Scanners] (https://github.com/denimgroup/threadfix/wiki/Static-Scanners), [Remote Providers] (https://github.com/denimgroup/threadfix/wiki/Remote-Providers)
+ * Supported Threadfix [Software Defect Trackers] (https://github.com/denimgroup/threadfix/wiki/Software-Defect-Trackers)
+ * Supported Threadfix [WAF Types] (https://github.com/denimgroup/threadfix/wiki/WAF-Types)
+ * ThreadFix Plugins: [Zap Plugin](Zap-Plugin), [Burp Plugin] (Burp-Plugin), [Eclipse IDE Plugin] (Eclipse-IDE-Plugin), [IntelliJ IDEA Plugin] (IntelliJ-IDEA-Plugin)   
+ * Threadfix [Vulnerability Merging] (https://github.com/denimgroup/threadfix/wiki/Vulnerability-Merging)
+ * Threadfix [Vulnerability Format] (https://github.com/denimgroup/threadfix/wiki/Vulnerability-Format)
