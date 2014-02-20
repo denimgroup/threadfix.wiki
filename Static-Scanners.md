@@ -8,11 +8,11 @@ Static or white-box scanners analyze the code of an application and attempt to d
 
 For information on importing data from SaaS providers such as Veracode please see the following page:
 
- * [Remote Providers] ()
+ * [Remote Providers] (Remote-Providers)
 
 Since none of the importers are perfect, feedback on any of them would be very helpful.
 
-See also : [Dynamic Scanners] (), [Remote Providers] ()
+See also : [Dynamic Scanners] (Dynamic-Scanners), [Remote Providers] (Remote-Providers)
 
 ## Support Table 
 
