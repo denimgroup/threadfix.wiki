@@ -18,7 +18,7 @@ In order to use the IntelliJ Plugin make sure to have the following requisites s
 * 	Drop the ThreadFix Folder into the plugins
 *	Restart IntelliJ
 
-“ThreadFix” will now show up in the menu bar at the top of the IntelliJ application
+"ThreadFix" will now show up in the menu bar at the top of the IntelliJ application
 
 **In order to install on windows:**
 
@@ -64,7 +64,7 @@ It will look similar to this:
 
 ![intellijPlugin5.png](http://wiki.threadfix.googlecode.com/git/intellijPlugin5.png)
 
-*If you happen to close IntelliJ ThreadFix will get a query on startup of IntelliJ in order to keep vulnerability information up to date. 
+If you happen to close IntelliJ ThreadFix will get a query on startup of IntelliJ in order to keep vulnerability information up to date. 
 
 -----
 ##If you're interested in another topic, here are some links:   
