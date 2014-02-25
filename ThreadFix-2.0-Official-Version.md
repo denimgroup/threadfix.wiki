@@ -2,15 +2,20 @@
 
 # Introduction 
 
-We're really excited about some of the new features in ThreadFix 2.0.  Most of the plugins are available via our ThreadFix Community Edition, the scan agent plugin is available with our ThreadFix Enterprise Edition.  For details on the available packages, please visit our [pricing page](http://www.threadfix.org/pricing). This document is meant to provide a starting point for those looking to implement and provide feedback on the new features in ThreadFix 2.0 Community/Enterprise Editions. [**CLICK HERE TO DOWNLOAD THREADFIX 2.0 COMMUNITY EDITION TODAY**](http://www.threadfix.org/download/)
+We're really excited about some of the new features in ThreadFix 2.0.  Most of the plugins are available via our ThreadFix Community Edition, the scan agent plugin is available with our ThreadFix Enterprise Edition.  To compare features, please visit our [pricing page](http://www.threadfix.org/pricing). This document is meant to provide a starting point for those looking to implement and provide feedback on the new features in ThreadFix 2.0 Community/Enterprise Editions. [**CLICK HERE TO DOWNLOAD THREADFIX 2.0 COMMUNITY EDITION TODAY**](http://www.threadfix.org/download/)
 
-Exciting new features in ThreadFix 2.0 Community Edition include:
- * **Hybrid Analysis Mapping**
- * **Scanner plugins**
- * **IDE plugins**
+Exciting new features included in ThreadFix 2.0 Community Edition:
+ * **[Hybrid Analysis Mapping] (Hybrid-Analysis-Mapping-Configuration)**
+ * **[Scanner plugins] (/Plugin-Downloads)**
+ * **[IDE plugins] (/Plugin-Downloads)**
 
-Exciting new features in ThreadFix 2.0 Enterprise Edition include:
- * **Scan agents**
+Exciting new features included in ThreadFix 2.0 Enterprise Edition:
+ * **[Scan agent] (Scan-Agent)**
+  * Current Supported Scanners include
+    * IBM Security AppScan Standard
+    * Burp Suite
+    * OWASP Zed Attack Proxy
+    * Acunetix Web Vulnerability Scanner
 
 There are two types of plugins we've created for ThreadFix: **scanner plugins** and **IDE plugins**:
 
