@@ -1,12 +1,12 @@
 This page is a simple demo that walks through basic ThreadFix functionality and initial setup.
 
-# First steps 
+## First steps 
 
 After downloading the zip file, getting ThreadFix running is easy. Simply click on the Threadfix.bat icon in Windows, or, if you are on a UNIX-based (Linux, OS X, etc) system, navigate to the folder and execute "bash threadfix.sh"
 
 If you are already running a server on port 8080, you can edit the port Threadfix uses by going into the server.xml file in the tomcat distribution (it’s at /tomcat/conf/server.xml) and editing the port parameter in the Connector tag.
 
-## SSL Certificate 
+### SSL Certificate 
 
 Once Threadfix is up and running, go to http://localhost:8080/threadfix in a web browser. You will be presented with a warning screen about the SSL certificate. The certificate is generated the first time you run the Threadfix server, and is unique to your installation. You need to add the certificate to your list of trusted certificates in order to continue. 
 
