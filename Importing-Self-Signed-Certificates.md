@@ -37,7 +37,7 @@ The keytool is found in either {JDK_HOME}/jre/bin or {JRE_HOME}/bin, for JDKs an
 
 Once the tool is located, the command is:
 
-keytool -import -alias {your domain alias} -file {downloaded certificate file path} -keystore {path to cacerts}
+`keytool -import -alias {your domain alias} -file {downloaded certificate file path} -keystore {path to cacerts}`
 
 The keytool will ask you for a password (default is "changeit") and ask whether you want to trust the cert. Enter "y" when prompted. 
 
