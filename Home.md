@@ -22,20 +22,21 @@ Please use the below links to find out more information about ThreadFix, get ste
    * [Vulnerability Merging] (https://github.com/denimgroup/threadfix/wiki/Vulnerability-Merging)
    * [Vulnerability Format] (https://github.com/denimgroup/threadfix/wiki/Vulnerability-Format)
   * [CWE Mapping] (https://github.com/denimgroup/threadfix/wiki/CWE-Mapping)
- * **Beta Features**
-   * [Beta Overview - Please Start Here](https://github.com/denimgroup/threadfix/wiki/ThreadFix-2.0-Beta-Information)
-   * [Hybrid Analysis Mapping (HAM) Configuration](https://github.com/denimgroup/threadfix/wiki/Hybrid-Analysis-Mapping-Configuration)
+* [Hybrid Analysis Mapping (HAM) Configuration](https://github.com/denimgroup/threadfix/wiki/Hybrid-Analysis-Mapping-Configuration)
+ * **Downloading ThreadFix**
+  * [ThreadFix 2.0 Overview - Please Start Here](https://github.com/denimgroup/threadfix/wiki/ThreadFix-2.0)
+  * **[Download ThreadFix 2.0 Official] (http://www.threadfix.org/download/)**
+  * [Plugin Downloads] (Plugin-Downloads)
+  * [Get Latest Code] (https://github.com/denimgroup/threadfix/wiki/Latest-Development-Version)
+  * [Database Upgrade Instructions] (https://github.com/denimgroup/threadfix/wiki/Database-Upgrade-Instructions)
+ * **ThreadFix Community Plugins**
    * [Endpoint CLI] (https://github.com/denimgroup/threadfix/wiki/Endpoint-CLI)
    * [Zap Plugin] (https://github.com/denimgroup/threadfix/wiki/Zap-Plugin)
    * [Burp Plugin] (https://github.com/denimgroup/threadfix/wiki/Burp-Plugin)
    * [Eclipse IDE Plugin] (https://github.com/denimgroup/threadfix/wiki/Eclipse-IDE-Plugin)
    * [IntelliJ IDEA Plugin] (https://github.com/denimgroup/threadfix/wiki/IntelliJ-IDEA-Plugin)
+ * **ThreadFix Enterprise Plugins**
    * [Scan Agent] (https://github.com/denimgroup/threadfix/wiki/Scan-Agent)
- * **Downloading ThreadFix**
-  * **[Download ThreadFix 2.0 Official] (http://www.threadfix.org/download/)**
-  * [Plugin Downloads] (Plugin-Downloads)
-  * [Get Latest Code] (https://github.com/denimgroup/threadfix/wiki/Latest-Development-Version)
-  * [Database Upgrade Instructions] (https://github.com/denimgroup/threadfix/wiki/Database-Upgrade-Instructions)
  * **Buzz**
   * [Blog Posts] (https://github.com/denimgroup/threadfix/wiki/Blog-Posts)
   * [Press & News] (https://github.com/denimgroup/threadfix/wiki/Press-&-News)
