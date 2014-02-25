@@ -2,12 +2,11 @@ Below you will find the latest versions of the ThreadFix plugins. These are beta
 
 | Plugin  | Uploaded       | Size | Compatible Version | 
 | :-------------: |:-------------:| -----------------:| ----:|
-| [Burp Suite Plugin - BETA] (https://www.hightail.com/e?phi_action=app/directDownload&fl=SWhZekZucHZRYTlqQStXaXJ3UHVnVE9yZWt5UmdteDRsUjJuWENHRzVZbz0)      |  Feb 3rd              |    5.9MB               | ThreadFix 2.0MS2     |
-| [Endpoint CLI - BETA] (https://www.hightail.com/e?phi_action=app/directDownload&fl=SWhZekZucHZRYTlqQTBPNmFURU1Eak9yZWt5UmdteDRsUjJuWENHRzVZbz0)      |  Feb 3rd              |    5.5MB               | ThreadFix 2.0MS2     |
-| [IntelliJ IDEA Plugin - BETA] (https://www.hightail.com/e?phi_action=app/directDownload&fl=SWhZekZucHZRYTlqQXpTaVVqK1JCek9yZWt5UmdteDRsUjJuWENHRzVZbz0)      |  Feb 3rd              |    5.9MB               | ThreadFix 2.0MS2     |
-| Eclipse Plugin - BETA|  Coming Soon              |                   |   |
-| [Scan Agent - BETA] (https://www.hightail.com/e?phi_action=app/directDownload&fl=SWhZekZucHYzS285WS9keE9UNXhkak9yZWt5UmdteDRsUjJuWENHRzVZbz0)      |  Feb 3rd              |    12.2MB               | ThreadFix 2.0MS2    |
-| [Zap Plugin - BETA] (https://www.hightail.com/e?phi_action=app/directDownload&fl=SWhZekZucHZRYTlqQXhqQXpTNE1Eak9yZWt5UmdteDRsUjJuWENHRzVZbz0)      |  Feb 3rd              |    5.7MB               | ThreadFix 2.0MS2      |
+| [Burp Suite Plugin] (http://9fd265fea8850ee0d292-a3bc3263c21b6ad6db6861002c3d99c8.r64.cf1.rackcdn.com/ThreadFix-BurpPlugin-2.0FINAL.zip)      |  Feb 25th              |    5.9MB               | ThreadFix 2.0 Official     |
+| [Endpoint CLI] (http://9fd265fea8850ee0d292-a3bc3263c21b6ad6db6861002c3d99c8.r64.cf1.rackcdn.com/ThreadFix-EndpointCLI-2.0FINAL.zip)      |  Feb 25th             |    5.5MB               | ThreadFix 2.0 Official     |
+| [IntelliJ IDEA Plugin] (http://9fd265fea8850ee0d292-a3bc3263c21b6ad6db6861002c3d99c8.r64.cf1.rackcdn.com/ThreadFix-IntelliJPlugin-2.0FINAL.zip)      |  Feb 25th              |    5.9MB               | ThreadFix 2.0 Official     |
+| [Eclipse Plugin] (http://9fd265fea8850ee0d292-a3bc3263c21b6ad6db6861002c3d99c8.r64.cf1.rackcdn.com/ThreadFix-EclipsePlugin-2.0FINAL.zip) |  Feb 25th              |   6.7MB                | ThreadFix 2.0 Official  |
+| [Zap Plugin] (http://9fd265fea8850ee0d292-a3bc3263c21b6ad6db6861002c3d99c8.r64.cf1.rackcdn.com/ThreadFix-ZapPlugin-2.0FINAL.zip)      |  Feb 25th              |    5.7MB               | ThreadFix 2.0 Official      |
 
 -----
 ##If you're interested in another topic, here are some links:   
