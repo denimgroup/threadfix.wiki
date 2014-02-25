@@ -13,17 +13,17 @@ Once Threadfix is up and running, go to http://localhost:8080/threadfix in a web
 ![firefox-untrusted-connection.PNG](http://wiki.threadfix.googlecode.com/git/firefox-untrusted-connection.PNG)
 
 ### For Firefox : 
-**Click “I understand the risks,” click “Add Exception…”, click “Confirm Security Exception”**
+Click "I understand the risks," click "Add Exception…", click "Confirm Security Exception"
 
 ![ie-untrusted-connection.PNG](http://wiki.threadfix.googlecode.com/git/ie-untrusted-connection.PNG)
 
 ### For Internet Explorer : 
-**Click “Continue to this website.” There will be a red address bar but you can ignore it.**
+Click “Continue to this website.” There will be a red address bar but you can ignore it.
 
 ![chrome-untrusted-connection.PNG](http://wiki.threadfix.googlecode.com/git/chrome-untrusted-connection.PNG)
 
 ### For Chrome: 
-**Click “Proceed Anyway” and ignore the red line through https.**
+Click “Proceed Anyway” and ignore the red line through https.
 
 ## Create a new User 
 
