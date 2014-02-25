@@ -24,8 +24,7 @@ Please use the below links to find out more information about ThreadFix, get ste
   * [CWE Mapping] (https://github.com/denimgroup/threadfix/wiki/CWE-Mapping)
 * [Hybrid Analysis Mapping (HAM) Configuration](https://github.com/denimgroup/threadfix/wiki/Hybrid-Analysis-Mapping-Configuration)
  * **Downloading ThreadFix**
-  * [ThreadFix 2.0 Overview - Please Start Here](https://github.com/denimgroup/threadfix/wiki/ThreadFix-2.0-Official-Version)
-  * **[Download ThreadFix 2.0 Official] (http://www.threadfix.org/download/)**
+  * **[Download ThreadFix 2.0 Official] (https://github.com/denimgroup/threadfix/wiki/ThreadFix-2.0-Official-Version)**
   * [Plugin Downloads] (Plugin-Downloads)
   * [Get Latest Code] (https://github.com/denimgroup/threadfix/wiki/Latest-Development-Version)
   * [Database Upgrade Instructions] (https://github.com/denimgroup/threadfix/wiki/Database-Upgrade-Instructions)
