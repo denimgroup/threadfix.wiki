@@ -9,7 +9,7 @@ Below is a basic introductory walkthrough of the new beta feature Endpoint CLI (
 
 # Usage 
 
-*{{{java -jar threadfix-endpoint-cli-2.0M1.jar <rootFolder>}}}*
+`java -jar threadfix-endpoint-cli-2.0M1.jar <rootFolder>`
 
  * rootFolder: root folder location of application
 
