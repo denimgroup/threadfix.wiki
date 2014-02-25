@@ -10,8 +10,6 @@ The REST methods return either an error message or a JSON representation of a re
 
 We would love to hear any feedback!
 
-<wiki:toc max_depth="2" />
-
 #  Methods 
 
 All of these paths are meant to be added to your ThreadFix installation path. For instance, with an installation at
@@ -29,9 +27,23 @@ Also, it is important to remember to:
 
 See also: [CommandLineInterface] (Command-Line-Interface)
 
-##  Method Matrix 
+## Library
 
-# Sample Code
+The threadfix-cli module contains a developer-friendly API in the class ThreadFixRestClient. We will put this artifact in Maven soon, but for now the only way to get it is to compile from source. Assuming Git and Maven are installed, this can be accomplished with the following steps:
+
+```
+git clone https://github.com/denimgroup/threadfix
+cd threadfix
+mvn clean install
+```
+
+The resulting JAR will be in the folder threadfix-cli/target. Add the JAR to your classpath and get an instance of the client using the `ThreadFixRestClientImpl(String url, String apiKey)` constructor. All of the methods return RestResponse<T> objects, which contain:
+
+* A boolean success field
+* A String message field containing the error message if there is one
+* A T object field containing the target object if the call succeeded. For instance, the search application method would be of type RestResponse<Application> and the object field would be of type Application.
+
+##  Method Matrix 
 
 | Plugin  | Uploaded       | Size | Compatible Version | Compatible Version | 
 | :------------- |:-------------| :-----------------| :----| :-----------------|
@@ -50,7 +62,6 @@ See also: [CommandLineInterface] (Command-Line-Interface)
 | Get WAF Rules | GET | /rest/wafs/{WAF ID}/rules | | Array of WAF Rules for requested WAF |
 | Upload WAF Log | POST | /rest/wafs/{WAF ID}/uploadLog | file | List of parsed Security Events from Log |
 | Add Manual Finding | POST | /rest/teams/{teamId}/applications/{appId}/addFinding | isStatic, vulnType, severity, nativeId, parameter, filePath, column, lineText, lineNumber, fullUrl, path | JSON for the new Finding |
-There are many more examples in the REST test files, found in com.denimgroup.threadfix.webservices.tests, and a more developer-friendly interface suitable for use as a library in the util/command-line-interface/client folder with the name ThreadFixRestClient.java. It requires the HttpRestUtils.java file under util/command-line-interface/util folder.
 
 ##  Bypass the self-signed SSL ThreadFix certificate 
 
