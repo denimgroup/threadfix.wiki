@@ -1,14 +1,14 @@
 Windows and OS X setup of the ThreadFix project development environment
 
-#  Introduction 
+##  Introduction
 
 Environment setup for ThreadFix in a Windows environment with notes on Mac OS X setup. Linux environments should be similar to OS X, but has not been tested with this set of steps.
 
 <wiki:toc max_depth="2" />
 
-#  Setup and Configuration 
+##  Setup and Configuration 
 
-##  Downloads 
+###  Downloads 
 
 We recommend downloading 4 things (if you don't have them already, of course):
 
@@ -35,7 +35,7 @@ http://code.google.com/p/msysgit/downloads/list
 
 Vanilla settings for all of these programs should work.
 
-##  Importing the code to Spring 
+###  Importing the code to Spring 
 
 In Spring Source Toolsuite: 
   * Click File/Import... and select Git / Projects from Git
@@ -48,7 +48,7 @@ In Spring Source Toolsuite:
   * Pick the repository from step 5, select the subfolder threadfix-main, then click Next
   * Click Finish
 
-##  Set up the database 
+###  Set up the database 
 
 * In Spring, select the file src/main/resources/threadfix-backup.script. Copy it. 
 * Find the location on your filesystem where Spring is installed. On our Windows installation, it was C:\Program Files\springsource\sts-3.1.0.RELEASE. On our Mac OS X installation, it was /Applications/springsource/sts-3.1.0.RELEASE/STS.app/Contents/MacOS
@@ -63,7 +63,7 @@ In Spring Source Toolsuite:
 
 You may need to edit the time limit for starting the server if it doesn’t finish. You’ll also want to change it back to update after this initial creation.
 
-##  Importing / starting the server 
+###  Importing / starting the server 
 
 Only a few more steps:
 * In the Server window on the bottom left, Right Click and and Select New Server
@@ -72,9 +72,9 @@ Only a few more steps:
 * Then click Finish
 * Select the Tomcat server and click the play button in the server bar.
 
-#  Post-Configuration 
+##  Post-Configuration 
 
-##  Log in and edit the user accounts 
+###  Log in and edit the user accounts 
 
 In a web browser, navigate to 
 
@@ -91,7 +91,7 @@ If you don't get an error message, then your database is also set up correctly a
 
 For more discussion on user management, see the PermissionsSystem article
 
-##  Getting Started link 
+###  Getting Started link 
 
 Here's the Getting Started Guide Guide. Skip to the Demo header to skip the package configuration section.
 
