@@ -2,13 +2,15 @@
 
 # Introduction 
 
-We're really excited about some of the new features and are looking forward to the feedback you can provide. This document is meant to provide a starting point for those wishing to beta test and provide feedback on the new features in ThreadFix 2.0.
+We're really excited about some of the new features in ThreadFix 2.0.  Most of the plugins are available via our ThreadFix Community Edition, the scan agent plugin is available with our ThreadFix Enterprise Edition.  For details on the available packages, please visit our [pricing page](http://www.threadfix.org/pricing). This document is meant to provide a starting point for those looking to implement and provide feedback on the new features in ThreadFix 2.0 Community/Enterprise Editions.
 
-Exciting new features in ThreadFix 2.0 include:
+Exciting new features in ThreadFix 2.0 Community Edition include:
  * **Hybrid Analysis Mapping**
- * **Scan agents**
  * **Scanner plugins**
  * **IDE plugins**
+
+Exciting new features in ThreadFix 2.0 Enterprise Edition include:
+ * **Scan agents**
 
 There are two types of plugins we've created for ThreadFix: **scanner plugins** and **IDE plugins**:
 
