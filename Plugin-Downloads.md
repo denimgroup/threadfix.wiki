@@ -1,4 +1,4 @@
-Below you will find the latest versions of the ThreadFix plugins. These are beta versions and not yet final.  These plugins work ONLY with the latest ThreadFix 2.0MS2 build. If you are currently running 2.0MS1, you will need to [**download the latest milestone build 2.0MS2 here**] (ThreadFix-2.0MS2)  
+Below you will find the latest versions of the ThreadFix plugins. These plugins work ONLY with the ThreadFix 2.0 Official Community Edition. If you are currently running an earlier version you will need to [**download the ThreadFix 2.0 Official here**] (http://www.threadfix.org/download/)  
 
 | Plugin  | Uploaded       | Size | Compatible Version | 
 | :-------------: |:-------------:| -----------------:| ----:|
