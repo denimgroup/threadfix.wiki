@@ -1,12 +1,12 @@
-Eclipse Plugin Walkthrough
+# Eclipse Plugin Walkthrough
 
-# Introduction 
+## Introduction 
 
 This page is a simple demo that walks through basic Eclipse IDE Plugin for Threadfix. To get the most out of the Eclipse IDE plugin, you must first configure applications in ThreadFix for Hybrid Analysis Mapping. For more information about configuring applications for HAM, see the [HAM configuration page](https://github.com/denimgroup/threadfix/wiki/Hybrid-Analysis-Mapping-Configuration).
 
 ----------------------------------------
 
-# First steps 
+## First steps 
 
 In order to use the Eclipse Plugin make sure to have the following requisites setup.
  * Have Team/Application setup in Threadfix
@@ -20,15 +20,15 @@ Check the [GettingStartedV2 getting started] document in order to get the applic
 
 ------------------------------------------
 
-# Installing the Threadfix Eclipse Plugin 
+## Installing the Threadfix Eclipse Plugin 
 
-## For Windows:
+### For Windows:
 
 ![1_eclipseLoadPlug.png](http://wiki.threadfix.googlecode.com/git/1_eclipseLoadPlug.png)
 
 To install the ThreadFix plugin navigate to your IDE's location in the file system. The location depends on where you install Eclipse. Locate the plugins folder and move the Eclipse plugin JAR file into this folder.
 
-## For Macs: 
+### For Macs: 
 
 ![1_eclipseLoadPlug.png](http://wiki.threadfix.googlecode.com/git/1_eclipseLoadPlug.png)
 
@@ -46,7 +46,7 @@ Startup Eclipse and you should see a ThreadFix menu containing:
 
 ---------------------------------------------
 
-# Configure 
+## Configure 
 
 ![3_eclipseConfig.png](http://wiki.threadfix.googlecode.com/git/3_eclipseConfig.png)
 
@@ -56,7 +56,7 @@ Once that is done select the Team and Application you are working on .
 
 -----------------------------------------------
 
-# Import Vulnerabilities 
+## Import Vulnerabilities 
 
 ![4_eclipseImport.png](http://wiki.threadfix.googlecode.com/git/4_eclipseImport.png)
 
@@ -74,7 +74,7 @@ You can double click on a vulnerability and it will take you to a "DG" marker in
 
 -----
 
-## If you're interested in another topic, here are some links:   
+### If you're interested in another topic, here are some links:   
  * Supported Threadfix [Dynamic Scanners] (https://github.com/denimgroup/threadfix/wiki/Dynamic-Scanners), [Static Scanners] (https://github.com/denimgroup/threadfix/wiki/Static-Scanners), [Remote Providers] (https://github.com/denimgroup/threadfix/wiki/Remote-Providers)
  * Supported Threadfix [Software Defect Trackers] (https://github.com/denimgroup/threadfix/wiki/Software-Defect-Trackers)
  * Supported Threadfix [WAF Types] (https://github.com/denimgroup/threadfix/wiki/WAF-Types)
