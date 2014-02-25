@@ -21,7 +21,7 @@ Pick a location on your file system and you should be done.
 
 Another method to get the certificate on a headless server is through openssl:
 
-openssl s_client -connect ${HOST}:${PORT} > certfile
+`openssl s_client -connect ${HOST}:${PORT} > certfile`
 
 ### Root Certificate Authorities (CAs) 
 
