@@ -1,8 +1,8 @@
-This page walks you through getting started with the ThreadFix Scan Agent, a brand new feature available in our ThreadFix Enterprise Edition.
+This page walks you through getting started with the ThreadFix Scan Agent, a new feature available in ThreadFix Enterprise Edition.
 
 # Introduction 
 
-This is a brief introduction to the new feature, Scan Agent, for ThreadFix Enterprise. Below are details describing the basics of getting started and what is required for the feature. 
+This is an introduction to the Scan Agent feature in ThreadFix Enterprise. Below are details describing the basics of getting started and what is required for the feature. 
 
 # Requirements
  * Running instance of ThreadFix Enterprise (2.0 or newer)
@@ -32,7 +32,7 @@ _Note: All three components must be in the same directory for the scan agent to 
 
 ## Configure Threadfix
 
-*{{{java -jar scanagent.jar -s}}}*
+`java -jar scanagent.jar -s`
 
 ![scan_agent_tf_config2.png](http://wiki.threadfix.googlecode.com/git/scan_agent_tf_config2.png)
 
