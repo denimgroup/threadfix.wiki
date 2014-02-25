@@ -11,7 +11,7 @@ To switch ThreadFix to use MySQL instead of HSQL, you'll need to have a couple t
 
 Once you have these things, you can start with the instructions in the next section.
 
-These instructions refer to the ThreadFix 2.0M2 zip package, although they should be easy to adapt for other environments.
+These instructions refer to the ThreadFix 2.0 zip package, although they should be easy to adapt for other environments.
 
 # ThreadFix Configuration 
 
