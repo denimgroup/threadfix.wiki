@@ -4,7 +4,7 @@ Instructions for reporting bugs and feedback for ThreadFix
 
 Here at ThreadFix we welcome - no thrive - on user feedback. So please let us know your thoughts: what does ThreadFix do well, what could it do better, what do you want it to start doing?
 
-However, given that ThreadFix deals with vulnerability data some bug reports are sensitive because they deal with organization-specific vulnerabilities. Most feedback can go straight into the issue tracker, but if you need to send sensitive info - please contact us directly first.
+However, given that ThreadFix deals with vulnerability data some bug reports are sensitive because they deal with organization-specific vulnerabilities. Most feedback can go straight into the issue tracker, but if you need to send sensitive info please contact us directly first.
 
 # Details 
 To report bugs or feedback:
