@@ -1,16 +1,65 @@
 Here are some important notes and links
 
-* **Where do I download the software?** Currently downloads are hosted on a [GitHub wiki page](https://github.com/denimgroup/threadfix/wiki/ThreadFix-2.0MS2). In the near future we will host them on a new download facility. We will have the latest/greatest for the main ThreadFix server and the associated plugins and the file naming should indicate the version. Currently the 2.0M2 builds are up there, but we will start releasing more frequent (daily or weekly) builds to reflect changes based on folks' feedback.
+ * **What is ThreadFix?**
+ThreadFix is an application vulnerability management platform that provides a window into the state of your application security program and helps bridge the communications gap between security and software development teams.
 
-* **Where do I ask questions?** Please join the [ThreadFix Google Group](https://groups.google.com/forum/?fromgroups#!forum/threadfix) and post questions to that list. If you have questions that are sensitive in nature, please email Dan Cornell directly (dan@denimgroup.com) and those items will can be addressed offline. 
+ * **How does vulnerability merging work?**
+Vulnerability data is normalized to an internal data format to identify duplicated static and duplicated dynamic scan results. For certain platforms we can also consolidate static and dynamic mapping results based on our Hybrid Analysis Mapping (HAM) technology. Our format uses the MITRE Common Weakness Enumeration (CWE) as its vulnerability type taxonomy, and also incorporates elements of vulnerability attack surface location and/or path through the source code.
 
-* **Where do I file bugs?** Please file them in the [GitHub issue tracker](https://github.com/denimgroup/threadfix/issues?state=open). Again - if there are sensitivity concerns, please feel free to email Dan Cornell directly (dan@denimgroup.com) and those items will can be addressed offline
+ * **What tools does ThreadFix integrate with?**
+ThreadFix currently support over 20 popular commercial and open source static and dynamic scanning technologies as well as major application security SaaS providers. The good news is we’re building out new tool integrations all the time. If there’s a specific scanning tool, defect tracker or WAF that you’re looking to integrate with, please let us know.
 
-* **What if I find a security issue?** Obviously with ThreadFix we take security very seriously. Any security issues should be reported directly to Dan Cornell dan@denimgroup.com and will be handled promptly.
+ * **How is ThreadFix deployed?**
+ThreadFix is currently deployed as an on premise web application. ThreadFix Community Edition is available a self-contained .ZIP download containing a Tomcat web & servlet engine along with the HSQL database. Most production installations of ThreadFix use a MySQL database for scalability and instructions are provided to upgrade the database from HSQL to MySQL. Because ThreadFix uses Hibernate for data access, other database engines can also be supported. Please contact us if you are interested in running ThreadFix with another database back-end.
 
-* **But I want to build the software myself and submit pull requests!** First of all - you're my new favorite person. Thanks so much for your commitment to the [ThreadFix community](https://github.com/denimgroup/threadfix/wiki/Contributing-Organizations). Second of all, there is a little bit of housekeeping because we need to get a contributor agreement in place for folks contributing code (similar to contributing to MySQL or OpenStack). This is hopefully a pretty non-controversial document, but makes sure that everything is on the up and up so folks don't run into trouble later. Shoot me an please email Dan Cornell directly (dan@denimgroup.com) and we can address any questions/concerns and get you set up. We have some documentation about [how to set up the ThreadFix server development environment](https://github.com/denimgroup/threadfix/wiki/Environment-Setup) and are working on more. And if you have questions about environment setup please post them to the [Google Group](https://groups.google.com/forum/?fromgroups#!forum/threadfix).
+ * **What databases does ThreadFix work with?**
+ThreadFix Community Edition comes packaged with an HSQL database. Most production installations of ThreadFix use MySQL database for scalability. Documentation is available for migrating the ThreadFix database to use MySQL. Because ThreadFix uses Hibernate for data access, other database engines can also be supported. Please contact us if you are interested in running ThreadFix with another database back-end.
 
-----
+ * **What are the System Requirements?**
+ThreadFix currently runs on most modern Windows, Mac, and Linux platforms. ThreadFix is a JEE based application using the Java Spring framework and Hibernate. ThreadFix requires Java 7, and is most thoroughly tested with the Tomcat 7 servlet engine. 20GB of disk space is recommended 4GB RAM (8GB recommended), etc.
+
+ * **Is ThreadFix available for purchase?**
+The Community Edition is freely available under the Mozilla Public License (MPL) 2.0. ThreadFix Enterprise is a commercial product with expanded features intended for multi-user deployments. Visit our pricing page to compare features.
+
+ * **How do I schedule a demo?**
+Contact Denim Group to schedule a demo
+
+ * **Where do I download the software?**
+Most users start out with the ThreadFix 2.0 Community Edition. A ZIP download is available on our download page. For development purposes, or if you’d like to track the progress of development, visit our ThreadFix Community GitHub project page.
+
+ * **Is ThreadFix available as Open Source?**
+Yes, our ThreadFix Community Edition is open source and is available under a Mozilla Public License (MPL) 2.0. You can track development progress on the ThreadFix Community GitHub project page. If you are interested in contributing to the ThreadFix open source project, please visit the ThreadFix Development Community Contributions page. Please review and complete our software contributor agreement, sign and send back to contributor@threadfix.org.
+
+ * **What exactly is Hybrid Analysis Mapping (HAM)?**
+Hybrid Analysis Mapping (HAM) enables ThreadFix to merge vulnerabilities from static application scans with vulnerabilities from dynamic application scans. Currently ThreadFix supports Hybrid Analysis Mapping for Java applications using JSPs as well as Java applications using the Spring frameworks. Support for additional frameworks are planned for later this year. HAM technology in ThreadFix resulted from a project funded by the U.S. Department of Homeland Security’s (DHS) Small Business Innovation Research (SBIR) program.
+
+ * **Can I customize ThreadFix?**
+Yes. ThreadFix Community source code is available via the ThreadFix GitHub project site under a Mozilla Public License (MPL) 2.0. You are welcome to begin with our code and build out your own implementation; please visit our online documentation to view our getting started guide, and environment setup instructions. In addition we offer professional services to help organizations customize ThreadFix to your organizations unique requirements using the ThreadFix Community Edition code base.
+
+ * **What kinds of resources do you offer to help my organization get started using ThreadFix?**
+Please visit our online documentation to view our getting started guide, and environment setup instructions. We also offer a ThreadFix Kickstart program where we can send our consultants onsite to expedite the setup and configuration of ThreadFix within your organization. At the end of the engagement, you will be left with a fully functional production-ready deployment of ThreadFix. Please contact us for additional details or to obtain a quote.
+
+ * **Can ThreadFix authenticate via LDAP or Active Directory?**
+Yes, ThreadFix Enterprise allows for role based user management and offers authentication via LDAP or Active Directory.
+
+ * **How can I stay informed on latest ThreadFix news/development?**
+There a couple different ways to stay informed, follow the Denim Group blog, sign up here for the ThreadFix Newsletter at the bottom of the homepage, or become a member of the ThreadFix Google Group. We’ll send you updates to let you know about product updates (new releases/bug fixes and enhancements), product roadmap details, including planned features and integrations with new tools and technologies.
+
+ * **Where do I file bugs?**
+Please file them in the GitHub issue tracker. If there are sensitivity concerns, please email Dan Cornell directly and those items will can be addressed offline.
+
+ * **What if I find a security issue?**
+Obviously with ThreadFix we take security very seriously. Any security issues should be reported directly to Dan Cornell and those items will be handled promptly.
+
+ * **How can I become a ThreadFix Community contributor?**
+First of all – you’re our new favorite person. Second of all, if you are interested in contributing to the ThreadFix open source project, please review and complete our software contributor agreement and send a copy to contributor@threadfix.org. Our document is similar to contributing to MySQL or OpenStack. We’d love for you to join our growing ThreadFix Development Community.
+
+ * **Can ThreadFix really map dynamic scan results to code locations in IDEs?**
+You bet. Most commercial static analysis tools make Integrated Development Environment (IDE) plugins available to their users that can highlight the code location of vulnerabilities found by the scanner. This is easy because static analysis tools have ready access to source code (including filenames and line numbers). However, with the application models created by our Hybrid Analysis Mapping (HAM) engine, we can now take the application attack surface locations provided by dynamic scanners and map those back to code locations. Therefore we can link any vulnerability (static or dynamic) stored in ThreadFix to its code location in an IDE. ThreadFix currently integrates with IntelliJ IDEA and Eclipse IDEs.
+
+ * **Can ThreadFix pre-seed Dynamic Scanners?**
+Another interesting benefit of our Hybrid Analysis Mapping technology is that ThreadFix can perform lightweight static analysis of an application and use that to calculate the application’s entire attack surface. This can help scanners identify more vulnerabilities by providing better coverage than a standard web application crawl. For example, this attack surface calculation can identify hidden landing pages and unused debug parameters that would be invisible to a scanner when operating without this pre-seeded attack surface information Currently ThreadFix plugins are available for OWASP ZAP and BurpSuite.----
+
 ### If you're interested in another topic, here are some links:   
 
  * Supported Threadfix [Dynamic Scanners] (https://github.com/denimgroup/threadfix/wiki/Dynamic-Scanners), [Static Scanners] (https://github.com/denimgroup/threadfix/wiki/Static-Scanners), [Remote Providers] (https://github.com/denimgroup/threadfix/wiki/Remote-Providers)
