@@ -45,9 +45,8 @@ The resulting JAR will be in the folder threadfix-cli/target. Add the JAR to you
 
 ##  Method Matrix 
 
-| Plugin  | Uploaded       | Size | Compatible Version | Compatible Version | 
-| :------------- |:-------------| :-----------------| :----| :-----------------|
 | Method Name | HTTP Method | Path | POST Parameters | Returns |
+| :------------- |:-------------| :-----------------| :----| :-----------------|
 | Team Index | GET|  /rest/teams/ | |Array of active Teams |
 | New Team | POST | /rest/teams/new | name | Newly created Team with the supplied name |
 | Team Detail | GET | /rest/teams/{team ID} | | Requested Team |
