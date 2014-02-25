@@ -1,12 +1,12 @@
 Below you will find the latest versions of the ThreadFix plugins. These plugins work ONLY with the ThreadFix 2.0 Official Community Edition. If you are currently running an earlier version you will need to [**download the ThreadFix 2.0 Official here**] (http://www.threadfix.org/download/)  
 
-| Plugin  | Uploaded       | Size | Compatible Version | 
-| :-------------: |:-------------:| -----------------:| ----:|
-| [Burp Suite Plugin] (http://9fd265fea8850ee0d292-a3bc3263c21b6ad6db6861002c3d99c8.r64.cf1.rackcdn.com/ThreadFix-BurpPlugin-2.0FINAL.zip)      |  Feb 25th              |    5.9MB               | ThreadFix 2.0 Official     |
-| [Endpoint CLI] (http://9fd265fea8850ee0d292-a3bc3263c21b6ad6db6861002c3d99c8.r64.cf1.rackcdn.com/ThreadFix-EndpointCLI-2.0FINAL.zip)      |  Feb 25th             |    5.5MB               | ThreadFix 2.0 Official     |
-| [IntelliJ IDEA Plugin] (http://9fd265fea8850ee0d292-a3bc3263c21b6ad6db6861002c3d99c8.r64.cf1.rackcdn.com/ThreadFix-IntelliJPlugin-2.0FINAL.zip)      |  Feb 25th              |    5.9MB               | ThreadFix 2.0 Official     |
-| [Eclipse Plugin] (http://9fd265fea8850ee0d292-a3bc3263c21b6ad6db6861002c3d99c8.r64.cf1.rackcdn.com/ThreadFix-EclipsePlugin-2.0FINAL.zip) |  Feb 25th              |   6.7MB                | ThreadFix 2.0 Official  |
-| [Zap Plugin] (http://9fd265fea8850ee0d292-a3bc3263c21b6ad6db6861002c3d99c8.r64.cf1.rackcdn.com/ThreadFix-ZapPlugin-2.0FINAL.zip)      |  Feb 25th              |    5.7MB               | ThreadFix 2.0 Official      |
+| Plugin  | Details | Uploaded       | Size | Compatible Version | 
+| :-------------: |:-------------: |:-------------:| -----------------:| ----:|
+| [Burp Suite Plugin] (http://9fd265fea8850ee0d292-a3bc3263c21b6ad6db6861002c3d99c8.r64.cf1.rackcdn.com/ThreadFix-BurpPlugin-2.0FINAL.zip)      | [Wiki] (/Burp-Plugin) |  Feb 25th              |    5.9MB               | ThreadFix 2.0 Official     |
+| [Endpoint CLI] (http://9fd265fea8850ee0d292-a3bc3263c21b6ad6db6861002c3d99c8.r64.cf1.rackcdn.com/ThreadFix-EndpointCLI-2.0FINAL.zip)      | [Wiki] (/Endpoint-CLI) | Feb 25th             |    5.5MB               | ThreadFix 2.0 Official     |
+| [IntelliJ IDEA Plugin] (http://9fd265fea8850ee0d292-a3bc3263c21b6ad6db6861002c3d99c8.r64.cf1.rackcdn.com/ThreadFix-IntelliJPlugin-2.0FINAL.zip)      | [Wiki] (/IntelliJ-IDEA-Plugin) | Feb 25th              |    5.9MB               | ThreadFix 2.0 Official     |
+| [Eclipse Plugin] (http://9fd265fea8850ee0d292-a3bc3263c21b6ad6db6861002c3d99c8.r64.cf1.rackcdn.com/ThreadFix-EclipsePlugin-2.0FINAL.zip) | [Wiki] (/Eclipse-IDE-Plugin) | Feb 25th              |   6.7MB                | ThreadFix 2.0 Official  |
+| [Zap Plugin] (http://9fd265fea8850ee0d292-a3bc3263c21b6ad6db6861002c3d99c8.r64.cf1.rackcdn.com/ThreadFix-ZapPlugin-2.0FINAL.zip)      | [Wiki] (/Zap-Plugin) | Feb 25th              |    5.7MB               | ThreadFix 2.0 Official      |
 
 -----
 ##If you're interested in another topic, here are some links:   
