@@ -2,7 +2,7 @@ This walkthrough describes a method for getting a working copy of development Th
 
 ## Disclaimer 
 
-This code here has not gone through our full software testing process. These steps may produce an unstable build and produce databases that will be incompatible with future releases. **Use at your own risk**. To avoid losing data, **please make sure to back up your ThreadFix database before upgrading**.
+This code here has not gone through our full software testing process. These steps may produce an unstable build and produce databases that will be incompatible with future releases. **Use at your own risk**. To avoid losing data, **please back up your ThreadFix database before upgrading**.
 
 ## Instructions
 
