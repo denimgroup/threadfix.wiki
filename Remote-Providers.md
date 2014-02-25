@@ -1,12 +1,8 @@
 This page describes the ThreadFix remote providers which allow import of scans.
 
-<wiki:toc max_depth="2" />
-
 # Introduction 
 
 Remote Providers are an interface that ThreadFix uses to import scans from SaaS platforms such as QualysGuard WAS, Veracode, WhiteHat Sentinel. The interface is accessible through the Configuration menu under Remote Providers. More setup information is available below.
-
-See also : StaticScanners, DynamicScanners
 
 ## Support Table 
 | Scanner Name | Alpha | Beta | Stable | Vendor-supported |
