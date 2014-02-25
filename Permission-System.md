@@ -1,14 +1,12 @@
-This page explains how to use and configure the ThreadFix permissions system
+This page explains how to use and configure the ThreadFix permissions system. 
 
-#  Introduction 
+##  Introduction 
 
-ThreadFix 1.1 includes a new system that allows for finer-grained control of users and permissions. First we'll talk about global permissions, then explain team and application-level permissions.
+ThreadFix Enterprise Edition includes a system that allows for fine-grained control of users and permissions. First we'll talk about global permissions, then explain team and application-level permissions.
 
-_Note: Permissions are not present in 2.0 milestone 1_
+##  Permissions Model 
 
-#  Permissions Model 
-
-##  Editing Global Default Permissions 
+###  Editing Global Default Permissions 
 
 To edit default permissions, click Configuration, then Configure Defaults. There are two fields here. 
 
@@ -16,9 +14,9 @@ The first, the checkbox controls whether users will be able to see all teams and
 
 The second is a role drop-down. If the checkbox is checked, this field controls the permissions that users will get by default. The defaults are Administrator, User, and no role. Administrators have all permissions, and Users by default have no permissions. These roles can be edited to contain any mix of permissions for threadfix functions, so if you want your users to only be able to upload scans, edit the user role and check the box next to "Upload Scans". You can also define any additional roles you may want, allowing the permissions model to be fairly flexible. If no role is selected, the user will have read-only access to all teams and applications in threadfix.
 
-##  Common use-cases with step-by-step guides 
+###  Common use-cases with step-by-step guides 
 
-##  Case 1: Team Manager 
+###  Case 1: Team Manager 
 
 In this case, we'll walk through configuring a user to perform administrative functions, but only for a team and its associated applications.
 
@@ -32,7 +30,7 @@ In this case, we'll walk through configuring a user to perform administrative fu
 * Click Add Mapping
 * Click Update User.
 
-##  Case 2: Single-Application Scan Uploader 
+###  Case 2: Single-Application Scan Uploader 
 
 I want to configure a user that can only see and upload scans to a single application.
 
@@ -49,7 +47,7 @@ I want to configure a user that can only see and upload scans to a single applic
 
 
 -----
-##If you're interested in another topic, here are some links:   
+###If you're interested in another topic, here are some links:   
 
  * Supported Threadfix [Dynamic Scanners] (https://github.com/denimgroup/threadfix/wiki/Dynamic-Scanners), [Static Scanners] (https://github.com/denimgroup/threadfix/wiki/Static-Scanners), [Remote Providers] (https://github.com/denimgroup/threadfix/wiki/Remote-Providers)
  * Supported Threadfix [Software Defect Trackers] (https://github.com/denimgroup/threadfix/wiki/Software-Defect-Trackers)
