@@ -14,31 +14,31 @@ In order to use the Eclipse Plugin make sure to have the following requisites se
  * Have a scan for the Application in Threadfix 
  * Have the Applications scan linked to a Defect Tracker
 
-*Note for this walkthrough we will be using Bodgeit as our target Application and Bugzilla as our Defect Tracker
+Note for this walkthrough we will be using Bodgeit as our target web application and Bugzilla as our Defect Tracker.
 
-*Check the [GettingStartedV2 getting started] document in order to get the application setup
+Check the [GettingStartedV2 getting started] document in order to get the application set up.
 
 ------------------------------------------
 
-# Installing Threadfix Eclipse Plugin 
+# Installing the Threadfix Eclipse Plugin 
 
 ## For Windows:
 
 ![1_eclipseLoadPlug.png](http://wiki.threadfix.googlecode.com/git/1_eclipseLoadPlug.png)
 
-To install the Threadfix Plugin Navigate to your IDE's location in the file system. The location depends on where you install Eclipse. Locate the Plugins folder and move the Eclipse Plugin Jar file into this folder
+To install the ThreadFix plugin navigate to your IDE's location in the file system. The location depends on where you install Eclipse. Locate the plugins folder and move the Eclipse plugin JAR file into this folder.
 
 ## For Macs: 
 
 ![1_eclipseLoadPlug.png](http://wiki.threadfix.googlecode.com/git/1_eclipseLoadPlug.png)
 
-To install the Threadfix Plugin navigate to your IDE's location in your file system, Right Click the IDE in the applications > Options > Show In Finder
+To install the ThreadFix plugin navigate to your IDE's location in your file system, right click the IDE in the applications > Options > Show In Finder
 
-Move the Threadfix Eclipse Plugin Jar file into the Plugins Folder
+Move the ThreadFix Eclipse plugin JAR file into the plugins folder.
 
 ![2_eclipseMenu.png](http://wiki.threadfix.googlecode.com/git/2_eclipseMenu.png)
 
-Startup Eclipse and you should see a Threadfix Menu containing:
+Startup Eclipse and you should see a ThreadFix menu containing:
  * Configure 
  * Clear Threadfix Warnings
  * Import Threadfix Results
@@ -50,9 +50,9 @@ Startup Eclipse and you should see a Threadfix Menu containing:
 
 ![3_eclipseConfig.png](http://wiki.threadfix.googlecode.com/git/3_eclipseConfig.png)
 
-In order for Threadfix to communicate with Eclipse we need to configure it, do so by going to Threadfix > Configure and type in the URL location of Threadfix and an API key from Threadfix
+In order for Threadfix to communicate with Eclipse we need to configure it, do so by going to ThreadFix > Configure and type in the URL location of Threadfix and an API key from ThreadFix.
 
-Once that is done select the Team and Application you are working on 
+Once that is done select the Team and Application you are working on .
 
 -----------------------------------------------
 
@@ -60,17 +60,17 @@ Once that is done select the Team and Application you are working on
 
 ![4_eclipseImport.png](http://wiki.threadfix.googlecode.com/git/4_eclipseImport.png)
 
-Now we are ready to import vulnerabilities for the application you selected. Make sure the application is in your workspace and go to Threadfix > Import Threadfix Results
+Now we are ready to import vulnerabilities for the application you selected. Make sure the application is in your workspace and go to Threadfix > Import Threadfix Results.
 
-Eclipse will ask you to verify the URL and API key, once that is done it will prompt you letting you know it is importing Threadfix findings
+Eclipse will ask you to verify the URL and API key, once that is done it will prompt you letting you know it is importing Threadfix findings.
 
 ![5_eclipseImportDone.png]( http://wiki.threadfix.googlecode.com/git/5_eclipseImportDone.png)
 
-Threadfix will display the vulnerability information from the application you selected and if you have the applications scan defects sent to a defect tracker, the URL will show as well
+Threadfix will display the vulnerability information from the application you selected and if you have the applications scan defects sent to a defect tracker, the URL will show as well.
 
 ![6_eclipseSymbol.png](http://wiki.threadfix.googlecode.com/git/6_eclipseSymbol.png)
 
-You can double click on a vulnerability and it will take you to a "DG" marker in your source code where the vulnerability occured
+You can double click on a vulnerability and it will take you to a "DG" marker in your source code where the vulnerability occurred.
 
 -----
 
