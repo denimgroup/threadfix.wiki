@@ -8,7 +8,7 @@ If you are already running a server on port 8080, you can edit the port Threadfi
 
 ### SSL Certificate 
 
-Once Threadfix is up and running, go to http://localhost:8080/threadfix in a web browser. Your browser will present a warning screen about the SSL certificate. ThreadFix generates a unique SSL key when it first starts up. You need to add the certificate to your list of trusted certificates to continue. 
+Once Threadfix is up and running, go to http://localhost:8080/threadfix in a web browser. Your browser will present a warning screen about the SSL certificate. ThreadFix generates a unique SSL certificate when it first starts up. You need to add the certificate to your list of trusted certificates to continue. 
 
 ![firefox-untrusted-connection.PNG](http://wiki.threadfix.googlecode.com/git/firefox-untrusted-connection.PNG)
 
