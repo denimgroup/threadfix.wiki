@@ -2,7 +2,7 @@ Eclipse Plugin Walkthrough
 
 # Introduction 
 
-This page is a simple demo that walks through basic Eclipse IDE Plugin for Threadfix. To get the most out of the Eclipse IDE plugin, you must first configure applications in ThreadFix for Hybrid Analysis Mapping. For more information about configuring applications for HAM, see the [HAM configuration page](https://github.com/denimgroup/threadfix/wiki/Hybrid-Analysis-Mapping-Configuration)
+This page is a simple demo that walks through basic Eclipse IDE Plugin for Threadfix. To get the most out of the Eclipse IDE plugin, you must first configure applications in ThreadFix for Hybrid Analysis Mapping. For more information about configuring applications for HAM, see the [HAM configuration page](https://github.com/denimgroup/threadfix/wiki/Hybrid-Analysis-Mapping-Configuration).
 
 ----------------------------------------
 
