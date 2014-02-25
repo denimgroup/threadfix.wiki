@@ -1,8 +1,6 @@
-This page describes instructions to upgrade existing installations to the latest version.
-
 ## Introduction 
 
-This page currently describes how to transition a ThreadFix installation from version 1.2 or earlier to the 2.0 release.
+This page describes how to transition a ThreadFix installation from version 1.2 or earlier to the 2.0 release.
 
 *Please file an issue if anything goes wrong and we'll work with you to address the problem.*
 
@@ -12,8 +10,8 @@ This page currently describes how to transition a ThreadFix installation from ve
 * Restart your previous tomcat to flush database changes.
 * Shut down the old tomcat server.
 * Copy database/threadfix.script from the old install to the new one. Keep the old folder around in case anything goes wrong, but you probably won't ever need it again.
-* Run update.sh or update.bat, depending on the platform. *NOTE: Please don't start the Tomcat server before running update.sh or update.bat, as it will mess up the database and you'll have to start from Step 4.*
-* Start the new server. All of your data should be there. If you are able to log in then the upgrade was successful.
+* Run update.sh or update.bat, depending on the platform. *NOTE: Please don't start the Tomcat server before running update.sh or update.bat. Doing so will mess up the database and you'll have to start from Step 4.*
+* Start the new server. All your data should be there. If you are able to log in then the upgrade was successful.
 
 *Please file an issue if anything goes wrong and we'll work with you to address the problem.*
 
