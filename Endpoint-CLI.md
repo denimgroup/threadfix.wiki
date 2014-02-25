@@ -1,13 +1,13 @@
 Endpoint Command Line Interface Walkthrough
 
-#  Introduction 
+##  Introduction 
 
-Below is a basic introductory walkthrough of the new beta feature Endpoint CLI (Command Line Interface). 
- _More detailed walkthroughs will be added as development continues._
+Below is a basic introductory walkthrough of the new release Endpoint CLI (Command Line Interface). 
+ More detailed walkthroughs will be added as development continues.
 
 ----
 
-# Usage 
+## Usage 
 
 `java -jar threadfix-endpoint-cli-2.0M1.jar <rootFolder>`
 
@@ -17,7 +17,7 @@ Below is a basic introductory walkthrough of the new beta feature Endpoint CLI (
 
 -----
 
-## If you're interested in another topic, here are some links:   
+### If you're interested in another topic, here are some links:   
  * Supported Threadfix [Dynamic Scanners] (https://github.com/denimgroup/threadfix/wiki/Dynamic-Scanners), [Static Scanners] (https://github.com/denimgroup/threadfix/wiki/Static-Scanners), [Remote Providers] (https://github.com/denimgroup/threadfix/wiki/Remote-Providers)
  * Supported Threadfix [Software Defect Trackers] (https://github.com/denimgroup/threadfix/wiki/Software-Defect-Trackers)
  * Supported Threadfix [WAF Types] (https://github.com/denimgroup/threadfix/wiki/WAF-Types)
