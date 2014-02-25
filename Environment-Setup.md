@@ -41,7 +41,7 @@ In Spring Source Toolsuite:
   * Click File/Import... and select Git / Projects from Git
   * Click Next, select URI, click Next
   * Enter https://code.google.com/p/threadfix/ into the URI field, then click Next
-  * Select the 1.2 branch, then click Next
+  * Select the 2.0final branch, then click Next
   * Pick a save directory that you will remember, then click Next
   * Wait for the progress bar to finish, then click Cancel
   * Pick File/Import... and then General/Existing Projects
@@ -51,8 +51,8 @@ In Spring Source Toolsuite:
 ###  Set up the database 
 
 * In Spring, select the file src/main/resources/threadfix-backup.script. Copy it. 
-* Find the location on your filesystem where Spring is installed. On our Windows installation, it was C:\Program Files\springsource\sts-3.1.0.RELEASE. On our Mac OS X installation, it was /Applications/springsource/sts-3.1.0.RELEASE/STS.app/Contents/MacOS
-* Create a folder named database in the sts-3.1.0.RELEASE folder.
+* Find the location on your filesystem where Spring is installed. On our Windows installation, it was C:\Program Files\springsource\sts-3.4.0.RELEASE. On our Mac OS X installation, it was /Applications/springsource/sts-3.4.0.RELEASE/STS.app/Contents/MacOS
+* Create a folder named database in the sts-3.4.0.RELEASE folder.
 * Copy the threadfix-backup.script file into that folder, then rename it to threadfix.script.
 
 **If these steps don't work or you aren't on a Windows machine, try these steps:**
