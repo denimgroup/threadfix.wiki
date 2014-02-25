@@ -12,17 +12,17 @@ Once Threadfix is up and running, go to http://localhost:8080/threadfix in a web
 
 ![firefox-untrusted-connection.PNG](http://wiki.threadfix.googlecode.com/git/firefox-untrusted-connection.PNG)
 
-### For Firefox : 
+### Firefox 
 Click "I understand the risks," click "Add Exception…", click "Confirm Security Exception"
 
 ![ie-untrusted-connection.PNG](http://wiki.threadfix.googlecode.com/git/ie-untrusted-connection.PNG)
 
-### For Internet Explorer : 
+### Internet Explorer 
 Click “Continue to this website.” There will be a red address bar but you can ignore it.
 
 ![chrome-untrusted-connection.PNG](http://wiki.threadfix.googlecode.com/git/chrome-untrusted-connection.PNG)
 
-### For Chrome: 
+### Chrome
 Click “Proceed Anyway” and ignore the red line through https.
 
 ## Create a new User 
@@ -36,7 +36,7 @@ In this demo, we’ll walk through a simulated use of Threadfix, using the scans
 
 ## ThreadFix Configuration
 
-We will start by setting up an Application with a WAF and a Defect Tracker. The Defect Tracker portion of the demo requires a defect tracker installation, but if you don’t have one, you can skip that part. After the Application is set up, we’ll upload scans that were conducted without a WAF in place. Then we’ll generate WAF rules and upload a sample log to the WAF, and upload scans that were conducted with the WAF rules in place. If the Defect Tracker was set up, we’ll also package and export a bug to the tracker, then edit the tracker and import the current bug status back to Threadfix.
+We will start by setting up an Application with a WAF and a Defect Tracker. The Defect Tracker portion of the demo requires a defect tracker installation, but if you don’t have one, you can skip that part. After the Application is set up, we’ll upload scans that were conducted without a WAF in place. Then we’ll generate WAF rules and upload a sample log to the WAF, and upload scans that were conducted with the WAF rules in place. We’ll also package and export a bug to the Defect Tracker, then change bug statuses in the tracker and import the current bug status back to Threadfix.
 
 ### Configuring a WAF
 
@@ -96,7 +96,7 @@ After the rules generate, the “WAF Rules:” section should look like this. To
 
 ## Uploading WAF Log 
 
-Next we will upload the sample WAF log. This is a log the WAF keeps of incoming requests that match rules. It has a lot of information in it. Threadfix reads the default log format for Snort and mod_security, any other formats might produce strange results. Click the “Browse…” button by the Log File: label and pick the file mod-security-log.txt. Click “Upload File” and you should get a screen like this:
+Next we will upload the sample WAF log. This is a log the WAF keeps of incoming requests that match rules. It has a lot of information in it. Threadfix reads the default log format for Snort and mod_security. Any other formats might produce strange results. Click the “Browse…” button by the Log File: label and pick the file mod-security-log.txt. Click “Upload File” and you should get a screen like this:
 
 ![10.99generateWafrules.png](http://wiki.threadfix.googlecode.com/git/10.99generateWafrules.png)
 At the bottom there is a “Continue” button which will take you back to the WAF. From the WAF page, you can look at the results of the upload in a more compact format. Click one of the links under the “WAF Rule Statistics” heading and you will be able to browse the log entries for that rule, and look at individual entries by clicking on the links.
