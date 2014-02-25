@@ -14,11 +14,11 @@ You will need to have Maven and Git installed and available. Downloads are at th
 
 After installing those tools, execute:
 
-{{{
+```
 git clone https://github.com/denimgroup/threadfix
 cd threadfix
 mvn clean install –DskipTests
-}}}
+```
 
 You will then have the new WAR file in threadfix-main/target/threadfix-2.0FINAL-SNAPSHOT.war. Rename threadfix-2.0FINAL-SNAPSHOT.war to threadfix.war to maintain the /threadfix url.
 
