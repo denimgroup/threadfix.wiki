@@ -1,5 +1,7 @@
 Denim Group would like recognize the following organizations and individuals for their continued support and contributions to the ThreadFix project. 
 
+## Beta Testers
+
 ## Code Contributors
 
   * Brandon Spruth, [**Automation Domination**] (https://github.com/automationdomination)
