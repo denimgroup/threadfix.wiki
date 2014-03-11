@@ -26,32 +26,96 @@ All of the rest of the commands should be prefaced with **java -jar tfcli.jar**.
   * `-ct, --create-team <Team Name>`
 Use the name you want for your team.
 
+    **Example:**
+    ```
+    denimgroup$ java -jar tfcli.jar --create-team TeamName2
+    INFO [main] CommandLineParser.main(84) | Creating a Team with the name TeamName2.
+    INFO [main] CommandLineParser.printOutput(287) | Operation successful, printing JSON output.
+    {"name":"TeamName2","createdDate":"Mar 11, 2014 2:39:07 PM","modifiedDate":"Mar 11, 2014 2:39:07             PM","active":true,"id":21}
+    ```
+
   * `-ca, --create-app <Team ID> <Application Name> <Application Url>`
 Get the Team ID either by looking at the returned JSON from the create team method, your browser's URL after organization/ or by using the search-team method.
 
-  * `cw, --create-waf <name> <type name>`
+    **Example:**
+    ```
+    denimgroup$ java -jar tfcli.jar --create-app 21 Application2 http://test.com
+    INFO [main] CommandLineParser.main(101) | Creating an Application with the name Application2.
+    INFO [main] CommandLineParser.printOutput(287) | Operation successful, printing JSON output
+{"name":"Application2","frameworkType":"DETECT","sourceCodeAccessLevel":"DETECT","url":"http://test.com","applicationCriticality":{"name":"Low","id":1},"createdDate":"Mar 11, 2014 2:51:17 PM","modifiedDate":"Mar 11, 2014 2:51:17 PM","active":true,"id":13}
+    ```
+
+
+  * `-cw, --create-waf <name> <type name>`
 Type name should be one of "mod_security", "Snort", "Imperva SecureSphere", "DenyAll rWeb", or "BIG-IP ASM"
+
+    **Example:**
+    ```
+    denimgroup$ java -jar tfcli.jar --create-waf mod_sec1 mod_security
+    INFO [main] CommandLineParser.main(92) | Creating a Waf with the name mod_sec1.
+    INFO [main] CommandLineParser.printOutput(287) | Operation successful, printing JSON output.
+    {"name":"mod_sec1","wafType": {"name":"mod_security","initialId":100000,"id":2},"currentId":100000,"canDelete":true,"createdDate":"Mar 11, 2014 2:53:06 PM","modifiedDate":"Mar 11, 2014 2:53:06 PM","active":true,"id":1}
+    ```
 
 ## Search 
 These methods allow team lookup by id or name.
   * `-st, --search-team id <Team ID>`
   * `-st, --search-team name <Team Name>`
 
+    **Example:**
+    ```
+    denimgroup$ java -jar tfcli.jar --search-team id 21
+    INFO [main] CommandLineParser.main(205) | Searching for team with the id 21.
+    INFO [main] CommandLineParser.printOutput(287) | Operation successful, printing JSON output.
+    {"name":"TeamName2","applications":[{"name":"Application2","frameworkType":"DETECT","sourceCodeAccessLevel":"DETECT","url":"http://test.com","applicationCriticality":{"name":"Low","id":1},"createdDate":"Mar 11, 2014 2:55:26 PM","modifiedDate":"Mar 11, 2014 2:55:26 PM","active":true,"id":13}],"createdDate":"Mar 11, 2014 2:55:26 PM","modifiedDate":"Mar 11, 2014 2:55:26 PM","active":true,"id":21}
+    ```
+
 These methods allow application lookup by id or name.
-  * `-sa, --search-application id <Application ID>`
-  * `-sa, --search-application name <Application Name> <Team Name>`
+  * `-sa, --search-app id <Application ID>`
+  * `-sa, --search-app name <Application Name> <Team Name>`
+
+    **Example:**
+    ```
+    denimgroup$ java -jar tfcli.jar --search-app name Application2 TeamName2
+    INFO [main] CommandLineParser.main(246) | Searching for application with the name Application2 of team    TeamName2
+    {"name":"Application2","frameworkType":"DETECT","sourceCodeAccessLevel":"DETECT","url":"http://test.com","applicationCriticality":{"name":"Low","id":1},"createdDate":"Mar 11, 2014 3:04:44 PM","modifiedDate":"Mar 11, 2014 3:04:44 PM","active":true,"id":13}
+    ```
+
 
 These methods allow WAF lookup by id or name.
   * `-sw, --search-waf id <WAF ID>`
   * `-sw, --search-waf name <WAF Name>`
 
+
+    **Example:**
+    ```
+    denimgroup$ java -jar tfcli.jar --search-waf id 1
+    INFO [main] CommandLineParser.main(220) | Searching for WAF with the id 1.
+    INFO [main] CommandLineParser.printOutput(287) | Operation successful, printing JSON output.
+    {"name":"mod_sec1","wafType":`{"name":"mod_security","initialId":100000,"id":2},"currentId":100000,"canDelete":true,"createdDate":"Mar 11, 2014 3:06:09 PM","modifiedDate":"Mar 11, 2014 3:06:09 PM","active":true,"id":1}
+    ```
+
 ## Upload  
 This method allows the upload of a scan file to an application.
   * `-u, --upload <Application ID> <File Path>`
+   
+    **Example:**
+    ```
+    denimgroup$ java -jar tfcli.jar --upload 13 /Users/denimgroup/Desktop/threadpak/ThreadFix/test-scans/w3af-demo-site.xml 
+    INFO [main] CommandLineParser.main(193) | Uploading /Users/denimgroup/Desktop/threadpak/ThreadFix/test-scans/w3af-demo-site.xml to Application 13.
+    INFO [main] CommandLineParser.printOutput(287) | Operation successful, printing JSON output.
+    ```
 
 ## Rules 
 This method allows the retrieval of rules corresponding to a WAF.
   * `-r, --rules <WAF ID>`
+
+    **Example:**
+    ```
+    denimgroup$ java -jar tfcli.jar --rules 1
+    INFO [main] CommandLineParser.main(258) | Downloading rules from WAF with ID 1.
+    INFO [main] CommandLineParser.printOutput(287) | Operation successful, printing JSON output.
+    ```
 
 # Notes 
 All commands except for set can be reduced to their first letter, and all object names can as well. Application Channel is reduced to `ac` to prevent collision with `a` from Application. The following commands are both valid.
