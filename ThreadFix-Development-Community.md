@@ -7,7 +7,6 @@ Denim Group would like recognize the following organizations and individuals for
   * [**Automation Domination**] (https://github.com/automationdomination), Brandon Spruth
 
   * [**Rackspace®**] (http://www.rackspace.com) is the global leader in hybrid cloud and founder of OpenStack®, the open-source operating system for the cloud. Hundreds of thousands of customers look to Rackspace to deliver the best-fit infrastructure for their IT needs, leveraging a product portfolio that allows workloads to run where they perform best—whether on the public cloud, private cloud, dedicated servers, or a combination of platforms.
-
 ![rackspace_logo.jpeg] (http://wiki.threadfix.googlecode.com/git/rackspace_logo.jpeg)
 
 ## Vendor Partners
@@ -18,7 +17,7 @@ Denim Group would like recognize the following organizations and individuals for
 ![logo_intellij_idea.gif] (http://wiki.threadfix.googlecode.com/git/logo_intellij_idea.gif)]
 
 ## How Can I Become a ThreadFix Community Contributor?
-If you, or your organization would like get involved in the ThreadFix project, please contact our Product Manager Brian Mather at brian@denimgroup.com or 210-572-4400 for more details.
+If you, or your organization would like get involved in the ThreadFix project, please contact our Product Manager, Brian Mather, at brian@denimgroup.com or 210-572-4400 for more details.
 
 -----
 
