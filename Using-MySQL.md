@@ -6,7 +6,7 @@ Describes switching the ThreadFix database to MySQL
 
 To switch ThreadFix to use MySQL instead of HSQL, you'll need to have a couple things ready:
 
- * A ThreadFix instance [available here] (http://code.google.com/p/threadfix/downloads/list)
+ * A ThreadFix instance [available here] (http://www.threadfix.org/download/)
  * A MySQL instance [available here] (http://www.mysql.com/downloads/)
 
 Once you have these things, you can start with the instructions in the next section.
