@@ -10,12 +10,13 @@ Environment setup for ThreadFix in a Windows environment with notes on Mac OS X 
 
 ###  Downloads 
 
-We recommend downloading 4 things (if you don't have them already, of course):
+We recommend downloading the following items:
 
-  * Java JDK
-  * The latest Spring Source Tool Suite (3.1 as of this writing)
-  * The latest Tomcat 7 server
-  * The latest Git for Windows client (on Windows)
+  * Java JDK 7
+  * Spring Source Tool Suite (3.5 as of this writing)
+  * Tomcat 7 server
+  * Git (Git for Windows client and Git Bash on Windows)
+  * Maven
 
 The Java JDK can be found here: 
 http://www.oracle.com/technetwork/java/javase/downloads/index.html
@@ -23,36 +24,53 @@ http://www.oracle.com/technetwork/java/javase/downloads/index.html
 Java 7 is recommended for all users as Java 6 has hit end-of-life.
 
 The Spring Source Tool Suite download will be at their website: 
-http://www.springsource.org/downloads/sts-ggts
+http://spring.io/tools
 
 STS requires a JDK upon installation.
 
 Tomcat 7 is here:
 http://tomcat.apache.org/download-70.cgi
 
-and Git for Windows is here:
+Git for Windows is here:
 http://code.google.com/p/msysgit/downloads/list
 
+Maven is here:
+http://maven.apache.org/download.cgi
+
 Vanilla settings for all of these programs should work.
+
+###  Cloning the Git repository
+
+From the command line (using Git bash if necessary), run the following command:
+
+```
+git clone https://github.com/denimgroup/threadfix.git
+```
+
+This will create a folder named threadfix in the current directory that contains ThreadFix source code.
 
 ###  Importing the code to Spring 
 
 In Spring Source Toolsuite: 
-  * Click File/Import... and select Git / Projects from Git
-  * Click Next, select URI, click Next
-  * Enter https://code.google.com/p/threadfix/ into the URI field, then click Next
-  * Select the 2.0final branch, then click Next
-  * Pick a save directory that you will remember, then click Next
-  * Wait for the progress bar to finish, then click Cancel
-  * Pick File/Import... and then General/Existing Projects
-  * Pick the repository from step 5, select the subfolder threadfix-main, then click Next
-  * Click Finish
+  * Click File/Import... and select Maven / Existing Maven Projects
+  * Click Next 
+  * Select the "threadfix" folder from the previous step
+  * Leave all of the checkboxes selected and click Finish
+
+You will see a bunch of errors. Wait until the workspace builds.
+
+### Compile with Maven
+
+In Spring Source Toolsuite:
+
+  * Right click the master-pom project and select Maven > Update Project
+  * In the dialog that pops up, click OK and wait for the workspace to build.
 
 ###  Set up the database 
 
 * In Spring, select the file src/main/resources/threadfix-backup.script. Copy it. 
-* Find the location on your filesystem where Spring is installed. On our Windows installation, it was C:\Program Files\springsource\sts-3.4.0.RELEASE. On our Mac OS X installation, it was /Applications/springsource/sts-3.4.0.RELEASE/STS.app/Contents/MacOS
-* Create a folder named database in the sts-3.4.0.RELEASE folder.
+* Find the location on your filesystem where Spring is installed. On our Windows installation, it was C:\Program Files\springsource\sts-3.5.0.RELEASE. On our Mac OS X installation, it was /Applications/springsource/sts-3.5.0.RELEASE/STS.app/Contents/MacOS
+* Create a folder named database in the sts-3.5.0.RELEASE folder.
 * Copy the threadfix-backup.script file into that folder, then rename it to threadfix.script.
 
 **If these steps don't work or you aren't on a Windows machine, try these steps:**
@@ -66,11 +84,15 @@ You may need to edit the time limit for starting the server if it doesn’t fini
 ###  Importing / starting the server 
 
 Only a few more steps:
-* In the Server window on the bottom left, Right Click and and Select New Server
-* Select Apache/Tomcat v7.0 Server, select Next
-* Next Select the server and add to configured
-* Then click Finish
-* Select the Tomcat server and click the play button in the server bar.
+* In the Server window on the bottom left, click "No servers are available. Click this link to create a new server..."
+* Select Apache / Tomcat v7.0 server
+* Click Next
+* Select the folder where tomcat is under Tomcat installation directory
+* Click Next
+* Select threadfix(threadfix-main) from the list on the left
+* Click Add
+* Click Finish
+* Select the Tomcat server and click the play button in the server panel
 
 ##  Post-Configuration 
 
