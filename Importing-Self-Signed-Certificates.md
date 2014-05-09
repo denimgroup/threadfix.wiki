@@ -2,7 +2,7 @@ This page covers adding certificates to the Java cacerts keystore.
 
 #  Importing Self-Signed Certificates
 
-Some TFS and JIRA installations may use self-signed certificates. If they do, then in order for these components to work with ThreadFix you will need to add the certificate to the Java keystore.
+Some TFS, Bugzilla and JIRA installations may use self-signed certificates. If they do, then in order for these components to work with ThreadFix you will need to add the certificate to the Java keystore.
 
 ## Obtaining the certificate 
 
