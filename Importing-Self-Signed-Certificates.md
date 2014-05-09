@@ -45,6 +45,9 @@ The cacerts file is located by default at /System/Library/Frameworks/JavaVM.fram
 
 You may also need to restart tomcat if you have already started it.
 
+NB: If restarting tomcat isn't sufficient, you might have to specify where your keystore is by adding these parameters to your tomcat startup: 
+eg: -Djavax.net.ssl.trustStore=KEYSTORE_PATH -Djavax.net.ssl.trustStorePassword=KEYSTORE_PASSWORD
+
 -----
 ##If you're interested in another topic, here are some links:   
  * Supported Threadfix [Dynamic Scanners] (https://github.com/denimgroup/threadfix/wiki/Dynamic-Scanners), [Static Scanners] (https://github.com/denimgroup/threadfix/wiki/Static-Scanners), [Remote Providers] (https://github.com/denimgroup/threadfix/wiki/Remote-Providers)
