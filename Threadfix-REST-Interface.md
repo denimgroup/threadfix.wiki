@@ -181,7 +181,47 @@ This method limits the results to only merged vulnerabilities. These are vulnera
 ### Returned Vulnerability Format
 
 ```json
-{"message":"","success":true,"responseCode":-1,"object":[{"id":1457,"defect":{"id":5,"nativeId":"THREAD-244","status":"Closed","defectURL":"https://threadfix.atlassian.net/browse/THREAD-244","bugImageName":"icn_bug_grn_stroke.png"},"genericVulnerability":{"id":79,"name":"Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')","displayId":79},"genericSeverity":{"id":1,"intValue":5},"active":false,"isFalsePositive":false,"hidden":false,"documents":[],"path":"/demo/EvalInjection2.php","parameter":"command","team":{"id":8,"name":"Angular"},"vulnerabilityComments":[],"vulnId":"1457","channelNames":["IBM Rational AppScan","Arachni","w3af","WebInspect"],"app":{"id":17,"name":"PHP Demo"},"dependency":null},{"id":1546,"defect":null,"genericVulnerability":{"id":78,"name":"Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection')","displayId":78},"genericSeverity":{"id":1,"intValue":5},"active":true,"isFalsePositive":false,"hidden":false,"documents":[],"path":"/demo/OSCommandInjection2.php","parameter":"fileName","team":{"id":8,"name":"Angular"},"vulnerabilityComments":[{"id":11,"comment":"Is this for real?","time":1400246313218,"username":"user"}],"vulnId":"1546","channelNames":["Arachni","w3af","WebInspect","WebInspect"],"app":{"id":17,"name":"PHP Demo"},"dependency":null},{"id":1551,"defect":{"id":3,"nativeId":"THREAD-242","status":"Open","defectURL":"https://threadfix.atlassian.net/browse/THREAD-242","bugImageName":"icn_bug_red_stroke.png"},"genericVulnerability":{"id":89,"name":"Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')","displayId":89},"genericSeverity":{"id":1,"intValue":5},"active":false,"isFalsePositive":false,"hidden":false,"documents":[],"path":"/demo/SQLI2.php","parameter":"username","team":{"id":8,"name":"Angular"},"vulnerabilityComments":[],"vulnId":"1551","channelNames":["Arachni","w3af","w3af"],"app":{"id":17,"name":"PHP Demo"},"dependency":null},{"id":1669,"defect":null,"genericVulnerability":{"id":79,"name":"Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')","displayId":79},"genericSeverity":{"id":1,"intValue":5},"active":false,"isFalsePositive":false,"hidden":false,"documents":[],"path":"/demo/XSS-cookie.php","parameter":"cookie","team":{"id":8,"name":"Angular"},"vulnerabilityComments":[{"id":6,"comment":"teawtwa","time":1400099373042,"username":"user"}],"vulnId":"1669","channelNames":["w3af","w3af","WebInspect"],"app":{"id":17,"name":"PHP Demo"},"dependency":null},{"id":1452,"defect":{"id":5,"nativeId":"THREAD-244","status":"Closed","defectURL":"https://threadfix.atlassian.net/browse/THREAD-244","bugImageName":"icn_bug_grn_stroke.png"},"genericVulnerability":{"id":79,"name":"Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')","displayId":79},"genericSeverity":{"id":1,"intValue":5},"active":false,"isFalsePositive":false,"hidden":false,"documents":[],"path":"/demo/XSS-reflected2.php","parameter":"username","team":{"id":8,"name":"Angular"},"vulnerabilityComments":[],"vulnId":"1452","channelNames":["IBM Rational AppScan","Arachni","w3af","WebInspect"],"app":{"id":17,"name":"PHP Demo"},"dependency":null},{"id":330,"defect":null,"genericVulnerability":{"id":89,"name":"Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')","displayId":89},"genericSeverity":{"id":1,"intValue":5},"active":true,"isFalsePositive":false,"hidden":false,"documents":[],"path":"/loginpage.aspx","parameter":"txtPassword","team":{"id":2,"name":"ThreadFix"},"vulnerabilityComments":[],"vulnId":"330","channelNames":["IBM Rational AppScan","IBM Rational AppScan","IBM Rational AppScan"],"app":{"id":9,"name":"ThreadFix Main"},"dependency":null},{"id":329,"defect":null,"genericVulnerability":{"id":89,"name":"Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')","displayId":89},"genericSeverity":{"id":1,"intValue":5},"active":true,"isFalsePositive":false,"hidden":false,"documents":[],"path":"/loginpage.aspx","parameter":"txtUsername","team":{"id":2,"name":"ThreadFix"},"vulnerabilityComments":[],"vulnId":"329","channelNames":["IBM Rational AppScan","IBM Rational AppScan","IBM Rational AppScan"],"app":{"id":9,"name":"ThreadFix Main"},"dependency":null}]}
+{
+    "message": "",
+    "success": true,
+    "object": [{
+        "id": 1457,
+        "defect": {
+            "id": 5,
+            "nativeId": "THREAD-244",
+            "status": "Open",
+            "defectURL": "https://test.jira.com/browse/THREAD-244",
+            "bugImageName": "icn_bug_grn_stroke.png"
+        },
+        "genericVulnerability": {
+            "id": 79,
+            "name": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+            "displayId": 79
+        },
+        "genericSeverity": {
+            "id": 1,
+            "intValue": 5
+        },
+        "active": false,
+        "isFalsePositive": false,
+        "hidden": false,
+        "documents": [],
+        "path": "/demo/EvalInjection2.php",
+        "parameter": "command",
+        "team": {
+            "id": 8,
+            "name": "Angular"
+        },
+        "vulnerabilityComments": [],
+        "vulnId": "1457",
+        "channelNames": ["IBM Rational AppScan", "Arachni", "w3af", "WebInspect"],
+        "app": {
+            "id": 17,
+            "name": "PHP Demo"
+        },
+        "dependency": null
+    }]
+}
 ```
 
 ----
