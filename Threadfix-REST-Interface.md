@@ -119,6 +119,62 @@ This parameter allows filtering based on the generic severity assigned to the Vu
 
 ### Number of Results
 
+`numberVulnerabilities=245`
+
+Default: 10
+
+This parameter controls the number of results returned by the search.
+
+### Parameter
+
+`parameter=username`
+
+Default: any parameter
+
+This parameter will filter on parameters. Submitting `parameter=name` will match vulnerabilities with the parameter `username` or the parameter `firstName`.
+
+### Path
+
+`path=login.jsp`
+
+Default: any path
+
+This parameter will filter on path. Submitting `path=login.jsp` will match vulnerabilities with the path `/login.jsp` or the parameter `/demosite/login.jsp`.
+
+### Start Date
+
+`startDate=13-May-2009`
+
+Default: any date
+
+This parameter limits results to those whose first appearance was after the specified date. The value currently must match the pattern given above.
+
+### End Date
+
+`endDate=13-May-2009`
+
+Default: any date
+
+This parameter limits results to those whose first appearance was before the specified date. The value currently must match the pattern given above.
+
+### Vulnerability status
+
+`showOpen=true`
+`showClosed=true`
+`showFalsePositive=true`
+`showHidden=true`
+
+Default: showOpen is true, the others are false.
+
+All four states can be toggled on and off. Specifying `showClosed=true showHidden=true` will show you only hidden and closed vulnerabilities.
+
+### Number Merged
+
+`numberMerged=3`
+
+Default: No restriction on number merged
+
+This method limits the results to only merged vulnerabilities. These are vulnerabilities with multiple scan findings.  The number is a lower bound, so `numberMerged=4` shows only vulnerabilities with four or more merged results.
 
 ----
 ## If you're interested in another topic, here are some links:   
