@@ -62,6 +62,20 @@ The resulting JAR will be in the folder threadfix-cli/target. Add the JAR to you
 | Upload WAF Log | POST | /rest/wafs/{WAF ID}/uploadLog | file | List of parsed Security Events from Log |
 | Add Manual Finding | POST | /rest/teams/{teamId}/applications/{appId}/addFinding | isStatic, vulnType, severity, nativeId, parameter, filePath, column, lineText, lineNumber, fullUrl, path | JSON for the new Finding |
 
+
+## Vulnerability Search
+
+The Vulnerability Search feature exposes lots of filtering functionality through the REST interface. This section describes the possible input parameters and resulting data format.
+
+| Parameter Name | Value Format | Description | Example | 
+|:-------------| :-----------------| :----| :-----------------|
+| genericVulnerabilityIds | 79,89 | CWE IDs (http://cwe.mitre.org/) | genericVulnerabilityIds=79,89 |
+| teamIds | 1,2,3,4,5 | Team IDs can be obtained using the search team method. | teamIds=1,2,3,4,5 |
+| applicationIds | 1,2,3,4,5 | Application IDs can be obtained using the search application method. | applicationIds=1,2,3,4,5 |
+
+
+
+
 ----
 ## If you're interested in another topic, here are some links:   
 
