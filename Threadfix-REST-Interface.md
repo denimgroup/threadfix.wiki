@@ -65,15 +65,59 @@ The resulting JAR will be in the folder threadfix-cli/target. Add the JAR to you
 
 ## Vulnerability Search
 
-The Vulnerability Search feature exposes lots of filtering functionality through the REST interface. This section describes the possible input parameters and resulting data format.
+The Vulnerability Search feature exposes lots of filtering functionality through the REST interface. 
 
-| Parameter Name | Value Format | Description | Example | 
-|:-------------| :-----------------| :----| :-----------------|
-| genericVulnerabilityIds | 79,89 | CWE IDs (http://cwe.mitre.org/) | genericVulnerabilityIds=79,89 |
-| teamIds | 1,2,3,4,5 | Team IDs can be obtained using the search team method. | teamIds=1,2,3,4,5 |
-| applicationIds | 1,2,3,4,5 | Application IDs can be obtained using the search application method. | applicationIds=1,2,3,4,5 |
+The following section describes the arguments that the command line client accepts. Search is invoked from the command line using 
 
+`java -jar tfcli.jar -search <arg1> <arg2> ...`
 
+### Vulnerability Type
+
+`genericVulnerabilityIds=79,89`
+
+Default: All types
+
+This parameter allows filtering on the CWE type attached to the Vulnerability. CWE IDs can be found on the CWE website here: http://cwe.mitre.org.
+
+### Team
+
+`teamIds=1,2,3,4,5`
+
+Default: All Teams
+
+This parameter allows filtering on Teams. Single or multiple Team IDs are accepted. Team IDs can be obtained using the search team method. 
+
+### Application
+
+`applicaitonIds=1,2,3,4,5`
+
+Default: All Applications
+
+This parameter allows filtering on Applications. Single or multiple Application IDs are accepted. Application IDs can be obtained using the search application method.
+
+### Scanner Type
+
+`scannerNames=Arachni,IBM Rational Appscan`
+
+Default: All Scanner Types
+
+This parameter allows filtering on Scanner Types. Single or multiple scanner names are accepted. This parameter accepts spaces, so `tfcli.jar -search scannerNames=Fortify 360, IBM Rational Appscan applicationIds=1,3` will parse correctly. The scanner name that ThreadFix accepts can be found using the ThreadFix web UI. 
+
+### Severity
+
+`genericSeverityValues=2,4,5`
+
+Default: All Severities
+
+This parameter allows filtering based on the generic severity assigned to the Vulnerability. Single or multiple severity integer values are accepted. Integer values for the severities are as follows:
+
+1 = Info
+2 = Low
+3 = Medium
+4 = High
+5 = Critical
+
+### Number of Results
 
 
 ----
