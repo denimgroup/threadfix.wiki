@@ -91,7 +91,7 @@ This parameter allows filtering on Teams. Single or multiple Team IDs are accept
 
 ### Application
 
-`applicaitonIds=1,2,3,4,5`
+`applicationIds=1,2,3,4,5`
 
 Default: All Applications
 
