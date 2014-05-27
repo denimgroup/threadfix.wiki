@@ -142,7 +142,7 @@ The following section describes the arguments that the command line client accep
 
 `java -jar tfcli.jar -search <arg1> <arg2> ...`
 
-The arguments can be combined, so `genericVulnerabilityIds=23,67 numberResults=100 scannerNames=Arachni,w3af` will return up to 100 Arachni or w3af vulnerabilities with cwe 23 or 67.
+The arguments can be combined, so `genericVulnerabilityIds=23,67 numberResults=100 scannerNames=Arachni,w3af` will return up to 100 Arachni or w3af vulnerabilities with CWE 23 or 67.
 
 ## Vulnerability Type
 
