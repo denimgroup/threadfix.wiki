@@ -127,12 +127,173 @@ If you wish to create a team that has the name "Big Team", or any team that is c
   * `java -jar tfcli.jar -ct New Team` , this will create a team called "New"
   * `java -jar tfcli.jar -ct 'New Team'` , this will create a team called "New Team"
 
-For the help menu and the full list of commands simply type:
+For the help menu and the full list of commands use:
   * `java -jar tfcli.jar -help`
 
 # Scripting 
 
 A common task may be to automate a scan at a specific time each day and then upload the results to ThreadFix. This can be accomplished by finding the ID of the correct Application and using it with the upload method. To find the ID of your Application, either look at the JSON as you create the object from the command line, or search by type name using the search application method.
+
+# Vulnerability Search
+
+The Vulnerability Search feature exposes lots of filtering functionality through the REST interface. 
+
+The following section describes the arguments that the command line client accepts. Search is invoked from the command line using 
+
+`java -jar tfcli.jar -search <arg1> <arg2> ...`
+
+The arguments can be combined, so `genericVulnerabilityIds=23,67 numberResults=100 scannerNames=Arachni,w3af` will return up to 100 Arachni or w3af vulnerabilities with cwe 23 or 67.
+
+## Vulnerability Type
+
+`genericVulnerabilityIds=79,89`
+
+Default: All types
+
+This parameter allows filtering on the CWE type attached to the Vulnerability. CWE IDs can be found on the CWE website here: http://cwe.mitre.org.
+
+## Team
+
+`teamIds=1,2,3,4,5`
+
+Default: All Teams
+
+This parameter allows filtering on Teams. Single or multiple Team IDs are accepted. Team IDs can be obtained using the search team method. 
+
+## Application
+
+`applicationIds=1,2,3,4,5`
+
+Default: All Applications
+
+This parameter allows filtering on Applications. Single or multiple Application IDs are accepted. Application IDs can be obtained using the search application method.
+
+## Scanner Type
+
+`scannerNames=Arachni,IBM Rational Appscan`
+
+Default: All Scanner Types
+
+This parameter allows filtering on Scanner Types. Single or multiple scanner names are accepted. This parameter accepts spaces, so `tfcli.jar -search scannerNames=Fortify 360, IBM Rational Appscan applicationIds=1,3` will parse correctly. The scanner name that ThreadFix accepts can be found using the ThreadFix web UI. 
+
+## Severity
+
+`genericSeverityValues=2,4,5`
+
+Default: All Severities
+
+This parameter allows filtering based on the generic severity assigned to the Vulnerability. Single or multiple severity integer values are accepted. Integer values for the severities are as follows:
+
+1 = Info
+2 = Low
+3 = Medium
+4 = High
+5 = Critical
+
+## Number of Results
+
+`numberVulnerabilities=245`
+
+Default: 10
+
+This parameter controls the number of results returned by the search.
+
+## Parameter
+
+`parameter=username`
+
+Default: any parameter
+
+This parameter will filter on parameters. Submitting `parameter=name` will match vulnerabilities with the parameter `username` or the parameter `firstName`.
+
+## Path
+
+`path=login.jsp`
+
+Default: any path
+
+This parameter will filter on path. Submitting `path=login.jsp` will match vulnerabilities with the path `/login.jsp` or the parameter `/demosite/login.jsp`.
+
+## Start Date
+
+`startDate=13-May-2009`
+
+Default: any date
+
+This parameter limits results to those whose first appearance was after the specified date. The value currently must match the pattern given above.
+
+## End Date
+
+`endDate=13-May-2009`
+
+Default: any date
+
+This parameter limits results to those whose first appearance was before the specified date. The value currently must match the pattern given above.
+
+## Vulnerability status
+
+`showOpen=true`
+`showClosed=true`
+`showFalsePositive=true`
+`showHidden=true`
+
+Default: showOpen is true, the others are false.
+
+All four states can be toggled on and off. Specifying `showClosed=true showHidden=true` will show you only hidden and closed vulnerabilities.
+
+## Number Merged
+
+`numberMerged=3`
+
+Default: No restriction on number merged
+
+This method limits the results to only merged vulnerabilities. These are vulnerabilities with multiple scan findings.  The number is a lower bound, so `numberMerged=4` shows only vulnerabilities with four or more merged results.
+
+## Returned Vulnerability Format
+
+```json
+{
+    "message": "",
+    "success": true,
+    "object": [{
+        "id": 1457,
+        "defect": {
+            "id": 5,
+            "nativeId": "THREAD-244",
+            "status": "Open",
+            "defectURL": "https://test.jira.com/browse/THREAD-244",
+            "bugImageName": "icn_bug_grn_stroke.png"
+        },
+        "genericVulnerability": {
+            "id": 79,
+            "name": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+            "displayId": 79
+        },
+        "genericSeverity": {
+            "id": 1,
+            "intValue": 5
+        },
+        "active": false,
+        "isFalsePositive": false,
+        "hidden": false,
+        "documents": [],
+        "path": "/demo/EvalInjection2.php",
+        "parameter": "command",
+        "team": {
+            "id": 8,
+            "name": "Angular"
+        },
+        "vulnerabilityComments": [],
+        "vulnId": "1457",
+        "channelNames": ["IBM Rational AppScan", "Arachni", "w3af", "WebInspect"],
+        "app": {
+            "id": 17,
+            "name": "PHP Demo"
+        },
+        "dependency": null
+    }]
+}
+```
 
 ----
 ### If you're interested in another topic, here are some links:   
