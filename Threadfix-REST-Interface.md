@@ -45,6 +45,8 @@ The resulting JAR will be in the folder threadfix-cli/target. Add the JAR to you
 
 ##  Method Matrix 
 
+The JSON returned from these methods can be found at https://github.com/denimgroup/threadfix/wiki/Command-Line-Interface. We are actively working to finalize the method return format for ThreadFix 2.1, so the returned JSON may change. 
+
 | Method Name | HTTP Method | Path | POST Parameters | Returns |
 | :------------- |:-------------| :-----------------| :----| :-----------------|
 | Team Index | GET|  /rest/teams/ | |Array of active Teams |
