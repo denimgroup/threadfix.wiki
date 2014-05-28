@@ -4,7 +4,7 @@ This page describes how to transition a ThreadFix installation from version 1.2 
 
 *Please file an issue if anything goes wrong and we'll work with you to address the problem.*
 
-## Upgrade from 2.0.x to 2.1.x or later
+## Upgrade from 2.0 or later to 2.1M1 or later
 
 * Download the new package
 * Restart the old tomcat to flush database changes
@@ -12,9 +12,9 @@ This page describes how to transition a ThreadFix installation from version 1.2 
 * Copy database/threadfix.script from the old install to the new one. Keep the old folder as a backup.
 * Start the new server. A successful upgrade will have lots of ScannerMappingUpdater messages in the logs.
 
-## Upgrade from 1.x to 2.x database
+## Upgrade from before 2.0 to 2.0 or later
 
-* Download and unzip ThreadFix 2.x package.
+* Download and unzip the new ThreadFix package.
 * Restart the old tomcat to flush database changes.
 * Shut down the old tomcat server.
 * Copy database/threadfix.script from the old install to the new one. Keep the old folder as a backup.
