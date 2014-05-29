@@ -14,7 +14,7 @@ For more information on how to use a ThreadFix Defect Tracker visit the Configur
 | Bugzilla | 4.2.1 | |  | ✔ | |
 | Jira OnDemand | | |  | ✔ | |
 | Jira Download | | |  | ✔ | |
-| Microsoft Team Foundation Server | | | ✔ | | |
+| Microsoft Team Foundation Server | TFS 2012 | | ✔ | | |
 
 
 # Bugzilla 
