@@ -21,7 +21,7 @@ The actual parsing code lives in an AbstractChannelImporter subclass. There are 
 
 ### XML Parsing
 
-Common ThreadFix importers like Arachni use SAX parsing to deal with XML. SAX is much more performant than DOM parsing, and we recommend it for ThreadFix integrations. For examples, take a look at (this site)[http://www.mkyong.com/java/how-to-read-xml-file-in-java-sax-parser/] or any of the ThreadFix XML importers.
+Common ThreadFix importers like Arachni use SAX parsing to deal with XML. SAX is much more performant than DOM parsing, and we recommend it for ThreadFix integrations. For examples, take a look at this (site)[http://www.mkyong.com/java/how-to-read-xml-file-in-java-sax-parser/] or any of the ThreadFix XML importers.
 
 Let's take a look at some of the helpers that ThreadFix provides. 
 
