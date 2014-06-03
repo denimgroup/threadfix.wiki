@@ -48,6 +48,8 @@ http://www.veracode.com/
 
  4. Input your QualysGuard username and password, select the appropriate region and click 'Save Changes.'
 
+Two-factor authentication doesn't work with ThreadFix. Additionally, the account must have API access and access to the desired applications. The account may need ownership of the applications as well.
+
  * NOTE: If you enter invalid credentials, you will receive the following error message: "We were unable to retrieve a list of applications using these credentials. Please ensure that the credentials are valid and that there are applications available in the account." Verify your credentials are correct, re-enter, and save changes.
 
      ![Image2b.jpg](http://wiki.threadfix.googlecode.com/git/RP1.2_Image2b.jpg)
