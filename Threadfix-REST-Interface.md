@@ -372,7 +372,6 @@ This method sets the application's URL. You can also do this in the application 
 
       ],
       "scannerName":"OWASP Zed Attack Proxy"
-
    }
 }
 ```
@@ -398,11 +397,11 @@ The methods in this section all return the following format unless otherwise spe
    "responseCode":-1,
    "object":{
       "id":24,
-      "name":"RuhnhJdHXT",
+      "name":"Sample WAF",
       "applications":[
          {
             "id":75,
-            "name":"pGafdjnNMb"
+            "name":"Sample Application"
          }
       ],
       "wafTypeName":"Snort"
@@ -420,7 +419,7 @@ Creates a WAF with the given type and returns its JSON.
 
 ### Lookup
 
-* By ID:
+By ID:
 * URL : /rest/wafs/{wafId} (ex. /rest/wafs/3)
 * Method : GET
 
@@ -432,6 +431,58 @@ By Name:
 
 This method looks up a waf using the given name. When given an invalid name, the JSON object's success field will be set to false and an error message will be in the message field.
 
+### Get all WAFs
+
+URL : /rest/wafs
+Method : GET
+
+This method will retrieve a list of all of the WAFs present in ThreadFix. The format is as follows.
+
+```json
+{
+   "message":"",
+   "success":true,
+   "responseCode":-1,
+   "object":[{
+      "id":24,
+      "name":"Sample WAF 1",
+      "applications":[
+         {
+            "id":75,
+            "name":"App 2"
+         }
+      ],
+      "wafTypeName":"Snort"
+   },
+   {
+      "id":25,
+      "name":"Sample WAF 2",
+      "applications":[
+         {
+            "id":76,
+            "name":"App 6"
+         }
+      ],
+      "wafTypeName":"Snort"
+   }]
+}
+```
+
+### Rules
+
+URL : /rest/wafs/{wafId}/rules/app/{appId} (ex. /rest/wafs/3/rules/app/3 or /rest/wafs/5/rules/app/-1)
+Method : GET
+
+This method returns the WAF rule text for one or all of the applications in a WAF. If the appId is -1 it will get rules for all apps. If the appId is a valid application ID, rules will be generated for that application. Otherwise, an error will be returned. The format is as follows.
+
+```json
+{
+   "message":"",
+   "success":true,
+   "responseCode":-1,
+   "object": "Rules string blob"
+}
+```
 
 ----
 ## If you're interested in another topic, here are some links:   
