@@ -87,16 +87,8 @@ Code parsing ThreadFix REST responses can parse this object to know whether the 
    "message":"",
    "success":true,
    "responseCode":-1,
-   "object": { // this is the team
-      "id":9,
-      "infoVulnCount":0,
-      "lowVulnCount":0,
-      "mediumVulnCount":0,
-      "highVulnCount":0,
-      "criticalVulnCount":0,
-      "totalVulnCount":0,
-      "name":"Team Name",
-      "activeApplications":[{"id":9,"name":"Application Name"}]
+   "object": { 
+      "name": "sampleObject"
    }
 }
 ```
@@ -109,10 +101,10 @@ The Team REST methods return JSON in the following format unless otherwise speci
 
 ```json
 {
-   "message": "",
-   "success": true,
-   "responseCode": 200,
-   "object": { // this is the team
+   "message":"",
+   "success":true,
+   "responseCode":200,
+   "object":{
       "id":9,
       "infoVulnCount":6,
       "lowVulnCount":36,
@@ -121,24 +113,29 @@ The Team REST methods return JSON in the following format unless otherwise speci
       "criticalVulnCount":5,
       "totalVulnCount":63,
       "name":"Team Name",
-      "activeApplications":[{"id":9,"name":"Application Name"}]
+      "activeApplications":[
+         {
+            "id":9,
+            "name":"Application Name"
+         }
+      ]
    }
 }
 ```
 
 ### Create Team
 
-URL : /rest/teams/new
-Method : POST
-Parameters: name (String)
+* URL : /rest/teams/new
+* Method : POST
+* Parameters: name (String)
 
 This method creates a team with the given name and returns its JSON. 
 
 ### Lookup Team
 
-By ID:
-URL : /rest/teams/{teamId} (ex. /rest/teams/3)
-Method : GET
+* By ID:
+* URL : /rest/teams/{teamId} (ex. /rest/teams/3)
+* Method : GET
 
 This method looks up a team using the given ID. When given an invalid ID, the JSON object's success field will be set to false and an error message will be in the message field.
 
@@ -155,7 +152,74 @@ Method : GET
 This method returns an array of teams in the following format:
 
 ```json
-{"message":"","success":true,"responseCode":-1,"object":[{"id":11,"infoVulnCount":0,"lowVulnCount":0,"mediumVulnCount":0,"highVulnCount":0,"criticalVulnCount":0,"totalVulnCount":0,"name":"Team 1","activeApplications":[]},{"id":4,"infoVulnCount":16,"lowVulnCount":60,"mediumVulnCount":2,"highVulnCount":6,"criticalVulnCount":0,"totalVulnCount":84,"name":"Team 2","activeApplications":[{"id":4,"name":"Test 1"}]},{"id":6,"infoVulnCount":16,"lowVulnCount":60,"mediumVulnCount":2,"highVulnCount":6,"criticalVulnCount":0,"totalVulnCount":84,"name":"Team 3","activeApplications":[{"id":6,"name":"Test 2"}]},{"id":1,"infoVulnCount":10,"lowVulnCount":4,"mediumVulnCount":6,"highVulnCount":0,"criticalVulnCount":6,"totalVulnCount":26,"name":"Team 4","activeApplications":[{"id":1,"name":"Test 3"}]}]}
+{
+   "message":"",
+   "success":true,
+   "responseCode":-1,
+   "object":[
+      {
+         "id":11,
+         "infoVulnCount":0,
+         "lowVulnCount":0,
+         "mediumVulnCount":0,
+         "highVulnCount":0,
+         "criticalVulnCount":0,
+         "totalVulnCount":0,
+         "name":"Team 1",
+         "activeApplications":[
+
+         ]
+      },
+      {
+         "id":4,
+         "infoVulnCount":16,
+         "lowVulnCount":60,
+         "mediumVulnCount":2,
+         "highVulnCount":6,
+         "criticalVulnCount":0,
+         "totalVulnCount":84,
+         "name":"Team 2",
+         "activeApplications":[
+            {
+               "id":4,
+               "name":"Test 1"
+            }
+         ]
+      },
+      {
+         "id":6,
+         "infoVulnCount":16,
+         "lowVulnCount":60,
+         "mediumVulnCount":2,
+         "highVulnCount":6,
+         "criticalVulnCount":0,
+         "totalVulnCount":84,
+         "name":"Team 3",
+         "activeApplications":[
+            {
+               "id":6,
+               "name":"Test 2"
+            }
+         ]
+      },
+      {
+         "id":1,
+         "infoVulnCount":10,
+         "lowVulnCount":4,
+         "mediumVulnCount":6,
+         "highVulnCount":0,
+         "criticalVulnCount":6,
+         "totalVulnCount":26,
+         "name":"Team 4",
+         "activeApplications":[
+            {
+               "id":1,
+               "name":"Test 3"
+            }
+         ]
+      }
+   ]
+}
 ```
 
 
