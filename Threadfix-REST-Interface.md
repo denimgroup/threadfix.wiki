@@ -74,7 +74,7 @@ In the backend, ThreadFix binds the POST parameters to the [VulnerabilitySearchP
 
 # 2.1 Official API
 
-These API methods are guaranteed to stay the same between versions. If we want to add or change functionality, we'll do it by adding new methods. This is to ensure forward compatibility of any third-party extensions that are developed.
+These API methods are guaranteed to stay the same between versions. If we want to add or change functionality, we'll do it by adding new methods. This is to ensure forward compatibility of any third-party extensions that are developed. *These methods will be released with 2.1 Official*
 
 ## RestResponse
 
