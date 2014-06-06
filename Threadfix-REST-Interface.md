@@ -76,6 +76,19 @@ In the backend, ThreadFix binds the POST parameters to the [VulnerabilitySearchP
 
 These API methods are guaranteed to stay the same between versions. If we want to add or change functionality, we'll do it by adding new methods. This is to ensure forward compatibility of any third-party extensions that are developed. *These methods will be released with 2.1 Official*
 
+## API Key
+
+Every request must pass a valid API key as a GET or POST parameter. The API key can be generated from Cog / API Keys. You should get an authentication error like the following for incorrect or missing API keys.
+
+```
+{
+   "message":"Authentication failed, check your API Key.",
+   "success":false,
+   "responseCode":-1,
+   "object":null
+}
+```
+
 ## RestResponse
 
 The objects returned by all of these methods are wrapped in ThreadFix's RestResponse class. The code is here: https://github.com/denimgroup/threadfix/blob/2.1-rest-standardization/threadfix-cli/src/main/java/com/denimgroup/threadfix/remote/response/RestResponse.java
@@ -222,6 +235,190 @@ This method returns an array of teams in the following format:
 }
 ```
 
+## Applications
+
+### JSON Format
+
+Unless otherwise specified, the following methods will return JSON in the following format:
+
+```json
+{
+   "message":"",
+   "success":true,
+   "responseCode":-1,
+   "object":{
+      "id":4,
+      "name":"ApplicationName",
+      "uniqueId":"InternalCodeNumber",
+      "waf":{
+         "id":10,
+         "name":"test",
+         "wafTypeName":"Snort"
+      },
+      "scans":[
+         {
+            "id":4,
+            "importTime":1401977632000,
+            "numberClosedVulnerabilities":0,
+            "numberNewVulnerabilities":84,
+            "numberOldVulnerabilities":0,
+            "numberResurfacedVulnerabilities":0,
+            "numberTotalVulnerabilities":84,
+            "numberRepeatResults":0,
+            "numberRepeatFindings":0,
+            "numberInfoVulnerabilities":16,
+            "numberLowVulnerabilities":60,
+            "numberMediumVulnerabilities":2,
+            "numberHighVulnerabilities":6,
+            "numberCriticalVulnerabilities":0,
+            "scannerName":"OWASP Zed Attack Proxy"
+         }
+      ],
+      "infoVulnCount":16,
+      "lowVulnCount":60,
+      "mediumVulnCount":2,
+      "highVulnCount":6,
+      "criticalVulnCount":0,
+      "totalVulnCount":84,
+      "organization":{
+         "id":4,
+         "name":"Team Name"
+      }
+   }
+}
+```
+
+### Create Application
+
+* URL : /rest/teams/{teamId}/applications/new (ex. /rest/teams/3/applications/new)
+* Method : POST
+* Parameters : name (String), url (String, optional)
+
+This method creates an application under the given team.
+
+### Lookup
+
+By ID
+* URL : /rest/applications/{appId} (ex. /rest/applications/6)
+* Method : GET
+
+This method looks up an application using the given ID. When given an invalid ID, the JSON object's success field will be set to false and an error message will be in the message field.
+
+By Name
+* URL : /rest/applications/{teamName}/lookup?name=AppName1 (ex. /rest/applications/TeamName1/lookup)
+* Method : GET
+
+This method looks up an application using the given name. When given an invalid name, the JSON object's success field will be set to false and an error message will be in the message field.
+
+### Set parameters
+
+* URL : /rest/applications/{appId}/setParameters (ex. /rest/applications/5/setParameters)
+* Method : POST
+* Parameters : frameworkType (one of "NONE", "DETECT", "JSP", "SPRING_MVC"), repositoryUrl (String in URL format)
+
+This method sets parameters for the Hybrid Analysis Mapping ThreadFix functionality. The range of possible frameworkType values will increase over time as more frameworks are added to ThreadFix. If you are interested in ThreadFix support for a new framework, please let us know! User feedback can help us to prioritize features.
+
+### Set WAF
+
+* URL : /rest/applications/{appId}/setWaf?wafId={wafId} (ex. /rest/applications/67/setWaf?wafId=3)
+* Method : POST
+* Parameters : wafId (Integer)
+
+This method sets the application's WAF to the WAF with the specified ID and returns the JSON for the application.
+
+### Set URL
+
+* URL : /rest/applications/{appId}/addUrl (ex. /rest/applications/13/addUrl)
+* Method : POST
+* Parameters : url (String in URL format)
+
+This method sets the application's URL. You can also do this in the application creation method.
+
+## Scan upload
+
+### Format
+
+```json
+{
+   "message":"",
+   "success":true,
+   "responseCode":-1,
+   "object":{
+      "id":32,
+      "importTime":1401977632000,
+      "numberClosedVulnerabilities":0,
+      "numberNewVulnerabilities":84,
+      "numberOldVulnerabilities":0,
+      "numberResurfacedVulnerabilities":0,
+      "numberTotalVulnerabilities":84,
+      "numberRepeatResults":0,
+      "numberRepeatFindings":0,
+      "numberInfoVulnerabilities":16,
+      "numberLowVulnerabilities":60,
+      "numberMediumVulnerabilities":2,
+      "numberHighVulnerabilities":6,
+      "numberCriticalVulnerabilities":0,
+      "findings":[
+         {
+            "id":2611,
+            "longDescription":null,
+            "attackString":null,
+            "attackRequest":null,
+            "attackResponse":null,
+            "scannerDetail":null,
+            "scannerRecommendation":null,
+            "rawFinding":null,
+            "nativeId":"aed8c1ab6caa561831060dd8c3db8ce3",
+            "displayId":null,
+            "surfaceLocation":{
+               "id":2611,
+               "parameter":null,
+               "path":"/survey_questions.aspx"
+            },
+            "sourceFileLocation":null,
+            "dataFlowElements":null,
+            "calculatedUrlPath":"/survey_questions.aspx",
+            "calculatedFilePath":"",
+            "dependency":null,
+            "severity":"0",
+            "vulnerabilityType":"X-Frame-Options header not set"
+         },
+         // some omitted
+         {
+            "id":2696,
+            "longDescription":null,
+            "attackString":null,
+            "attackRequest":null,
+            "attackResponse":null,
+            "scannerDetail":null,
+            "scannerRecommendation":null,
+            "rawFinding":null,
+            "nativeId":"701fe0b8bf822787bf298170aebe823e",
+            "displayId":null,
+            "surfaceLocation":{
+               "id":2696,
+               "parameter":null,
+               "path":"/images/header_pic.jpg"
+            },
+            "sourceFileLocation":null,
+            "dataFlowElements":null,
+            "calculatedUrlPath":"/images/header_pic.jpg",
+            "calculatedFilePath":"",
+            "dependency":null,
+            "severity":"1",
+            "vulnerabilityType":"X-Content-Type-Options header missing"
+         }
+      ],
+      "scannerName":"OWASP Zed Attack Proxy"
+   }
+}
+```
+
+### Upload Scan
+
+URL : /rest/applications/{appId}/upload (ex. /rest/applications/6/upload)
+Method : POST
+Parameters : file (file contents)
 
 ----
 ## If you're interested in another topic, here are some links:   
