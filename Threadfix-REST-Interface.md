@@ -198,38 +198,6 @@ This method returns an array of teams in the following format:
                "name":"Test 1"
             }
          ]
-      },
-      {
-         "id":6,
-         "infoVulnCount":16,
-         "lowVulnCount":60,
-         "mediumVulnCount":2,
-         "highVulnCount":6,
-         "criticalVulnCount":0,
-         "totalVulnCount":84,
-         "name":"Team 3",
-         "activeApplications":[
-            {
-               "id":6,
-               "name":"Test 2"
-            }
-         ]
-      },
-      {
-         "id":1,
-         "infoVulnCount":10,
-         "lowVulnCount":4,
-         "mediumVulnCount":6,
-         "highVulnCount":0,
-         "criticalVulnCount":6,
-         "totalVulnCount":26,
-         "name":"Team 4",
-         "activeApplications":[
-            {
-               "id":1,
-               "name":"Test 3"
-            }
-         ]
       }
    ]
 }
@@ -340,11 +308,12 @@ This method sets the application's URL. You can also do this in the application 
 
 ```json
 {
+{
    "message":"",
    "success":true,
    "responseCode":-1,
    "object":{
-      "id":32,
+      "id":56,
       "importTime":1401977632000,
       "numberClosedVulnerabilities":0,
       "numberNewVulnerabilities":84,
@@ -360,56 +329,51 @@ This method sets the application's URL. You can also do this in the application 
       "numberCriticalVulnerabilities":0,
       "findings":[
          {
-            "id":2611,
+            "id":4702,
             "longDescription":null,
-            "attackString":null,
+            "attackString":"\"><script>alert(1);</script>",
             "attackRequest":null,
             "attackResponse":null,
-            "scannerDetail":null,
-            "scannerRecommendation":null,
-            "rawFinding":null,
-            "nativeId":"aed8c1ab6caa561831060dd8c3db8ce3",
+            "nativeId":"e66d13c89218d65c07a6ae237a4e37ff",
             "displayId":null,
             "surfaceLocation":{
-               "id":2611,
-               "parameter":null,
-               "path":"/survey_questions.aspx"
+               "id":4702,
+               "parameter":"uid",
+               "path":"/bank/login.aspx"
             },
             "sourceFileLocation":null,
             "dataFlowElements":null,
-            "calculatedUrlPath":"/survey_questions.aspx",
+            "calculatedUrlPath":"/bank/login.aspx",
             "calculatedFilePath":"",
             "dependency":null,
-            "severity":"0",
-            "vulnerabilityType":"X-Frame-Options header not set"
+            "severity":"3",
+            "vulnerabilityType":"Cross Site Scripting (Reflected)"
          },
-         // some omitted
          {
-            "id":2696,
+            "id":4703,
             "longDescription":null,
-            "attackString":null,
+            "attackString":"",
             "attackRequest":null,
             "attackResponse":null,
-            "scannerDetail":null,
-            "scannerRecommendation":null,
-            "rawFinding":null,
-            "nativeId":"701fe0b8bf822787bf298170aebe823e",
+            "nativeId":"413d050c830daf7ccb4248efb369da36",
             "displayId":null,
             "surfaceLocation":{
-               "id":2696,
+               "id":4703,
                "parameter":null,
-               "path":"/images/header_pic.jpg"
+               "path":"/images/icon_top.gif"
             },
             "sourceFileLocation":null,
             "dataFlowElements":null,
-            "calculatedUrlPath":"/images/header_pic.jpg",
+            "calculatedUrlPath":"/images/icon_top.gif",
             "calculatedFilePath":"",
             "dependency":null,
             "severity":"1",
             "vulnerabilityType":"X-Content-Type-Options header missing"
-         }
+         } // the rest omitted for brevity
+
       ],
       "scannerName":"OWASP Zed Attack Proxy"
+
    }
 }
 ```
@@ -419,6 +383,56 @@ This method sets the application's URL. You can also do this in the application 
 URL : /rest/applications/{appId}/upload (ex. /rest/applications/6/upload)
 Method : POST
 Parameters : file (file contents)
+
+Uploads and processes the scan, then returns its JSON.
+
+## WAF
+
+### JSON Format
+
+The methods in this section all return the following format unless otherwise specified.
+
+```json
+{
+   "message":"",
+   "success":true,
+   "responseCode":-1,
+   "object":{
+      "id":24,
+      "name":"RuhnhJdHXT",
+      "applications":[
+         {
+            "id":75,
+            "name":"pGafdjnNMb"
+         }
+      ],
+      "wafTypeName":"Snort"
+   }
+}
+```
+
+### Create WAF
+
+URL : /rest/wafs/new
+Method : POST
+Parameters : name (String), type (String, one of "mod_security", "Snort", "Imperva SecureSphere", "F5 BigIP ASM", "DenyAll rWeb")
+
+Creates a WAF with the given type and returns its JSON.
+
+### Lookup
+
+* By ID:
+* URL : /rest/wafs/{wafId} (ex. /rest/wafs/3)
+* Method : GET
+
+This method looks up a waf using the given ID. When given an invalid ID, the JSON object's success field will be set to false and an error message will be in the message field.
+
+By Name: 
+* URL : /rest/wafs/lookup?name={name} (ex. /rest/wafs/lookup?name=TestWaf1)
+* Method : GET
+
+This method looks up a waf using the given name. When given an invalid name, the JSON object's success field will be set to false and an error message will be in the message field.
+
 
 ----
 ## If you're interested in another topic, here are some links:   
