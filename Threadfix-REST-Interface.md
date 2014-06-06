@@ -484,6 +484,9 @@ This method returns the WAF rule text for one or all of the applications in a WA
 }
 ```
 
+## Vulnerability Search
+
+
 ----
 ## If you're interested in another topic, here are some links:   
 
