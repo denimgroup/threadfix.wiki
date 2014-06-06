@@ -140,14 +140,14 @@ This method creates a team with the given name and returns its JSON.
 This method looks up a team using the given ID. When given an invalid ID, the JSON object's success field will be set to false and an error message will be in the message field.
 
 By Name: 
-URL : /rest/teams/lookup?name={name} (ex. /rest/teams/lookup?name=TestTeam1)
-Method : GET
+* URL : /rest/teams/lookup?name={name} (ex. /rest/teams/lookup?name=TestTeam1)
+* Method : GET
 
 This method looks up a team using the given name. When given an invalid name, the JSON object's success field will be set to false and an error message will be in the message field.
 
 ### All Teams
-URL : /rest/teams/
-Method : GET
+* URL : /rest/teams/
+* Method : GET
 
 This method returns an array of teams in the following format:
 
