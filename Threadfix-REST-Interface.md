@@ -71,6 +71,94 @@ The Vulnerability Search feature exposes lots of filtering functionality through
 
 In the backend, ThreadFix binds the POST parameters to the [VulnerabilitySearchParameters](https://github.com/denimgroup/threadfix/blob/2.1M1/threadfix-entities/src/main/java/com/denimgroup/threadfix/data/entities/VulnerabilitySearchParameters.java) object using the x-www-url-form-encoded format of paramName=paramValue&nextParam=nextValue&etc. The ThreadFix CLI client provides a Java library to allow easier integration. The relevant code for transforming the various input parameters is [here](https://github.com/denimgroup/threadfix/blob/2.1M1/threadfix-cli/src/main/java/com/denimgroup/threadfix/remote/ThreadFixRestClientImpl.java#L279). For a description of the available input parameters and returned vulnerability JSON format, refer to the [CLI wiki page](https://github.com/denimgroup/threadfix/wiki/Command-Line-Interface#vulnerability-search).
 
+
+# 2.1 Official API
+
+These API methods are guaranteed to stay the same between versions. If we want to add or change functionality, we'll do it by adding new methods. This is to ensure forward compatibility of any third-party extensions that are developed.
+
+## RestResponse
+
+The objects returned by all of these methods are wrapped in ThreadFix's RestResponse class. The code is here: https://github.com/denimgroup/threadfix/blob/2.1-rest-standardization/threadfix-cli/src/main/java/com/denimgroup/threadfix/remote/response/RestResponse.java
+
+Code parsing ThreadFix REST responses can parse this object to know whether the response was successful and then access the object or the error message. The JSON format for this class is:
+
+```json
+{
+   "message":"",
+   "success":true,
+   "responseCode":-1,
+   "object": { // this is the team
+      "id":9,
+      "infoVulnCount":0,
+      "lowVulnCount":0,
+      "mediumVulnCount":0,
+      "highVulnCount":0,
+      "criticalVulnCount":0,
+      "totalVulnCount":0,
+      "name":"Team Name",
+      "activeApplications":[{"id":9,"name":"Application Name"}]
+   }
+}
+```
+
+## Teams
+
+### JSON Format
+
+The Team REST methods return JSON in the following format unless otherwise specified.
+
+```json
+{
+   "message": "",
+   "success": true,
+   "responseCode": 200,
+   "object": { // this is the team
+      "id":9,
+      "infoVulnCount":6,
+      "lowVulnCount":36,
+      "mediumVulnCount":4,
+      "highVulnCount":12,
+      "criticalVulnCount":5,
+      "totalVulnCount":63,
+      "name":"Team Name",
+      "activeApplications":[{"id":9,"name":"Application Name"}]
+   }
+}
+```
+
+### Create Team
+
+URL : /rest/teams/new
+Method : POST
+Parameters: name (String)
+
+This method creates a team with the given name and returns its JSON. 
+
+### Lookup Team
+
+By ID:
+URL : /rest/teams/{teamId} (ex. /rest/teams/3)
+Method : GET
+
+This method looks up a team using the given ID. When given an invalid ID, the JSON object's success field will be set to false and an error message will be in the message field.
+
+By Name: 
+URL : /rest/teams/lookup?name={name} (ex. /rest/teams/lookup?name=TestTeam1)
+Method : GET
+
+This method looks up a team using the given name. When given an invalid name, the JSON object's success field will be set to false and an error message will be in the message field.
+
+### All Teams
+URL : /rest/teams/
+Method : GET
+
+This method returns an array of teams in the following format:
+
+```json
+{"message":"","success":true,"responseCode":-1,"object":[{"id":11,"infoVulnCount":0,"lowVulnCount":0,"mediumVulnCount":0,"highVulnCount":0,"criticalVulnCount":0,"totalVulnCount":0,"name":"Team 1","activeApplications":[]},{"id":4,"infoVulnCount":16,"lowVulnCount":60,"mediumVulnCount":2,"highVulnCount":6,"criticalVulnCount":0,"totalVulnCount":84,"name":"Team 2","activeApplications":[{"id":4,"name":"Test 1"}]},{"id":6,"infoVulnCount":16,"lowVulnCount":60,"mediumVulnCount":2,"highVulnCount":6,"criticalVulnCount":0,"totalVulnCount":84,"name":"Team 3","activeApplications":[{"id":6,"name":"Test 2"}]},{"id":1,"infoVulnCount":10,"lowVulnCount":4,"mediumVulnCount":6,"highVulnCount":0,"criticalVulnCount":6,"totalVulnCount":26,"name":"Team 4","activeApplications":[{"id":1,"name":"Test 3"}]}]}
+```
+
+
 ----
 ## If you're interested in another topic, here are some links:   
 
