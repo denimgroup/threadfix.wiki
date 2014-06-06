@@ -308,7 +308,6 @@ This method sets the application's URL. You can also do this in the application 
 
 ```json
 {
-{
    "message":"",
    "success":true,
    "responseCode":-1,
