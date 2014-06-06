@@ -65,13 +65,6 @@ The JSON returned from these methods can be found at https://github.com/denimgro
 | Add Manual Finding | POST | /rest/teams/{teamId}/applications/{appId}/addFinding | isStatic, vulnType, severity, nativeId, parameter, filePath, column, lineText, lineNumber, fullUrl, path | JSON for the new Finding |
 
 
-## Vulnerability Search
-
-The Vulnerability Search feature exposes lots of filtering functionality through the REST interface. 
-
-In the backend, ThreadFix binds the POST parameters to the [VulnerabilitySearchParameters](https://github.com/denimgroup/threadfix/blob/2.1M1/threadfix-entities/src/main/java/com/denimgroup/threadfix/data/entities/VulnerabilitySearchParameters.java) object using the x-www-url-form-encoded format of paramName=paramValue&nextParam=nextValue&etc. The ThreadFix CLI client provides a Java library to allow easier integration. The relevant code for transforming the various input parameters is [here](https://github.com/denimgroup/threadfix/blob/2.1M1/threadfix-cli/src/main/java/com/denimgroup/threadfix/remote/ThreadFixRestClientImpl.java#L279). For a description of the available input parameters and returned vulnerability JSON format, refer to the [CLI wiki page](https://github.com/denimgroup/threadfix/wiki/Command-Line-Interface#vulnerability-search).
-
-
 # 2.1 Official API
 
 These API methods are guaranteed to stay the same between versions. If we want to add or change functionality, we'll do it by adding new methods. This is to ensure forward compatibility of any third-party extensions that are developed. *These methods will be released with 2.1 Official*
@@ -378,9 +371,9 @@ This method sets the application's URL. You can also do this in the application 
 
 ### Upload Scan
 
-URL : /rest/applications/{appId}/upload (ex. /rest/applications/6/upload)
-Method : POST
-Parameters : file (file contents)
+* URL : /rest/applications/{appId}/upload (ex. /rest/applications/6/upload)
+* Method : POST
+* Parameters : file (file contents)
 
 Uploads and processes the scan, then returns its JSON.
 
@@ -433,8 +426,8 @@ This method looks up a waf using the given name. When given an invalid name, the
 
 ### Get all WAFs
 
-URL : /rest/wafs
-Method : GET
+* URL : /rest/wafs
+* Method : GET
 
 This method will retrieve a list of all of the WAFs present in ThreadFix. The format is as follows.
 
@@ -486,6 +479,151 @@ This method returns the WAF rule text for one or all of the applications in a WA
 
 ## Vulnerability Search
 
+* URL : /rest/vulnerabilities
+* Method : POST
+* Parameters: Binds to [VulnerabilitySearchParameters](https://github.com/denimgroup/threadfix/blob/2.1M1/threadfix-entities/src/main/java/com/denimgroup/threadfix/data/entities/VulnerabilitySearchParameters.java)
+
+The Vulnerability Search feature exposes lots of filtering functionality through the REST interface. 
+
+In the backend, ThreadFix binds the POST parameters to the [VulnerabilitySearchParameters](https://github.com/denimgroup/threadfix/blob/2.1M1/threadfix-entities/src/main/java/com/denimgroup/threadfix/data/entities/VulnerabilitySearchParameters.java) object using the x-www-url-form-encoded format of paramName=paramValue&nextParam=nextValue&etc. The ThreadFix CLI client provides a Java library to allow easier integration. The relevant code for transforming the various input parameters is [here](https://github.com/denimgroup/threadfix/blob/2.1M1/threadfix-cli/src/main/java/com/denimgroup/threadfix/remote/ThreadFixRestClientImpl.java#L279). For a description of the available input parameters, refer to the [CLI wiki page](https://github.com/denimgroup/threadfix/wiki/Command-Line-Interface#vulnerability-search).
+
+By default the search returns only 10 results. 
+
+Here is the returned Vulnerability format:
+
+```json
+{
+   "message":"",
+   "success":true,
+   "responseCode":-1,
+   "object":[
+      {
+         "id":5360,
+         "defect":null,
+         "genericVulnerability":{
+            "id":16,
+            "name":"Configuration",
+            "displayId":16
+         },
+         "genericSeverity":{
+            "id":4,
+            "intValue":2
+         },
+         "active":true,
+         "isFalsePositive":false,
+         "hidden":false,
+         "findings":[
+            {
+               "id":5491,
+               "longDescription":null,
+               "attackString":"",
+               "attackRequest":null,
+               "attackResponse":null,
+               "nativeId":"15883f05b959ce38702bd5492d8709ff",
+               "displayId":null,
+               "surfaceLocation":{
+                  "id":5491,
+                  "parameter":null,
+                  "path":"/bank/login.aspx"
+               },
+               "sourceFileLocation":null,
+               "dataFlowElements":[
+
+               ],
+               "calculatedUrlPath":"/bank/login.aspx",
+               "calculatedFilePath":"",
+               "dependency":null,
+               "severity":"1",
+               "vulnerabilityType":"X-Content-Type-Options header missing"
+            }
+         ],
+         "documents":[
+
+         ],
+         "path":"/bank/login.aspx",
+         "parameter":null,
+         "vulnerabilityComments":[
+
+         ],
+         "vulnId":"5360",
+         "channelNames":[
+            "OWASP Zed Attack Proxy"
+         ],
+         "team":{
+            "id":117,
+            "name":"qzrvSkivgE"
+         },
+         "dependency":null,
+         "app":{
+            "id":85,
+            "name":"WVkZPFwUrL"
+         }
+      },
+      {
+         "id":5345,
+         "defect":null,
+         "genericVulnerability":{
+            "id":79,
+            "name":"Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+            "displayId":79
+         },
+         "genericSeverity":{
+            "id":2,
+            "intValue":4
+         },
+         "active":true,
+         "isFalsePositive":false,
+         "hidden":false,
+         "findings":[
+            {
+               "id":5476,
+               "longDescription":null,
+               "attackString":"\"><script>alert(1);</script>",
+               "attackRequest":null,
+               "attackResponse":null,
+               "nativeId":"e66d13c89218d65c07a6ae237a4e37ff",
+               "displayId":null,
+               "surfaceLocation":{
+                  "id":5476,
+                  "parameter":"uid",
+                  "path":"/bank/login.aspx"
+               },
+               "sourceFileLocation":null,
+               "dataFlowElements":[
+
+               ],
+               "calculatedUrlPath":"/bank/login.aspx",
+               "calculatedFilePath":"",
+               "dependency":null,
+               "severity":"3",
+               "vulnerabilityType":"Cross Site Scripting (Reflected)"
+            }
+         ],
+         "documents":[
+
+         ],
+         "path":"/bank/login.aspx",
+         "parameter":"uid",
+         "vulnerabilityComments":[
+
+         ],
+         "vulnId":"5345",
+         "channelNames":[
+            "OWASP Zed Attack Proxy"
+         ],
+         "team":{
+            "id":117,
+            "name":"qzrvSkivgE"
+         },
+         "dependency":null,
+         "app":{
+            "id":85,
+            "name":"WVkZPFwUrL"
+         }
+      }
+   ]
+}
+```
 
 ----
 ## If you're interested in another topic, here are some links:   
