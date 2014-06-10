@@ -19,7 +19,7 @@ For more information on how to use a ThreadFix Defect Tracker visit the Configur
 
 # Bugzilla 
 
-Current Bugzilla support was tested on both versions 3 and 4 and works for both of them, although feedback on real-world performance would be very valuable.
+Current Bugzilla support [4.2.1] was tested on both versions 3 and 4 and works for both of them, although feedback on real-world performance would be very valuable.
 
 When ThreadFix asks for a Defect Tracker URL, be sure to give it a working RPC Bugzilla URL. This should look something like this:
 
@@ -39,7 +39,7 @@ http://www.atlassian.com/software/jira/
 
 # Microsoft TFS 
 
-ThreadFix [Community & Enterprise] versions 1.2 to current support integration with Microsoft TFS 2012.  Support for Microsoft TFS 2013 is on the horizon. Click [**here**] (https://github.com/denimgroup/threadfix/wiki/Microsoft-TFS-Integration) to view step by step instructions for configuring Microsoft TFS as an associated Defect Tracker inside ThreadFix.
+ThreadFix [version 1.2 and newer] supports integration with Microsoft TFS 2012.  Click [**here**] (https://github.com/denimgroup/threadfix/wiki/Microsoft-TFS-Integration) to view step by step instructions for configuring Microsoft TFS as an associated defect tracker inside ThreadFix.
 
 ## Microsoft Windows 
 
