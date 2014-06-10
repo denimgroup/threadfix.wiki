@@ -39,7 +39,7 @@ http://www.atlassian.com/software/jira/
 
 # Microsoft TFS 
 
-ThreadFix currently supports integration with Microsoft TFS 2012.  Click [here] (https://github.com/denimgroup/threadfix/wiki/WAF-Types) to view step by step instructions for configuring Microsoft TFS as an associated Defect Tracker inside of ThreadFIx.
+ThreadFix currently supports integration with Microsoft TFS 2012.  Click [**here**] (https://github.com/denimgroup/threadfix/wiki/WAF-Types) to view step by step instructions for configuring Microsoft TFS as an associated Defect Tracker inside of ThreadFIx.
 
 ## Microsoft Windows 
 
