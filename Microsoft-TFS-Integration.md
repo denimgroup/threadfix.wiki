@@ -2,7 +2,7 @@ Here are instructions for setting up Microsoft TFS as a defect tracker in Thread
 
 1) On the Application Page, under the Action button, click Edit /Delete
 
-![1](https://cloud.githubusercontent.com/assets/6164841/3236881/df33b192-f0e1-11e3-8f83-bb96b45f3078.jpg)
+![1](https://cloud.githubusercontent.com/assets/6164841/3237276/7c95f5e0-f0e6-11e3-9c5f-13ac9d27cb7d.png)
 
 2) Click Set Defect Tracker on the Edit Application popup
 
