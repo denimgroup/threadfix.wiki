@@ -14,7 +14,7 @@ Here are instructions for setting up Microsoft TFS as a defect tracker in Thread
 
 4) Select the designated defect tracker from the drop down, enter your Microsoft TFS credentials, click Get Product Names
 
-![4](https://cloud.githubusercontent.com/assets/6164841/3236910/264abf3a-f0e2-11e3-878a-ccf6487ff99c.jpg)
+![4](https://cloud.githubusercontent.com/assets/6164841/3237342/5e147ce4-f0e7-11e3-859a-51a4024be682.png)
 
 5) Once the list of project has populated, select the target project, and click Add Defect Tracker
 
