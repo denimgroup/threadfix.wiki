@@ -22,7 +22,7 @@ Here are instructions for setting up Microsoft TFS as a defect tracker in Thread
 
 6) Users will be taken back to the Application Page, were they can [1] select the vulnerabilities they would like to submit to TFS as issues, [2] click Action > Submit Defect. 
 
-![6](https://cloud.githubusercontent.com/assets/6164841/3236911/2658c4b8-f0e2-11e3-9011-bab15be87201.jpg)
+![6](https://cloud.githubusercontent.com/assets/6164841/3237475/0277e1bc-f0e9-11e3-8302-ba43baa53495.png)
 
 7) On the Submit Defect popup, you can designate different parameters [component type, priority, status] add a custom title, and context or notes via the description field, and click Submit Defect
 
