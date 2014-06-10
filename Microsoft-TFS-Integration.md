@@ -6,7 +6,7 @@ Here are instructions for setting up Microsoft TFS as a defect tracker in Thread
 
 2) Click Set Defect Tracker on the Edit Application popup
 
-![2](https://cloud.githubusercontent.com/assets/6164841/3236886/f7820618-f0e1-11e3-9c11-bf31739b702a.jpg)
+![2](https://cloud.githubusercontent.com/assets/6164841/3237237/0d95dee4-f0e6-11e3-9bf4-07d9397a359b.png)
 
 3) Enter the [1] Defect Tracker name, [2] Defect Tracker URL, [3] select Microsoft TFS as the type, and then click Create Defect Tracker. ThreadFix validates the supplied URL
 
