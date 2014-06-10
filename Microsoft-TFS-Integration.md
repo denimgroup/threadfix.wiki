@@ -26,7 +26,7 @@ Here are instructions for setting up Microsoft TFS as a defect tracker in Thread
 
 7) On the Submit Defect popup, you can designate different parameters [component type, priority, status] add a custom title, and context or notes via the description field, and click Submit Defect
 
-![7](https://cloud.githubusercontent.com/assets/6164841/3236912/2658f06e-f0e2-11e3-85a3-77994d7eeb11.jpg)
+![7](https://cloud.githubusercontent.com/assets/6164841/3237518/90a38522-f0e9-11e3-8495-cd2e3887d158.png)
 
 8) Users can then view and access bug information direct inside ThreadFix. Once a day ThreadFix pings TFS for status update, once the status changes, the color of the label will change (i.e. red = open, green = closed, etc). Clicking the bug label will take a user directly to the issue inside your instance of Microsoft TFS
 
