@@ -10,7 +10,7 @@ Here are instructions for setting up Microsoft TFS as a defect tracker in Thread
 
 3) Enter the [1] Defect Tracker name, [2] Defect Tracker URL, [3] select Microsoft TFS as the type, and then click Create Defect Tracker. ThreadFix validates the supplied URL
 
-![3](https://cloud.githubusercontent.com/assets/6164841/3236914/26597c0a-f0e2-11e3-9bed-ab7fbb3238f9.jpg)
+![3](https://cloud.githubusercontent.com/assets/6164841/3237302/da523e1e-f0e6-11e3-82e4-59cf462ebaa1.png)
 
 4) Select the designated defect tracker from the drop down, enter your Microsoft TFS credentials, click Get Product Names
 
