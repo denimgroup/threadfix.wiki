@@ -30,4 +30,4 @@ Here are instructions for setting up Microsoft TFS as a defect tracker in Thread
 
 8) Users can then view and access bug information direct inside ThreadFix. Once a day ThreadFix pings TFS for status update, once the status changes, the color of the label will change (i.e. red = open, green = closed, etc). Clicking the bug label will take a user directly to the issue inside your instance of Microsoft TFS
 
-![8](https://cloud.githubusercontent.com/assets/6164841/3236913/26591652-f0e2-11e3-95fe-da5c61afddd6.jpg)
+![8](https://cloud.githubusercontent.com/assets/6164841/3237543/e8c230dc-f0e9-11e3-9f50-1e1c22736f2d.png)
