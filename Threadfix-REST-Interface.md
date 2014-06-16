@@ -119,7 +119,7 @@ The Team REST methods return JSON in the following format unless otherwise speci
       "criticalVulnCount":5,
       "totalVulnCount":63,
       "name":"Team Name",
-      "activeApplications":[
+      "applications":[
          {
             "id":9,
             "name":"Application Name"
@@ -172,7 +172,7 @@ This method returns an array of teams in the following format:
          "criticalVulnCount":0,
          "totalVulnCount":0,
          "name":"Team 1",
-         "activeApplications":[
+         "applications":[
 
          ]
       },
@@ -185,7 +185,7 @@ This method returns an array of teams in the following format:
          "criticalVulnCount":0,
          "totalVulnCount":84,
          "name":"Team 2",
-         "activeApplications":[
+         "applications":[
             {
                "id":4,
                "name":"Test 1"
