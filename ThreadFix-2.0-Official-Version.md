@@ -6,8 +6,8 @@ We're really excited about some of the new features in ThreadFix 2.0.  Most of t
 
 Exciting new features included in ThreadFix 2.0 Community Edition:
  * **[Hybrid Analysis Mapping] (Hybrid-Analysis-Mapping-Configuration)**
- * **[Scanner plugins] (/Plugin-Downloads)**
- * **[IDE plugins] (/Plugin-Downloads)**
+ * **[Scanner plugins] (Plugin-Downloads)**
+ * **[IDE plugins] (Plugin-Downloads)**
 
 Exciting new features included in ThreadFix 2.0 Enterprise Edition:
  * **[Scan agent] (Scan-Agent)**
