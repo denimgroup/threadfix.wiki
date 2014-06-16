@@ -67,7 +67,7 @@ The JSON returned from these methods can be found at https://github.com/denimgro
 
 # 2.1 Official API
 
-These API methods are guaranteed to stay the same between versions. If we want to add or change functionality, we'll do it by adding new methods. This is to ensure forward compatibility of any third-party extensions that are developed. *These methods will be released with 2.1 Official*
+These API methods are guaranteed to stay the same between versions. Additions or changes in functionality, will be done so by adding new methods. This is to ensure forward compatibility of any third-party extensions that are developed. ***Note: These methods will be released with 2.1 Official, scheduled for early Q3 2014***
 
 ## API Key
 
