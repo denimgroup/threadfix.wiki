@@ -32,8 +32,9 @@ Please use the below links to find out more information about ThreadFix, get ste
    * [Endpoint CLI] (https://github.com/denimgroup/threadfix/wiki/Endpoint-CLI)
    * [Zap Plugin] (https://github.com/denimgroup/threadfix/wiki/Zap-Plugin)
    * [Burp Plugin] (https://github.com/denimgroup/threadfix/wiki/Burp-Plugin)
-   * [Eclipse IDE Plugin] (https://github.com/denimgroup/threadfix/wiki/Eclipse-IDE-Plugin)
-   * [IntelliJ IDEA Plugin] (https://github.com/denimgroup/threadfix/wiki/IntelliJ-IDEA-Plugin)
+   * [IDE Plugins](https://github.com/denimgroup/threadfix/wiki/IDE-Plugins)
+     * [Eclipse IDE Plugin] (https://github.com/denimgroup/threadfix/wiki/Eclipse-IDE-Plugin)
+     * [IntelliJ IDEA Plugin] (https://github.com/denimgroup/threadfix/wiki/IntelliJ-IDEA-Plugin)
  * **ThreadFix Enterprise Plugins**
    * [Scan Agent] (https://github.com/denimgroup/threadfix/wiki/Scan-Agent)
  * **Buzz**
