@@ -1,5 +1,3 @@
-HAM
-
 ## Setup
 
 The important step in configuring HAM is to tell ThreadFix where the source code is. You can specify either the file path or the Git URL, branch, and authentication.
