@@ -118,3 +118,17 @@ Required fields:
 ## Updating mappings
 
 The mappings are all contained in the folder threadfix-importers/src/main/resources/mappings. The directory is full of CSV files with mapping information. To add mappings, look at an example file and copy it, making sure to get one with severity information too. checkmarx.csv is an example with all of the information that a new scanner needs.
+
+These CSV files use the following format:
+
+```
+type.info,,,
+{Scanner Name}, {Website}, {version}, {Instructions}
+type.vulnerabilities,,,
+{Full name}, {Code, or name in XML}, {CWE ID}
+... More vulnerability rows ...
+type.severities,,,
+{Full name}, {Code, or name in XML}, {numeric severity 1-5, 1 being the lowest}
+```
+
+CWE IDs can be found on [this site](http://cwe.mitre.org).
