@@ -117,4 +117,4 @@ Required fields:
 
 ## Updating mappings
 
-The mappings are all contained in the folder threadfix-importers/src/main/resources/mappings. The directory is full of CSV files with mapping information.
+The mappings are all contained in the folder threadfix-importers/src/main/resources/mappings. The directory is full of CSV files with mapping information. To add mappings, look at an example file and copy it, making sure to get one with severity information too. checkmarx.csv is an example with all of the information that a new scanner needs.
