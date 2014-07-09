@@ -1,6 +1,6 @@
 ## Setup
 
-The important step in configuring HAM is to tell ThreadFix where the source code is. You can specify either the file path or the Git URL, branch, and authentication.
+The important step in configuring HAM is to tell ThreadFix where the source code is. You can specify either the file path or the Git URL, branch, and authentication. You can adjust these settings at any time by going to the Application page, clicking Action, then clicking Edit/Delete. More information on configuring HAM can be found [here](https://github.com/denimgroup/threadfix/wiki/Hybrid-Analysis-Mapping-Configuration).
 
 ## Upload Scans
 
@@ -74,7 +74,7 @@ public class ThreadFixInterface {
 }
 ```
 
-Once we have Findings and an EndpointDatabase, the `process(Finding)` method below is called for each Finding.
+Once we have Findings and an EndpointDatabase, the `process(Finding)` method below is called for each Finding. This method attempts to find a relevant Endpoint parsed by the HAM system and copy its file path and URL path into the calculatedFilePath and calculatedUrlPath fields in the Finding object.
 
 ```java
 class FullSourceFindingProcessor implements FindingProcessor {
@@ -136,7 +136,7 @@ class FullSourceFindingProcessor implements FindingProcessor {
 }
 ```
 
-Once each Finding has had file and url paths calculated using this class, the normal merge process continues. The relevant bits are shown below:
+Once each Finding has had file and url paths calculated using this class, the normal merge process continues. The relevant bits are shown below. The merge process is described in more detail [here](Vulnerability-Merging).
 
 ```java
 
