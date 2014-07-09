@@ -20,7 +20,7 @@ cd threadfix
 mvn clean install –DskipTests
 ```
 
-You will then have the new WAR file in threadfix-main/target/threadfix-2.0FINAL-SNAPSHOT.war. Rename threadfix-2.0FINAL-SNAPSHOT.war to threadfix.war to maintain the /threadfix url.
+You will then have the new WAR file in threadfix-main/target/threadfix-2.1-SNAPSHOT.war. Rename threadfix-2.1-SNAPSHOT.war to threadfix.war to maintain the /threadfix url.
 
 ### Update the Package 
 
