@@ -28,7 +28,7 @@ To get started using the Sentinel integration, follow the steps below using your
 
 https://www.whitehatsec.com/sentinel_services/sentinel_services.html
 
-Once you have an API key, configure WhiteHat on the Remote Providers index page (accessible through the cog at the top right.) Once you save, a list of WhiteHat applications should appear in a table below. 
+Once you have an API key, follow [these instructions](https://github.com/denimgroup/threadfix/wiki/Remote-Providers#configuring-whitehat) 
 
 ### WhiteHat and ThreadFix parsing styles (ThreadFix 2.1M2 and later)
 
