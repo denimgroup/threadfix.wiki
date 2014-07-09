@@ -19,7 +19,7 @@ There are a few things you need to do before you can start to write or edit scan
 
 The actual parsing code lives in an AbstractChannelImporter subclass. There are many examples in `threadfix-importers/src/main/java/com/denimgroup/threadfix/importer/impl/upload`.
 
-To get started, you will need to define a new ScannerType in the ScannerType enum. Right now 
+To get started, you will need to define a new `ScannerType` in the `ScannerType` enum. Right now 
 
 ``` Java
 public enum ScannerType {
@@ -32,7 +32,7 @@ public enum ScannerType {
 }
 ```
 
-Copy an existing importer or create a new class and extend AbstractChannelImporter.
+Copy an existing importer or create a new class and extend `AbstractChannelImporter`.
 
 ``` Java
 class YourNewChannelImporter extends AbstractChannelImporter {
@@ -55,7 +55,7 @@ Let's take a look at some of the helpers that ThreadFix provides.
   }
 ```
 
-The ThreadFix convention is to have the SAX parser be nested inside the importer class so that it can access variables inside AbstractChannelImporter. This design allows helper methods like the one above. Pass the `parseSAXInput()` method an instance of your DefaultHandler subclass. ThreadFix also provides HandlerWithBuilder, a DefaultHandler subclass, which helps to collect text inside XML tags.
+The ThreadFix convention is to have the SAX parser be nested inside the importer class so that it can access variables inside `AbstractChannelImporter`. This design allows helper methods like the one above. Pass the `parseSAXInput()` method an instance of your `DefaultHandler` subclass. ThreadFix also provides `HandlerWithBuilder`, a `DefaultHandler` subclass, which helps to collect text inside XML tags.
 
 ```Java
 public abstract class HandlerWithBuilder extends DefaultHandler {
@@ -73,7 +73,7 @@ public abstract class HandlerWithBuilder extends DefaultHandler {
 }
 ``` 
 
-The goal of the importer is to collect enough information to create Finding objects using one of the two methods below. Both of them do validation and lookups for you so that you can focus on getting Strings out of the XML. The resulting Findings need to be added to the AbstractChannelImporter field saxFindingList.
+The goal of the importer is to collect enough information to create `Finding` objects using one of the two methods below. Both of them do validation and lookups for you so that you can focus on getting Strings out of the XML. The resulting Findings need to be added to the `AbstractChannelImporter` field `saxFindingList`.
 
 ```Java
 
