@@ -17,7 +17,7 @@ There are a few things you need to do before you can start to write or edit scan
 
 ## Writing an Importer
 
-The actual parsing code lives in an AbstractChannelImporter subclass. There are many examples in threadfix-importers/src/main/java/com/denimgroup/threadfix/importer/impl/upload.
+The actual parsing code lives in an AbstractChannelImporter subclass. There are many examples in `threadfix-importers/src/main/java/com/denimgroup/threadfix/importer/impl/upload`.
 
 To get started, you will need to define a new ScannerType in the ScannerType enum. Right now 
 
@@ -117,7 +117,7 @@ Required fields:
 
 ## Updating mappings
 
-The mappings are all contained in the folder threadfix-importers/src/main/resources/mappings. The directory is full of CSV files with mapping information. To add mappings, look at an example file and copy it, making sure to get one with severity information too. checkmarx.csv is an example with all of the information that a new scanner needs.
+The mappings are all contained in the folder `threadfix-importers/src/main/resources/mappings`. The directory is full of CSV files with mapping information. To add mappings, look at an example file and copy it, making sure to get one with severity information too. checkmarx.csv is an example with all of the information that a new scanner needs.
 
 These CSV files use the following format:
 
