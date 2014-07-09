@@ -45,7 +45,7 @@ Many WhiteHat vulnerabilities have only one attack_vector tag per vulnerability.
 ```xml
 <vulnerability class="Cross Site Scripting" status="open" severity="4" opened="2011-06-01T21:43:00Z" url="moth.wh.lan/w3af/audit/eval/eval.php">
   <attack_vectors>
-    <attack_vector id="34802204" state="open" tested="2014-05-07T20:34:14Z" found="2011-06-01T21:43:00Z">
+    <attack_vector state="open">
       <request method="GET" url="http://moth.wh.lan/w3af/audit/eval/eval.php?c=<whscheck>">
       </request>
     </attack_vector>
@@ -53,28 +53,28 @@ Many WhiteHat vulnerabilities have only one attack_vector tag per vulnerability.
 </vulnerability>
 ```
 
-Other vulnerabilities such as the following contain multiple attack vectors with different URLs. The following XML (some tags and attributes omitted) parses as 4 vulnerabilities in ThreadFix style and only 1 in WhiteHat style.
+Other vulnerabilities such as the following contain multiple attack vectors with different URLs. The following XML (some tags and attributes omitted) parses as 5 vulnerabilities in ThreadFix style and only 1 in WhiteHat style.
 
 ```xml
-<vulnerability id="5834982" class="Directory Indexing" status="open" severity="3" threat="5" score="13" found="2011-06-01T19:52:22Z" opened="2011-06-01T19:52:22Z" url="moth.wh.lan" href="/api/vuln/5834982" site="8250" retest_state="automatic_retest_available">
+<vulnerability class="Directory Indexing" status="open" severity="3" opened="2011-06-01T19:52:22Z" url="moth.wh.lan">
   <attack_vectors>
-    <attack_vector id="34805077" state="open" tested="2014-05-22T07:59:21Z" found="2011-06-01T19:52:22Z">
+    <attack_vector state="open">
       <request method="GET" url="http://moth.wh.lan/w3af/discovery/">
       </request>
     </attack_vector>
-    <attack_vector id="34820288" state="open" tested="2014-05-22T07:59:21Z" found="2011-06-02T02:27:14Z">
+    <attack_vector state="open">
       <request method="GET" url="http://moth.wh.lan/php-ids/w3af/core/pdfParser/?C=javascript:whscheck//">
       </request>
     </attack_vector>
-    <attack_vector id="34803321" state="open" tested="2014-05-22T07:59:21Z" found="2011-06-01T19:52:27Z">
+    <attack_vector state="open">
       <request method="GET" url="http://moth.wh.lan/icons/">
       </request>
     </attack_vector>
-    <attack_vector id="34820585" state="open" tested="2014-05-22T07:59:21Z" found="2011-06-02T02:27:14Z">
+    <attack_vector state="open">
       <request method="GET" url="http://moth.wh.lan/w3af/core/json/services/?C=javascript:whscheck//">
       </request>
     </attack_vector>
-    <attack_vector id="34805087" state="open" tested="2014-05-22T07:59:21Z" found="2011-06-01T19:52:22Z">
+    <attack_vector state="open">
       <request method="GET" url="http://moth.wh.lan/w3af/core/">
       </request>
     </attack_vector>
