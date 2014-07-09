@@ -40,123 +40,45 @@ WhiteHat: With this option selected, ThreadFix will attempt to match the numbers
 
 The difference between the styles is that ThreadFix style parses WhiteHat vulnerabilities with multiple vectors as multiple vulnerabilities. This is because they have different vulnerability tuples. ThreadFix identifies vulnerabilities as a tuple of url, type (CWE), and parameter. WhiteHat style parses each WhiteHat vulnerability as one vulnerability. WhiteHat identifies some types of vulnerabilities as single vulnerabilities even if the vulnerability manifests on several URLs. 
 
-Many WhiteHat vulnerabilities have only one attack_vector tag per vulnerability. These will be parsed the same way in both styles.
+Many WhiteHat vulnerabilities have only one attack_vector tag per vulnerability. These will be parsed the same way in both styles. The following XML (some tags and attributes omitted) is an example.
 
 ```xml
-<vulnerability id="5834985" class="Cross Site Scripting" status="open" severity="4" threat="5" score="14" found="2011-06-01T21:43:00Z" opened="2011-06-01T21:43:00Z" url="moth.wh.lan/w3af/audit/eval/eval.php" href="/api/vuln/5834985" site="8250" retest_state="automatic_retest_available">
-<attack_vectors>
-<attack_vector id="34802204" state="open" tested="2014-05-07T20:34:14Z" found="2011-06-01T21:43:00Z">
-<request method="GET" url="http://moth.wh.lan/w3af/audit/eval/eval.php?c=<whscheck>">
-<param name="c">
-<value>
-<![CDATA[ <whscheck> ]]>
-</value>
-</param>
-<headers>
-<header name="Referer" value="http://moth.wh.lan/w3af/audit/eval/"/>
-</headers>
-</request>
-<response status="200">
-<headers>
-<header name="Date" value="Mon, 06 Jun 2011 15:56:00 GMT"/>
-<header name="Server" value="Apache/2.2.9 (Ubuntu) mod_jk/1.2.26 mod_mono/1.9 Phusion_Passenger/2.0.6 PHP/5.2.6-2ubuntu4.6 with Suhosin-Patch mod_python/3.3.1 Python/2.5.2 mod_ssl/2.2.9 OpenSSL/0.9.8g"/>
-<header name="Vary" value="Accept-Encoding"/>
-<header name="Content-Length" value="295"/>
-<header name="Content-Type" value="text/html"/>
-<header name="X-Powered-By" value="PHP/5.2.6-2ubuntu4.6"/>
-</headers>
-</response>
-</attack_vector>
-</attack_vectors>
+<vulnerability class="Cross Site Scripting" status="open" severity="4" opened="2011-06-01T21:43:00Z" url="moth.wh.lan/w3af/audit/eval/eval.php">
+  <attack_vectors>
+    <attack_vector id="34802204" state="open" tested="2014-05-07T20:34:14Z" found="2011-06-01T21:43:00Z">
+      <request method="GET" url="http://moth.wh.lan/w3af/audit/eval/eval.php?c=<whscheck>">
+      </request>
+    </attack_vector>
+  </attack_vectors>
 </vulnerability>
 ```
 
-Other vulnerabilities such as the following contain multiple attack vectors with different URLs. The following XML parses as 4 vulnerabilities in ThreadFix style and only 1 in WhiteHat style.
+Other vulnerabilities such as the following contain multiple attack vectors with different URLs. The following XML (some tags and attributes omitted) parses as 4 vulnerabilities in ThreadFix style and only 1 in WhiteHat style.
 
 ```xml
 <vulnerability id="5834982" class="Directory Indexing" status="open" severity="3" threat="5" score="13" found="2011-06-01T19:52:22Z" opened="2011-06-01T19:52:22Z" url="moth.wh.lan" href="/api/vuln/5834982" site="8250" retest_state="automatic_retest_available">
-<attack_vectors>
-<attack_vector id="34805077" state="open" tested="2014-05-22T07:59:21Z" found="2011-06-01T19:52:22Z">
-<request method="GET" url="http://moth.wh.lan/w3af/discovery/">
-<headers>
-<header name="Referer" value="http://moth.wh.lan/w3af/"/>
-</headers>
-</request>
-<response status="200">
-<headers>
-<header name="Date" value="Mon, 06 Jun 2011 15:55:10 GMT"/>
-<header name="Server" value="Apache/2.2.9 (Ubuntu) mod_jk/1.2.26 mod_mono/1.9 Phusion_Passenger/2.0.6 PHP/5.2.6-2ubuntu4.6 with Suhosin-Patch mod_python/3.3.1 Python/2.5.2 mod_ssl/2.2.9 OpenSSL/0.9.8g"/>
-<header name="Vary" value="Accept-Encoding"/>
-<header name="Content-Length" value="3483"/>
-<header name="Content-Type" value="text/html;charset=UTF-8"/>
-</headers>
-</response>
-</attack_vector>
-<attack_vector id="34820288" state="open" tested="2014-05-22T07:59:21Z" found="2011-06-02T02:27:14Z">
-<request method="GET" url="http://moth.wh.lan/php-ids/w3af/core/pdfParser/?C=javascript:whscheck//">
-<headers>
-<header name="Referer" value="http://moth.wh.lan/php-ids/w3af/core/pdfParser/"/>
-</headers>
-</request>
-<response status="200">
-<headers>
-<header name="Date" value="Mon, 06 Jun 2011 16:25:50 GMT"/>
-<header name="Server" value="Apache/2.2.9 (Ubuntu) mod_jk/1.2.26 mod_mono/1.9 Phusion_Passenger/2.0.6 PHP/5.2.6-2ubuntu4.6 with Suhosin-Patch mod_python/3.3.1 Python/2.5.2 mod_ssl/2.2.9 OpenSSL/0.9.8g"/>
-<header name="Vary" value="Accept-Encoding"/>
-<header name="Content-Length" value="1262"/>
-<header name="Content-Type" value="text/html;charset=UTF-8"/>
-</headers>
-</response>
-</attack_vector>
-<attack_vector id="34803321" state="open" tested="2014-05-22T07:59:21Z" found="2011-06-01T19:52:27Z">
-<request method="GET" url="http://moth.wh.lan/icons/">
-<headers>
-<header name="Referer" value="http://moth.wh.lan/"/>
-</headers>
-</request>
-<response status="200">
-<headers>
-<header name="Date" value="Mon, 06 Jun 2011 15:55:08 GMT"/>
-<header name="Server" value="Apache/2.2.9 (Ubuntu) mod_jk/1.2.26 mod_mono/1.9 Phusion_Passenger/2.0.6 PHP/5.2.6-2ubuntu4.6 with Suhosin-Patch mod_python/3.3.1 Python/2.5.2 mod_ssl/2.2.9 OpenSSL/0.9.8g"/>
-<header name="Vary" value="Accept-Encoding"/>
-<header name="Content-Length" value="69404"/>
-<header name="Content-Type" value="text/html;charset=UTF-8"/>
-</headers>
-</response>
-</attack_vector>
-<attack_vector id="34820585" state="open" tested="2014-05-22T07:59:21Z" found="2011-06-02T02:27:14Z">
-<request method="GET" url="http://moth.wh.lan/w3af/core/json/services/?C=javascript:whscheck//">
-<headers>
-<header name="Referer" value="http://moth.wh.lan/w3af/core/json/services/"/>
-</headers>
-</request>
-<response status="200">
-<headers>
-<header name="Date" value="Mon, 06 Jun 2011 19:23:49 GMT"/>
-<header name="Server" value="Apache/2.2.9 (Ubuntu) mod_jk/1.2.26 mod_mono/1.9 Phusion_Passenger/2.0.6 PHP/5.2.6-2ubuntu4.6 with Suhosin-Patch mod_python/3.3.1 Python/2.5.2 mod_ssl/2.2.9 OpenSSL/0.9.8g"/>
-<header name="Vary" value="Accept-Encoding"/>
-<header name="Content-Length" value="1834"/>
-<header name="Content-Type" value="text/html;charset=UTF-8"/>
-</headers>
-</response>
-</attack_vector>
-<attack_vector id="34805087" state="open" tested="2014-05-22T07:59:21Z" found="2011-06-01T19:52:22Z">
-<request method="GET" url="http://moth.wh.lan/w3af/core/">
-<headers>
-<header name="Referer" value="http://moth.wh.lan/w3af/core/maxFileSize/"/>
-</headers>
-</request>
-<response status="200">
-<headers>
-<header name="Date" value="Mon, 06 Jun 2011 19:15:44 GMT"/>
-<header name="Server" value="Apache/2.2.9 (Ubuntu) mod_jk/1.2.26 mod_mono/1.9 Phusion_Passenger/2.0.6 PHP/5.2.6-2ubuntu4.6 with Suhosin-Patch mod_python/3.3.1 Python/2.5.2 mod_ssl/2.2.9 OpenSSL/0.9.8g"/>
-<header name="Vary" value="Accept-Encoding"/>
-<header name="Content-Length" value="4275"/>
-<header name="Content-Type" value="text/html;charset=UTF-8"/>
-</headers>
-</response>
-</attack_vector>
-</attack_vectors>
+  <attack_vectors>
+    <attack_vector id="34805077" state="open" tested="2014-05-22T07:59:21Z" found="2011-06-01T19:52:22Z">
+      <request method="GET" url="http://moth.wh.lan/w3af/discovery/">
+      </request>
+    </attack_vector>
+    <attack_vector id="34820288" state="open" tested="2014-05-22T07:59:21Z" found="2011-06-02T02:27:14Z">
+      <request method="GET" url="http://moth.wh.lan/php-ids/w3af/core/pdfParser/?C=javascript:whscheck//">
+      </request>
+    </attack_vector>
+    <attack_vector id="34803321" state="open" tested="2014-05-22T07:59:21Z" found="2011-06-01T19:52:27Z">
+      <request method="GET" url="http://moth.wh.lan/icons/">
+      </request>
+    </attack_vector>
+    <attack_vector id="34820585" state="open" tested="2014-05-22T07:59:21Z" found="2011-06-02T02:27:14Z">
+      <request method="GET" url="http://moth.wh.lan/w3af/core/json/services/?C=javascript:whscheck//">
+      </request>
+    </attack_vector>
+    <attack_vector id="34805087" state="open" tested="2014-05-22T07:59:21Z" found="2011-06-01T19:52:22Z">
+      <request method="GET" url="http://moth.wh.lan/w3af/core/">
+      </request>
+    </attack_vector>
+  </attack_vectors>
 </vulnerability>
 
 ```
