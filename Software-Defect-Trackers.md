@@ -2,7 +2,7 @@ This page outlines the ThreadFix Defect Tracker [tool] support
 
 # Introduction 
 
-ThreadFix currently supports three Defect Trackers: Bugzilla, Jira, and Microsoft TFS.
+ThreadFix currently supports five Defect Trackers: HP Quality Center, Jira [On Premise, On Demand], Microsoft TFS, Version One, and Bugzilla.
 
 This support currently includes two functions. The first is to bundle and export ThreadFix vulnerabilities into the Defect Tracker defect format. The second is to pull the current status of the defect from the Tracker and update the ThreadFix vulnerabilities.
 
@@ -11,6 +11,8 @@ For more information on how to use a ThreadFix Defect Tracker visit the Configur
 ## Support Table 
 | Scanner Name | Version | Under Development | Beta | Release | Vendor Certified |
 | :----------- |:-------:| :----------------:| :---:| :------:| :---------------:|
+| HP Quality Center | 11.52 | |  | ✔ | |
+| Version One | | |  | ✔ | |
 | Bugzilla | 4.2.1 | |  | ✔ | |
 | Jira OnDemand | | |  | ✔ | |
 | Jira OnPremise | | |  | ✔ | |
