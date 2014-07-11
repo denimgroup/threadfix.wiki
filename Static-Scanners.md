@@ -25,6 +25,7 @@ See also : [Dynamic Scanners] (Dynamic-Scanners), [Remote Providers] (Remote-Pro
 | IBM Rational AppScan Source Edition | 8.6 |  | |✔ | |
 | Microsoft CAT.NET | 1.1.1.9 | |  |✔ | |
 | Veracode | SaaS | |  |✔ | |
+| WhiteHat | SaaS | |  |✔ | |
 
 # Scanners 
 
