@@ -19,6 +19,7 @@ See also : [StaticScanners] (https://github.com/denimgroup/threadfix/wiki/Static
 | Acunetix      |               |                   |      |    ✔    |                  |
 | Arachni       | 0.4.x         |                   |      |    ✔    |                  |
 | Burp Suite    | 1.4           |                   |      |    ✔    |                  |
+| Cenzic/Trustwave Hailstorm    | 1.4           |                   |      |    ✔    |                  |
 | HP WebInspect | 9.10          |                   |      |    ✔    |                  |
 | IBM Rational AppScan Std. | 8.0 - 8.7 |           |      |    ✔    |                  |
 | IBM Rational AppScan Enterprise | 8.7 | |  |✔ |  |
