@@ -24,7 +24,7 @@ See also : [Dynamic Scanners] (Dynamic-Scanners), [Remote Providers] (Remote-Pro
 | HP Fortify | 3.5 | |  |✔ | |
 | IBM Rational AppScan Source Edition | 8.6 |  | |✔ | |
 | Microsoft CAT.NET | 1.1.1.9 | |  |✔ | |
-| Veracode | | |  |✔ | |
+| Veracode | SaaS | |  |✔ | |
 
 # Scanners 
 
