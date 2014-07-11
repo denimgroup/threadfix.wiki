@@ -19,7 +19,7 @@ See also : [Dynamic Scanners] (Dynamic-Scanners), [Remote Providers] (Remote-Pro
 | Scanner Name  | Version       | Under Development | Beta | Release | Vendor Certified |
 | :------------- |:-------------:| :-----------------:| :----:| :-------:| :----------------:|
 | Brakeman | 1.9.3 | ✔ | | |
-| Checkmarx | 7.8 | | ✔ | |
+| Checkmarx | 7.8 | |  | ✔ | |
 | FindBugs | 1.3.9 | | ✔ | |
 | HP Fortify | 3.5 | | ✔ | |
 | IBM Rational AppScan Source Edition | 8.6 | ✔ | | |
