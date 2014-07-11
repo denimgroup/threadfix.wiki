@@ -16,14 +16,14 @@ See also : [StaticScanners] (https://github.com/denimgroup/threadfix/wiki/Static
 
 | Scanner Name  | Version       | Under Development | Beta | Release | Vendor Certified |
 | :------------- |:-------------:| :-----------------:| :----:| :-------:| :----------------:|
-| Acunetix      |               |                   |      |    ✔    |                  |
-| Arachni       | 0.4.x         |                   |      |    ✔    |                  |
+| Acunetix      | 8             |                   |      |    ✔    |                  |
+| Arachni       | 0.4.6         |                   |      |    ✔    |                  |
 | Burp Suite    | 1.4           |                   |      |    ✔    |                  |
 | Cenzic/Trustwave Hailstorm    |            |                   |      |    ✔    |                  |
-| HP WebInspect | 9.10          |                   |      |    ✔    |                  |
-| IBM Rational AppScan Std. | 8.0 - 8.7 |           |      |    ✔    |                  |
+| HP WebInspect | 9.1          |                   |      |    ✔    |                  |
+| IBM Rational AppScan Std. | 8.7 |           |      |    ✔    |                  |
 | IBM Rational AppScan Enterprise | 8.7 | |  |✔ |  |
-| Mavituna Security Netsparker | | |  | ✔ |  |
+| Mavituna Security Netsparker | 2.0| |  | ✔ |  |
 | NTO Spider | 5.4 | |  | ✔  |  |
 | OWASP Zed Attack Proxy | 1.3.2  | |  | ✔ |  |
 | Skipfish | 2.08 | |  | ✔ |  |
@@ -31,7 +31,7 @@ See also : [StaticScanners] (https://github.com/denimgroup/threadfix/wiki/Static
 | Qualys WAS | | |  | ✔ |  |
 | Veracode | | |  | ✔ |  |
 | WhiteHat Sentinel | | |  |✔ |  |
-| w3af | | |  | ✔ |  |
+| w3af | 1.4 | |  | ✔ |  |
 
 # Scanners 
 
