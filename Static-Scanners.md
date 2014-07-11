@@ -22,7 +22,7 @@ See also : [Dynamic Scanners] (Dynamic-Scanners), [Remote Providers] (Remote-Pro
 | Checkmarx | 7.8 | |  | ✔ | |
 | FindBugs | 1.3.9 | |  |✔ | |
 | HP Fortify | 3.5 | |  |✔ | |
-| IBM Rational AppScan Source Edition | 8.6 |  | |✔ | |
+| IBM Security AppScan Source | 8.6 |  | |✔ | |
 | Microsoft CAT.NET | 1.1.1.9 | |  |✔ | |
 | Veracode | SaaS | |  |✔ | |
 | WhiteHat | SaaS | |  |✔ | |
