@@ -17,11 +17,11 @@ See also : [StaticScanners] (https://github.com/denimgroup/threadfix/wiki/Static
 | Scanner Name  | Version       | Under Development | Beta | Release | Vendor Certified |
 | :------------- |:-------------:| :-----------------:| :----:| :-------:| :----------------:|
 | Acunetix      |               |                   |      |    ✔    |                  |
-| Arachni       |               | 0.4.x             |      |    ✔    |                  |
+| Arachni       | 0.4.x         |                   |      |    ✔    |                  |
 | Burp Suite    | 1.4           |                   |      |    ✔    |                  |
 | HP WebInspect | 9.10          |                   |      |    ✔    |                  |
 | IBM Rational AppScan Std. | 8.0 - 8.7 |           |      |    ✔    |                  |
-| IBM Rational AppScan Enterprise | 8.7 | | ✔ | |  |
+| IBM Rational AppScan Enterprise | 8.7 | |  |✔ |  |
 | Mavituna Security Netsparker | | |  | ✔ |  |
 | NTO Spider | 5.4 | |  | ✔  |  |
 | OWASP Zed Attack Proxy | 1.3.2  | |  | ✔ |  |
@@ -29,7 +29,7 @@ See also : [StaticScanners] (https://github.com/denimgroup/threadfix/wiki/Static
 | Tenable Nessus | 4.4 | |  | ✔ |  |
 | Qualys WAS | | |  | ✔ |  |
 | Veracode | | |  | ✔ |  |
-| WhiteHat Sentinel | | | ✔ | |  |
+| WhiteHat Sentinel | | |  |✔ |  |
 | w3af | | |  | ✔ |  |
 
 # Scanners 
