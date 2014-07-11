@@ -28,9 +28,9 @@ See also : [StaticScanners] (https://github.com/denimgroup/threadfix/wiki/Static
 | OWASP Zed Attack Proxy | 1.3.2  | |  | ✔ |  |
 | Skipfish | 2.08 | |  | ✔ |  |
 | Tenable Nessus | 4.4 | |  | ✔ |  |
-| Qualys WAS | | |  | ✔ |  |
-| Veracode | | |  | ✔ |  |
-| WhiteHat Sentinel | | |  |✔ |  |
+| Qualys WAS | SaaS | |  | ✔ |  |
+| Veracode | SaaS | |  | ✔ |  |
+| WhiteHat Sentinel | SaaS | |  |✔ |  |
 | w3af | 1.4 | |  | ✔ |  |
 
 # Scanners 
