@@ -132,7 +132,8 @@ The Team REST methods return JSON in the following format unless otherwise speci
 
 * URL : /rest/teams/new
 * Method : POST
-* Parameters: name (String)
+* Parameters : name (String)
+* Restricted : true
 
 This method creates a team with the given name and returns its JSON. 
 
@@ -141,18 +142,21 @@ This method creates a team with the given name and returns its JSON.
 * By ID:
 * URL : /rest/teams/{teamId} (ex. /rest/teams/3)
 * Method : GET
+* Restricted : false
 
 This method looks up a team using the given ID. When given an invalid ID, the JSON object's success field will be set to false and an error message will be in the message field.
 
 By Name: 
 * URL : /rest/teams/lookup?name={name} (ex. /rest/teams/lookup?name=TestTeam1)
 * Method : GET
+* Restricted : false
 
 This method looks up a team using the given name. When given an invalid name, the JSON object's success field will be set to false and an error message will be in the message field.
 
 ### All Teams
 * URL : /rest/teams/
 * Method : GET
+* Restricted : false
 
 This method returns an array of teams in the following format:
 
@@ -253,6 +257,7 @@ Unless otherwise specified, the following methods will return JSON in the follow
 * URL : /rest/teams/{teamId}/applications/new (ex. /rest/teams/3/applications/new)
 * Method : POST
 * Parameters : name (String), url (String, optional)
+* Restricted : true
 
 This method creates an application under the given team.
 
@@ -261,12 +266,14 @@ This method creates an application under the given team.
 By ID
 * URL : /rest/applications/{appId} (ex. /rest/applications/6)
 * Method : GET
+* Restricted : false
 
 This method looks up an application using the given ID. When given an invalid ID, the JSON object's success field will be set to false and an error message will be in the message field.
 
 By Name
 * URL : /rest/applications/{teamName}/lookup?name=AppName1 (ex. /rest/applications/TeamName1/lookup)
 * Method : GET
+* Restricted : false
 
 This method looks up an application using the given name. When given an invalid name, the JSON object's success field will be set to false and an error message will be in the message field.
 
@@ -275,6 +282,7 @@ This method looks up an application using the given name. When given an invalid 
 * URL : /rest/applications/{appId}/setParameters (ex. /rest/applications/5/setParameters)
 * Method : POST
 * Parameters : frameworkType (one of "NONE", "DETECT", "JSP", "SPRING_MVC"), repositoryUrl (String in URL format)
+* Restricted : false
 
 This method sets parameters for the Hybrid Analysis Mapping ThreadFix functionality. The range of possible frameworkType values will increase over time as more frameworks are added to ThreadFix. If you are interested in ThreadFix support for a new framework, please let us know! User feedback can help us to prioritize features.
 
@@ -283,6 +291,7 @@ This method sets parameters for the Hybrid Analysis Mapping ThreadFix functional
 * URL : /rest/applications/{appId}/setWaf?wafId={wafId} (ex. /rest/applications/67/setWaf?wafId=3)
 * Method : POST
 * Parameters : wafId (Integer)
+* Restricted : true
 
 This method sets the application's WAF to the WAF with the specified ID and returns the JSON for the application.
 
@@ -291,6 +300,7 @@ This method sets the application's WAF to the WAF with the specified ID and retu
 * URL : /rest/applications/{appId}/addUrl (ex. /rest/applications/13/addUrl)
 * Method : POST
 * Parameters : url (String in URL format)
+* Restricted : false
 
 This method sets the application's URL. You can also do this in the application creation method.
 
@@ -373,6 +383,7 @@ This method sets the application's URL. You can also do this in the application 
 * URL : /rest/applications/{appId}/upload (ex. /rest/applications/6/upload)
 * Method : POST
 * Parameters : file (file contents)
+* Restricted : false
 
 Uploads and processes the scan, then returns its JSON.
 
@@ -406,6 +417,7 @@ The methods in this section all return the following format unless otherwise spe
 URL : /rest/wafs/new
 Method : POST
 Parameters : name (String), type (String, one of "mod_security", "Snort", "Imperva SecureSphere", "F5 BigIP ASM", "DenyAll rWeb")
+* Restricted : true
 
 Creates a WAF with the given type and returns its JSON.
 
@@ -414,12 +426,14 @@ Creates a WAF with the given type and returns its JSON.
 By ID:
 * URL : /rest/wafs/{wafId} (ex. /rest/wafs/3)
 * Method : GET
+* Restricted : false
 
 This method looks up a waf using the given ID. When given an invalid ID, the JSON object's success field will be set to false and an error message will be in the message field.
 
 By Name: 
 * URL : /rest/wafs/lookup?name={name} (ex. /rest/wafs/lookup?name=TestWaf1)
 * Method : GET
+* Restricted : false
 
 This method looks up a waf using the given name. When given an invalid name, the JSON object's success field will be set to false and an error message will be in the message field.
 
@@ -427,6 +441,7 @@ This method looks up a waf using the given name. When given an invalid name, the
 
 * URL : /rest/wafs
 * Method : GET
+* Restricted : false
 
 This method will retrieve a list of all of the WAFs present in ThreadFix. The format is as follows.
 
@@ -462,8 +477,9 @@ This method will retrieve a list of all of the WAFs present in ThreadFix. The fo
 
 ### Rules
 
-URL : /rest/wafs/{wafId}/rules/app/{appId} (ex. /rest/wafs/3/rules/app/3 or /rest/wafs/5/rules/app/-1)
-Method : GET
+* URL : /rest/wafs/{wafId}/rules/app/{appId} (ex. /rest/wafs/3/rules/app/3 or /rest/wafs/5/rules/app/-1)
+* Method : GET
+* Restricted : true
 
 This method returns the WAF rule text for one or all of the applications in a WAF. If the appId is -1 it will get rules for all apps. If the appId is a valid application ID, rules will be generated for that application. Otherwise, an error will be returned. The format is as follows.
 
@@ -481,6 +497,7 @@ This method returns the WAF rule text for one or all of the applications in a WA
 * URL : /rest/vulnerabilities
 * Method : POST
 * Parameters: Binds to [VulnerabilitySearchParameters](https://github.com/denimgroup/threadfix/blob/2.1M1/threadfix-entities/src/main/java/com/denimgroup/threadfix/data/entities/VulnerabilitySearchParameters.java)
+* Restricted : false
 
 The Vulnerability Search feature exposes lots of filtering functionality through the REST interface. 
 
