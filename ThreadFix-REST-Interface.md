@@ -47,21 +47,21 @@ The resulting JAR will be in the folder threadfix-cli/target. Add the JAR to you
 
 The JSON returned from these methods can be found at https://github.com/denimgroup/threadfix/wiki/Command-Line-Interface. We are actively working to finalize the method return format for ThreadFix 2.1, so the returned JSON may change. 
 
-| Restricted | Method Name | HTTP Method | Path | POST Parameters | Returns |
-| :------------- | :------------- |:-------------| :-----------------| :----| :-----------------|
-| | Team Index | GET|  /rest/teams/ | |Array of active Teams |
-| ✔ | New Team | POST | /rest/teams/new | name | Newly created Team with the supplied name |
-| | Team Detail | GET | /rest/teams/{team ID} | | Requested Team |
-| ✔ | New Application | POST | /rest/teams/{team ID}/applications/new | name, url | New Application with the supplied Team, Name, and URL |
-| | Application Detail | GET | /rest/teams/{team ID}/applications/{app ID} | | Requested Application |
-| | Upload Scan | POST | /rest/teams/{team ID}/applications/{app ID} | file | Scan generated from parsing the given file in the channel |
-| ✔ | Set WAF | POST | /rest/teams/{team ID}/applications/{app ID}/setWaf | wafId | Returns the WAF. Sets the WAF of the specified Application.|
-| | WAF Index | GET | /rest/wafs/ | | Array of existing WAFs |
-| ✔ | New WAF | POST | /rest/wafs/new | name, type (WAF type name) | New WAF with the given name and WAF type |
-| | WAF Detail | GET | /rest/wafs/{WAF ID} | | Requested WAF |
-| ✔ | Get WAF Rules | GET | /rest/wafs/{WAF ID}/rules | | Array of WAF Rules for requested WAF |
-| ✔ | Upload WAF Log | POST | /rest/wafs/{WAF ID}/uploadLog | file | List of parsed Security Events from Log |
-| | Add Manual Finding | POST | /rest/teams/{teamId}/applications/{appId}/addFinding | isStatic, vulnType, severity, nativeId, parameter, filePath, column, lineText, lineNumber, fullUrl, path | JSON for the new Finding |
+| Method Name | HTTP Method | Path | POST Parameters | Returns |
+| :------------- |:-------------| :-----------------| :----| :-----------------|
+| Team Index | GET|  /rest/teams/ | |Array of active Teams |
+| New Team | POST | /rest/teams/new | name | Newly created Team with the supplied name |
+| Team Detail | GET | /rest/teams/{team ID} | | Requested Team |
+| New Application | POST | /rest/teams/{team ID}/applications/new | name, url | New Application with the supplied Team, Name, and URL |
+| Application Detail | GET | /rest/teams/{team ID}/applications/{app ID} | | Requested Application |
+| Upload Scan | POST | /rest/teams/{team ID}/applications/{app ID} | file | Scan generated from parsing the given file in the channel |
+| Set WAF | POST | /rest/teams/{team ID}/applications/{app ID}/setWaf | wafId | Returns the WAF. Sets the WAF of the specified Application.|
+| WAF Index | GET | /rest/wafs/ | | Array of existing WAFs |
+| New WAF | POST | /rest/wafs/new | name, type (WAF type name) | New WAF with the given name and WAF type |
+| WAF Detail | GET | /rest/wafs/{WAF ID} | | Requested WAF |
+| Get WAF Rules | GET | /rest/wafs/{WAF ID}/rules | | Array of WAF Rules for requested WAF |
+| Upload WAF Log | POST | /rest/wafs/{WAF ID}/uploadLog | file | List of parsed Security Events from Log |
+| Add Manual Finding | POST | /rest/teams/{teamId}/applications/{appId}/addFinding | isStatic, vulnType, severity, nativeId, parameter, filePath, column, lineText, lineNumber, fullUrl, path | JSON for the new Finding |
 
 
 # 2.1 Official API
