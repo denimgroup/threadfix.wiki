@@ -11,7 +11,9 @@ Denim Group would like recognize the following organizations and individuals for
 
 ## Individual Contributors
 
-  * [**Automation Domination**] (https://github.com/automationdomination), Brandon Spruth
+  * Brandon Spruth, [**Automation Domination**] (https://github.com/automationdomination)
+
+  * [**Bob Rich**] (https://github.com/bobrich)
 
 ## Vendor Partners
 
