@@ -2,13 +2,13 @@ This page is a simple demo that walks through basic ThreadFix functionality and 
 
 ## First steps 
 
-After downloading the zip file, getting ThreadFix running is easy. Simply click on the Threadfix.bat icon in Windows, or, if you are on a UNIX-based (Linux, OS X, etc) system, navigate to the folder and execute "bash threadfix.sh"
+After downloading the zip file, getting ThreadFix running is easy. Simply click on the `threadfix.bat` icon in Windows, or, if you are on a UNIX-based (Linux, OS X, etc) system, navigate to the folder and execute `bash threadfix.sh`.
 
-If you are already running a server on port 8080, you can edit the port Threadfix uses by going into the server.xml file in the tomcat distribution (it’s at /tomcat/conf/server.xml) and editing the port parameter in the Connector tag.
+If you are already running a server on port 8080, you can edit the port ThreadFix uses by going into the `server.xml` file in the Tomcat distribution (it’s at `/tomcat/conf/server.xml`) and editing the port parameter in the Connector tag.
 
 ### SSL Certificate 
 
-Once Threadfix is up and running, go to http://localhost:8080/threadfix in a web browser. Your browser will present a warning screen about the SSL certificate. ThreadFix generates a unique SSL certificate when it first starts up. You need to add the certificate to your list of trusted certificates to continue. 
+Once ThreadFix is up and running, go to http://localhost:8080/threadfix in a web browser. Your browser will present a warning screen about the SSL certificate. ThreadFix generates a unique SSL certificate when it first starts up. You need to add the certificate to your list of trusted certificates to continue. 
 
 ![firefox-untrusted-connection.PNG](http://wiki.threadfix.googlecode.com/git/firefox-untrusted-connection.PNG)
 
@@ -32,7 +32,7 @@ Once you get past the SSL certificate, you can log in with the username “user�
 ![0CreateanewUser.png](http://wiki.threadfix.googlecode.com/git/0CreateanewUser.png)
 # Demo 
 
-In this demo, we’ll walk through a simulated use of Threadfix, using the scans included in the zip distribution. The scans came from the PHP demo site, which was developed as an intentionally vulnerable web application to test automated patching.
+In this demo, we’ll walk through a simulated use of ThreadFix, using the scans included in the zip distribution. The scans came from the PHP demo site, which was developed as an intentionally vulnerable web application to test automated patching.
 
 ## ThreadFix Configuration
 
@@ -126,7 +126,7 @@ Click one of the Vulnerabilities attached to the Defect. It should have a date i
 ![15.png](http://wiki.threadfix.googlecode.com/git/15.png)
 ## Importing Defect Status from the Defect Tracker 
 
-Threadfix can also import the closed or open status of the defect from the Defect Tracker. Let’s close the bug in our tracker.
+ThreadFix can also import the closed or open status of the defect from the Defect Tracker. Let’s close the bug in our tracker.
 
 ![14.png](http://wiki.threadfix.googlecode.com/git/14.png)
 To import changes, click “Update Defect Status” from the Application page.
@@ -136,17 +136,17 @@ This link redirects to the Open Jobs page. Click back to the Application and bac
 ![16.png](http://wiki.threadfix.googlecode.com/git/16.png)
 ## Conclusion
 
-That was a walkthrough of most of the basic functionality of Threadfix. There were a few areas that weren’t shown:
+That was a walkthrough of most of the basic functionality of ThreadFix. There were a few areas that weren’t shown:
 * Reporting
-* [Threadfix REST interface] (https://github.com/denimgroup/threadfix/wiki/Threadfix-REST-Interface)
+* [ThreadFix REST interface] (https://github.com/denimgroup/threadfix/wiki/Threadfix-REST-Interface)
 * [User management] (https://github.com/denimgroup/threadfix/wiki/Permission-System) 
 
 -----
 ##If you're interested in another topic, here are some links:   
 
- * Supported Threadfix [Dynamic Scanners] (https://github.com/denimgroup/threadfix/wiki/Dynamic-Scanners), [Static Scanners] (https://github.com/denimgroup/threadfix/wiki/Static-Scanners), [Remote Providers] (https://github.com/denimgroup/threadfix/wiki/Remote-Providers)
- * Supported Threadfix [Software Defect Trackers] (https://github.com/denimgroup/threadfix/wiki/Software-Defect-Trackers)
- * Supported Threadfix [WAF Types] (https://github.com/denimgroup/threadfix/wiki/WAF-Types)
+ * Supported ThreadFix [Dynamic Scanners] (https://github.com/denimgroup/threadfix/wiki/Dynamic-Scanners), [Static Scanners] (https://github.com/denimgroup/threadfix/wiki/Static-Scanners), [Remote Providers] (https://github.com/denimgroup/threadfix/wiki/Remote-Providers)
+ * Supported ThreadFix [Software Defect Trackers] (https://github.com/denimgroup/threadfix/wiki/Software-Defect-Trackers)
+ * Supported ThreadFix [WAF Types] (https://github.com/denimgroup/threadfix/wiki/WAF-Types)
  * ThreadFix Plugins: [Zap Plugin](Zap-Plugin), [Burp Plugin] (Burp-Plugin), [Eclipse IDE Plugin] (Eclipse-IDE-Plugin), [IntelliJ IDEA Plugin] (IntelliJ-IDEA-Plugin)   
- * Threadfix [Vulnerability Merging] (https://github.com/denimgroup/threadfix/wiki/Vulnerability-Merging)
- * Threadfix [Vulnerability Format] (https://github.com/denimgroup/threadfix/wiki/Vulnerability-Format)
+ * ThreadFix [Vulnerability Merging] (https://github.com/denimgroup/threadfix/wiki/Vulnerability-Merging)
+ * ThreadFix [Vulnerability Format] (https://github.com/denimgroup/threadfix/wiki/Vulnerability-Format)
