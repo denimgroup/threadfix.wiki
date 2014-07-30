@@ -30,12 +30,3 @@ by **Robert Lemos**, Dark Reading
  * [ThreadFix: Open source defect management tool speeds security vulnerability fixes] (http://searchsoftwarequality.techtarget.com/news/2240163371/ThreadFix-Open-source-defect-management-tool-speeds-security-vulnerability-fixes) by **Jan Stafford** and **Melanie Webb** of Software Software Quality
 
  * [ThreadFix Is New OpenSource Way To Fix Application Vulnerabilities] (http://www.toolsjournal.com/integrations-articles/item/865-threadfix-is-new-opensource-way-to-fix-application-vulnerabilities) by [**Sudheer Raju**] (http://www.toolsjournal.com/itemlist/user/71-sudheerraju) of Tools Journal
-
-----
-### If you're interested in another topic, here are some links:   
- * Supported Threadfix [Dynamic Scanners] (https://github.com/denimgroup/threadfix/wiki/Dynamic-Scanners), [Static Scanners] (https://github.com/denimgroup/threadfix/wiki/Static-Scanners), [Remote Providers] (https://github.com/denimgroup/threadfix/wiki/Remote-Providers)
- * Supported Threadfix [Software Defect Trackers] (https://github.com/denimgroup/threadfix/wiki/Software-Defect-Trackers)
- * Supported Threadfix [WAF Types] (https://github.com/denimgroup/threadfix/wiki/WAF-Types)
- * ThreadFix Plugins: [Zap Plugin](Zap-Plugin), [Burp Plugin] (Burp-Plugin), [Eclipse IDE Plugin] (Eclipse-IDE-Plugin), [IntelliJ IDEA Plugin] (IntelliJ-IDEA-Plugin)   
- * Threadfix [Vulnerability Merging] (https://github.com/denimgroup/threadfix/wiki/Vulnerability-Merging)
- * Threadfix [Vulnerability Format] (https://github.com/denimgroup/threadfix/wiki/Vulnerability-Format)
