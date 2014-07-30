@@ -36,7 +36,7 @@ In this demo, we’ll walk through a simulated use of ThreadFix, using the scans
 
 ## ThreadFix Configuration
 
-We will start by setting up an Application with a WAF and a Defect Tracker. The Defect Tracker portion of the demo requires a defect tracker installation, but if you don’t have one, you can skip that part. After the Application is set up, we’ll upload scans that were conducted without a WAF in place. Then we’ll generate WAF rules and upload a sample log to the WAF, and upload scans that were conducted with the WAF rules in place. We’ll also package and export a bug to the Defect Tracker, then change bug statuses in the tracker and import the current bug status back to Threadfix.
+We will start by setting up an Application with a WAF and a Defect Tracker. The Defect Tracker portion of the demo requires a defect tracker installation, but if you don’t have one, you can skip that part. After the Application is set up, we’ll upload scans that were conducted without a WAF in place. Then we’ll generate WAF rules and upload a sample log to the WAF, and upload scans that were conducted with the WAF rules in place. We’ll also package and export a bug to the Defect Tracker, then change bug statuses in the tracker and import the current bug status back to ThreadFix.
 
 ### Configuring a WAF
 
@@ -97,7 +97,7 @@ After the rules generate, the “WAF Rules:” section should look like this. To
 
 ## Uploading WAF Log 
 
-Next we will upload the sample WAF log. This is a log the WAF keeps of incoming requests that match rules. It has a lot of information in it. Threadfix reads the default log format for Snort and mod_security. Any other formats might produce strange results. Click the “Browse…” button by the Log File: label and pick the file mod-security-log.txt. Click “Upload File” and you should get a screen like this:
+Next we will upload the sample WAF log. This is a log the WAF keeps of incoming requests that match rules. It has a lot of information in it. ThreadFix reads the default log format for Snort and mod_security. Any other formats might produce strange results. Click the “Browse…” button by the Log File: label and pick the file mod-security-log.txt. Click “Upload File” and you should get a screen like this:
 
 ![10.99generateWafrules.png](http://wiki.threadfix.googlecode.com/git/10.99generateWafrules.png)
 At the bottom there is a “Continue” button which will take you back to the WAF. From the WAF page, you can look at the results of the upload in a more compact format. Click one of the links under the “WAF Rule Statistics” heading and you will be able to browse the log entries for that rule, and look at individual entries by clicking on the links.

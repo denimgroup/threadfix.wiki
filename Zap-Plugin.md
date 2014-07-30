@@ -1,4 +1,4 @@
-This will be a walkthrough of the Threadfix Plugin for OWASP ZAP. To get the most out of the OWASP ZAP plugin, you must first configure applications in ThreadFix for Hybrid Analysis Mapping. For more information about configuring applications for HAM, see the [HAM configuration page](https://github.com/denimgroup/threadfix/wiki/Hybrid-Analysis-Mapping-Configuration)
+This will be a walkthrough of the ThreadFix Plugin for OWASP ZAP. To get the most out of the OWASP ZAP plugin, you must first configure applications in ThreadFix for Hybrid Analysis Mapping. For more information about configuring applications for HAM, see the [HAM configuration page](https://github.com/denimgroup/threadfix/wiki/Hybrid-Analysis-Mapping-Configuration)
 
 -----
 
@@ -10,25 +10,25 @@ Install and Launch
 
 ![1_zapMain.png](http://wiki.threadfix.googlecode.com/git/1_zapMain.png)
 
-# Install Threadfix Plugin 
+# Install ThreadFix Plugin 
 
 
 ![9_zaploadon.png](http://wiki.threadfix.googlecode.com/git/9_zaploadon.png)
 
 Go to File > Load Add-On File > choose threadfix-release-1.zap
 
-Notice under the Tools menu there are two new Threadfix options:
- * Threadfix: Export Scan
- * Threadfix: Import Endpoints
+Notice under the Tools menu there are two new ThreadFix options:
+ * ThreadFix: Export Scan
+ * ThreadFix: Import Endpoints
 
-If Threadfix menus are not present, restart Zap.
+If ThreadFix menus are not present, restart Zap.
 
 ![10_zaptools.png](http://wiki.threadfix.googlecode.com/git/10_zaptools.png)
 
 
 ---------------------------------------
 
-# Threadfix: Import Endpoints 
+# ThreadFix: Import Endpoints 
 
 In order to continue make sure of the following:
  * Team is setup and an Application is setup
@@ -39,11 +39,11 @@ If not check the [getting started](https://github.com/denimgroup/threadfix/wiki/
 
 ![2_zapimportEnd.png](http://wiki.threadfix.googlecode.com/git/2_zapimportEnd.png)
 
-Choose Threadfix: Import Endpoints
+Choose ThreadFix: Import Endpoints
 
-This will bring up the menu above, fill in the URL for Threadfix and an API key from Threadfix
+This will bring up the menu above, fill in the URL for ThreadFix and an API key from ThreadFix
 
-Choose the Application in Threadfix you would like to get endpoints from
+Choose the Application in ThreadFix you would like to get endpoints from
 
 Provide the URL for the application
 
@@ -59,22 +59,22 @@ Once the spider is done choose the Active Scan tab and select the site you would
 
 Zap will begin the scan and the bar indicator will show you the progress of the scan
 
-Once it is complete you can export the scan to Threadfix
+Once it is complete you can export the scan to ThreadFix
 
 
-# Threadfix: Export Scan 
+# ThreadFix: Export Scan 
 
 ![5_zapexportScan.png]( http://wiki.threadfix.googlecode.com/git/5_zapexportScan.png)
 
-In order to export the scan done by Zap go to Tools > Threadfix: Export Scan
+In order to export the scan done by Zap go to Tools > ThreadFix: Export Scan
 
 Fill out the URL and API key fields
 
-Choose the application from Threadfix
+Choose the application from ThreadFix
 
 ![7_zapscanUpload.png](http://wiki.threadfix.googlecode.com/git/7_zapscanUpload.png)
 
-Threadfix will take the scan from Zap and upload it.
+ThreadFix will take the scan from Zap and upload it.
 
 ![8_zapshowscan.png](http://wiki.threadfix.googlecode.com/git/8_zapshowscan.png)
 

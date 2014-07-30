@@ -57,7 +57,7 @@ There are probably vulnerability types that we have not seen. If this importer m
 
 This importer works with scans from the Fortify 3.5 FPR format.
 
-Threadfix accepts the Fortify FPR format as input.
+ThreadFix accepts the Fortify FPR format as input.
 
 https://www.fortify.com/
 
@@ -71,7 +71,7 @@ The CAT.NET importer is constructed from one scan. There are only 8 types found 
 
 The CAT.NET version works with scans from the 1.1.1.9 release of CAT.NET.
 
-Threadfix accepts the CAT.NET XML format as input.
+ThreadFix accepts the CAT.NET XML format as input.
 
 http://www.microsoft.com/download/en/details.aspx?id=19968
 

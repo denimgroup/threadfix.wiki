@@ -25,7 +25,7 @@ by **Robert Lemos**, Dark Reading
 
 **Sept 17, 2012**
 
- * [Open Source Vulnerability Management Software Threadfix Ready for Production Use] (http://www.cio.com/article/716358/Open_Source_Vulnerability_Management_Software_Threadfix_Ready_for_Production_Use?taxonomyId=3089) by **Lucian Constantin** of CIO.com
+ * [Open Source Vulnerability Management Software ThreadFix Ready for Production Use] (http://www.cio.com/article/716358/Open_Source_Vulnerability_Management_Software_Threadfix_Ready_for_Production_Use?taxonomyId=3089) by **Lucian Constantin** of CIO.com
 
  * [ThreadFix: Open source defect management tool speeds security vulnerability fixes] (http://searchsoftwarequality.techtarget.com/news/2240163371/ThreadFix-Open-source-defect-management-tool-speeds-security-vulnerability-fixes) by **Jan Stafford** and **Melanie Webb** of Software Software Quality
 

@@ -30,7 +30,7 @@ _Note: All three components must be in the same directory for the scan agent to 
 
 #Usage
 
-## Configure Threadfix
+## Configure ThreadFix
 
 `java -jar scanagent.jar -s`
 
