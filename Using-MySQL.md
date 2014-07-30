@@ -1,4 +1,4 @@
-Describes switching the ThreadFix database to MySQL
+Describes switching the ThreadFix database from [the default] HSQL to MySQL
 
 #  Introduction 
 
