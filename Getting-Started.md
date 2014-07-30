@@ -78,10 +78,11 @@ Pick one, then pick the WAF from the WAF drop down, and submit the form.
 
 ## Uploading First Round of Scans 
 
-Now that we have an Application, we need to add some Application Channels so that we can upload the scans. To do this, click “Action” drop down menu and choose “Upload Scan”. Threadfix not longer needs you to specify a channel and will auto detect the correct channel. Click the “Browse…” button and choose skipfish-demo-site.zip from the “test-scans” folder. Then click “Upload Scan”.
+Now that we have an Application, let's now upload scan results. To do this, click “Action” drop down menu and choose “Upload Scan”. Click the “Browse…” button and choose skipfish-demo-site.zip from the “test-scans” folder. Then click “Upload Scan”.
 
 ![9uploadscan.png](http://wiki.threadfix.googlecode.com/git/9uploadscan.png)
-You should be redirected to the Application page with a notice about the scan processing. Now it’s time to upload the first w3af scan. The process is identical. Click “Upload Scan”, then “Add Another Channel” link to add the w3af channel, then pick w3af-demo-site.xml and “Upload Scan”. Once that scan is also uploaded, the Application page should look like this:
+
+You should be redirected to the Application page with a notice about the scan processing. Now it’s time to upload the first w3af scan. The process is identical. Click “Upload Scan”, click the “Browse…” button and choose the w3af-demo-site.xml file and hit “Upload Scan”. Once that scan is also uploaded, the Application page should look like this:
 
 ![9.5.png](http://wiki.threadfix.googlecode.com/git/9.5.png)
 
@@ -102,14 +103,16 @@ Next we will upload the sample WAF log. This is a log the WAF keeps of incoming 
 At the bottom there is a “Continue” button which will take you back to the WAF. From the WAF page, you can look at the results of the upload in a more compact format. Click one of the links under the “WAF Rule Statistics” heading and you will be able to browse the log entries for that rule, and look at individual entries by clicking on the links.
 
 ![11securityEventDetails.png](http://wiki.threadfix.googlecode.com/git/11securityEventDetails.png)
+
 ## Second Round of Scans 
 
 Let’s assume that the WAF rules have been put into place with blocking directives and we’ve run scans again with w3af and skipfish. Let’s upload those results. Navigate to your Application page and upload skipfish-demo-site-2.zip and w3af-demo-site-2.xml. Your Application page should look like this:
 
 ![12apppage.png](http://wiki.threadfix.googlecode.com/git/12apppage.png)
-## Uploading to the Defect Tracker 
 
-18 of those vulnerabilities were no longer picked up by the scanner. However, we still have a CSRF vulnerability present. Let’s export this as a bug into Bugzilla (or Jira, if you’ve set up Jira instead). Click “Submit Defects” under the Vulnerabilities table. There are a variety of options here. Write a short summary for the bug, then use the filter and “Select All” checkbox to select just the CSRF bugs.
+## Defect Tracker Integration 
+
+18 of those vulnerabilities were no longer picked up by the scanner. However, we still have a CSRF vulnerability present. Let’s export this as a bug into Bugzilla -- [or one of the 5 supported defect trackers](https://github.com/denimgroup/threadfix/wiki/Software-Defect-Trackers). Click “Submit Defects” under the Vulnerabilities table. There are a variety of options here. Write a short summary for the bug, then use the filter and “Select All” checkbox to select just the CSRF bugs.
 
 ![12submitDefect.png](http://wiki.threadfix.googlecode.com/git/12submitDefect.png)
 Once you have the CSRF vulns selected, click “Add Defect”. Then head over to your Defect Tracker (or find the Defect link on the Application page and click the auto-generated link there) and confirm that the defect has exported successfully. 
