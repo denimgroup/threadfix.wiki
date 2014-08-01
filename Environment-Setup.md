@@ -49,6 +49,37 @@ git clone https://github.com/denimgroup/threadfix.git
 
 This will create a folder named threadfix in the current directory that contains ThreadFix source code.
 
+## IntelliJ IDEA Setup Instructions
+
+1.  *Import the ThreadFix project.*
+
+    1.  From the "File" menu, select, "Import Project". Navigate to the root 
+        `threadfix` directory, and select, "`pom.xml`". 
+
+2.  *Configure the Tomcat deployment.*
+
+    1.  From the "Run" menu, select, "Edit Configurations." 
+    2.  Create a new Local Tomcat Server.
+    3.  Click the "Configure" button to the right of the Application Server 
+        dropdown.
+    4.  Create a new Tomcat application server, and set Tomcat Home to the 
+        location where you installed Tomcat. Click "OK".
+    5.  Select the Tomcat application server you just configured in the 
+        Application Server dropdown.
+    6.  In the "Deployment" tab, add the `threadfix:war` artifact, and set the
+        Application Context to `/threadfix`.
+
+3.  *Configure the database.*
+
+    1.  Open the `src/main/resources/jdbc.properties` file, located under the
+        `threadfix-main` module.
+    2.  Change the `hibernate.hbm2ddl.auto` property to "`create`".
+    
+4.  *Starting the server.*
+
+    1.  From the "Run" menu, select, "Run...".
+    2.  Select the Tomcat application server you created earlier.
+
 ###  Importing the code to Spring 
 
 In Spring Source Toolsuite: 
