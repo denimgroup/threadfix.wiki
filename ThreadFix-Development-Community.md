@@ -2,7 +2,7 @@ Denim Group would like recognize the following organizations and individuals for
 
 ## Contributing Organizations
 
-![autodom](https://cloud.githubusercontent.com/assets/6164841/3780229/b75648ac-198a-11e4-81b8-759eb1b23048.png)
+![autodom](https://cloud.githubusercontent.com/assets/6164841/3780240/cab00adc-198a-11e4-9860-feebe6b42f36.png)
 
   * [**Automation Domination**] (https://github.com/automationdomination)
 
