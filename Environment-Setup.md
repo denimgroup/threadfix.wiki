@@ -141,4 +141,4 @@ Good luck! Please log any bugs to the GitHub issue tracker:
 
 And please join the ThreadFix Google Group to post issues and request technical
 support:
-[https://groups.google.com/forum/#forum/threadfix](https://github.com/denimgroup/threadfix/issues?state=open)
+[https://groups.google.com/forum/#forum/threadfix](https://groups.google.com/forum/#forum/threadfix)
