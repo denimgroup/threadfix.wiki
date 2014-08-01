@@ -2,6 +2,11 @@ Denim Group would like recognize the following organizations and individuals for
 
 ## Contributing Organizations
 
+![autodom](https://cloud.githubusercontent.com/assets/6164841/3780162/2a6e1e7e-198a-11e4-89ce-7c9f1b40603f.png)
+
+  * Brandon Spruth, [**Automation Domination**] (https://github.com/automationdomination)
+  * Christopher Baek, [**Automation Domination**] (https://github.com/automationdomination)
+
 [[https://raw2.github.com/denimgroup/threadfix/2.1/docs/wiki/img/axway_logo_650x260.png]]
   * [**Axway Inc.**] (http://www.axway.com/), a market leader in governing the flow of data, is a global software and services company with more than 11,000 public and private-sector customers in 100 countries. For more than a decade, Axway has empowered the world’s top organizations with proven solutions that help manage business-critical interactions through the exchange of data flowing across the enterprise, B2B communities, the cloud and mobile devices.
 
