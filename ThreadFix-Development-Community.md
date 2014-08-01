@@ -11,7 +11,7 @@ Denim Group would like recognize the following organizations and individuals for
 
 ## Individual Contributors
 
-![autodom](https://cloud.githubusercontent.com/assets/6164841/3780148/f167f1b8-1989-11e4-9ae7-c4a317d652f1.png)
+![autodom](https://cloud.githubusercontent.com/assets/6164841/3780162/2a6e1e7e-198a-11e4-89ce-7c9f1b40603f.png)
 
   * Brandon Spruth, [**Automation Domination**] (https://github.com/automationdomination)
   * Christopher Baek, [**Automation Domination**] (https://github.com/automationdomination)
