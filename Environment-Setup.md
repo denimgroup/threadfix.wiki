@@ -1,45 +1,29 @@
-Windows and OS X setup of the ThreadFix project development environment
+# Introduction
 
-##  Introduction
+This page describes the steps for configuring the ThreadStrong development
+environment under Windows and OS X. Linux environment setup has not been 
+tested with these steps, but should be similar to OS X. 
 
-Environment setup for ThreadFix in a Windows environment with notes on Mac OS X setup. Linux environments should be similar to OS X, but has not been tested with this set of steps.
+#  Setup and Configuration 
 
-<wiki:toc max_depth="2" />
+##  Downloads 
 
-##  Setup and Configuration 
+To compile ThreadFix, download and install the following dependencies:
 
-###  Downloads 
+ *  *Java JDK 7:* ThreadFix currently does not support Java 8. Be sure to 
+    download the Java 7 JDK. [Download](http://www.oracle.com/technetwork/java/javase/downloads/index.html).
+ *  *Apache Tomcat 7:* [Download](http://tomcat.apache.org/download-70.cgi).
+ *  *Maven:* [Download](http://maven.apache.org/download.cgi).
+  
+It is recommended that you download and install one of these IDE's, as it will
+simplify compilation and development:
 
-We recommend downloading the following items:
-
-  * Java JDK 7
-  * Spring Source Tool Suite (3.5 as of this writing)
-  * Tomcat 7 server
-  * Git (Git for Windows client and Git Bash on Windows)
-  * Maven
-
-The Java JDK can be found here: 
-http://www.oracle.com/technetwork/java/javase/downloads/index.html
-
-Java 7 is recommended for all users as Java 6 has hit end-of-life.
-
-The Spring Source Tool Suite download will be at their website: 
-http://spring.io/tools
-
-STS requires a JDK upon installation.
-
-Tomcat 7 is here:
-http://tomcat.apache.org/download-70.cgi
-
-Git for Windows is here:
-http://code.google.com/p/msysgit/downloads/list
-
-Maven is here:
-http://maven.apache.org/download.cgi
-
-Vanilla settings for all of these programs should work.
-
-###  Cloning the Git repository
+ *  *IntelliJ IDEA, Ultimate Edition:* The Community Edition of IntelliJ IDEA 
+    does not support web development, and will not work with these instructions.
+    [Download/Purchase](http://www.jetbrains.com/idea/).
+ *  *Spring Tool Suite:* [Download](http://spring.io/tools).
+  
+##  Cloning the Git repository
 
 From the command line (using Git bash if necessary), run the following command:
 
@@ -47,14 +31,21 @@ From the command line (using Git bash if necessary), run the following command:
 git clone https://github.com/denimgroup/threadfix.git
 ```
 
-This will create a folder named threadfix in the current directory that contains ThreadFix source code.
+This will create a directory named `threadfix` in the current directory that 
+contains ThreadFix source code.
 
 ## IntelliJ IDEA Setup Instructions
 
 1.  *Import the ThreadFix project.*
 
-    1.  From the "File" menu, select, "Import Project". Navigate to the root 
-        `threadfix` directory, and select, "`pom.xml`". 
+    1.  From the "File" menu, select, "Import Project".
+    2.  Navigate to the root `threadfix` directory, and select, "`pom.xml`".
+    3.  Click "Next" on the first two pages.
+    4.  On the Java SDK page, select the JDK that you downloaded earlier. If 
+        Java 7 JDK does not appear as an option, click the green "+" button 
+        in the top-left corner, and add a new JDK. You will need to select 
+        the location where you installed Java 7. Finally, click, "Next".
+    5.  Set the project name and path, then click, "Finish".
 
 2.  *Configure the Tomcat deployment.*
 
@@ -78,52 +69,42 @@ This will create a folder named threadfix in the current directory that contains
 4.  *Starting the server.*
 
     1.  From the "Run" menu, select, "Run...".
-    2.  Select the Tomcat application server you created earlier.
+    2.  Select the Tomcat application server you created earlier. IntelliJ 
+        will compile and deploy ThreadFix.
+    
+## Spring Tool Suite Setup Instructions
 
-###  Importing the code to Spring 
+1.  *Import the ThreadFix project.*
 
-In Spring Source Toolsuite: 
-  * Click File/Import... and select Maven / Existing Maven Projects
-  * Click Next 
-  * Select the "threadfix" folder from the previous step
-  * Leave all of the checkboxes selected and click Finish
+    1.  Click "File/Import..." and select "Maven / Existing Maven Projects".
+    2.  Click "Next".
+    3.  Select the `threadfix` directory.
+    4.  Leave all of the check boxes selected, and click, "Finish".
 
-You will see a bunch of errors. Wait until the workspace builds.
+    You will see a bunch of errors. These will be resolved in the next steps.
+    
+2.  *Compile and download dependencies.*
 
-### Compile with Maven
+    1.  Right click the `master-pom` project and select Maven | Update Project.
+    2.  In the dialog that pops up, click "OK" and wait for the workspace to 
+        build.
 
-In Spring Source Toolsuite:
+3.  *Configure the database.*
 
-  * Right click the master-pom project and select Maven > Update Project
-  * In the dialog that pops up, click OK and wait for the workspace to build.
+    1.  Open the `src/main/resources/jdbc.properties` file.
+    2.  Change the `hibernate.hbm2ddl.auto` property to "`create`".
+    
+4.  *Configure the Tomcat deployment.*
 
-###  Set up the database 
-
-* In Spring, select the file src/main/resources/threadfix-backup.script. Copy it. 
-* Find the location on your filesystem where Spring is installed. On our Windows installation, it was C:\Program Files\springsource\sts-3.5.0.RELEASE. On our Mac OS X installation, it was /Applications/springsource/sts-3.5.0.RELEASE/STS.app/Contents/MacOS
-* Create a folder named database in the sts-3.5.0.RELEASE folder.
-* Copy the threadfix-backup.script file into that folder, then rename it to threadfix.script.
-
-**If these steps don't work or you aren't on a Windows machine, try these steps:**
-
-* Open src/main/resources/jdbc.properties
-* Edit line 10 and replace “update” with “create”
-* Start the server
-
-You may need to edit the time limit for starting the server if it doesn’t finish. You’ll also want to change it back to update after this initial creation.
-
-###  Importing / starting the server 
-
-Only a few more steps:
-* In the Server window on the bottom left, click "No servers are available. Click this link to create a new server..."
-* Select Apache / Tomcat v7.0 server
-* Click Next
-* Select the folder where tomcat is under Tomcat installation directory
-* Click Next
-* Select threadfix(threadfix-main) from the list on the left
-* Click Add
-* Click Finish
-* Select the Tomcat server and click the play button in the server panel
+    1.  In the Server window on the bottom left, click "No servers are
+        available. Click this link to create a new server..." 
+    2.  Select "Apache / Tomcat v7.0" server, and click "Next".
+    3.  Select the directory where Tomcat is under "Tomcat Installation 
+        Directory". Then, click "Next".
+    4.  Select `threadfix(threadfix-main)` from the list on the left. Click, 
+        "Add".
+    5.  Click, "Finish".
+    6.  Select the Tomcat server and click the play button in the server panel.
 
 ##  Post-Configuration 
 
@@ -131,27 +112,33 @@ Only a few more steps:
 
 In a web browser, navigate to 
 
-http://localhost:8080/threadfix/login.jsp
+[http://localhost:8080/threadfix/login.jsp](http://localhost:8080/threadfix/login.jsp)
 
 If you don't see a login screen with the ThreadFix logo, something went wrong.
 
 Try to log in with the credentials:
 
-  * Username : user
-  * Password : password
+  * Username: `user`
+  * Password: `password`
 
-If you don't get an error message, then your database is also set up correctly and you have set up ThreadFix correctly. The first item of business is to delete the "user" account and create one for yourself and anyone else who is using the system. To add a new user, click the “Configuration” link in the header bar, then “Manage Users,” then “Add User,” pick a name and password, and submit the form. To delete the user “user”, click the “Configuration” link in the header bar, then “Manage Users,” then the name in table “user,” then “Delete." 
+If you don't get an error message, then your database is also set up correctly
+and you have set up ThreadFix correctly. The first item of business is to delete
+the "user" account and create one for yourself and anyone else who is using the
+system. To add a new user, click the “Configuration” link in the header bar, then
+“Manage Users,” then “Add User,” pick a name and password, and submit the form.
+To delete the user “user”, click the “Configuration” link in the header bar, then
+“Manage Users,” then the name in table “user,” then “Delete." 
 
-For more discussion on user management, see the PermissionsSystem article
+For more discussion on user management, see the PermissionsSystem article.
 
 ###  Getting Started link 
 
-Here's the Getting Started Guide Guide. Skip to the Demo header to skip the package configuration section.
-
-[GettingStarted] (https://github.com/denimgroup/threadfix/wiki/Getting-Started) 
+Here's the [Getting Started Guide](https://github.com/denimgroup/threadfix/wiki/Getting-Started).
+Skip to the Demo header to skip the package configuration section.
 
 Good luck! Please log any bugs to the GitHub issue tracker:
-https://github.com/denimgroup/threadfix/issues?state=open
+[https://github.com/denimgroup/threadfix/issues?state=open](https://github.com/denimgroup/threadfix/issues?state=open)
 
-And please join the ThreadFix Google Group to post issues and request technical support:
-https://groups.google.com/forum/#forum/threadfix
+And please join the ThreadFix Google Group to post issues and request technical
+support:
+[https://groups.google.com/forum/#forum/threadfix](https://github.com/denimgroup/threadfix/issues?state=open)
