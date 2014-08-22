@@ -52,3 +52,5 @@ Once these tables exist, let's import the ThreadFix mapping data. From inside th
 ```
 source ${ThreadFix_Package_Base}\tomcat\webapps\threadfix\WEB-INF\classes\import.sql
 ```
+
+Substitute ${ThreadFix_Package_Base} with the file path to the ThreadFix package base.
