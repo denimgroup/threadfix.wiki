@@ -179,4 +179,4 @@ NOTE: If you enter an invalid API key, you will receive the following error mess
 
 # Conclusion 
 
-The Remote Provider interface has not been thoroughly tested with real-world data so please let us know if you encounter any problems.
+Please let us know if you encounter any problems.
