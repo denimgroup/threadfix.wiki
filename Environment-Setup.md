@@ -39,7 +39,7 @@ contains ThreadFix source code.
 1.  *Import the ThreadFix project.*
 
     1.  From the "File" menu, select, "Import Project".
-    2.  Navigate to the root `threadfix` directory, and select, "`pom.xml`".
+    2.  Navigate to the root `threadfix` directory, and select "`pom.xml`".
     3.  Click "Next" on the first two pages.
     4.  On the Java SDK page, select the JDK that you downloaded earlier. If 
         Java 7 JDK does not appear as an option, click the green "+" button 
@@ -79,7 +79,7 @@ contains ThreadFix source code.
     1.  Click "File/Import..." and select "Maven / Existing Maven Projects".
     2.  Click "Next".
     3.  Select the `threadfix` directory.
-    4.  Leave all of the check boxes selected, and click, "Finish".
+    4.  Leave all of the check boxes selected, and click "Finish".
 
     You will see a bunch of errors. These will be resolved in the next steps.
     
