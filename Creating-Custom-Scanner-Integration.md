@@ -185,7 +185,114 @@ When the above files are added to the specified directories and ThreadFix is res
 Most ThreadFix parsers use SAX parsing to retrieve `Finding`s from XML. A discussion of SAX parsing is beyond the scope of this article, but here are a couple helpful links:
 
 [Wikipedia link](http://en.wikipedia.org/wiki/Simple_API_for_XML)
+
 [Mkyong tutorial](http://www.mkyong.com/java/how-to-read-xml-file-in-java-sax-parser/)
 
 Here is a version of our SampleScanner class that uses SAX parsing to retrieve a `Finding` from the above XML.
 
+```java
+package com.denimgroup.threadfix.importer.impl.upload;
+
+import com.denimgroup.threadfix.annotations.ScanFormat;
+import com.denimgroup.threadfix.annotations.ScanImporter;
+import com.denimgroup.threadfix.data.ScanCheckResultBean;
+import com.denimgroup.threadfix.data.ScanImportStatus;
+import com.denimgroup.threadfix.data.entities.Finding;
+import com.denimgroup.threadfix.data.entities.Scan;
+import com.denimgroup.threadfix.importer.impl.AbstractChannelImporter;
+import com.denimgroup.threadfix.importer.util.HandlerWithBuilder;
+import org.xml.sax.Attributes;
+
+import javax.annotation.Nonnull;
+import java.util.Calendar;
+import java.util.HashMap;
+import java.util.Map;
+
+/**
+ * Created by mac on 9/26/14.
+ */
+@ScanImporter(
+        scannerName = "SampleScanner", // This name must match the name in the CSV file
+        format = ScanFormat.XML,
+        startingXMLTags = { "SampleScanFile", "Vulnerabilities" } // this is used when determining the scan type
+)
+public class SampleScanFileImporter extends AbstractChannelImporter {
+
+    // public 0-arg constructor is mandatory so we can instantiate by reflection
+    public SampleScanFileImporter() {
+        super("SampleScanner");
+    }
+
+    @Override
+    public Scan parseInput() {
+        // this is a helper to deal with parsing the input file with a sax parser
+        return parseSAXInput(new SampleScanSAXParser());
+    }
+
+    public class SampleScanSAXParser extends HandlerWithBuilder {
+
+        private FindingKey currentKey = null;
+        private Map<FindingKey, String> findingMap = new HashMap<>();
+
+        // we need to add the finding to the saxFindingList field
+        public void add(Finding finding) {
+            if (finding != null) {
+                finding.setNativeId(getNativeId(finding));
+                finding.setIsStatic(false);
+                saxFindingList.add(finding);
+            }
+        }
+
+        ////////////////////////////////////////////////////////////////////
+        // Event handlers.
+        ////////////////////////////////////////////////////////////////////
+
+        @Override
+        public void startElement(String uri, String name,
+                                 String qName, Attributes atts) {
+
+            // set the current key so we can retrieve the tag's text
+            switch (qName) {
+                case "Path":      currentKey = FindingKey.PATH;          break;
+                case "Parameter": currentKey = FindingKey.PARAMETER;     break;
+                case "Type":      currentKey = FindingKey.VULN_CODE;     break;
+                case "Severity":  currentKey = FindingKey.SEVERITY_CODE; break;
+            }
+        }
+
+        @Override
+        public void endElement(String uri, String name, String qName) {
+            if (qName.equals("Vulnerability")) {
+                // we should have all the information. This creates a Finding from the map and puts it in the scan.
+                Finding finding = constructFinding(findingMap);
+                add(finding);
+            } else if (currentKey != null) {
+                // getBuilderText retrieves the text from the builder.
+                // this should contain any text in the tag associated with the key
+                findingMap.put(currentKey, getBuilderText());
+                currentKey = null;
+            }
+
+        }
+
+        @Override
+        public void characters (char ch[], int start, int length) {
+            if (currentKey != null) { // if we're in an element that we should record, add the text between tags to the builder
+                addTextToBuilder(ch, start, length);
+            }
+        }
+    }
+
+    @Nonnull
+    @Override
+    public ScanCheckResultBean checkFile() {
+
+        // Do checks to determine the correct ScanImportStatus to return
+        // this is where duplicate scan checking happens
+        // the Calendar should be the scan date
+
+        return new ScanCheckResultBean(ScanImportStatus.SUCCESSFUL_SCAN, Calendar.getInstance());
+    }
+}
+
+```
