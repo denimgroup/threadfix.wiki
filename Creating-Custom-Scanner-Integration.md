@@ -1,4 +1,4 @@
-To add integration with a new tool to ThreadFix, there are only two files you need to add. Right now this guide only covers scanners with XML output. All other scanners require more changes to the code, specifically `ScanTypeCalculationServiceImpl`.
+To add integration with a new tool to ThreadFix, there are only two files you need to add. Right now this guide only covers scanners with XML output. All other scanners require more changes to the code, specifically `ScanTypeCalculationServiceImpl`. This guide is a work in progress and any feedback is welcome.
 
 ## 1. Importer class
 Implement an `AbstractChannelImporter` subclass with the `@ScanImporter` annotation. A basic example is given below. This version does not parse a file, but does show the various options you have for creating `Finding`s. Note that this file must be in the package `com.denimgroup.threadfix.importer.impl.upload`. The correct folder is `threadfix-importers/src/main/java/com/denimgroup/threadfix/importer/impl/upload`.
