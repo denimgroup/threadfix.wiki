@@ -84,28 +84,87 @@ contains ThreadFix source code.
     You will see a bunch of errors. These will be resolved in the next steps.
 
 2.  *Ignore maven plugins*
-    1. Add a file to your eclipse installation directory called `lifecycle-mapping-metadata.xml` with the following contents:
-```xml
+    ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <lifecycleMappingMetadata>
-	<pluginExecutions>
-		<pluginExecution>
-			<pluginExecutionFilter>
-				<groupId>org.codehaus.mojo</groupId>
-				<artifactId>buildnumber-maven-plugin</artifactId>
-				<goals>
-					<goal>create-timestamp</goal>
-				</goals>
-				<versionRange>[0.0,)</versionRange>
-			</pluginExecutionFilter>
-			<action>
-				<ignore />
-			</action>
-		</pluginExecution>
-	</pluginExecutions>
+  <pluginExecutions>
+    <pluginExecution>
+      <pluginExecutionFilter>
+        <groupId>org.codehaus.mojo</groupId>
+        <artifactId>buildnumber-maven-plugin</artifactId>
+        <goals>
+          <goal>create-timestamp</goal>
+        </goals>
+        <versionRange>[0.0,)</versionRange>
+      </pluginExecutionFilter>
+      <action>
+        <ignore />
+      </action>
+    </pluginExecution>
+
+    <pluginExecution>
+      <pluginExecutionFilter>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-dependency-plugin</artifactId>
+        <goals>
+          <goal>list</goal>
+        </goals>
+        <versionRange>[0.0,)</versionRange>
+      </pluginExecutionFilter>
+      <action>
+        <ignore />
+      </action>
+    </pluginExecution>
+
+    <pluginExecution>
+      <pluginExecutionFilter>
+        <groupId>org.zeroturnaround</groupId>
+        <artifactId>jrebel-maven-plugin</artifactId>
+        <goals>
+          <goal>generate</goal>
+        </goals>
+        <versionRange>[0.0,)</versionRange>
+      </pluginExecutionFilter>
+      <action>
+        <ignore />
+      </action>
+    </pluginExecution>
+
+    <pluginExecution>
+      <pluginExecutionFilter>
+        <groupId>org.codehaus.mojo</groupId>
+        <artifactId>gwt-maven-plugin</artifactId>
+        <goals>
+          <goal>compile</goal>
+        </goals>
+        <versionRange>[0.0,)</versionRange>
+      </pluginExecutionFilter>
+      <action>
+        <ignore />
+      </action>
+    </pluginExecution>
+
+    <pluginExecution>
+      <pluginExecutionFilter>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-dependency-plugin</artifactId>
+        <goals>
+          <goal>copy-dependencies</goal>
+          <goal>unpack</goal>
+        </goals>
+        <versionRange>[0.0,)</versionRange>
+      </pluginExecutionFilter>
+      <action>
+        <ignore />
+      </action>
+    </pluginExecution>
+
+  </pluginExecutions>
 </lifecycleMappingMetadata>
 ```
-    2. Open File / Preferences (`Clover + ,` on OS X)
+
+    1. Add a file to your eclipse installation directory called `lifecycle-mapping-metadata.xml` with the following contents:
+    2. Open File / Preferences (Clover + , on OS X)
     3. Expand Maven on the left panel
     4. Click "Lifecycle Mappings"
     5. Hit Browse under "Change mapping file location"
