@@ -105,6 +105,20 @@ contains ThreadFix source code.
     <pluginExecution>
       <pluginExecutionFilter>
         <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-jar-plugin</artifactId>
+        <goals>
+          <goal>jar</goal>
+        </goals>
+        <versionRange>[0.0,)</versionRange>
+      </pluginExecutionFilter>
+      <action>
+        <ignore />
+      </action>
+    </pluginExecution>
+
+    <pluginExecution>
+      <pluginExecutionFilter>
+        <groupId>org.apache.maven.plugins</groupId>
         <artifactId>maven-dependency-plugin</artifactId>
         <goals>
           <goal>list</goal>
@@ -170,15 +184,6 @@ contains ThreadFix source code.
     5. Hit Browse under "Change mapping file location"
     6. Select the lifecycle-mapping-metadata.xml file you saved in step 1
     7. Click OK
-
-3. *Modify Build Options*
-    1. Open Preferences
-    2. Expand Java on the left panel
-    3. Expand Compiler under Java
-    4. Click Building
-    5. Check "Rebuild class files modified by others"
-    6. Click OK
-    7. Click Yes
 
 3.  *Compile and download dependencies.*
 
