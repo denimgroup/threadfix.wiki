@@ -82,19 +82,57 @@ contains ThreadFix source code.
     4.  Leave all of the check boxes selected, and click "Finish".
 
     You will see a bunch of errors. These will be resolved in the next steps.
-    
-2.  *Compile and download dependencies.*
+
+2.  *Ignore maven plugins*
+    1. Add a file to your eclipse installation directory called `lifecycle-mapping-metadata.xml` with the following contents:
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<lifecycleMappingMetadata>
+	<pluginExecutions>
+		<pluginExecution>
+			<pluginExecutionFilter>
+				<groupId>org.codehaus.mojo</groupId>
+				<artifactId>buildnumber-maven-plugin</artifactId>
+				<goals>
+					<goal>create-timestamp</goal>
+				</goals>
+				<versionRange>[0.0,)</versionRange>
+			</pluginExecutionFilter>
+			<action>
+				<ignore />
+			</action>
+		</pluginExecution>
+	</pluginExecutions>
+</lifecycleMappingMetadata>
+```
+    2. Open File / Preferences (`Clover + ,` on OS X)
+    3. Expand Maven on the left panel
+    4. Click "Lifecycle Mappings"
+    5. Hit Browse under "Change mapping file location"
+    6. Select the lifecycle-mapping-metadata.xml file you saved in step 1
+    7. Click OK
+
+3. *Modify Build Options*
+    1. Open Preferences
+    2. Expand Java on the left panel
+    3. Expand Compiler under Java
+    4. Click Building
+    5. Check "Rebuild class files modified by others"
+    6. Click OK
+    7. Click Yes
+
+3.  *Compile and download dependencies.*
 
     1.  Right click the `master-pom` project and select Maven | Update Project.
     2.  In the dialog that pops up, click "OK" and wait for the workspace to 
         build.
 
-3.  *Configure the database.*
+4.  *Configure the database.*
 
     1.  Open the `src/main/resources/jdbc.properties` file.
     2.  Change the `hibernate.hbm2ddl.auto` property to "`create`".
     
-4.  *Configure the Tomcat deployment.*
+5.  *Configure the Tomcat deployment.*
 
     1.  In the Server window on the bottom left, click "No servers are
         available. Click this link to create a new server..." 
