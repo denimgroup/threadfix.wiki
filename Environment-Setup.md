@@ -11,7 +11,7 @@ tested with these steps, but should be similar to OS X.
 To compile ThreadFix, download and install the following dependencies:
 
  *  *Java JDK 7:* ThreadFix currently does not support Java 8. Be sure to 
-    download the Java 7 JDK. [Download](http://www.oracle.com/technetwork/java/javase/downloads/index.html).
+    download the Java 7 JDK. [Download](http://www.oracle.com/technetwork/java/javase/downloads/index.html). This guide was written with 64-bit Java, but 32 should also work.
  *  *Apache Tomcat 7:* [Download](http://tomcat.apache.org/download-70.cgi).
  *  *Maven:* [Download](http://maven.apache.org/download.cgi).
   
