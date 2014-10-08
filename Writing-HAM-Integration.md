@@ -132,4 +132,4 @@ public void processToken(int type, int lineNumber, String stringValue) {
 }
 ```
 
-If this program were to parse itself, the curly brace in single quotes ('{') would not cause `type == '{'` to be true. `type` for `'{'` is `'` (39) and stringValue would be `{`.
+If this program were to parse itself, the curly brace in single quotes ('{') would not cause `type == '{'` to be true. `type` for `'{'` is `'` (39) and stringValue would be `{`. This is important because it means that the curly brace level counting works in the code above.
