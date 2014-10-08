@@ -138,3 +138,8 @@ If this program were to parse itself, the curly brace in single quotes ('{') wou
 
 
 # Example HAM: Spring MVC
+
+This section will explain the existing Spring MVC integration pieces so that the reader can gain a better understanding of the types of parsing required to create HAM integration. All of the referenced files are available in the code repository.
+
+##
+ 
