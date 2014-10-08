@@ -31,7 +31,7 @@ Please use the below links to find out more information about ThreadFix, get ste
  * **ThreadFix Community Plugins**
    * [Endpoint CLI] (https://github.com/denimgroup/threadfix/wiki/Endpoint-CLI)
    * [Scanner Plugins](https://github.com/denimgroup/threadfix/wiki/Scanner-Plugins)
-     * [OWASP Zap Plugin] (https://github.com/denimgroup/threadfix/wiki/Zap-Plugin)
+     * [OWASP ZAP Plugin] (https://github.com/denimgroup/threadfix/wiki/Zap-Plugin)
      * [Portswigger BurpSuite Plugin] (https://github.com/denimgroup/threadfix/wiki/Burp-Plugin)
    * [IDE Plugins](https://github.com/denimgroup/threadfix/wiki/IDE-Plugins)
      * [Eclipse IDE Plugin] (https://github.com/denimgroup/threadfix/wiki/Eclipse-IDE-Plugin)
