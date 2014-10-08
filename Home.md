@@ -30,8 +30,9 @@ Please use the below links to find out more information about ThreadFix, get ste
   * [Database Upgrade Instructions] (https://github.com/denimgroup/threadfix/wiki/Database-Upgrade-Instructions)
  * **ThreadFix Community Plugins**
    * [Endpoint CLI] (https://github.com/denimgroup/threadfix/wiki/Endpoint-CLI)
-   * [Zap Plugin] (https://github.com/denimgroup/threadfix/wiki/Zap-Plugin)
-   * [Burp Plugin] (https://github.com/denimgroup/threadfix/wiki/Burp-Plugin)
+   * [Scanner Plugins](https://github.com/denimgroup/threadfix/wiki/Scanner-Plugins)
+     * [OWASP Zap Plugin] (https://github.com/denimgroup/threadfix/wiki/Zap-Plugin)
+     * [Portswigger BurpSuite Plugin] (https://github.com/denimgroup/threadfix/wiki/Burp-Plugin)
    * [IDE Plugins](https://github.com/denimgroup/threadfix/wiki/IDE-Plugins)
      * [Eclipse IDE Plugin] (https://github.com/denimgroup/threadfix/wiki/Eclipse-IDE-Plugin)
      * [IntelliJ IDEA Plugin] (https://github.com/denimgroup/threadfix/wiki/IntelliJ-IDEA-Plugin)
