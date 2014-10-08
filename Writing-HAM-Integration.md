@@ -6,6 +6,8 @@ This guide describes the process of writing new integration for ThreadFix's HAM 
 
 HAM stands for Hybrid Analysis Mapping. ThreadFix uses HAM to match static and dynamic scanner results by parsing source code. Static file paths and dynamic URL paths without source information can be impossible when the application uses a framework like Spring MVC. The goal of parsing source is to create mappings from static files to dynamic paths so that results from Spring MVC and other higher-level frameworks can be reliably merged. This article contains information about the HAM data structures and how to parse them from source.
 
+More information about how HAM data is used can be found (here)[HAM-Merging-Process].
+
 # General Guidelines
 
 1. Write unit tests! This is the only dependable way to test the many separate parts of HAM integration. These should include (at a minimum) tests for every parser, tests for code that assembles data into `Endpoint`s, and tests that run the whole engine against sample projects.
