@@ -141,5 +141,208 @@ If this program were to parse itself, the curly brace in single quotes ('{') wou
 
 This section will explain the existing Spring MVC integration pieces so that the reader can gain a better understanding of the types of parsing required to create HAM integration. All of the referenced files are available in the code repository.
 
-##
- 
+## FrameworkChecker
+
+Since Java and JSP both use web.xml, they share a `FrameworkChecker` implementation. The class is given below and will be explained in more detail below.
+
+``` java
+package com.denimgroup.threadfix.framework.engine.framework;
+
+... imports omitted
+
+public class JavaAndJspFrameworkChecker extends FrameworkChecker {
+
+    @Nonnull
+    @Override
+    @SuppressWarnings("unchecked")
+    public FrameworkType check(@Nonnull ProjectDirectory directory) {
+
+        FrameworkType frameworkType = FrameworkType.NONE;
+
+        File webXML = directory.findWebXML();
+        if (webXML != null && webXML.exists()) {
+            ServletMappings mappings = WebXMLParser.getServletMappings(webXML, directory);
+
+            if (mappings != null) {
+                frameworkType = mappings.guessApplicationType();
+            }
+        }
+
+        if (frameworkType != FrameworkType.SPRING_MVC) {
+            Collection<File> files = FileUtils.listFiles(directory.getDirectory(),
+                    new FileExtensionFileFilter("java"), TrueFileFilter.INSTANCE);
+
+            for (File file : files) {
+                if (SpringJavaConfigurationChecker.checkJavaFile(file)) {
+                    frameworkType = FrameworkType.SPRING_MVC;
+                    break;
+                }
+            }
+        }
+
+        return frameworkType;
+    }
+}
+```
+
+There's a lot going on here! Let's break it down. Here's the first part.
+
+### Checking web.xml
+
+```java
+        File webXML = directory.findWebXML();
+        if (webXML != null && webXML.exists()) {
+            ServletMappings mappings = WebXMLParser.getServletMappings(webXML, directory);
+
+            if (mappings != null) {
+                frameworkType = mappings.guessApplicationType();
+            }
+        }
+```
+
+This section looks for web.xml, parses out the servlet mappings, then looks inside for the Spring `DispatcherServlet`. If web.xml did not contain `DispatcherServlet`, it will return `FrameworkType.JSP`, the default for projects with web.xml. Let's take a look at ServletMappings for more details.
+
+``` java 
+package com.denimgroup.threadfix.framework.engine.framework;
+
+... imports omitted
+
+public class ServletMappings {
+        ... other methods omitted
+
+	@Nonnull
+        public FrameworkType guessApplicationType() {
+		// Since we're only looking at two types of applications, this logic is pretty simple
+		// In a full-blown implementation, this method would be able to return lots of other types too.
+		FrameworkType frameworkType = FrameworkType.JSP;
+		
+        	log.info("About to guess application type from web.xml.");
+
+        	for (ClassMapping mapping : servlets) {
+        	    if (SpringServletConfigurationChecker.checkServletConfig(projectDirectory, mapping, contextParams)) {
+        	        frameworkType = FrameworkType.SPRING_MVC;
+        	    }
+        	}
+
+		log.info("Determined that the framework type was " + frameworkType);
+		return frameworkType;
+	}
+}
+```
+
+`SpringServletConfigurationChecker` checks Spring configuration in a few steps:
+
+1. The servlet name must match `org.springframework.web.servlet.DispatcherServlet`, or the rest is ignored.
+2. `contextConfigLocation` must be available as a `context-param` like the following:
+
+```xml
+	<context-param>
+		<param-name>contextConfigLocation</param-name>
+		<param-value>
+			/WEB-INF/applicationContext*.xml
+			/WEB-INF/security.xml
+			classpath:/applicationContext-hibernate.xml
+			classpath:/applicationContext-scheduling.xml
+		</param-value>
+	</context-param>
+```
+
+3. The files in the value must point to valid Spring XML configuration files. 
+4. Since the ThreadFix Spring MVC HAM support only supports annotation-based Spring configuration, the XML must have a tag like the following:
+
+```xml
+	<!--
+		Activates various annotations to be detected in bean classes:
+		Spring's @Required and @Autowired, as well as JSR 250's @Resource.
+	-->
+	<context:annotation-config />
+```
+
+More details can be found in com.denimgroup.threadfix.framework.impl.spring.SpringServletConfigurationChecker.
+
+If all of these steps fail, JSP will be returned from `ServletMappings.guessApplicationType()`. Then the second part of `JavaAndJspFrameworkChecker.check()` will execute.
+
+### Annotation-based Spring configuration
+
+Here's the code from `JavaAndJspFrameworkChecker`. 
+
+```java
+        if (frameworkType != FrameworkType.SPRING_MVC) {
+            Collection<File> files = FileUtils.listFiles(directory.getDirectory(),
+                    new FileExtensionFileFilter("java"), TrueFileFilter.INSTANCE);
+
+            for (File file : files) {
+                if (SpringJavaConfigurationChecker.checkJavaFile(file)) {
+                    frameworkType = FrameworkType.SPRING_MVC;
+                    break;
+                }
+            }
+        }
+```
+
+This section gets all Java files, then parses them looking for Spring MVC annotation-based configuration. Here is SpringJavaConfigurationChecker.
+
+``` java
+package com.denimgroup.threadfix.framework.impl.spring;
+
+// imports omitted
+
+public class SpringJavaConfigurationChecker {
+
+    public static boolean checkJavaFile(@Nonnull File file) {
+
+        boolean result = false;
+
+        // This won't work with, for example, a Spring Scala project w/ Scala configuration
+        if (file.exists() && file.isFile() && file.getName().endsWith(".java")) {
+            WebMvcChecker tokenizer = new WebMvcChecker();
+            EventBasedTokenizerRunner.run(file, tokenizer);
+            result = tokenizer.isWebMvc();
+        }
+
+        return result;
+    }
+
+    static class WebMvcChecker implements EventBasedTokenizer {
+
+        boolean hasConfiguration = false, hasEnableWebMvc = false, hasExtends = false,
+                isWebMvcConfigurationSupportSubclass = false,
+                shouldContinue = true, arroba = false, beforeClass = true;
+
+        public boolean isWebMvc() {
+            return isWebMvcConfigurationSupportSubclass || (hasConfiguration && hasEnableWebMvc);
+        }
+
+        @Override
+        public boolean shouldContinue() {
+            return shouldContinue;
+        }
+
+        @Override
+        public void processToken(int type, int lineNumber, String stringValue) {
+
+            if (type == StreamTokenizer.TT_WORD) {
+                switch (stringValue) {
+                    case "Configuration": hasConfiguration = arroba; break;
+                    case "EnableWebMvc":  hasEnableWebMvc  = arroba; break;
+                    case "extends":       hasExtends       = true;   break;
+                    case "class":         beforeClass      = false;  break;
+                    case "WebMvcConfigurationSupport":
+                        isWebMvcConfigurationSupportSubclass = hasExtends;
+                        break;
+                    default:
+                }
+                arroba = false;
+            } else if (type == ARROBA) {
+                arroba = true;
+            } else if (type == OPEN_CURLY) {
+                shouldContinue = beforeClass;
+            }
+        }
+    }
+}
+```
+
+`SpringJavaConfigurationChecker` uses an `EventBasedTokenizer` subclass and the `EventBasedTokenizerRunner` utility class to perform parsing on Java files. 
+
+
