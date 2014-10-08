@@ -343,6 +343,39 @@ public class SpringJavaConfigurationChecker {
 }
 ```
 
-`SpringJavaConfigurationChecker` uses an `EventBasedTokenizer` subclass and the `EventBasedTokenizerRunner` utility class to perform parsing on Java files. 
+`SpringJavaConfigurationChecker` uses an `EventBasedTokenizer` subclass and the `EventBasedTokenizerRunner` utility class to perform parsing on Java files. These two methods contain the interesting portions of the class:
 
+```java
+        @Override
+        public void processToken(int type, int lineNumber, String stringValue) {
+
+            if (type == StreamTokenizer.TT_WORD) {
+                switch (stringValue) {
+                    case "Configuration": hasConfiguration = arroba; break;
+                    case "EnableWebMvc":  hasEnableWebMvc  = arroba; break;
+                    case "extends":       hasExtends       = true;   break;
+                    case "class":         beforeClass      = false;  break;
+                    case "WebMvcConfigurationSupport":
+                        isWebMvcConfigurationSupportSubclass = hasExtends;
+                        break;
+                    default:
+                }
+                arroba = false;
+            } else if (type == ARROBA) {
+                arroba = true;
+            } else if (type == OPEN_CURLY) {
+                shouldContinue = beforeClass;
+            }
+        }
+```
+
+In `processToken`, the if/else construction determines interaction based on the type argument. If the type is an at sign or arroba (`@`) then we have entered a Java annotation, so the state gets saved in a boolean. If the type is a token (`StreamTokenizer.TT_WORD`) then there is a little more variation. If the token is `Configuration` or `EnableWebMvc` and the last token was an `@`, we can set the booleans for those annotations to true. If we see the two tokens `extends` and `WebMvcConfigurationSupport` then the class is a subclass of `WebMvcConfigurationSupport` so we can set that boolean to true. Once we're past the `class` token it's invalid for `{` to appear until the class body, so if we see one then we have finished collecting all of the information that we need.
+
+After we've gotten the annotations and subclasses, it's easy to tell whether or not the file is a valid Spring MVC annotation-based configuration file.
+
+```java
+        public boolean isWebMvc() {
+            return isWebMvcConfigurationSupportSubclass || (hasConfiguration && hasEnableWebMvc);
+        }
+```
 
