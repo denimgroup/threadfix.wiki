@@ -27,7 +27,7 @@ The HAM engine needs a way to determine what kind of code it's looking at so tha
     public abstract FrameworkType check(@Nonnull ProjectDirectory directory);
 ```
 
-ProjectDirectory contains `File getDirectory()` containing the root File for the project. From there, do whatever you need to do to identify the framework. If your framework uses a file called routes.rb, spider the directory and its subdirectories and look for that file. If it's found, return your new FrameworkType enum. Otherwise, return `FrameworkType.NONE`.
+ProjectDirectory contains `File getDirectory()` containing the root File for the project. From there, do whatever you need to do to identify the framework. If your framework uses a file called `bacon.rb`, spider the directory and its subdirectories and look for that file. If it's found, return your new FrameworkType enum. Otherwise, return `FrameworkType.NONE`.
 
 # EndpointGenerator
 
@@ -135,3 +135,6 @@ public void processToken(int type, int lineNumber, String stringValue) {
 ```
 
 If this program were to parse itself, the curly brace in single quotes ('{') would not cause `type == '{'` to be true. `type` for `'{'` is `'` (39) and stringValue would be `{`. This is important because it means that the curly brace level counting works in the code above.
+
+
+# Example HAM: Spring MVC
