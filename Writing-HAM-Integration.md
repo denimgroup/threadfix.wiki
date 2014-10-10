@@ -482,4 +482,52 @@ Having access to the complete set of parameters allows [advanced scanner integra
 * `@PathVariable` variables: these appear in paths. `"drift/{driftId}/pigs/{pigId}"` has penId and pigId available
 * `@ModelAttribute` or autobinding allows developers to bind parameters to model object automatically. ThreadFix HAM can easily identify [this vulnerability](http://blog.diniscruz.com/2011/07/two-security-vulnerabilities-in-spring.html) associated with autobinding
 
+`@RequestParam` and `@PathVariable` are straightforward. The name of the HTTP parameter will either be the value field in the annotation or the name of the annotated variable if no value is given. `@ModelAttribute` parsing is much more complicated. Spring MVC can bind to any Java class, which means that the HAM parser must parse every class in the project. Binding occurs based on Java Bean naming conventions, so methods that start with `get` and `set` need to be parsed. In addition, nested binding is supported. Consider the following classes:
+
+```java
+
+public class Drift {
+  public List<Pig> getPigs();
+  public void setPigs(List<Pig> pigs);
+
+  public String getName();
+  public void setName(String name);
+}
+
+public class Pig {
+  public Drift getDrift();
+  public void setDrift(Drift drift);
+
+  public String getName();
+  public void setName(String name);
+}
+
+@Controller
+@RequestMapping("/drifts/{driftId}/pigs/{pigId}/edit")
+public class EditPigController {
+
+  @Autowired
+  PigService pigService;
+
+  // allows the user to edit the pig's name
+  @RequestMapping(method = RequestMethod.POST)
+  public String saveEdits(@ModelAttribute Pig pig, BindingResult result) {
+    // validation omitted
+
+    pigService.save(pig);
+
+    return "redirect:pigDetails/" + pig.getName();
+  }
+}
+```
+
+The intent of the `saveEdits` endpoint is to allow the user to edit the pig's name. This would use the HTTP parameter `name`. The list of _actual_ allowed HTTP parameters includes `drift.name`, `drift.pigs[2].name`, and other nested paths through the object graph. In order to automatically generate all of these parameters, we use the following algorithm:
+
+1. Parse a list of fields with type information for each model type. Save all of this information in a map.
+2. For each type, add to the corresponding list all the fields with types not in the map. These are simple parameters like `name` in the above example.
+3. For types that are in the map, repeat step 2 but with the field name plus a `.` in front of the names. This will generate `drift.name` from the above example. Collection types are more difficult and language-dependent. For Spring MVC the convention is to add [0] to the end of collection types.
+4. Repeat steps 2 and 3, skipping cycles (`drift.pigs[0].drift` would be skipped) until all paths have been processed.
+
+But wait! What about [`WebDataBinder.setAllowedFields`](http://docs.spring.io/spring-framework/docs/2.5.x/api/org/springframework/web/bind/WebDataBinder.html)? The HAM system must also parse `@InitBinder` methods to determine whether its generated lists are valid. The class that does this is the `SpringDataBinderParser`. Blacklists and whitelists are both allowed; taking the set difference or union with the generated list will yield the actual list of allowed parameters.  
+
 
