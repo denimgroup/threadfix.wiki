@@ -63,12 +63,10 @@ public interface Endpoint extends Comparable<Endpoint> {
   String getCSVLine();
   
   int getStartingLineNumber();
-  
-  int getLineNumberForParameter(String parameter);
-  
+    
   boolean matchesLineNumber(int lineNumber);
 
-  ... rest omitted for brevity
+  // rest omitted for brevity
 }
 ``` 
 
@@ -148,7 +146,7 @@ Since Java and JSP both use web.xml, they share a `FrameworkChecker` implementat
 ``` java
 package com.denimgroup.threadfix.framework.engine.framework;
 
-... imports omitted
+// imports omitted
 
 public class JavaAndJspFrameworkChecker extends FrameworkChecker {
 
@@ -205,10 +203,10 @@ This section looks for web.xml, parses out the servlet mappings, then looks insi
 ``` java 
 package com.denimgroup.threadfix.framework.engine.framework;
 
-... imports omitted
+// imports omitted
 
 public class ServletMappings {
-        ... other methods omitted
+        // other methods omitted
 
 	@Nonnull
         public FrameworkType guessApplicationType() {
@@ -378,4 +376,110 @@ After we've gotten the annotations and subclasses, it's easy to tell whether or 
             return isWebMvcConfigurationSupportSubclass || (hasConfiguration && hasEnableWebMvc);
         }
 ```
+
+## Spring Controller Mappings
+
+Spring MVC's Controllers contain most of the information that the HAM system needs. The parser weighs in at 382 lines as of this writing, so we'll focus on some parts and ignore others.
+
+### Step 1: Parse Class-level Annotations
+
+In Spring MVC, paths can be specified on the class level, method level, or both. Example controller below:
+
+```java
+@Controller
+@RequestMapping("/teams/{teamId}/pigs")
+public class PigsController {
+
+  @RequestMapping("/{pigId}")
+  public String details(@PathVariable Integer pigId) {
+    // code omitted
+    return "detail";
+  }
+
+}
+```
+
+Spring allows some flexibility in its `@RequestMapping` annotation. The following controller is also valid:
+
+```java
+@Controller
+@RequestMapping("/teams/{teamId}/pigs/new")
+public class ApplicationsController {
+
+  @RequestMapping
+  public String setupForm() {
+    // code omitted
+    return "form";
+  }
+
+  @RequestMapping(method = RequestMethod.POST)
+  public String processForm(@Valid @ModelAttribute Pig pig, BindingResult result) {
+    // save results
+    return "redirect:details/" + pig.getId();
+  }
+}
+```
+
+and this equivalent controller:
+
+```java
+@Controller
+public class PigsController {
+
+  @RequestMapping("/teams/{teamId}/pigs/new")
+  public String setupForm() {
+    // code omitted
+    return "form";
+  }
+
+  @RequestMapping(value = "/teams/{teamId}/pigs/new", method = RequestMethod.POST)
+  public String processForm(@Valid @ModelAttribute Pig pig, BindingResult result) {
+    // save results
+    return "redirect:details/" + pig.getId();
+  }
+}
+```
+
+Note the absent `@RequestMapping` annotation at the class level. Our parser must be able to handle all of these cases. Annotations at the class level must be saved so that the proper endpoints can be constructed once the whole controller is parsed. The strategy for getting URL routes is then:
+
+1. Make sure the class has the `@Controller` annotation
+2. Parse `@RequestMethod` annotations for the class and each method
+3. Add the routes in the class-level annotation to each method-level annotation value
+
+This gets us one value that we need for `Endpoint` objects. We know the source file name for the controllers too, so that's a second one. HTTP methods are simple to add, because they are also in the `@RequestMapping` annotations. We have access to line numbers as part of the `EventBasedTokenizer.processToken` signature, so we can also record that data when we detect the start and end of controller methods. What does that leave? 
+
+```java
+public interface Endpoint extends Comparable<Endpoint> {
+
+    @Nonnull
+  Set<String> getParameters();
+
+    @Nonnull
+  Set<String> getHttpMethods();
+
+    @Nonnull
+  String getUrlPath();
+
+    @Nonnull
+  String getFilePath();
+
+    @Nonnull
+  String getCSVLine();
+  
+  int getStartingLineNumber();
+    
+  boolean matchesLineNumber(int lineNumber);
+
+  // rest omitted for brevity
+}
+```
+
+### Parsing Parameters
+
+Having access to the complete set of parameters allows [advanced scanner integrations](Scanner-Plugins) as well as better static-dynamic matching. Spring MVC has several methods for obtaining parameters:
+
+* `@RequestParam` variables: these are GET or POST parameters 
+* `@PathVariable` variables: these appear in paths. `"pen/{penId}/pigs/{pigId}"` has penId and pigId available
+* `@ModelAttribute` or autobinding allows developers to bind parameters to model object automatically. ThreadFix HAM can easily identify [this vulnerability](http://blog.diniscruz.com/2011/07/two-security-vulnerabilities-in-spring.html) associated with autobinding
+
 
