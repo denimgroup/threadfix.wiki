@@ -11,7 +11,7 @@
 
 **Aug 13, 2013**
 
- * [DHS Funding Research For ThreadFix Hybrid Analysis Mapping (HAM]
+ * [DHS Funding Research For ThreadFix Hybrid Analysis Mapping (HAM)]
 (http://blog.denimgroup.com/denim_group/2013/08/dhs-funding-research-for-threadfix-hybrid-analysis-mapping-ham.html)
 
 **July 24, 2013**
