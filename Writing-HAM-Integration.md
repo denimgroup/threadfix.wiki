@@ -387,7 +387,7 @@ In Spring MVC, paths can be specified on the class level, method level, or both.
 
 ```java
 @Controller
-@RequestMapping("/teams/{teamId}/pigs")
+@RequestMapping("/drifts/{driftId}/pigs")
 public class PigsController {
 
   @RequestMapping("/{pigId}")
@@ -403,7 +403,7 @@ Spring allows some flexibility in its `@RequestMapping` annotation. The followin
 
 ```java
 @Controller
-@RequestMapping("/teams/{teamId}/pigs/new")
+@RequestMapping("/drifts/{driftId}/pigs/new")
 public class ApplicationsController {
 
   @RequestMapping
@@ -426,13 +426,13 @@ and this equivalent controller:
 @Controller
 public class PigsController {
 
-  @RequestMapping("/teams/{teamId}/pigs/new")
+  @RequestMapping("/drifts/{driftId}/pigs/new")
   public String setupForm() {
     // code omitted
     return "form";
   }
 
-  @RequestMapping(value = "/teams/{teamId}/pigs/new", method = RequestMethod.POST)
+  @RequestMapping(value = "/drifts/{driftId}/pigs/new", method = RequestMethod.POST)
   public String processForm(@Valid @ModelAttribute Pig pig, BindingResult result) {
     // save results
     return "redirect:details/" + pig.getId();
@@ -479,7 +479,7 @@ public interface Endpoint extends Comparable<Endpoint> {
 Having access to the complete set of parameters allows [advanced scanner integrations](Scanner-Plugins) as well as better static-dynamic matching. Spring MVC has several methods for obtaining parameters:
 
 * `@RequestParam` variables: these are GET or POST parameters 
-* `@PathVariable` variables: these appear in paths. `"pen/{penId}/pigs/{pigId}"` has penId and pigId available
+* `@PathVariable` variables: these appear in paths. `"drift/{driftId}/pigs/{pigId}"` has penId and pigId available
 * `@ModelAttribute` or autobinding allows developers to bind parameters to model object automatically. ThreadFix HAM can easily identify [this vulnerability](http://blog.diniscruz.com/2011/07/two-security-vulnerabilities-in-spring.html) associated with autobinding
 
 
