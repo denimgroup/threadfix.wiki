@@ -528,6 +528,6 @@ The intent of the `saveEdits` endpoint is to allow the user to edit the pig's na
 3. For types that are in the map, repeat step 2 but with the field name plus a `.` in front of the names. This will generate `drift.name` from the above example. Collection types are more difficult and language-dependent. For Spring MVC the convention is to add [0] to the end of collection types.
 4. Repeat steps 2 and 3, skipping cycles (`drift.pigs[0].drift` would be skipped) until all paths have been processed.
 
-But wait! What about [`WebDataBinder.setAllowedFields`](http://docs.spring.io/spring-framework/docs/2.5.x/api/org/springframework/web/bind/WebDataBinder.html)? The HAM system must also parse `@InitBinder` methods to determine whether its generated lists are valid. The class that does this is the `SpringDataBinderParser`. Blacklists and whitelists are both allowed; taking the set difference or union with the generated list will yield the actual list of allowed parameters.  
+Spring does have protection against autobinding arbitrary nested fields: [`WebDataBinder.setAllowedFields`](http://docs.spring.io/spring-framework/docs/2.5.x/api/org/springframework/web/bind/WebDataBinder.html)? The HAM system must also parse `@InitBinder` methods to determine whether its generated lists are valid. The class that does this is the `SpringDataBinderParser`. Blacklists and whitelists are both allowed; taking the set difference or union with the generated list will yield the actual list of allowed parameters.  
 
 
