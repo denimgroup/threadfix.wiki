@@ -100,6 +100,10 @@ public class SampleScanFileImporter extends AbstractChannelImporter {
 
         // for static findings
 
+        // this is important: add the source location for the finding
+
+        finding.setSourceFileLocation("/Path/To/File.xml");
+
         // each element represents a location in the code, so it needs the file, line number, and line text
         DataFlowElement element = new DataFlowElement();
         element.setLineNumber(3);
