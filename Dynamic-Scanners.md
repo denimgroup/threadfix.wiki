@@ -24,7 +24,7 @@ See also : [StaticScanners] (https://github.com/denimgroup/threadfix/wiki/Static
 | IBM Security AppScan Std. | 8.7 |           |      |    ✔    |                  |
 | IBM Security AppScan Enterprise | 8.7 | |  |✔ |  |
 | Mavituna Security Netsparker | 2.0| |  | ✔ |  |
-| NTO Spider | 5.4 | |  | ✔  |  |
+| NTO Spider | 6.2 | |  | ✔  |  |
 | OWASP Zed Attack Proxy | 1.3.2  | |  | ✔ |  |
 | Skipfish | 2.08 | |  | ✔ |  |
 | Tenable Nessus | 4.4 | |  | ✔ |  |
