@@ -14,7 +14,7 @@ Please use the below links to find out more information about ThreadFix, get ste
    * [WAF Types] (https://github.com/denimgroup/threadfix/wiki/Waf-Types)
      * [_Setup & Rule Generation for Imperva Secure Sphere_] (https://github.com/denimgroup/threadfix/wiki/Imperva-SecureSphere-Support)
    * [Dynamic Scanners] (https://github.com/denimgroup/threadfix/wiki/Dynamic-Scanners)
-     * Creating Custom Scanner Integrations (https://github.com/denimgroup/threadfix/wiki/Creating-Custom-Scanner-Integration)
+     * [Creating Custom Scanner Integrations] (https://github.com/denimgroup/threadfix/wiki/Creating-Custom-Scanner-Integration)
    * [Static Scanners] (https://github.com/denimgroup/threadfix/wiki/Static-Scanners)
    * [Software Defect Trackers] (https://github.com/denimgroup/threadfix/wiki/Software-Defect-Trackers)
      * [_Custom Defect Tracker Guide_] (https://github.com/denimgroup/threadfix/wiki/Custom-Defect-Tracker-Guide)
