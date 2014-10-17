@@ -19,6 +19,7 @@ Please use the below links to find out more information about ThreadFix, get ste
    * [Software Defect Trackers] (https://github.com/denimgroup/threadfix/wiki/Software-Defect-Trackers)
      * [_Custom Defect Tracker Guide_] (https://github.com/denimgroup/threadfix/wiki/Custom-Defect-Tracker-Guide)
      * [_Importing Self Signed Certificates_] (https://github.com/denimgroup/threadfix/wiki/Importing-Self-Signed-Certificates)
+     * [Microsoft Team Foundation Server] (https://github.com/denimgroup/threadfix/wiki/Microsoft-TFS-Integration)
  * **Vulnerability Management**
    * [Vulnerability Merging] (https://github.com/denimgroup/threadfix/wiki/Vulnerability-Merging)
    * [Vulnerability Format] (https://github.com/denimgroup/threadfix/wiki/Vulnerability-Format)
