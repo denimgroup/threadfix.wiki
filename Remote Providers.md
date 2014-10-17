@@ -8,7 +8,7 @@ Remote Providers are an interface that ThreadFix uses to import scans from SaaS 
 | Scanner Name | Alpha | Beta | Stable | Vendor-supported |
 | :----------- | :----- | :---- | :------ | :---------------- |
 | QualysGuard WAS | |  | ✔ | |
-| WhiteHat Sentinel |  | ✔ | | |
+| WhiteHat Sentinel |  |  | ✔ | |
 | Veracode | |  | ✔ | |
 
 
