@@ -61,7 +61,7 @@ The JSON returned from these methods can be found at https://github.com/denimgro
 | New Team | POST | `/rest/teams/new` | `name` | Newly created Team with the supplied name |
 | Team Detail | GET | `/rest/teams/{team ID}` | | Requested Team |
 | New Application | POST | `/rest/teams/{team ID}/applications/new` | `name`, `url` | New Application with the supplied Team, Name, and URL |
-| Application Detail | GET | `/rest/teams/{team ID}/applications/{app ID}` | | Requested Application |
+| Application Detail | GET | `/rest/applications/{app ID}` | | Requested Application |
 | Upload Scan | POST | `/rest/teams/{team ID}/applications/{app ID}` | `file` | Scan generated from parsing the given file in the channel |
 | Set WAF | POST | `/rest/teams/{team ID}/applications/{app ID}/setWaf` | `wafId` | Returns the WAF. Sets the WAF of the specified Application.|
 | WAF Index | GET | `/rest/wafs/` | | Array of existing WAFs |
