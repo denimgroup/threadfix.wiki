@@ -30,7 +30,7 @@ the path for the Team index is at
 
 Also, it is important to remember to:
  1. Add the `Accept=application/json` header to each request
- 2. Add your API Key as a parameter to every request. API Keys are generated in config/API Keys
+ 2. Add your API Key as a parameter to every request using apiKey for the name. API Keys are generated in config/API Keys
  3. Add any files as Multipart files
 
 See also: [CommandLineInterface] (Command-Line-Interface)
