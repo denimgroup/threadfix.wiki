@@ -148,6 +148,11 @@ The Team REST methods return JSON in the following format unless otherwise speci
 
 This method creates a team with the given name and returns its JSON. 
 
+curl example:
+
+> curl --insecure -H 'Accept: application/json' -X POST --data ‘name=TEST123’ 
+> https://host.com:8443/threadfix/rest/teams/new?apiKey=ABC123
+
 ### Lookup Team
 
 By ID:
