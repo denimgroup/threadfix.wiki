@@ -150,8 +150,8 @@ This method creates a team with the given name and returns its JSON.
 
 curl example:
 
-> curl --insecure -H 'Accept: application/json' -X POST --data ‘name=TEST123’ 
-> https://host.com:8443/threadfix/rest/teams/new?apiKey=ABC123
+> `curl --insecure -H 'Accept: application/json' -X POST --data 'name=TEST123' 
+> https://host.com:8443/threadfix/rest/teams/new?apiKey=Your-key-here`
 
 ### Lookup Team
 
@@ -162,6 +162,11 @@ By ID:
 
 This method looks up a team using the given ID. When given an invalid ID, the JSON object's success field will be set to false and an error message will be in the message field.
 
+curl example:
+
+> `curl --insecure -H 'Accept: application/json' 
+> https://host.com:8443/threadfix/rest/teams/3?apiKey=Your-key-here`
+
 By Name: 
 * URL: `/rest/teams/lookup?name={name}` (ex. 
 `/rest/teams/lookup?name=TestTeam1`)
@@ -169,6 +174,11 @@ By Name:
 * Restricted: false
 
 This method looks up a team using the given name. When given an invalid name, the JSON object's success field will be set to false and an error message will be in the message field.
+
+curl example:
+
+> `curl --insecure -H 'Accept: application/json' 
+> https://host.com:8443/threadfix/rest/teams/lookup?name=Beta&apiKey=Your-key-here`
 
 ### All Teams
 * URL: `/rest/teams/`
@@ -215,6 +225,10 @@ This method returns an array of teams in the following format:
     ]
 }
 ```
+curl example:
+
+> `curl --insecure -H 'Accept: application/json' 
+> https://host.com:8443/threadfix/rest/teams?apiKey=Your-key-here`
 
 ## Applications
 
@@ -279,6 +293,11 @@ Unless otherwise specified, the following methods will return JSON in the follow
 
 This method creates an application under the given team.
 
+curl example:
+
+> `curl --insecure -H 'Accept: application/json' -X POST --data 'name=Example+App&url=http://example.com'
+> https://host.com:8443/threadfix/rest/teams/7/applications/new?apiKey=Your-key-here`
+
 ### Lookup
 
 By ID
@@ -288,6 +307,11 @@ By ID
 
 This method looks up an application using the given ID. When given an invalid ID, the JSON object's success field will be set to false and an error message will be in the message field.
 
+curl example:
+
+> `curl --insecure -H 'Accept: application/json' 
+> https://host.com:8443/threadfix/rest/applications/3?apiKey=Your-key-here`
+
 By Name
 * URL: `/rest/applications/{teamName}/lookup?name=AppName1` (ex. 
 `/rest/applications/TeamName1/lookup`)
@@ -295,6 +319,11 @@ By Name
 * Restricted: false
 
 This method looks up an application using the given name. When given an invalid name, the JSON object's success field will be set to false and an error message will be in the message field.
+
+curl example:
+
+> `curl --insecure -H 'Accept: application/json' 
+> https://host.com:8443/threadfix/rest/applications/TEST123/lookup?apiKey=Your-key-here&name=Example+App`
 
 ### Set parameters
 
@@ -307,6 +336,11 @@ This method looks up an application using the given name. When given an invalid 
 
 This method sets parameters for the Hybrid Analysis Mapping ThreadFix functionality. The range of possible frameworkType values will increase over time as more frameworks are added to ThreadFix. If you are interested in ThreadFix support for a new framework, please let us know! User feedback can help us to prioritize features.
 
+curl example:
+
+> `curl --insecure -H 'Accept: application/json' -X POST --data 'framework=NONE&repositoryUrl=http://repo.example.com' 
+> https://host.com:8443/threadfix/rest/applications/3/setParameters?apiKey=Your-key-here`
+
 ### Set WAF
 
 * URL: `/rest/applications/{appId}/setWaf?wafId={wafId}` (ex. 
@@ -317,6 +351,10 @@ This method sets parameters for the Hybrid Analysis Mapping ThreadFix functional
 
 This method sets the application's WAF to the WAF with the specified ID and returns the JSON for the application.
 
+curl example:
+
+> `curl --insecure -H 'Accept: application/json' -X POST https://host.com:8443/threadfix/rest/applications/3/setWaf?wafId=1&apiKey=Your-key-here`
+
 ### Set URL
 
 * URL: `/rest/applications/{appId}/addUrl` (ex. `/rest/applications/13/addUrl`)
@@ -325,6 +363,10 @@ This method sets the application's WAF to the WAF with the specified ID and retu
 * Restricted: false
 
 This method sets the application's URL. You can also do this in the application creation method.
+
+curl example:
+
+> `curl --insecure -H 'Accept: application/json' -X POST --data 'url=http://www.example-url.com' https://host.com:8443/threadfix/rest/applications/3/addUrl?apiKey=Your-key-here`
 
 ## Scan upload
 
@@ -409,6 +451,11 @@ This method sets the application's URL. You can also do this in the application 
 
 Uploads and processes the scan, then returns its JSON.
 
+curl example:
+
+> `curl --insecure -H 'Accept: application/json' -X POST --form file=@path/to/file/www_example-url_com_zap-scan.xml 
+> https://host.com:8443/threadfix/rest/applications/3/upload?apiKey=Your-key-here`
+
 ## WAF
 
 ### JSON Format
@@ -444,6 +491,11 @@ The methods in this section all return the following format unless otherwise spe
 
 Creates a WAF with the given type and returns its JSON.
 
+curl example:
+
+> `curl --insecure -H 'Accept: application/json' -X POST --data 'name=Example-WAF&type=mod_security'
+> https://host.com:8443/threadfix/rest/wafs/new?apiKey=Your-key-here`
+
 ### Lookup
 
 By ID:
@@ -453,12 +505,22 @@ By ID:
 
 This method looks up a waf using the given ID. When given an invalid ID, the JSON object's success field will be set to false and an error message will be in the message field.
 
+curl example:
+
+> `curl --insecure -H 'Accept: application/json' 
+> https://host.com:8443/threadfix/rest/wafs/1?apiKey=Your-key-here`
+
 By Name: 
 * URL: `/rest/wafs/lookup?name={name}` (ex. `/rest/wafs/lookup?name=TestWaf1`)
 * Method: GET
 * Restricted: false
 
 This method looks up a waf using the given name. When given an invalid name, the JSON object's success field will be set to false and an error message will be in the message field.
+
+curl example:
+
+> `curl --insecure -H 'Accept: application/json' 
+>  https://host.com:8443/threadfix/rest/wafs/lookup?name=Example-WAF&apiKey=Your-key-here`
 
 ### Get all WAFs
 
@@ -500,6 +562,11 @@ This method will retrieve a list of all of the WAFs present in ThreadFix. The fo
 }
 ```
 
+curl example:
+
+> `curl --insecure -H 'Accept: application/json' 
+> https://host.com:8443/threadfix/rest/wafs?apiKey=Your-key-here`
+
 ### Rules
 
 * URL: `/rest/wafs/{wafId}/rules/app/{appId}` (ex. `/rest/wafs/3/rules/app/3` or
@@ -520,6 +587,11 @@ This method returns the WAF rule text for one or all of the applications in a
     "object": "Rules string blob"
 }
 ```
+
+curl example:
+
+> `curl --insecure -H 'Accept: application/json' 
+> https://host.com:8443/threadfix/rest/wafs/1/rules/app/-1?apiKey=Your-key-here`
 
 ## Vulnerability Search
 
@@ -669,3 +741,14 @@ Here is the returned Vulnerability format:
     ]
 }
 ```
+curl example requesting all critical, high and medium vulnerabilities with up to 200 returned:
+
+> `curl --insecure -H 'Accept: application/json' 
+> https://host.com:8443/threadfix/rest/vulnerabilities?apiKey=Your-key-here -X POST --data 
+> 'genericSeverities%5B0%5D.intValue=3&genericSeverities%5B1%5D.intValue=4&genericSeverities%5B2%5D.intValue=5&numberVulnerabilities=200&showOpen=false&showClosed=false&showFalsePositive=false&showHidden=false'` 
+
+curl example requesting vulnerabilities for Team id 7 and application id 3:
+
+> `curl --insecure -H 'Accept: application/json' 
+> https://host.com:8443/threadfix/rest/vulnerabilities?apiKey=Your-key-here -X POST --data 
+> 'teams%5B0%5D.id=7&applications%5B0%5D.id=3&showOpen=false&showClosed=false&showFalsePositive=false&showHidden=false'`
