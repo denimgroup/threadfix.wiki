@@ -24,8 +24,10 @@ Please use the below links to find out more information about ThreadFix, get ste
    * [Vulnerability Merging] (https://github.com/denimgroup/threadfix/wiki/Vulnerability-Merging)
    * [Vulnerability Format] (https://github.com/denimgroup/threadfix/wiki/Vulnerability-Format)
   * [CWE Mapping] (https://github.com/denimgroup/threadfix/wiki/CWE-Mapping)
-* [Hybrid Analysis Mapping (HAM) Configuration](https://github.com/denimgroup/threadfix/wiki/Hybrid-Analysis-Mapping-Configuration)
+* Hybrid Analysis Mapping (HAM)
+     * [Hybrid Analysis Mapping (HAM) Configuration](https://github.com/denimgroup/threadfix/wiki/Hybrid-Analysis-Mapping-Configuration)
      * [HAM Merging Process Explained] (https://github.com/denimgroup/threadfix/wiki/HAM-Merging-Process-Explained)
+     * [Writing HAM Integrations] (https://github.com/denimgroup/threadfix/wiki/Writing-HAM-Integration)
  * **Downloading ThreadFix**
   * **[Download ThreadFix 2.0 Official] (https://github.com/denimgroup/threadfix/wiki/ThreadFix-2.0-Official-Version)**
   * [Plugin Downloads] (Plugin-Downloads)
