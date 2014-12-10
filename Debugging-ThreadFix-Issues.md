@@ -1,6 +1,11 @@
 ## Overview
 When reporting errors or trying to debug unexpected behaviors in ThreadFix, it helps to know where to find logs and error messages that are generated. In addition, it can be helpful to increase the amount of logging in order to get access to more thorough debug information. This document describes where ThreadFix logs messages and error conditions as well as how to increase the amount of logging for deeper debugging.
 
+For discussing errors or trying to debug other issues, the following resources are available:
+* (ThreadFix Google Group)[https://groups.google.com/forum/?fromgroups#!forum/threadfix]
+* (ThreadFix GitHub Issue Tracker)[https://github.com/denimgroup/threadfix/issues]
+* ThreadFix Enterprise customers should contact ThreadFix Support
+
 ## Log Messages
 
 ThreadFix also uses Log4j to log events to text files. The default logging level is set to INFO. In addition, Tomcat logs its operations as well as STDOUT and STDERR.
