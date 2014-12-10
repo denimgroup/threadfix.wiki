@@ -22,7 +22,7 @@ The log4j configuration file is located at $CATALINA_HOME/webapps/threadfix/clas
 
 The following appender should be updated:
 
-<appender name="FILE" class="org.apache.log4j.DailyRollingFileAppender">
+&lt;appender name="FILE" class="org.apache.log4j.DailyRollingFileAppender">
         <param name="file" value="threadfix.log" />
         <param name="datePattern" value="'.'yyyy-MM" />
         <param name="append" value="true" />
