@@ -12,7 +12,7 @@ Here are a few of the highlights:
 **New Integrations:** in efforts to continue to expanding our comprehensive coverage of industry leading tools and technologies, ThreadFix now integrates with the following five [5] additional software assurance technologies:
 
 | ID  | Description       |
-| :------------- |:-------------:|
+| :------------- |:-------------|
 | [#210](https://github.com/denimgroup/threadfix/issues/210) | Support for HP Quality Center |
 [ #61](https://github.com/denimgroup/threadfix/issues/61) | Support for Version One |
 [ #23](https://github.com/denimgroup/threadfix/issues/23) | Support for Cenzic/Trustwave Hailstorm |
