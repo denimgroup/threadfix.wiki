@@ -13,33 +13,37 @@ Here are a few of the highlights:
 
 | ID | Description |
 | :-------------: |:-------------|
-| [#210](https://github.com/denimgroup/threadfix/issues/210) | Support for HP Quality Center |
-[ #61](https://github.com/denimgroup/threadfix/issues/61) | Support for Version One |
-[ #23](https://github.com/denimgroup/threadfix/issues/23) | Support for Cenzic/Trustwave Hailstorm |
-[#433](https://github.com/denimgroup/threadfix/issues/433) | Support for Checkmarx |
-[#569](https://github.com/denimgroup/threadfix/pull/569) | ThreadFix Community Contribution: Support for Riverbed ‘Stingray’ WAF |
+| [210](https://github.com/denimgroup/threadfix/issues/210) | Support for HP Quality Center |
+[ 61](https://github.com/denimgroup/threadfix/issues/61) | Support for Version One |
+[ 23](https://github.com/denimgroup/threadfix/issues/23) | Support for Cenzic/Trustwave Hailstorm |
+[433](https://github.com/denimgroup/threadfix/issues/433) | Support for Checkmarx |
+[569](https://github.com/denimgroup/threadfix/pull/569) | ThreadFix Community Contribution: Support for Riverbed ‘Stingray’ WAF |
 
 **New Features:** to improve upon the ThreadFix experience, we’ve added the following new features and functionality:
 
-[#261](https://github.com/denimgroup/threadfix/issues/261) Vulnerability Filtering
-[#281](https://github.com/denimgroup/threadfix/issues/281) Expose Vulnerability Search through the REST API to enable advanced remote queries
-[#354](https://github.com/denimgroup/threadfix/issues/354) Add the option for Saved Vulnerability Filters
+| ID | Description |
+| :-------------: |:-------------|
+|[261](https://github.com/denimgroup/threadfix/issues/261) | Vulnerability Filtering |
+| [281](https://github.com/denimgroup/threadfix/issues/281) | Expose Vulnerability Search through the REST API to enable advanced remote queries |
+| [354](https://github.com/denimgroup/threadfix/issues/354) | Add the option for Saved Vulnerability Filters |
 
 **System Enhancements:** we’ve taken the current features and improved upon them with several great system enhancements to existing functionality and integrations:
 
-[#511](https://github.com/denimgroup/threadfix/issues/511) Ability to configure Remote Provider synchronization frequency
-[#525](https://github.com/denimgroup/threadfix/issues/525) Ability to configure Remote Provider issue status update frequency
-[#585](https://github.com/denimgroup/threadfix/issues/585) Improvements to the Zed Attack Proxy Importer
-[#584](https://github.com/denimgroup/threadfix/issues/584) Improvements to the Qualys WAS Importer
-[#326](https://github.com/denimgroup/threadfix/issues/326) , [#341](https://github.com/denimgroup/threadfix/issues/341) Improvements to the Dependency Check Importer
-[#615](https://github.com/denimgroup/threadfix/issues/615) Improvements to the Nessus Importer
-[#362](https://github.com/denimgroup/threadfix/issues/362) Improvements to the WhiteHat Importer
-[#386](https://github.com/denimgroup/threadfix/issues/386) Dynamic Defect Submission Form for HP Quality Center
-[#389](https://github.com/denimgroup/threadfix/issues/389) Defect Submission Form for Jira
-[#392](https://github.com/denimgroup/threadfix/issues/392) Dynamic Defect Submission Form for Version One
-[#291](https://github.com/denimgroup/threadfix/issues/291) Toggle Vulnerability Merging ON/OFF
-[#293](https://github.com/denimgroup/threadfix/issues/293) Add Ability to Export to CSV and JSON
-[#343](https://github.com/denimgroup/threadfix/issues/343) Add Ability to edit/map unmapped findings
+| ID | Description |
+| :-------------: |:-------------|
+|[511](https://github.com/denimgroup/threadfix/issues/511) | Ability to configure Remote Provider synchronization frequency |
+|[525](https://github.com/denimgroup/threadfix/issues/525) | Ability to configure Remote Provider issue status update frequency |
+|[585](https://github.com/denimgroup/threadfix/issues/585) | Improvements to the Zed Attack Proxy Importer |
+|[584](https://github.com/denimgroup/threadfix/issues/584) | Improvements to the Qualys WAS Importer |
+|[326](https://github.com/denimgroup/threadfix/issues/326) , [341](https://github.com/denimgroup/threadfix/issues/341) | Improvements to the Dependency Check Importer |
+|[615](https://github.com/denimgroup/threadfix/issues/615) | Improvements to the Nessus Importer |
+|[362](https://github.com/denimgroup/threadfix/issues/362) | Improvements to the WhiteHat Importer |
+|[386](https://github.com/denimgroup/threadfix/issues/386) | Dynamic Defect Submission Form for HP Quality Center |
+|[389](https://github.com/denimgroup/threadfix/issues/389) | Dynamic Defect Submission Form for Jira |
+|[392](https://github.com/denimgroup/threadfix/issues/392) | Dynamic Defect Submission Form for Version One |
+|[291](https://github.com/denimgroup/threadfix/issues/291) | Toggle Vulnerability Merging ON/OFF |
+|[293](https://github.com/denimgroup/threadfix/issues/293) | Add Ability to Export to CSV and JSON |
+|[343](https://github.com/denimgroup/threadfix/issues/343) | Add Ability to edit/map unmapped findings |
 
 # Housekeeping / FAQ
 
