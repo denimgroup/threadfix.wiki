@@ -14,10 +14,10 @@ Here are a few of the highlights:
 | ID  | Description       |
 | :------------- |:-------------:|
 | [#210](https://github.com/denimgroup/threadfix/issues/210) | Support for HP Quality Center |
-[ #61](https://github.com/denimgroup/threadfix/issues/61) Support for Version One
-[ #23](https://github.com/denimgroup/threadfix/issues/23) Support for Cenzic/Trustwave Hailstorm
-[#433](https://github.com/denimgroup/threadfix/issues/433) Support for Checkmarx
-[#569](https://github.com/denimgroup/threadfix/pull/569) ThreadFix Community Contribution: Support for Riverbed ‘Stingray’ WAF
+[ #61](https://github.com/denimgroup/threadfix/issues/61) | Support for Version One |
+[ #23](https://github.com/denimgroup/threadfix/issues/23) | Support for Cenzic/Trustwave Hailstorm |
+[#433](https://github.com/denimgroup/threadfix/issues/433) | Support for Checkmarx |
+[#569](https://github.com/denimgroup/threadfix/pull/569) | ThreadFix Community Contribution: Support for Riverbed ‘Stingray’ WAF |
 
 **New Features:** to improve upon the ThreadFix experience, we’ve added the following new features and functionality:
 
