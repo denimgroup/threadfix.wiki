@@ -2,6 +2,8 @@
 
 # ThreadFix 2.1 Official Release Notes
 
+[**Click here to download ThreadFix 2.1 Official Community Edition**](http://www.threadfix.org/download/)
+
 **Highlights**
 The ThreadFix team is proud to announce the release of ThreadFix 2.1 Community Edition. Our 2.1 release is jam-packed full system enhancements, a handful of new features and integrations, and we've also identified and fixed over 190 bugs.
 
