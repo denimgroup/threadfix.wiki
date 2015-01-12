@@ -11,10 +11,9 @@ the URL to communicate the desired action.
 The REST methods return either an error message or a JSON representation of a
 relevant object or array of relevant objects.
 
-The ThreadFix REST interface will be released with ThreadFix 2.1, currently
-scheduled for early 3Q 2014. Any future API changes are guaranteed to be 
-backwards compatible with the ThreadFix 2.1 API; Denim Group will make any 
-future additions or changes of functionality by adding new methods.
+The ThreadFix REST interface is available in all versions beginning with ThreadFix 2.1. 
+Any future API changes are guaranteed to be backwards compatible with the ThreadFix 2.1 API; 
+Denim Group will make any future additions or changes of functionality by adding new methods.
 
 We would love to hear any feedback!
 
