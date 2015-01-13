@@ -4,7 +4,7 @@ This page describes how to transition a ThreadFix installation from version 1.2 
 
 *Please file an issue if anything goes wrong and we'll work with you to address the problem.*
 
-## Upgrade from 2.0 or later to 2.1M1 or later
+## Upgrade from 2.0 or later to 2.1.X
 
 * Download the new package
 * Restart the old tomcat to flush database changes
