@@ -54,10 +54,10 @@ MySQL:
 * Navigate to `/var/lib/tomcat7/webapps/threadfix/WEB-INF/classes/`  
 * Create a backup of the current properties file. `cp jdbc.properties jdbc.properties.bak`  
 * Copy the MySQL properties over the HSQL properties file. `cp jdbc.properties.mysql jdbc.properties`  
-* Fields that need to be changed:  
-    jdbc.username (MySQL username)  
-    jdbc.password (MySQL password)  
-    hibernate.hbm2ddl.auto  
+* *Fields that need to be changed:*  
+  * jdbc.username (MySQL username)  
+  * jdbc.password (MySQL password)  
+  * hibernate.hbm2ddl.auto  
 
 ### Logging Configuration  
 You change to location of where ThreadFix logs by using your preferred text editor and modifying the correct parameter in the 'log4j.xml' file. Located: `/var/lib/tomcat7/webapps/threadfix/WEB-INF/classes`  
