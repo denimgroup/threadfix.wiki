@@ -35,13 +35,13 @@ The steps for interactive configuration are:
 
 CSV2SSVL will allow the user to load an existing configuration file if one is present. If a configuration file is entered, then CSV2SSVL will check the configuration file and only prompt for steps 2 and 3 if necessary.
 
-2. Get header information (column names)
+ 2. Get header information (column names)
 
 CSV2SSVL needs to know about the header names in the CSV file. If the headers are the first line in the file, CSV2SSVL will prompt for the file path. Then it will read headers from the first line in the supplied file and confirm its results with the user.
 
 If the first line of the file contains vulnerability data, then CSV2SSVL will prompt the user to input the header names and confirm.
 
-3. Confirm header mappings
+ 3. Confirm header mappings
 
 CSV2SSVL has a list of default column names. If your file uses other names for its column headers, then CSV2SSVL needs to be configured to recognize your header names properly. For instance, CSV2SSVL needs the CWE ID for each line. If your file has the CWE ID in the "Vulnerability Type" column instead of the "CWE" column, then CSV2SSVL will fail to parse the data.
 
@@ -85,11 +85,13 @@ Success: configured header 'Text' for field 'ShortDescription' was found in head
 Failure: configured header 'LongDescription' for field 'LongDescription' was not found in headers.
 ```
 
-4. Enter input and output files
+It is not necessary for every header to match, but headers that do not match will not be present in ThreadFix.
+
+ 4. Enter input and output files
 
 If the path to the CSV file was not entered in step 1, CSV2SSVL will prompt the user to enter the path to the input file. The user must also enter the output file path. Alternatively, submitting 'stdout' for the output file name will print to standard output.
 
-5. Optionally save configuration
+ 5. Optionally save configuration
 
 CSV2SSVL will ask the user whether and where to save configuration for future runs. CSV2SSVL skips this step if the user loaded configuration earlier in the process.
 
