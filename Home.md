@@ -5,6 +5,7 @@ Please use the below links to find out more information about ThreadFix, get ste
   * [Getting Started](https://github.com/denimgroup/threadfix/wiki/Getting-Started)
   * [FAQ](https://github.com/denimgroup/threadfix/wiki/Frequently-Asked-Questions)
    * [Environment Setup] (https://github.com/denimgroup/threadfix/wiki/Environment-Setup)
+   * [Ubuntu 12.04 Installation Guide] (https://github.com/denimgroup/threadfix/wiki/Ubuntu-12.04-Installation-Guide)
    * [Configuring Permissions] (https://github.com/denimgroup/threadfix/wiki/Permission-System)
    * [ThreadFix REST Interface] (https://github.com/denimgroup/threadfix/wiki/Threadfix-REST-Interface)
    * [Command Line Interface] (https://github.com/denimgroup/threadfix/wiki/Command-Line-Interface)
