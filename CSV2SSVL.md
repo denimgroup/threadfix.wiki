@@ -14,6 +14,8 @@ Second, the file must contain a unique ID for each vulnerability. This can just 
 
 Third, CSV2SSVL requires that vulnerability types be in the [numeric CWE format](http://cwe.mitre.org/). If you have text names for vulnerabilities, you will need to convert them to numbers in order to get that information into ThreadFix.
 
+Fourth, your Java version must be at least 7 for this JAR to run.
+
 ## After
 
 CSV2SSVL produces a SSVL file, but you must also upload the scan file to ThreadFix, manually or through our [command line interface](https://github.com/denimgroup/threadfix/wiki/Command-Line-Interface).
