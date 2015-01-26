@@ -61,7 +61,7 @@ MySQL:
 
 ### Logging Configuration  
 You change to location of where ThreadFix logs by using your preferred text editor and modifying the correct parameter in the 'log4j.xml' file. Located: `/var/lib/tomcat7/webapps/threadfix/WEB-INF/classes`  
-* See image below.  
+* `<param name="file" value="LOG LOCATION" />` 
 
 ## Running ThreadFix:  
 Tail the log file that you have designated in your logging configuration.  
