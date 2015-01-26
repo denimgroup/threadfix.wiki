@@ -83,7 +83,8 @@ contains ThreadFix source code.
 
     You will see a bunch of errors. These will be resolved in the next steps.
 
-2.  *Ignore maven plugins*
+2.  *Ignore maven plugins*  
+    1. Create a file called `lifecycle-mapping-metadata.xml` with the following contents:
     ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <lifecycleMappingMetadata>
@@ -176,9 +177,7 @@ contains ThreadFix source code.
   </pluginExecutions>
 </lifecycleMappingMetadata>
 ```
-
-    1. Add a file to your eclipse installation directory called `lifecycle-mapping-metadata.xml` with the following contents:
-    2. Open File / Preferences (Clover + , on OS X)
+    2. Open File / Preferences (Clover + , on OS X) of STS
     3. Expand Maven on the left panel
     4. Click "Lifecycle Mappings"
     5. Hit Browse under "Change mapping file location"
