@@ -84,7 +84,7 @@ contains ThreadFix source code.
     You will see a bunch of errors. These will be resolved in the next steps.
 
 2.  *Ignore maven plugins*  
-    1. Create a file called `lifecycle-mapping-metadata.xml` with the following contents:
+    1. Create a file named `lifecycle-mapping-metadata.xml` with the following contents:
     ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <lifecycleMappingMetadata>
