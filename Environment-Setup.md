@@ -1,6 +1,6 @@
 # Introduction
 
-This page describes the steps for configuring the ThreadStrong development
+This page describes the steps for configuring the ThreadFix development
 environment under Windows and OS X. Linux environment setup has not been 
 tested with these steps, but should be similar to OS X. 
 
