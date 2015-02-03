@@ -2,8 +2,6 @@ Describes switching the ThreadFix database from [the default] HSQL to MySQL
 
 #  Introduction 
 
-*These instructions apply to versions 1.2 and 2.0 of ThreadFix only. They are likely to change in later releases.*
-
 To switch ThreadFix to use MySQL instead of HSQL, you'll need to have a couple things ready:
 
  * A ThreadFix instance [available here] (http://www.threadfix.org/download/)
@@ -11,7 +9,7 @@ To switch ThreadFix to use MySQL instead of HSQL, you'll need to have a couple t
 
 Once you have these things, you can start with the instructions in the next section.
 
-These instructions refer to the ThreadFix 2.0 zip package, although they should be easy to adapt for other environments.
+These instructions refer to the latest ThreadFix Community zip package, although they should be easy to adapt for other environments.
 
 # ThreadFix Configuration 
 
@@ -23,7 +21,7 @@ First, if ThreadFix doesn't have a folder in tomcat/webapps, unzip the threadfix
   * Edit lines 15 and 16 or jdbc.properties to reflect your username and password.
   * If your MySQL instance is on another machine, you will need to edit line 14 and replace localhost with the name of the other machine.
 
-Now everything is done on the ThreadFix side. We still need to import data into MySQL.
+Now everything is done on the ThreadFix side. You still need to import data into MySQL.
 
 # ThreadFix Configuration 
 
@@ -31,19 +29,7 @@ Now everything is done on the ThreadFix side. We still need to import data into 
 
 If the ThreadFix MySQL user does not have permissions to create databases (it is not recommended to run as root, for example) create a database named threadfix in MySQL.
 
-At this point, start ThreadFix and verify that it starts. This will create tables in MySQL if done correctly. You can verify that tables have been created by entering the MySQL shell and executing the commands
-
-```
-use threadfix;
-show tables;
-```
-
-Number of results depend on version.
-  * 68 results (version 2.0)
-  * 61 results (version 1.1)
-  * 57 results (version 1.0.x)
-
-All the tables will be empty at this point.
+At this point, start ThreadFix and verify that it starts. This will create tables in MySQL. 
 
 ##  Import Mapping Data 
 
