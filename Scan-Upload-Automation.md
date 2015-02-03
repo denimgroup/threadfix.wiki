@@ -34,7 +34,8 @@ Setting up a CRON job to run your automatic upload script would be a great optio
     #!/bin/bash
 	#Scan
 	./runCxConsole.sh scan -CxServer <host> -projectName <projectName> 
-	-CxUser <username> -CxPassword <password> -LocationType <LocationType> 	-locationPath <locationpath>
+	-CxUser <username> -CxPassword <password> -LocationType <LocationType> 	
+    -locationPath <locationpath>
 
 	#Upload
 	java -jar tfcli.jar -s key <API_KEY>
