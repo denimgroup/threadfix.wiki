@@ -28,7 +28,7 @@ Create a new user, specifically for ThreadFix, in MySQL. To create a new user ru
 
 Replace 'username' and 'password' with your desired credentials.  
 
-More information on create users in MySQL can be found here: [Adding Users ](http://dev.mysql.com/doc/refman/4.1/en/adding-users.html)  
+More information on creating users in MySQL can be found here: [Adding Users ](http://dev.mysql.com/doc/refman/4.1/en/adding-users.html)  
 
 # Installing ThreadFix  
 Navigate to the directory where you have placed the ThreadFix WAR file. Copy 'threadfix.war' to the tomcat7 webapps folder. You can use a simple cp command.  
