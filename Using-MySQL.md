@@ -11,32 +11,39 @@ Once you have these things, you can start with the instructions in the next sect
 
 These instructions refer to the latest ThreadFix Community zip package, although they should be easy to adapt for other environments.
 
+# MySQL Configuration  
+Create a new user, specifically for ThreadFix, in MySQL. To create a new user run the following commands:  
+* `CREATE DATABASE threadfix;`
+* `CREATE USER '<username>'@'localhost' IDENTIFIED BY '<password>';`  
+* `CREATE USER '<username>'@'%' IDENTIFIED BY '<password>';`  
+* `GRANT ALL PRIVILIGES ON threadfix.* TO '<username>'@'localhost' IDENTIFIED BY '<password>';`  
+* `GRANT ALL PRIVILIGES ON threadfix.* TO '<username>'@'%' IDENTIFIED BY '<password>';`  
+* `FLUSH PRIVILIGES;`  
+
+Replace 'username' and 'password' with your desired credentials.  
+
+More information on creating users in MySQL can be found here: [Adding Users ](http://dev.mysql.com/doc/refman/4.1/en/adding-users.html)  
+
 # ThreadFix Configuration 
 
 First, if ThreadFix doesn't have a folder in tomcat/webapps, unzip the threadfix.war file to a folder named threadfix. Starting the server will unzip the WAR automatically.
 
-  * Go to tomcat/webapps/threadfix/WEB-INF/classes.
-  * Delete the file jdbc.properties.
-  * Rename jdbc.properties.mysql to jdbc.properties.
-  * Edit lines 15 and 16 or jdbc.properties to reflect your username and password.
-  * If your MySQL instance is on another machine, you will need to edit line 14 and replace localhost with the name of the other machine.
+* Navigate to tomcat/webapps/threadfix/WEB-INF/classes.  
+* Create a backup of the current properties file. `cp jdbc.properties jdbc.properties.bak`  
+* Copy the MySQL properties over the HSQL properties file. `cp jdbc.properties.mysql jdbc.properties`  
+* *Fields that need to be changed:*  
+  * jdbc.username (MySQL username)  
+  * jdbc.password (MySQL password)  
+  * hibernate.hbm2ddl.auto (Simply change the `hibernate.hbm2ddl.auto` option from 'update' to 'create'.)  
+ 
+**After ThreadFix has started successfully change the create option back to update! If the create option is still in place the database will be scratched each time ThreadFix is started.** 
 
-Now everything is done on the ThreadFix side. You still need to import data into MySQL.
+# Running ThreadFix  
+Now that the configuration is complete start ThreadFix by starting your Tomcat service or running the start script in the ThreadFix zip package.  
 
-# ThreadFix Configuration 
+Once ThreadFix is started open your web browser and navigate to http://localhost:8080/threadfix  
 
-## Create the Tables 
-
-If the ThreadFix MySQL user does not have permissions to create databases (it is not recommended to run as root, for example) create a database named threadfix in MySQL.
-
-At this point, start ThreadFix and verify that it starts. This will create tables in MySQL. 
-
-##  Import Mapping Data 
-
-Once these tables exist, let's import the ThreadFix mapping data. From inside the MySQL shell, execute:
-
-```
-source ${ThreadFix_Package_Base}\tomcat\webapps\threadfix\WEB-INF\classes\import.sql
-```
-
-Substitute ${ThreadFix_Package_Base} with the file path to the ThreadFix package base.
+The ThreadFix login page will appear.  
+* Username: user  
+* Password: password  
+**Change default login credentials as soon as possible**
