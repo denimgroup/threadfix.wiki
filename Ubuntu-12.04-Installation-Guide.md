@@ -74,9 +74,9 @@ You change to location of where ThreadFix logs by using your preferred text edit
 Tail the log file that you have designated in your logging configuration.  
 * `tail -f <log file>`  
 If tomcat is already running use the command:  
-* `sudo service restart tomcat7`  
+* `sudo service tomcat7 restart`  
 If tomcat is not currently running use the command:  
-* `sudo service start tcomat7`  
+* `sudo service tomcat7`  
 Wait for ThreadFix to start completely.  
 * `INFO: Server startup in X ms` will be your indicator  
 
