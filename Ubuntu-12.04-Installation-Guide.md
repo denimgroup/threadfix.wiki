@@ -27,9 +27,9 @@ You will be prompted for the password which you assigned to the root user. Then,
 * `CREATE DATABASE threadfix;`
 * `CREATE USER '<username>'@'localhost' IDENTIFIED BY '<password>';`  
 * `CREATE USER '<username>'@'%' IDENTIFIED BY '<password>';`  
-* `GRANT ALL PRIVILIGES ON threadfix.* TO '<username>'@'localhost' IDENTIFIED BY '<password>';`  
-* `GRANT ALL PRIVILIGES ON threadfix.* TO '<username>'@'%' IDENTIFIED BY '<password>';`  
-* `FLUSH PRIVILIGES;`  
+* `GRANT ALL PRIVILEGES ON threadfix.* TO '<username>'@'localhost' IDENTIFIED BY '<password>';`  
+* `GRANT ALL PRIVILEGES ON threadfix.* TO '<username>'@'%' IDENTIFIED BY '<password>';`  
+* `FLUSH PRIVILEGES;`  
 
 Replace 'username' and 'password' with your desired credentials.  
 
