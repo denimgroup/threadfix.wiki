@@ -33,7 +33,7 @@ You will be prompted for the password which you assigned to the root user. Then,
 
 Replace 'username' and 'password' with your desired credentials.  
 
-After you have finished creating a new user, or at any time, enter * `Ctrl + C` to exit the MySQL command-line-interface.
+After you have finished creating a new user, or at any time, enter `Ctrl + C` to exit the MySQL command-line-interface.
 
 More information on creating users in MySQL can be found here: [Adding Users ](http://dev.mysql.com/doc/refman/4.1/en/adding-users.html)  
 
