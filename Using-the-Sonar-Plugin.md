@@ -1,0 +1,75 @@
+# The Sonar plugin has not yet been released!
+
+# Installation
+
+To install the ThreadFix Sonar plugin, put the jar in the extensions/plugins folder and restart Sonar. You can verify that the plugin was installed correctly by looking for the ThreadFix widget in the dashboard widget configuration.
+
+# Configuration (Server)
+
+By default, ThreadFix will create a new Quality Profile for each language in the Sonar system. If you have the C#, Java, and Groovy plugins installed, ThreadFix will create profiles for each one. This is due to the language limitations that Sonar imposes on rules. 
+
+Each Quality Profile has an associated startup and memory cost. To enable ThreadFix quality profiles for only some installed languages, set the following property in your sonar.properties file (in the conf folder.)
+
+```
+threadfix.profiles=java,cs
+```
+
+When the ThreadFix plugin starts up, it will only active plugins in that list. The keys per language are as follows:
+
+1. ABAP: abap
+1. C: c
+1. Cobol: cobol
+1. C++: cpp
+1. C#: cs
+1. CSS: css
+1. Flex: flex
+1. Groovy: grvy
+1. Java: java
+1. JavaScript: js
+1. Objective-C: objc
+1. PHP: php
+1. PLI: pli
+1. PL/SQL: plsql
+1. Python: py
+1. RPG: rpg
+1. Visual Basic: vb
+1. Visual Basic.NET: vbnet
+1. Web: web
+1. XML: xml
+
+# Configuration (Client)
+
+The ThreadFix Sonar plugin can be configured in one of two ways. One will parse local files and display the results in the Sonar console, and the other will pull the same data from a ThreadFix server. 
+
+## Server mode
+
+To use the ThreadFix server mode, you must set the following parameters in your sonar-runner or other project configuration:
+
+```
+# This is the url of your installation with /rest/ at the end.
+threadfix.url=https://internal-threadfix/rest/
+
+# Long key generated on API Keys page in the ThreadFix UI
+threadfix.apiKey=3kjfha3lkfhul3uhfli3haoi3j2f
+
+# Your application's ID in ThreadFix
+threadfix.applicationId=37
+# or you can use this (use when you only have one application with that name)
+threadfix.applicationName=BankApp
+```
+
+When the analysis runs, the plugin will query the ThreadFix server for markers.
+
+## Local mode
+
+To use the ThreadFix local mode, you must set one of the following parameters in your sonar-runner or other project configuration:
+
+```
+# These are the full file paths:
+threadfix.localFiles=/path/to/file.xml,/path/to/other/file.xml
+
+# These are directories with scan files in them
+threadfix.localDirectories=/path/to/scan/files/directory
+```
+
+Using local files limits you to one file per scanner per project. While specifying more would be technically feasible, the plugin currently does not sort scan files per scanner to get the most recent. However, the plugin does perform merges across scanners. It also performs HAM analysis, allowing dynamic files to be viewed in Sonar alongside the appropriate code.
