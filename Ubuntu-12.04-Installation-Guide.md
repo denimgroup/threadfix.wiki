@@ -18,7 +18,12 @@ After installing tomcat change the configuration to ensure tomcat is using the c
 ### Install MySQL (Highly Recommended)  
 Run the command: `sudo apt-get install mysql-server` and `sudo apt-get install mysql-client`
 
-Create a new user, specifically for ThreadFix, in MySQL. To create a new user run the following commands:  
+You will be prompted during installation to create a password for the 'root' user. Do not forget this.
+
+Start up the MySQL command-line-interface by running the following:
+* `mysql -u root -p`
+
+You will be prompted for the password which you assigned to the root user. Then, create a new user, specifically for ThreadFix, in MySQL. To create a new user run the following commands while in the the MySQL command-line-interface:  
 * `CREATE DATABASE threadfix;`
 * `CREATE USER '<username>'@'localhost' IDENTIFIED BY '<password>';`  
 * `CREATE USER '<username>'@'%' IDENTIFIED BY '<password>';`  
@@ -27,6 +32,8 @@ Create a new user, specifically for ThreadFix, in MySQL. To create a new user ru
 * `FLUSH PRIVILIGES;`  
 
 Replace 'username' and 'password' with your desired credentials.  
+
+After you have finished creating a new user, or at any time, enter * `Ctrl + C` to exit the MySQL command-line-interface.
 
 More information on creating users in MySQL can be found here: [Adding Users ](http://dev.mysql.com/doc/refman/4.1/en/adding-users.html)  
 
