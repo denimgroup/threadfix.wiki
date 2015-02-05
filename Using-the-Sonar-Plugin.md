@@ -14,7 +14,7 @@ Each Quality Profile has an associated startup time and memory cost. To enable T
 threadfix.profiles=java,cs
 ```
 
-When the ThreadFix plugin starts up, it will only active plugins in that list. The keys per language are as follows:
+When the ThreadFix plugin starts up, it will only activate plugins in that list. The keys per language are as follows:
 
 1. ABAP: abap
 1. C: c
