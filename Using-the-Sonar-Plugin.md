@@ -45,7 +45,12 @@ The ThreadFix Sonar plugin can be configured in one of two ways. One will parse 
 
 To use the ThreadFix server mode, you must set the following parameters in your sonar-runner or other project configuration:
 
+### sonar-project.properties
+
 ```
+# Active the ThreadFix Quality Profile
+sonar.profile=ThreadFix
+
 # This is the url of your installation with /rest/ at the end.
 threadfix.url=https://internal-threadfix/rest/
 
@@ -62,6 +67,9 @@ threadfix.applicationName=BankApp
 
 ``` xml
 <properties>
+    <!-- Active the ThreadFix Quality Profile -->
+    <sonar.profile>ThreadFix</sonar.profile>
+
     <!-- This is the url of your installation with /rest/ at the end. -->
     <threadfix.url>https://internal-threadfix/rest/</threadfix.url>
 
@@ -81,12 +89,33 @@ When the analysis runs, the plugin will query the ThreadFix server for markers.
 
 To use the ThreadFix local mode, you must set one of the following parameters in your sonar-runner or other project configuration:
 
+
+### sonar-runner.properties
 ```
+# Active the ThreadFix Quality Profile
+sonar.profile=ThreadFix
+
 # These are the full file paths:
 threadfix.localFiles=/path/to/file.xml,/path/to/other/file.xml
 
 # These are directories with scan files in them
 threadfix.localDirectories=/path/to/scan/files/directory
+```
+
+
+### Maven 
+
+``` xml
+<properties>
+    <!-- Active the ThreadFix Quality Profile -->
+    <sonar.profile>ThreadFix</sonar.profile>
+
+    <!-- These are the full file paths: -->
+    <threadfix.localFiles>/path/to/file.xml,/path/to/other/file.xml</threadfix.localFiles>
+
+    <!-- These are directories with scan files in them -->
+    <threadfix.localDirectories>/path/to/scan/files/directory</threadfix.localDirectories>
+</properties>
 ```
 
 Using local files limits you to one file per scanner per project. While specifying more would be technically feasible, the plugin currently does not sort scan files per scanner to get the most recent. However, the plugin does perform merges across scanners. It also performs HAM analysis, allowing dynamic files to be viewed in Sonar alongside the appropriate code.
