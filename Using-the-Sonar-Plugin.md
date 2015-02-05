@@ -8,7 +8,7 @@ To install the ThreadFix Sonar plugin, put the jar in the extensions/plugins fol
 
 By default, ThreadFix will create a new Quality Profile for each language in the Sonar system. If you have the C#, Java, and Groovy plugins installed, ThreadFix will create profiles for each one. This is due to the language limitations that Sonar imposes on rules. 
 
-Each Quality Profile has an associated startup and memory cost. To enable ThreadFix quality profiles for only some installed languages, set the following property in your sonar.properties file (in the conf folder.)
+Each Quality Profile has an associated startup time and memory cost. To enable ThreadFix quality profiles for only some installed languages, set the following property in your sonar.properties file (in the conf folder.)
 
 ```
 threadfix.profiles=java,cs
@@ -56,6 +56,23 @@ threadfix.apiKey=3kjfha3lkfhul3uhfli3haoi3j2f
 threadfix.applicationId=37
 # or you can use this (use when you only have one application with that name)
 threadfix.applicationName=BankApp
+```
+
+### Maven 
+
+``` xml
+<properties>
+    <!-- This is the url of your installation with /rest/ at the end. -->
+    <threadfix.url>https://internal-threadfix/rest/</threadfix.url>
+
+    <!-- Long key generated on API Keys page in the ThreadFix UI -->
+    <threadfix.apiKey>3kjfha3lkfhul3uhfli3haoi3j2f</threadfix.apiKey>
+
+    <!-- Your application's ID in ThreadFix -->
+    <threadfix.applicationId>37</threadfix.applicationId>
+    <!-- or you can use this (use when you only have one application with that name) -->
+    <threadfix.applicationName>BankApp</threadfix.applicationName>
+</properties>
 ```
 
 When the analysis runs, the plugin will query the ThreadFix server for markers.
