@@ -80,7 +80,15 @@ will be released with ThreadFix 2.1, scheduled for early Q3 2014.
 
 ## API Key
 
-Every request must pass a valid API key as a GET or POST parameter. The API key can be generated from Cog / API Keys. You should get an authentication error like the following for incorrect or missing API keys.
+Every request must pass a valid API key as a GET or POST parameter. The API key can be generated on the API Key page. Navigate to the API Key page by expanding your menu and clicking on 'API Keys'. See image below:  
+
+![](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/API_KEY_COG.png)  
+
+After navigating to the API Keys page simply click the 'Create New Key' button. See image below:  
+
+![](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/CREATE_API_KEY.png)   
+
+You should get an authentication error like the following for incorrect or missing API keys.
 
 ```json
 {
