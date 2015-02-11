@@ -58,5 +58,5 @@ You will need to change the name property found under the `<name>` tag to someth
 ### `pom.xml`
 File that contains a project's dependencies. The provided `pom.xml` has some basic dependencies, namely spring and threadfix related for any controllers, services, or entities you may want to write/access. Add or delete dependencies as you see fit.
 
-## How to contribute
+## How To Contribute
 Interested in contributing a report to Threadfix? Email us at [support@threadfix.com](mailto:support@threadfix.com) for how to submit.
