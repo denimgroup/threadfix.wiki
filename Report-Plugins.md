@@ -51,7 +51,9 @@ Found in: `/resources/META-INF/resources/WEB-INF/views/application/widgets`
 This jsp file is the parent jsp and will contain any and all html and angular references your report will need for rendering. You can create additional jsps to be included in this parent jsp as you see fit. The report can be of any reasonable height, but must be constrained to a width of 300px;
 
 ### `web-fragment.xml`
-According to this [eclipse documentation](http://help.eclipse.org/indigo/index.jsp?topic=%2Forg.eclipse.jst.j2ee.doc.user%2Ftopics%2Ftwebfragproj.html), a web fragment is a logical partitioning of the web application in such a way that the frameworks being used within the web application can define all the artifacts without requiring you to edit or add information in the web.xml. We include the web-fragment.xml here for that convenience. Read more about web fragments [here](https://blogs.oracle.com/swchan/entry/servlet_3_0_web_fragment). You will need to change the name property found under the `<name>` tag to something based on the name/description of your report
+According to this [eclipse documentation](http://help.eclipse.org/indigo/index.jsp?topic=%2Forg.eclipse.jst.j2ee.doc.user%2Ftopics%2Ftwebfragproj.html), a web fragment is a logical partitioning of the web application in such a way that the frameworks being used within the web application can define all the artifacts without requiring you to edit or add information in the web.xml. We include the web-fragment.xml here for that convenience. Read more about web fragments [here](https://blogs.oracle.com/swchan/entry/servlet_3_0_web_fragment).
+
+You will need to change the name property found under the `<name>` tag to something based on the name/description of your report
 
 ### `pom.xml`
-File that contains a project's dependencies. The pom provided has some basic dependencies, mainly spring and threadfix related for any controllers, services, or entities you may want to write/access. Add or delete dependencies as you see fit.
+File that contains a project's dependencies. The provided `pom.xml` has some basic dependencies, namely spring and threadfix related for any controllers, services, or entities you may want to write/access. Add or delete dependencies as you see fit.
