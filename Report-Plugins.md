@@ -1,0 +1,56 @@
+This is a walkthrough on how to implement your own report plugin for Threadfix.
+
+## Getting Started
+We have included a skeleton of the report plugin module in the Threadfix git repository. The skeleton module's name is `report-plugin`. In it you will find the following files:
+
+* `PluginNameReport.java` *
+* `report-plugin.js` *
+* `reportPlugin.jsp` *
+* `web-fragment.xml`
+* `pom.xml`
+
+Of these files, you will need to rename those marked with an asterisk. Rename the files to match the purpose/goal of your report. For instance, if your report's purpose is to show vulnerabilities closed over time, you might rename these files as such: `ClosedVulnerabilitiesReport.java`, `closed-vulnerabilities-report.js`, `closedVulnReport.jsp`.
+
+## File Descriptions
+
+### `PluginNameReport.java`
+This file is an empty annotated class, the annotation containing all the metadata necessary to build your plugin. The following are those pieces of metadata:
+
+#### `jsRelFilePath`
+* This is the relative file path to the javascript file that contains any and all js your report depends on
+* Rename the javascript file based on the name/description of report
+
+#### `jsRelFilePath`
+        
+* This is the relative file path to the jsp file that contains any and all html the report plugin needs for rendering
+* Rename the jsp file based on the name/description of report
+
+#### `shortName`
+* This serves as the unique short name of the report
+* Rename this property based on the name/description of report
+
+#### `displayName`
+* This is the name that is displayed in System Settings in reference to the report plugin
+* Rename this property based on the name/description of report
+
+#### `locations`
+* All the places where this report can be displayed in Threadfix
+* Available locations are found in the ReportLocation enum (ex. `locations = { ReportLocation.TEAM, ReportLocation.APPLICATION }`)
+
+### `report-plugin.js`
+
+Found in: `/resources/META-INF/resources/scripts`
+
+This file will contain any and all javascript your report depends on. Any angular controllers, directives, factories, any svg implementations--all of it will reside here. This file will programmatically be included in a script tag on the page where you choose your report to be displayed.
+
+### `reportPlugin.jsp`
+
+Found in: `/resources/META-INF/resources/WEB-INF/views/application/widgets`
+
+This jsp file is the parent jsp and will contain any and all html and angular references your report will need for rendering. You can create additional jsps to be included in this parent jsp as you see fit. The report can be of any reasonable height, but must be constrained to a width of 300px;
+
+### `web-fragment.xml`
+According to this [eclipse documentation](http://help.eclipse.org/indigo/index.jsp?topic=%2Forg.eclipse.jst.j2ee.doc.user%2Ftopics%2Ftwebfragproj.html), a web fragment is a logical partitioning of the web application in such a way that the frameworks being used within the web application can define all the artifacts without requiring you to edit or add information in the web.xml. We include the web-fragment.xml here for that convenience. Read more about web fragments [here](https://blogs.oracle.com/swchan/entry/servlet_3_0_web_fragment). You will need to change the name property found under the `<name>` tag to something based on the name/description of your report
+
+### `pom.xml`
+File that contains a project's dependencies. The pom provided has some basic dependencies, mainly spring and threadfix related for any controllers, services, or entities you may want to write/access. Add or delete dependencies as you see fit.
