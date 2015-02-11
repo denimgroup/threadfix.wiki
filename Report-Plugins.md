@@ -35,7 +35,8 @@ This file is an empty annotated class, the annotation containing all the metadat
 
 #### `locations`
 * All the places where this report can be displayed in Threadfix
-* Available locations are found in the ReportLocation enum (ex. `locations = { ReportLocation.TEAM, ReportLocation.APPLICATION }`)
+* Available locations are found in the ReportLocation enum
+ * `locations = { ReportLocation.TEAM, ReportLocation.APPLICATION }`
 
 ### `report-plugin.js`
 
