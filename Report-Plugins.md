@@ -20,7 +20,7 @@ This file is an empty annotated class, the annotation containing all the metadat
 * This is the relative file path to the javascript file that contains any and all js your report depends on
 * Rename the javascript file based on the name/description of report
 
-#### `jsRelFilePath`
+#### `jspRelFilePath`
         
 * This is the relative file path to the jsp file that contains any and all html the report plugin needs for rendering
 * Rename the jsp file based on the name/description of report
