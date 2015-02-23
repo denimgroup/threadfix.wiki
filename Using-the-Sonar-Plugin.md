@@ -14,7 +14,7 @@ Each Quality Profile has an associated startup time and memory cost. To enable T
 threadfix.profiles=java,cs
 ```
 
-When the ThreadFix plugin starts up, it will only active plugins in that list. The keys per language are as follows:
+When the ThreadFix plugin starts up, it will only activate plugins in that list. The keys per language are as follows:
 
 1. ABAP: abap
 1. C: c
@@ -55,12 +55,12 @@ sonar.profile=ThreadFix
 threadfix.url=https://internal-threadfix/rest/
 
 # Long key generated on API Keys page in the ThreadFix UI
-threadfix.apiKey=3kjfha3lkfhul3uhfli3haoi3j2f
+threadfix.apiKey=[THREADFIX_API_KEY]
 
-# Your application's ID in ThreadFix
-threadfix.applicationId=37
+# Your application's ID in ThreadFix (integer)
+threadfix.applicationId=[THREADFIX_APPLICATION_ID]
 # or you can use this (use when you only have one application with that name)
-threadfix.applicationName=BankApp
+threadfix.applicationName=[THREADFIX_APPLICATION_NAME]
 ```
 
 ### Maven 
@@ -74,12 +74,12 @@ threadfix.applicationName=BankApp
     <threadfix.url>https://internal-threadfix/rest/</threadfix.url>
 
     <!-- Long key generated on API Keys page in the ThreadFix UI -->
-    <threadfix.apiKey>3kjfha3lkfhul3uhfli3haoi3j2f</threadfix.apiKey>
+    <threadfix.apiKey>[THREADFIX_API_KEY]</threadfix.apiKey>
 
     <!-- Your application's ID in ThreadFix -->
-    <threadfix.applicationId>37</threadfix.applicationId>
+    <threadfix.applicationId>[THREADFIX_APPLICATION_ID]</threadfix.applicationId>
     <!-- or you can use this (use when you only have one application with that name) -->
-    <threadfix.applicationName>BankApp</threadfix.applicationName>
+    <threadfix.applicationName>[THREADFIX_APPLICATION_NAME]</threadfix.applicationName>
 </properties>
 ```
 
@@ -118,4 +118,4 @@ threadfix.localDirectories=/path/to/scan/files/directory
 </properties>
 ```
 
-Using local files limits you to one file per scanner per project. While specifying more would be technically feasible, the plugin currently does not sort scan files per scanner to get the most recent. However, the plugin does perform merges across scanners. It also performs HAM analysis, allowing dynamic files to be viewed in Sonar alongside the appropriate code.
+Using local files limits you to one file per scanner per project (i.e. only one scan file from OWASP ZAP). While specifying more would be technically feasible, ThreadFix requires that scan files from a specific scanner be loaded in chronological order. The plugin currently does not sort scan files per scanner to get the most recent. That said, the plugin does perform merges across scanners so multiple scan files can be loaded as long as they are all from different scanners. It also performs Hybrid Analysis Mapping (HAM) so that static scans and dynamic scans are merged. This also allows dynamic scan results to be viewed in Sonar by mapping dynamic results to the responsible source file, this displaying these results alongside the appropriate code.

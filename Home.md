@@ -4,7 +4,7 @@ Please use the below links to find out more information about ThreadFix, get ste
  * **User Guide**
   * [Getting Started](https://github.com/denimgroup/threadfix/wiki/Getting-Started)
   * [FAQ](https://github.com/denimgroup/threadfix/wiki/Frequently-Asked-Questions)
-   * [Environment Setup] (https://github.com/denimgroup/threadfix/wiki/Environment-Setup)
+   * [Development Environment Setup] (https://github.com/denimgroup/threadfix/wiki/Development-Environment-Setup)
    * [Configuring Permissions] (https://github.com/denimgroup/threadfix/wiki/Permission-System)
    * [ThreadFix REST Interface] (https://github.com/denimgroup/threadfix/wiki/Threadfix-REST-Interface)
    * [Command Line Interface] (https://github.com/denimgroup/threadfix/wiki/Command-Line-Interface)
