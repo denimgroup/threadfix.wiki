@@ -8,11 +8,9 @@ Download the latest build of Burp Suite application from http://portswigger.net/
  
 Install and launch the application.
 
-[[https://raw2.github.com/denimgroup/threadfix/2.0M2/docs/wiki/img/burp-plugin1.JPG]]
-
 ## Install ThreadFix Plugin
 
-[[https://raw2.github.com/denimgroup/threadfix/2.0M2/docs/wiki/img/burp-plugin2.JPG]]
+
 
 Go to Extender tab > Add > choose threadfix-release-1.jar   
 New ThreadFix tab will be presented and there are two buttons:
