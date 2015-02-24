@@ -4,11 +4,11 @@ Denim Group created the CSV2SSVL tool to allow organizations with existing scann
 
 # Strategy
 
-CSV2SSVL allows the user to get data from CSV files into ThreadFix by using [the SSVL format](https://github.com/OWASP/SSVL). There are a few steps on either side of actually using the tool.
+CSV2SSVL allows the user to get data from CSV or Excel files into ThreadFix by using [the SSVL format](https://github.com/OWASP/SSVL). There are a few steps on either side of actually using the tool.
 
 ## Before
 
-First of all, you must have data in the CSV format. If you have excel sheets, you can get CSV-formatted data by opening the file in Excel, clicking Save As..., selecting CSV from the list of formats, and clicking Save.
+First of all, you must have data in the CSV or Excel formats.
 
 Second, the file must contain a unique ID for each vulnerability. This can just be the line number, but the SSVL format requires a "Native ID." This can be your external tool's ID or your internal tracking ID. As long as the ID maintains consistency between runs, ThreadFix will be able to track the vulnerabilities just like normal scanner exports.
 
@@ -39,7 +39,7 @@ CSV2SSVL will allow the user to load an existing configuration file if one is pr
 
 ### 2. Get header information (column names)
 
-CSV2SSVL needs to know about the header names in the CSV file. If the headers are the first line in the file, CSV2SSVL will prompt for the file path. Then it will read headers from the first line in the supplied file and confirm its results with the user.
+CSV2SSVL needs to know about the header names in the file. If the headers are the first line in the file, CSV2SSVL will prompt for the file path. Then it will read headers from the first line in the supplied file and confirm its results with the user.
 
 If the first line of the file contains vulnerability data, then CSV2SSVL will prompt the user to input the header names and confirm.
 
@@ -91,7 +91,7 @@ It is not necessary for every header to match, but headers that do not match wil
 
 ### 4. Enter input and output files
 
-If the path to the CSV file was not entered in step 1, CSV2SSVL will prompt the user to enter the path to the input file. The user must also enter the output file path. Alternatively, submitting 'stdout' for the output file name will print to standard output.
+If the path to the file was not entered in step 1, CSV2SSVL will prompt the user to enter the path to the input file. The user must also enter the output file path. Alternatively, submitting 'stdout' for the output file name will print to standard output.
 
 ### 5. Optionally save configuration
 
@@ -101,6 +101,6 @@ CSV2SSVL will ask the user whether and where to save configuration for future ru
 
 The arguments for the non-interactive CSV2SSVL mode are:
 
-`java -jar csv2ssvl.jar -configFile={path to config file} -file={path to CSV file}`
+`java -jar csv2ssvl.jar -configFile={path to config file} -file={path to file}`
 
 CSV2SSVL will prompt the user for any configuration missing from the file.
