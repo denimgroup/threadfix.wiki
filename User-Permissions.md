@@ -57,7 +57,7 @@ Allows user to create or edit tags for categorizing applications.  User must hav
 
 Allows user to create or delete teams that may be assigned applications.
 
-Manage Users
+## Manage Users
 
 Allows user to edit display name, password, role, and permissions for all users.  Also allows user to create new user profiles.
 
