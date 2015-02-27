@@ -43,6 +43,9 @@ You can verify that Tomcat is running as a service by opening your Services Wind
 
 More information on creating users and their permissions in MySQL can be found [here](dev.mysql.com/doc/refman/4.1/en/adding-users.html).  
 
+#### Update MySQL Character Set
+MySQL does not, by default, support the full Unicode character set. ThreadFix requires the MySQL character set to updated to utf8mb4. Set by step instructions on that process can be found [here](https://mathiasbynens.be/notes/mysql-utf8mb4).  
+
 ## Install ThreadFix  
 If you have the ‘Monitor Tomcat’ application running you can right click on the icon in the taskbar and stop the service.  
 * Copy the threadfix.war file to the 'webapps' folder of Tomcat.  
