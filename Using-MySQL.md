@@ -22,7 +22,10 @@ Create a new user, specifically for ThreadFix, in MySQL. To create a new user ru
 
 Replace 'username' and 'password' with your desired credentials.  
 
-More information on creating users in MySQL can be found here: [Adding Users ](http://dev.mysql.com/doc/refman/4.1/en/adding-users.html)  
+More information on creating users in MySQL can be found here: [Adding Users ](http://dev.mysql.com/doc/refman/4.1/en/adding-users.html) 
+
+#### Update MySQL Character Set
+MySQL does not, by default, support the full Unicode character set. ThreadFix requires the MySQL character set to updated to utf8mb4. Set by step instructions on that process can be found [here](https://mathiasbynens.be/notes/mysql-utf8mb4). 
 
 # ThreadFix Configuration 
 
