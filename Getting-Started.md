@@ -2,28 +2,28 @@ This page is a simple demo that walks through basic ThreadFix functionality and 
 
 ## First steps 
 
-After downloading the zip file, getting ThreadFix running is easy. Simply click on the `threadfix.bat` icon in Windows, or, if you are on a UNIX-based (Linux, OS X, etc) system, navigate to the folder and execute `bash threadfix.sh`.
+After downloading the zip file, getting ThreadFix running is easy. Simply unpack it and then click on the `threadfix.bat` icon in Windows, or, if you are on a UNIX-based (Linux, OS X, etc) system, navigate to the folder and execute `bash threadfix.sh start`.
 
 If you are already running a server on port 8080, you can edit the port ThreadFix uses by going into the `server.xml` file in the Tomcat distribution (it’s at `/tomcat/conf/server.xml`) and editing the port parameter in the Connector tag.
 
 ### SSL Certificate 
 
-Once ThreadFix is up and running, go to http://localhost:8080/threadfix in a web browser. Your browser will present a warning screen about the SSL certificate. ThreadFix generates a unique SSL certificate when it first starts up. You need to add the certificate to your list of trusted certificates to continue. 
-
-![firefox-untrusted-connection.PNG](http://wiki.threadfix.googlecode.com/git/firefox-untrusted-connection.PNG)
+Once ThreadFix is up and running, go to http://localhost:8080/threadfix in a web browser. Your browser will present a warning screen about the SSL certificate. ThreadFix generates a unique self signed SSL certificate when it first starts up. You need to add the certificate to your list of trusted certificates to continue. 
 
 ### Firefox 
 Click "I understand the risks," click "Add Exception…", click "Confirm Security Exception"
 
-![ie-untrusted-connection.PNG](http://wiki.threadfix.googlecode.com/git/ie-untrusted-connection.PNG)
+![firefox-untrusted-connection.PNG](http://wiki.threadfix.googlecode.com/git/firefox-untrusted-connection.PNG)
 
 ### Internet Explorer 
 Click “Continue to this website.” There will be a red address bar but you can ignore it.
 
-![chrome-untrusted-connection.PNG](http://wiki.threadfix.googlecode.com/git/chrome-untrusted-connection.PNG)
+![ie-untrusted-connection.PNG](http://wiki.threadfix.googlecode.com/git/ie-untrusted-connection.PNG)
 
 ### Chrome
-Click “Proceed Anyway” and ignore the red line through https.
+In newer versions of chrome (>v40), there will be an error page indicating that the webpage is unavailable because the site uses an unsupported protocol. Chrome does not accept self signed certs anymore. Until we can solve this problem, please use other browsers to run threadfix.  Note:  This shouldn't be a problem for enterprise clients since they would be installing their own SSL certs.
+
+![M3Vdzht.PNG](http://i.imgur.com/M3Vdzht.png)
 
 ## Create a new User 
 
