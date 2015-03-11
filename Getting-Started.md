@@ -77,7 +77,7 @@ For the Defect Tracker, pick the correct name from the drop-down, then fill in a
 
 ![7appdefector.png](http://i.imgur.com/pE1hJGT.png)
 
-![75appdefector.png](http://i.imgur.com/aWNtSgW.png)
+![7.5appdefector.png](http://i.imgur.com/aWNtSgW.png)
 
 Pick one, then pick the WAF from the WAF drop down, and submit the form by clicking "Add WAF".
 
@@ -86,13 +86,13 @@ Pick one, then pick the WAF from the WAF drop down, and submit the form by click
 
 ## Uploading First Round of Scans 
 
-Now that we have an Application, let's now upload scan results. To do this, click “Action” drop down menu and choose “Upload Scan”. Click the “Browse…” button and choose skipfish-demo-site.zip from the “test-scans” folder. Then click “Upload Scan”.
+Now that we have an Application, let's now upload scan results. To do this, click the “Action” drop down menu and choose “Upload Scan”. Click the “Browse…” button and choose skipfish-demo-site.zip from the “test-scans” folder. The scans will automatically upload. You also have the option to drag the skipfish-demo-site.zip into the browser in order to initiate an upload. 
 
-![9uploadscan.png](http://wiki.threadfix.googlecode.com/git/9uploadscan.png)
+![9uploadscan.png](http://i.imgur.com/XPNGVXE.png)
 
-You should be redirected to the Application page with a notice about the scan processing. Now it’s time to upload the first w3af scan. The process is identical. Click “Upload Scan”, click the “Browse…” button and choose the w3af-demo-site.xml file and hit “Upload Scan”. Once that scan is also uploaded, the Application page should look like this:
+You should be redirected to the Application page with a notice about the scan processing. Now it’s time to upload the first w3af scan. The process is identical. Click “Upload Scan”, click the “Browse…” button and choose or drag the w3af-demo-site.xml file. Once that scan is also uploaded, the Application page should look like this:
 
-![9.5.png](http://wiki.threadfix.googlecode.com/git/9.5.png)
+![9.5.png](http://i.imgur.com/0m6jwsG.png)
 
 ## Generating WAF Rules
 
