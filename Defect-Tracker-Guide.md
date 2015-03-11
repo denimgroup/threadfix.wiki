@@ -21,7 +21,7 @@ A **New Defect Tracker** modal will appear.
 * Ensure that the defect tracker type selected matches the type of the defect tracker you wish to create.  
 
 ### Attach Defect Tracker  
-Now that a defect tracker has been created in ThreadFix, attach said Defect Tracker to an application using the following instructions.  
+Now that a defect tracker has been created in ThreadFix, attach said defect tracker to an application using the following instructions.  
 
 Navigate to the specific application detail page that you wish to attach your newly created defect tracker to. Once on the application detail page open the edit modal.  
 
