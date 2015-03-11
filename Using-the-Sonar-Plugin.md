@@ -61,6 +61,13 @@ threadfix.apiKey=[THREADFIX_API_KEY]
 threadfix.applicationId=[THREADFIX_APPLICATION_ID]
 # or you can use this (use when you only have one application with that name)
 threadfix.applicationName=[THREADFIX_APPLICATION_NAME]
+
+# Plus all the normal Sonar project setup stuff...
+
+sonar.projectKey=[PROJECT_KEY]
+sonar.projectName=[PROJECT_NAME]
+sonar.projectVersion=[PROJECT_VERSION]
+sonar.sources=[PATH_TO_SOURCES]
 ```
 
 ### Maven 

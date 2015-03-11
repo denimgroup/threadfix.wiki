@@ -15,7 +15,7 @@ After installing tomcat change the configuration to ensure tomcat is using the c
 * Uncomment out the line `JAVA_HOME=/usr/lib/jvm/openjdk-6-jdk` and use the location of your Java7 installation.  
 * Change the memory option on the line `JAVA_OPTS="-Djava.awt.headless=true -Xmx128m -XX:+UseConcMarkSweeGC"`. We recommend 4GB(`-Xmx4096m`) minimum.  
 
-### Install MySQL (Highly Recommended)  
+### Install MySQL (Highly Recommended)   
 Run the command: `sudo apt-get install mysql-server` and `sudo apt-get install mysql-client`
 
 You will be prompted during installation to create a password for the 'root' user. Do not forget this.
@@ -23,6 +23,7 @@ You will be prompted during installation to create a password for the 'root' use
 Start up the MySQL command-line-interface by running the following:
 * `mysql -u root -p`
 
+#### Create a MySQL user for ThreadFix  
 You will be prompted for the password which you assigned to the root user. Then, create a new user, specifically for ThreadFix, in MySQL. To create a new user run the following commands while in the the MySQL command-line-interface:  
 * `CREATE DATABASE threadfix;`
 * `CREATE USER '<username>'@'localhost' IDENTIFIED BY '<password>';`  
@@ -36,6 +37,9 @@ Replace 'username' and 'password' with your desired credentials.
 After you have finished creating a new user, or at any time, enter `Ctrl + C` to exit the MySQL command-line-interface.
 
 More information on creating users in MySQL can be found here: [Adding Users ](http://dev.mysql.com/doc/refman/4.1/en/adding-users.html)  
+
+#### Update MySQL Character Set
+MySQL does not, by default, support the full Unicode character set. ThreadFix requires the MySQL character set to updated to utf8mb4. Set by step instructions on that process can be found [here](https://mathiasbynens.be/notes/mysql-utf8mb4).  
 
 # Installing ThreadFix  
 Navigate to the directory where you have placed the ThreadFix WAR file. Copy 'threadfix.war' to the tomcat7 webapps folder. You can use a simple cp command.  
