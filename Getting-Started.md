@@ -27,9 +27,15 @@ In newer versions of chrome (>v40), there will be an error page indicating that 
 
 ## Create a new User 
 
-Once you get past the SSL certificate, you can log in with the username “user” and the password “password”. Your first step should be to delete this user and create a new user account with a name and password of your choice. To add a new user, click the “Configuration” link in the header bar, then “Manage Users,” then “Add User,” pick a name and password, and submit the form. To delete the user “user”, click the “Configuration” link in the header bar, then “Manage Users,” then the name in table “user,” then “Delete.”
+Once you get past the SSL certificate, you can log in with the username “user” and the password “password”. Your first step should be to delete this user and create a new user account with a name and password of your choice. To add a new user, click the cog in the right corner of the header bar to reveal the configuration pages, then “Manage Users,” then “Add User,” pick a name and password, and submit the form by clicking "Create User". To delete the user “user”, navigate to the same "Manage Users" page, then click "Edit/Delete" for the row matching the user “user”. A popup will show up and then 
 
 ![0CreateanewUser.png](http://wiki.threadfix.googlecode.com/git/0CreateanewUser.png)
+
+## Delete a user
+To delete the user “user”, navigate to the same "Manage Users" page, then click "Edit/Delete" for the row matching the user “user”. The following modal will appear. Click the "Delete" button, found in the top right corner of the pop.
+
+![DeleteUser.png](http://i.imgur.com/p5jKGbR.png)
+
 # Demo 
 
 In this demo, we’ll walk through a simulated use of ThreadFix, using the scans included in the zip distribution. The scans came from the PHP demo site, which was developed as an intentionally vulnerable web application to test automated patching.
@@ -40,13 +46,13 @@ We will start by setting up an Application with a WAF and a Defect Tracker. The 
 
 ### Configuring a WAF
 
-To set up a WAF, click “WAFs” in the header bar, then “Add WAF”. Fill out a name and pick “mod_security” for the type, then click “Add WAF”.
+To set up a WAF, click the configuration cog in the right corner of the header bar to reveal the configuration pages. Click “WAFs”, then “Create WAF”. Fill out a name and pick “mod_security” for the type, then click “Create WAF”.
 
 ![1Waf.png](http://wiki.threadfix.googlecode.com/git/1Waf.png)
 
 ### Configuring a Defect Tracker 
 
-To set up a Defect Tracker, click “Configuration” in the header bar, then “Defect Trackers”, then “Add New Defect Tracker”. Fill out the form and click “Create Defect Tracker”.
+To set up a Defect Tracker, click the configuration cog in the right corner of the header bar to reveal the configuration pages, then click “Defect Trackers”, then “Create New Defect Tracker”. Fill out the form and click “Create Defect Tracker”.
 
 ![2defectTracker.png](http://wiki.threadfix.googlecode.com/git/2defectTracker.png)
 
