@@ -23,13 +23,13 @@ Click “Continue to this website.” There will be a red address bar but you ca
 ### Chrome
 In newer versions of chrome (>v40), there will be an error page indicating that the webpage is unavailable because the site uses an unsupported protocol. Chrome does not accept self signed certs anymore. Until we can solve this problem, please use other browsers to run threadfix.  Note:  This shouldn't be a problem for enterprise clients since they would be installing their own SSL certs.
 
-![M3Vdzht.PNG](http://i.imgur.com/M3Vdzht.png)
+![chrome-untrusted-connection.PNG](http://i.imgur.com/M3Vdzht.png)
 
 ## Create a new User 
 
 Once you get past the SSL certificate, you can log in with the username “user” and the password “password”. Your first step should be to delete this user and create a new user account with a name and password of your choice. To add a new user, click the cog in the right corner of the header bar to reveal the configuration pages, then “Manage Users,” then “Add User,” pick a name and password, and submit the form by clicking "Create User".
 
-![0CreateanewUser.png](http://wiki.threadfix.googlecode.com/git/0CreateanewUser.png)
+![CreateanewUser.png](http://i.imgur.com/2X0nqnb.png)
 
 ## Delete a user
 To delete the user “user”, navigate to the same "Manage Users" page, then click "Edit/Delete" for the row matching the user “user”. The following modal will appear. Click the "Delete" button, found in the top right corner of the pop.
