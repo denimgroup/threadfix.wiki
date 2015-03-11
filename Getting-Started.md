@@ -64,22 +64,24 @@ Next we need to set up a Team. Click “Applications” in the header bar, then 
 
 ### Configuring an Application 
 
-We are finally ready to create the Application. Click “Add Application”. Fill in the name, URL, Criticality, Application Type, Source Code URL and the Source Code Folder if they exist. 
+We are finally ready to create the Application. Click “Add Application”. Fill in the name, URL, Criticality, and Application Type. 
 
-![4addapp.png](http://wiki.threadfix.googlecode.com/git/4addapp.png)
+![4addapp.png](http://i.imgur.com/O8UFwiy.png)
 Next click on the Application you created, then click on the “Action” drop down menu and choose “Edit / Delete”
 
-![5editapp.png](http://wiki.threadfix.googlecode.com/git/5editapp.png)
+![5editapp.png](http://i.imgur.com/mHhDAIt.png)
 This will bring up a way to edit the Application, configure a Defect Tracker, and a WAF.
 
-![6editapp.png](http://wiki.threadfix.googlecode.com/git/6editapp.png)
-For the Defect Tracker, pick the correct name from the drop-down, then fill in a valid username and password. Click “Test Connection”. If all goes well, the text “Connection Successful” should appear next to the “Test Connection” link, and the drop-down for “Product” should populate with the products in the Defect Tracker.
+![6editapp.png](http://i.imgur.com/7Iedv4S.png)
+For the Defect Tracker, pick the correct name from the drop-down, then fill in a valid username and password. Click “Get Product Names”. If all goes well, a drop-down for “Product Name” should populate with the products in the Defect Tracker.
 
-![7appdefector.png](http://wiki.threadfix.googlecode.com/git/7appdefector.png)
+![7appdefector.png](http://i.imgur.com/pE1hJGT.png)
 
-Pick one, then pick the WAF from the WAF drop down, and submit the form.
+![75appdefector.png](http://i.imgur.com/aWNtSgW.png)
 
-![8appwaf.png](http://wiki.threadfix.googlecode.com/git/8appwaf.png)
+Pick one, then pick the WAF from the WAF drop down, and submit the form by clicking "Add WAF".
+
+![8appwaf.png](http://i.imgur.com/Ndp1vfK.png)
 *Note that Bugzilla requires the selected product to have a component. Information about adding a component to a project can be found [here for version 3.6] (http://www.bugzilla.org/docs/3.6/en/html/components.html) and [here for version 4.4] (http://www.bugzilla.org/docs/4.4/en/html/products.html#comps-vers-miles-products).*
 
 ## Uploading First Round of Scans 
