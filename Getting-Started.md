@@ -27,7 +27,7 @@ In newer versions of chrome (>v40), there will be an error page indicating that 
 
 ## Create a new User 
 
-Once you get past the SSL certificate, you can log in with the username “user” and the password “password”. Your first step should be to delete this user and create a new user account with a name and password of your choice. To add a new user, click the cog in the right corner of the header bar to reveal the configuration pages, then “Manage Users,” then “Add User,” pick a name and password, and submit the form by clicking "Create User". To delete the user “user”, navigate to the same "Manage Users" page, then click "Edit/Delete" for the row matching the user “user”. A popup will show up and then 
+Once you get past the SSL certificate, you can log in with the username “user” and the password “password”. Your first step should be to delete this user and create a new user account with a name and password of your choice. To add a new user, click the cog in the right corner of the header bar to reveal the configuration pages, then “Manage Users,” then “Add User,” pick a name and password, and submit the form by clicking "Create User".
 
 ![0CreateanewUser.png](http://wiki.threadfix.googlecode.com/git/0CreateanewUser.png)
 
