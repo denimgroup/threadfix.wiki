@@ -27,12 +27,12 @@ In newer versions of chrome (>v40), there will be an error page indicating that 
 
 ## Create a new User 
 
-Once you get past the SSL certificate, you can log in with the username “user” and the password “password”. Your first step should be to delete this user and create a new user account with a name and password of your choice. To add a new user, click the cog in the right corner of the header bar to reveal the configuration pages, then “Manage Users,” then “Add User,” pick a name and password, and submit the form by clicking "Create User".
+Once you get past the SSL certificate, you can log in with the username “user” and the password “password”. Your first step should be to create a new user account with a name and password of your choice. To add a new user, click the cog in the right corner of the header bar to reveal the configuration pages, then “Manage Users,” then “Add User,” pick a name and password, and submit the form by clicking "Create User".
 
 ![CreateanewUser.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/getting_started/CreateanewUser.png)
 
 ## Delete a user
-To delete the user “user”, navigate to the same "Manage Users" page, then click "Edit/Delete" for the row matching the user “user”. The following modal will appear. Click the "Delete" button, found in the top right corner of the pop.
+Next, log off and log back in as the user you just created and delete the user "user". To delete the user “user”, navigate to the same "Manage Users" page, then click "Edit/Delete" for the row matching the user “user”. The following modal will appear. Click the "Delete" button, found in the top right corner of the modal.
 
 ![DeleteUser.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/getting_started/DeleteUser.png)
 
@@ -48,19 +48,19 @@ We will start by setting up an Application with a WAF and a Defect Tracker. The 
 
 To set up a WAF, click the configuration cog in the right corner of the header bar to reveal the configuration pages. Click “WAFs”, then “Create WAF”. Fill out a name and pick “mod_security” for the type, then click “Create WAF”.
 
-![1Waf.png](http://wiki.threadfix.googlecode.com/git/1Waf.png)
+![1Waf.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/getting_started/1Waf.png)
 
 ### Configuring a Defect Tracker 
 
 To set up a Defect Tracker, click the configuration cog in the right corner of the header bar to reveal the configuration pages, then click “Defect Trackers”, then “Create New Defect Tracker”. Fill out the form and click “Create Defect Tracker”.
 
-![2defectTracker.png](http://wiki.threadfix.googlecode.com/git/2defectTracker.png)
+![2defectTracker.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/getting_started/2defectTracker.png)
 
 ### Configuring a Team 
 
 Next we need to set up a Team. Click “Applications” in the header bar, then “Add Team”, then fill out a name and click “Add Team”.
 
-![3addTeam.png](http://wiki.threadfix.googlecode.com/git/3addTeam.png)
+![3addTeam.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/getting_started/3addTeam.png)
 
 ### Configuring an Application 
 
