@@ -13,7 +13,7 @@ Once ThreadFix is up and running, go to http://localhost:8080/threadfix in a web
 ### Firefox 
 Click "I understand the risks," click "Add Exception…", click "Confirm Security Exception"
 
-![firefox-untrusted-connection.PNG](http://wiki.threadfix.googlecode.com/git/firefox-untrusted-connection.PNG)
+![firefox-untrusted-connection.PNG](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/getting_started/firefox-untrusted-connection.png)
 
 ### Internet Explorer 
 Click “Continue to this website.” There will be a red address bar but you can ignore it.
@@ -23,18 +23,18 @@ Click “Continue to this website.” There will be a red address bar but you ca
 ### Chrome
 In newer versions of chrome (>v40), there will be an error page indicating that the webpage is unavailable because the site uses an unsupported protocol. Chrome does not accept self signed certs anymore. Until we can solve this problem, please use other browsers to run threadfix.  Note:  This shouldn't be a problem for enterprise clients since they would be installing their own SSL certs.
 
-![chrome-untrusted-connection.PNG](http://i.imgur.com/M3Vdzht.png)
+![chrome-untrusted-connection.PNG](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/getting_started/chrome-untrusted-connection.png)
 
 ## Create a new User 
 
 Once you get past the SSL certificate, you can log in with the username “user” and the password “password”. Your first step should be to delete this user and create a new user account with a name and password of your choice. To add a new user, click the cog in the right corner of the header bar to reveal the configuration pages, then “Manage Users,” then “Add User,” pick a name and password, and submit the form by clicking "Create User".
 
-![CreateanewUser.png](http://i.imgur.com/2X0nqnb.png)
+![CreateanewUser.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/getting_started/CreateanewUser.png)
 
 ## Delete a user
 To delete the user “user”, navigate to the same "Manage Users" page, then click "Edit/Delete" for the row matching the user “user”. The following modal will appear. Click the "Delete" button, found in the top right corner of the pop.
 
-![DeleteUser.png](http://i.imgur.com/p5jKGbR.png)
+![DeleteUser.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/getting_started/DeleteUser.png)
 
 # Demo 
 
@@ -66,33 +66,33 @@ Next we need to set up a Team. Click “Applications” in the header bar, then 
 
 We are finally ready to create the Application. Click “Add Application”. Fill in the name, URL, Criticality, and Application Type. 
 
-![4addapp.png](http://i.imgur.com/O8UFwiy.png)
+![4addapp.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/getting_started/4addapp.png)
 Next click on the Application you created, then click on the “Action” drop down menu and choose “Edit / Delete”
 
-![5editapp.png](http://i.imgur.com/mHhDAIt.png)
+![5editapp.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/getting_started/5editapp.png)
 This will bring up a way to edit the Application, configure a Defect Tracker, and a WAF.
 
-![6editapp.png](http://i.imgur.com/7Iedv4S.png)
+![6editapp.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/getting_started/6editapp.png)
 For the Defect Tracker, pick the correct name from the drop-down, then fill in a valid username and password. Click “Get Product Names”. If all goes well, a drop-down for “Product Name” should populate with the products in the Defect Tracker.
 
-![7appdefector.png](http://i.imgur.com/pE1hJGT.png)
+![7appdefector.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/getting_started/7appdefector.png)
 
-![7.5appdefector.png](http://i.imgur.com/aWNtSgW.png)
+![7.5appdefector.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/getting_started/7.5appdefector.png)
 
 Pick one, then pick the WAF from the WAF drop down, and submit the form by clicking "Add WAF".
 
-![8appwaf.png](http://i.imgur.com/Ndp1vfK.png)
+![8appwaf.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/getting_started/8appwaf.png)
 *Note that Bugzilla requires the selected product to have a component. Information about adding a component to a project can be found [here for version 3.6] (http://www.bugzilla.org/docs/3.6/en/html/components.html) and [here for version 4.4] (http://www.bugzilla.org/docs/4.4/en/html/products.html#comps-vers-miles-products).*
 
 ## Uploading First Round of Scans 
 
 Now that we have an Application, let's now upload scan results. To do this, click the “Action” drop down menu and choose “Upload Scan”. Click the “Browse…” button and choose skipfish-demo-site.zip from the “test-scans” folder. The scans will automatically upload. You also have the option to drag the skipfish-demo-site.zip into the browser in order to initiate an upload. 
 
-![9uploadscan.png](http://i.imgur.com/XPNGVXE.png)
+![9uploadscan.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/getting_started/9uploadscan.png)
 
 You should be redirected to the Application page with a notice about the scan processing. Now it’s time to upload the first w3af scan. The process is identical. Click “Upload Scan”, click the “Browse…” button and choose or drag the w3af-demo-site.xml file. Once that scan is also uploaded, the Application page should look like this:
 
-![9.5.png](http://i.imgur.com/0m6jwsG.png)
+![9.5uploadscan.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/getting_started/9.5uploadscan.png)
 
 ## Generating WAF Rules
 
