@@ -20,6 +20,7 @@ Please use the below links to find out more information about ThreadFix, get ste
    * [Static Scanners] (https://github.com/denimgroup/threadfix/wiki/Static-Scanners)
    * [Creating Custom Scanner Integrations] (https://github.com/denimgroup/threadfix/wiki/Creating-Custom-Scanner-Integration)
    * [Software Defect Trackers] (https://github.com/denimgroup/threadfix/wiki/Software-Defect-Trackers)
+     * [_Defect Tracker Guide_] (https://github.com/denimgroup/threadfix/wiki/Defect-Tracker-Guide)
      * [_Custom Defect Tracker Guide_] (https://github.com/denimgroup/threadfix/wiki/Custom-Defect-Tracker-Guide)
      * [_Importing Self Signed Certificates_] (https://github.com/denimgroup/threadfix/wiki/Importing-Self-Signed-Certificates)
      * [Microsoft Team Foundation Server] (https://github.com/denimgroup/threadfix/wiki/Microsoft-TFS-Integration)
