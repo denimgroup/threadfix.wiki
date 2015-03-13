@@ -125,18 +125,18 @@ Let’s assume that the WAF rules have been put into place with blocking directi
 
 ## Defect Tracker Integration 
 
-18 of those vulnerabilities were no longer picked up by the scanner. However, we still have a CSRF vulnerability present. Let’s export this as a bug into Bugzilla -- [or one of the 5 supported defect trackers](https://github.com/denimgroup/threadfix/wiki/Software-Defect-Trackers). Click “Submit Defects” under the Vulnerabilities table. There are a variety of options here. Write a short summary for the bug, then use the filter and “Select All” checkbox to select just the CSRF bugs.
+10 of those vulnerabilities were no longer picked up by the scanner. However, we still have a few CSRF vulnerabilities present. Let’s export all of them as a bug into Bugzilla -- [or one of the 5 supported defect trackers](https://github.com/denimgroup/threadfix/wiki/Software-Defect-Trackers). First, expand results under ' Cross-Site Request Forgery (CSRF)'. Then click the "Check All" checkmark to select all the CSRF vulnerabilities. Next, click the "Action" dropdown above the Vulnerabilities table. Select the "Submit Defects" option. There are a variety of options here. Write a short summary for the bug, give it a title, then click "Submit Defect" to submit the form.
 
-![12submitDefect.png](http://wiki.threadfix.googlecode.com/git/12submitDefect.png)
-Once you have the CSRF vulns selected, click “Add Defect”. Then head over to your Defect Tracker (or find the Defect link on the Application page and click the auto-generated link there) and confirm that the defect has exported successfully. 
+![13submitDefect.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/getting_started/13submitDefect.png)
 
-![13.png](http://wiki.threadfix.googlecode.com/git/13.png)
-Head back to your Application page and check the IDs.
+Next, head over to your Defect Tracker (or find the Defect link in the Vulnerabilities table and click the auto-generated link there) and confirm that the defect has exported successfully. 
 
-![12.5.png](http://wiki.threadfix.googlecode.com/git/12.5.png)
-Click one of the Vulnerabilities attached to the Defect. It should have a date in the “Submitted to Defect Tracker” field. 
+![14submitteddefect.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/getting_started/14submitteddefect.png)
 
-![15.png](http://wiki.threadfix.googlecode.com/git/15.png)
+Head back to your Application page and check the IDs. Click "View More" on one of the Vulnerabilities attached to the Defect. Once you reach the Vulnerability Details Page click "Toggle More Info" You should see a date in the “Submitted to Defect Tracker” field. 
+
+![14.5submitteddefect.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/getting_started/14.5submitteddefect.png)
+
 ## Importing Defect Status from the Defect Tracker 
 
 ThreadFix can also import the closed or open status of the defect from the Defect Tracker. Let’s close the bug in our tracker.
