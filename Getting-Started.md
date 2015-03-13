@@ -105,12 +105,17 @@ After the rules generate, the “WAF Rules:” section should look like this. To
 
 ## Uploading WAF Log 
 
-Next we will upload the sample WAF log. This is a log the WAF keeps of incoming requests that match rules. It has a lot of information in it. ThreadFix reads the default log format for Snort and mod_security. Any other formats might produce strange results. Click the “Browse…” button by the Log File: label and pick the file mod-security-log.txt. Click “Upload File” and you should get a screen like this:
+Next we will upload the sample WAF log. This is a log the WAF keeps of incoming requests that match rules. It has a lot of information in it. ThreadFix reads the default log format for Snort and mod_security. Any other formats might produce strange results. Click the “Browse…” button by the Log File: label and pick the file mod-security-log.txt. 
 
-![10.99generateWafrules.png](http://wiki.threadfix.googlecode.com/git/10.99generateWafrules.png)
-At the bottom there is a “Continue” button which will take you back to the WAF. From the WAF page, you can look at the results of the upload in a more compact format. Click one of the links under the “WAF Rule Statistics” heading and you will be able to browse the log entries for that rule, and look at individual entries by clicking on the links.
+![11uploadwaflog.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/getting_started/11uploadwaflog.png)
 
-![11securityEventDetails.png](http://wiki.threadfix.googlecode.com/git/11securityEventDetails.png)
+Click “Upload File” and you should get a screen like this:
+
+![11.5uploadwaflog.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/getting_started/11.5uploadwaflog.png)
+
+At the bottom of the page there is a “Continue” link which will take you back to the WAFs page. Click the "Rules" button for the WAF you were looking at once more. From this WAF page, you can look at the results of the upload in a more compact format. Click one of the links under the “WAF Rule Statistics” heading and you will be able to browse the log entries for that rule, and look at individual entries by clicking on the links.
+
+![11.75uploadwaflog.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/getting_started/11.75uploadwaflog.png)
 
 ## Second Round of Scans 
 
