@@ -121,7 +121,7 @@ At the bottom of the page there is a “Continue” link which will take you bac
 
 Let’s assume that the WAF rules have been put into place with blocking directives and we’ve run scans again with w3af and skipfish. Let’s upload those results. Navigate to your Application page and upload skipfish-demo-site-2.zip and w3af-demo-site-2.xml. Your Application page should look like this:
 
-![12apppage.png](http://wiki.threadfix.googlecode.com/git/12apppage.png)
+![12apppage.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/getting_started/12apppage.png)
 
 ## Defect Tracker Integration 
 
