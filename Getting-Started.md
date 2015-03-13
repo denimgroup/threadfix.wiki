@@ -96,12 +96,12 @@ You should be redirected to the Application page with a notice about the scan pr
 
 ## Generating WAF Rules
 
-Now let’s generate some WAF rules. Click the Configuration in the header bar. Click the WAF selection, pick a WAF directive and click “Rules”. Alert or pass are the least intrusive options, but drop and deny will block requests that match the rule instead of allowing them to get to your application. Refer to the Defect Tracker section for more information. Once you’ve decided on one, click “Generate WAF Rules”. 
+Now let’s generate some WAF rules. Click the configuration cog in the header bar. Click the "WAFs", pick a WAF directive and click the “Rules” button. Allow or pass are the least intrusive options, but drop and deny will block requests that match the rule instead of allowing them to get to your application. Refer to the Defect Tracker section for more information. You can choose to generate specific WAF rules for each your applications or apply the same one for all. Once you’ve decided, click “Generate WAF Rules”. 
 
-![10.5.png] (http://wiki.threadfix.googlecode.com/git/10.5.png)
+![10.5.png] (https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/getting_started/10.5generatingwafrules.png)
 After the rules generate, the “WAF Rules:” section should look like this. To put these rules into a WAF rules file, copy and paste the text, or click the “Download WAF Rules” button.
 
-![10.75.png] (http://wiki.threadfix.googlecode.com/git/10.75.png)
+![10.75.png] (https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/getting_started/10.75generatingwafrules.png)
 
 ## Uploading WAF Log 
 
