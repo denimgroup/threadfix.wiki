@@ -146,7 +146,7 @@ To import changes, click “Update Defect Status” from the Application page.
 
 Once you've received the success message that "The Defect Tracker update request was submitted to the tracker" refresh the Application detail page. Scroll down and check the defect status for the vulnerabilities associated with the bug you just closed. Once the sync finishes, the “Marked closed by Tracker” field should be populated with a date.
 
-![15closeddefect.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/getting_started/15closeddefect.png)
+![15.5closeddefect.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/getting_started/15.5closeddefect.png)
 
 ## Conclusion
 
