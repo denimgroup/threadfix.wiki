@@ -4,7 +4,7 @@ This page is a simple demo that walks through basic ThreadFix functionality and 
 
 After downloading the zip file, getting ThreadFix running is easy. Simply unpack it and then click on the `threadfix.bat` icon in Windows, or, if you are on a UNIX-based (Linux, OS X, etc) system, navigate to the folder and execute `bash threadfix.sh start`.
 
-If you are already running a server on port 8080, you can edit the port ThreadFix uses by going into the `server.xml` file in the Tomcat distribution (it’s at `/tomcat/conf/server.xml`) and editing the port parameter in the Connector tag.
+If you are already running a server on port 8080, you can edit the port ThreadFix uses by going into the `server.xml` file in the Tomcat distribution (it’s at `/tomcat/conf/server.xml`) and editing the port parameter in the first Connector tag.
 
 ### SSL Certificate 
 
