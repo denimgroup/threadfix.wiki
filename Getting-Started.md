@@ -21,7 +21,7 @@ Click “Continue to this website.” There will be a red address bar but you ca
 ![ie-untrusted-connection.PNG](http://wiki.threadfix.googlecode.com/git/ie-untrusted-connection.PNG)
 
 ### Chrome
-In newer versions of chrome (>v40), there will be an error page indicating that the webpage is unavailable because the site uses an unsupported protocol. Chrome does not accept self signed certs anymore. Until we can solve this problem, please use other browsers to run threadfix.  Note:  This shouldn't be a problem for enterprise clients since they would be installing their own SSL certs.
+Click the "Advanced" link and then click "Proceed to localhost (unsafe)"
 
 ![chrome-untrusted-connection.PNG](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/getting_started/chrome-untrusted-connection.png)
 
