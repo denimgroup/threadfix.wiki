@@ -207,7 +207,7 @@ contains ThreadFix source code.
 
 ## Running Threadfix Without an IDE
 
-If the goal is to just get a build of Threadfix running and getting an development environment setup is not priority, you run a Maven command from a command line interface to do so.
+If the goal is to just get a build of Threadfix running, and setting up a development environment is not a priority, you can run a Maven command from the command line to do so.
 
 1. Open a terminal or a command prompt and navigate into the directory of the threadfix project that you cloned.
 2. Run the following command: `mvn clean install -P devTomcat`
