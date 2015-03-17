@@ -33,6 +33,12 @@ Click the “Set Defect Tracker” button. This will open the “Add Defect Trac
 
 Enter your Jira credentials here. After you credentials have been checked a new field of product names will be available to chose from (shown below). Select the appropriate product and click “Add Defect Tracker”.  
 
+_NOTE: The Jira user associated with the above Jira credentials must have the following permissions in order to successfully submit defects._  
+* Browse Projects   
+* Create Issues  
+*  Assign Issues  
+* If the project doesn't allow non-assigned issues, at least one user must have the "Assignable User" permission.  
+
 ![](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/dt_jira_6.png)  
 
 After the defect tracker has been added simply save your changes by clicking the “Save Changes” button in the Edit Application modal.  
