@@ -49,22 +49,22 @@ The JSON returned from these methods can be found at https://github.com/denimgro
 
 | Method Name        | Action                                                                                   |
 | :----------------- | :--------------------------------------------------------------------------------------- |
-| [Create Team](#create-team)                           | Returns newly created Team with the supplied name     |
-| [Get Team](#get-team)                                 | Returns requested Team                                |
-| [Get All Teams](#get-all-teams)                       | Array of active Teams                                 |       
-| [Create Application](#create-application)             | New Application with the supplied Team, Name, and URL |
-| [Get Application](#get-application)                   | Returns requested Application                         |
-| [Set Application Params](#set-application-parameters) | Sets Framework Type and Repository URL fields for App |
-| [Set Application URL](#set-application-url)           | Sets the `url` field for an Application               |
-| [Set Application WAF](#set-application-waf)           | Sets the WAF of the specified Application             |
-| [Upload Scan](#upload-scan)                           | Scan generated from parsing the given file in the channel  |
-| [Create WAF](#create-waf)                             | Returns new WAF with the given name and WAF type      |
-| [Get WAF](#get-waf)                                   | Returns requested WAF                                 |
-| [Get All WAFs](#get-all-wafs)                         | Returns array of existing WAFs                        |
-| [Get WAF Rules](#get-waf-rules)                       | Array of WAF Rules for requested WAF                  |
-| [Upload WAF Log](#upload-waf-log)                     | List of parsed Security Events from Log               |
-| [Add Manual Finding](#add-manual-finding)             | Adds a finding to the application                     |
-| [Vulnerability Search](#vulnerability-search)         | Returns a list of vulnerabilities based on search criteria |
+| [Create Team](#create-team)                   | Returns newly created Team with the supplied name             |
+| [Get Team](#get-team)                         | Returns requested Team                                        |
+| [Get All Teams](#get-all-teams)               | Returns array of active Teams                                 |       
+| [Create Application](#create-application)     | Returns new Application with the supplied Team, Name, and URL |
+| [Get Application](#get-application)           | Returns requested Application                                 |
+| [Set Application Parameters](#set-parameters) | Sets Framework Type and Repository URL fields for App         |
+| [Set Application WAF](#set-waf)               | Sets the WAF of the specified Application                     |
+| [Set Application URL](#set-url)               | Sets the `url` field for an Application                       |
+| [Upload Scan](#upload-scan)                   | Scan generated from parsing the given file in the channel     |
+| [Create WAF](#create-waf)                     | Returns new WAF with the given name and WAF type              |
+| [Get WAF](#get-waf)                           | Returns requested WAF                                         |
+| [Get All WAFs](#get-all-wafs)                 | Returns array of existing WAFs                                |
+| [Get WAF Rules](#get-waf-rules)               | Array of WAF Rules for requested WAF                          |
+| [Upload WAF Log](#upload-waf-log)             | List of parsed Security Events from Log                       |
+| [Add Manual Finding](#add-manual-finding)     | Adds a finding to the application                             |
+| [Vulnerability Search](#vulnerability-search) | Returns a list of vulnerabilities based on search criteria    |
 
 ## API Key
 
@@ -347,7 +347,7 @@ curl --insecure -H 'Accept: application/json' https://host.com:8443/threadfix/re
   * [Invalid App ID / Name](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses##invalid-application-id--name)
   * [API Auth Error](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#api-auth-error)
 
-### Set parameters
+### Set Parameters
 
 #### `/rest/applications/{appId}/setParameters`
 
@@ -389,7 +389,7 @@ curl --insecure -H 'Accept: application/json' -X POST --data 'frameworkType=NONE
 ### Notes
 The range of possible frameworkType values will increase over time as more frameworks are added to ThreadFix. If you are interested in ThreadFix support for a new framework, please let us know! User feedback can help us to prioritize features. Email us at [support@threadfix.com](mailto:support@threadfix.com).
 
-### Set Application WAF
+### Set WAF
 
 #### `/rest/applications/{appId}/setWaf?wafId={wafId}`
 
@@ -430,7 +430,7 @@ curl --insecure -H 'Accept: application/json' -X POST --data https://host.com:84
  * [API Auth Error](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#api-auth-error)
  * [Restricted API Call Error](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#restricted-api-call-error)
 
-### Set Application URL
+### Set URL
 
 #### `/rest/applications/{appId}/addUrl`
 
