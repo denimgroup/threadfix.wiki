@@ -425,7 +425,7 @@ curl --insecure -H 'Accept: application/json' -X POST --data https://host.com:84
  * [Invalid WAF ID](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#invalid-waf-id)
  * [Invalid Application ID](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#invalid-application-id-waf)
  * [API Auth Error](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#api-auth-error)
-  * [Restricted API Call Error](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#restricted-api-call-error)
+ * [Restricted API Call Error](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#restricted-api-call-error)
 
 ### Set Application URL
 
@@ -506,114 +506,134 @@ https://host.com:8443/threadfix/rest/applications/3/upload?apiKey={apiKey}`
 
 ## WAF
 
-### JSON Format
-
-The methods in this section all return the following format unless otherwise specified.
-
-```json
-{
-    "message": "",
-    "success": true,
-    "responseCode": -1,
-    "object": {
-        "id": 24,
-        "name": "Sample WAF",
-        "applications": [
-            {
-                "id": 75,
-                "name": "Sample Application"
-            }
-        ],
-        "wafTypeName": "Snort"
-    }
-}
-```
-
 ### Create WAF
 
-* URL: `/rest/wafs/new`
-* Method: POST
-* Parameters: `name` (String), `type` (String, one of `"mod_security"`, 
-`"Snort"`, `"Imperva SecureSphere"`, `"F5 BigIP ASM"`, `"DenyAll rWeb"`)
-* Restricted: true
+#### `/rest/wafs/new`
 
-Creates a WAF with the given type and returns its JSON.
+| Descriptor         | Value                              |
+|:-------------------|:-----------------------------------|
+| HTTP Method        | `POST`                             |
+| Description        | Creates a WAF with the given type. |
+| Restricted         | True                               |
 
-curl example:
+##### Request Header Parameters
 
-> `curl --insecure -H 'Accept: application/json' -X POST --data 'name=Example-WAF&type=mod_security'
-> https://host.com:8443/threadfix/rest/wafs/new?apiKey=Your-key-here`
+| Parameter | Value    | Required | Description                                     |
+|:----------|:---------|:---------|:------------------------------------------------|
+| `Accept`  | `String` | yes      | A value of `application/json` must be provided. |
 
-### Lookup
+##### Request `POST` Form Parameters
 
-By ID:
-* URL: `/rest/wafs/{wafId}` (ex. `/rest/wafs/3`)
-* Method: GET
-* Restricted: false
+| Parameter | Value    | Required | Description      | Values                                                                                    |
+|:----------|:---------|:---------|:-----------------|:------------------------------------------------------------------------------------------|
+| `name`    | `String` | yes      | Name of the WAF. | N/A                                                                                       |
+| `type`    | `String` | yes      | WAF type.        | `"mod_security"`, `"Snort"`, `"Imperva SecureSphere"`, `"F5 BigIP ASM"`, `"DenyAll rWeb"` |
 
-This method looks up a waf using the given ID. When given an invalid ID, the JSON object's success field will be set to false and an error message will be in the message field.
 
-curl example:
+##### Sample Call
 
-> `curl --insecure -H 'Accept: application/json' 
-> https://host.com:8443/threadfix/rest/wafs/1?apiKey=Your-key-here`
-
-By Name: 
-* URL: `/rest/wafs/lookup?name={name}` (ex. `/rest/wafs/lookup?name=TestWaf1`)
-* Method: GET
-* Restricted: false
-
-This method looks up a waf using the given name. When given an invalid name, the JSON object's success field will be set to false and an error message will be in the message field.
-
-curl example:
-
-> `curl --insecure -H 'Accept: application/json' 
->  https://host.com:8443/threadfix/rest/wafs/lookup?name=Example-WAF&apiKey=Your-key-here`
-
-### Get all WAFs
-
-* URL: `/rest/wafs`
-* Method: GET
-* Restricted: false
-
-This method will retrieve a list of all of the WAFs present in ThreadFix. The format is as follows.
-
-```json
-{
-    "message": "",
-    "success": true,
-    "responseCode": -1,
-    "object": [
-        {
-            "id": 24,
-            "name": "Sample WAF 1",
-            "applications": [
-                {
-                    "id": 75,
-                    "name": "App 2"
-                }
-            ],
-            "wafTypeName": "Snort"
-        },
-        {
-            "id": 25,
-            "name": "Sample WAF 2",
-            "applications": [
-                {
-                    "id": 76,
-                    "name": "App 6"
-                }
-            ],
-            "wafTypeName": "Snort"
-        }
-    ]
-}
+```bash
+`curl --insecure -H 'Accept: application/json' -X POST --data 'name=Example%20WAF&type=mod_security'
+https://host.com:8443/threadfix/rest/wafs/new?apiKey={apiKey}`
 ```
 
-curl example:
+#### Responses 
+##### Success
+  * [Example WAF creation](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#success-9)
 
-> `curl --insecure -H 'Accept: application/json' 
-> https://host.com:8443/threadfix/rest/wafs?apiKey=Your-key-here`
+##### Possible Failures
+  * [Invalid Name / WAF Type](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#invalid-name-waf-type)
+  * [API Auth Error](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#api-auth-error)
+  * [Restricted API Call Error](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#restricted-api-call-error)
+
+### Get WAF
+
+#### `/rest/wafs/{wafId}`
+
+| Descriptor         | Value                                  |
+|:-------------------|:---------------------------------------|
+| HTTP Method        | `GET`                                  |
+| Description        | Retrieves waf using the given `wafId`. |
+| Restricted         | False                                  |
+  
+##### Request Header Parameters
+
+| Parameter | Value    | Required | Description                                     |
+|:----------|:---------|:---------|:------------------------------------------------|
+| `Accept`  | `String` | yes      | A value of `application/json` must be provided. |
+
+##### Sample Call
+
+```bash
+`curl --insecure -H 'Accept: application/json' https://host.com:8443/threadfix/rest/wafs/2?apiKey={apiKey}`
+```
+
+#### Responses 
+##### Success
+  * [Example WAF retrieval](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#success-10)
+
+##### Possible Failures
+  * [Invalid WAF ID](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#invalid-waf-id-1)
+  * [API Auth Error](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#api-auth-error)
+
+By Name: 
+#### `/rest/wafs/lookup?name={name}`
+
+| Descriptor         | Value                                       |
+|:-------------------|:--------------------------------------------|
+| HTTP Method        | `GET`                                       |
+| Description        | Retrieves waf using the given `name` param. |
+| Restricted         | False                                       |
+
+##### Request Header Parameters
+
+| Parameter | Value    | Required | Description                                     |
+|:----------|:---------|:---------|:------------------------------------------------|
+| `Accept`  | `String` | yes      | A value of `application/json` must be provided. |
+
+##### Sample Call
+
+```bash
+`curl --insecure -H 'Accept: application/json' https://host.com:8443/threadfix/rest/wafs/lookup?name=Example-WAF&apiKey={apiKey}`
+```
+
+#### Responses 
+##### Success
+  * [Example WAF retrieval](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#success-10)
+
+##### Possible Failures
+  * [Invalid WAF ID](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#invalid-waf-id-1)
+  * [API Auth Error](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#api-auth-error)
+
+### Get All WAFs
+
+#### `/rest/wafs`
+
+| Descriptor         | Value                         |
+|:-------------------|:------------------------------|
+| HTTP Method        | `GET`                         |
+| Description        | Retrieves all WAFs in system. |
+| Restricted         | False                         |
+  
+##### Request Header Parameters
+
+| Parameter | Value    | Required | Description                                     |
+|:----------|:---------|:---------|:------------------------------------------------|
+| `Accept`  | `String` | yes      | A value of `application/json` must be provided. |
+
+
+##### Sample Call
+
+```bash
+`curl --insecure -H 'Accept: application/json' https://host.com:8443/threadfix/rest/wafs?apiKey={apiKey}`
+```
+
+#### Responses 
+##### Success
+  * [Example WAFs retrieval](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#success-11)
+
+##### Possible Failures
+  * [API Auth Error](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#api-auth-error)
 
 ### Rules
 
