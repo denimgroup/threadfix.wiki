@@ -47,21 +47,24 @@ The resulting JAR will be in the folder `threadfix-cli/target`. Add the JAR to y
 
 The JSON returned from these methods can be found at https://github.com/denimgroup/threadfix/wiki/Command-Line-Interface.
 
-| Method Name        | Returns                                                     |
-| :----------------- | :---------------------------------------------------------- |
-| Team Index         | Array of active Teams                                       |
-| New Team           | Newly created Team with the supplied name                   |
-| Team Detail        | Requested Team                                              |
-| New Application    | New Application with the supplied Team, Name, and URL       |
-| Application Detail | Requested Application                                       |
-| Upload Scan        | Scan generated from parsing the given file in the channel   |
-| Set WAF            | Returns the WAF. Sets the WAF of the specified Application. |
-| WAF Index          | Array of existing WAFs                                      |
-| New WAF            | New WAF with the given name and WAF type                    |
-| Get WAF            | Requested WAF                                               |
-| Get WAF Rules      | Array of WAF Rules for requested WAF                        |
-| Upload WAF Log     | List of parsed Security Events from Log                     |
-| Add Manual Finding | JSON for the new Finding                                    |
+| Method Name        | Action                                                                                   |
+| :----------------- | :--------------------------------------------------------------------------------------- |
+| [Create Team](#create-team)                           | Returns newly created Team with the supplied name     |
+| [Get Team](#get-team)                                 | Returns requested Team                                |
+| [Get All Teams](#get-all-teams)                       | Array of active Teams                                 |       
+| [Create Application](#create-application)             | New Application with the supplied Team, Name, and URL |
+| [Get Application](#get-application)                   | Returns requested Application                         |
+| [Set Application Params](#set-application-parameters) | Sets Framework Type and Repository URL fields for App |
+| [Set Application URL](#set-application-url)           | Sets the `url` field for an Application               |
+| [Set Application WAF](#set-application-waf)           | Sets the WAF of the specified Application             |
+| [Upload Scan](#upload-scan)                           | Scan generated from parsing the given file in the channel  |
+| [Create WAF](#create-waf)                             | Returns new WAF with the given name and WAF type      |
+| [Get WAF](#get-waf)                                   | Returns requested WAF                                 |
+| [Get All WAFs](#get-all-wafs)                         | Returns array of existing WAFs                        |
+| [Get WAF Rules](#get-waf-rules)                       | Array of WAF Rules for requested WAF                  |
+| [Upload WAF Log](#upload-waf-log)                     | List of parsed Security Events from Log               |
+| [Add Manual Finding](#add-manual-finding)             | Adds a finding to the application                     |
+| [Vulnerability Search](#vulnerability-search)         | Returns a list of vulnerabilities based on search criteria |
 
 ## API Key
 
@@ -277,7 +280,7 @@ curl --insecure -H 'Accept: application/json' -X POST --data 'name=Test%20App%20
   * [Application Name Param Missing](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#application-name-param-missing)
   * [API Auth Error](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#api-auth-error)
 
-### Get Team
+### Get Application
 
 #### `/rest/applications/{appId}`
 
