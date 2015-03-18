@@ -350,3 +350,128 @@ Any of the calls that have the ability to write to the Threadfix database can be
     "object": null
 }
 ```
+
+## Add Application URL
+
+### Success
+
+```json
+{
+    "message": "",
+    "success": true,
+    "responseCode": -1,
+    "object": {
+        "id": 4,
+        "name": "Test App 1",
+        "url": "http://www.example-url.com",
+        "uniqueId": null,
+        "applicationCriticality": {
+            "id": 1,
+            "name": "Low"
+        },
+        "grcApplication": null,
+        "scans": [],
+        "infoVulnCount": 0,
+        "lowVulnCount": 0,
+        "mediumVulnCount": 0,
+        "highVulnCount": 0,
+        "criticalVulnCount": 0,
+        "totalVulnCount": 0,
+        "waf": {
+            "id": 1,
+            "name": "DG mod_security"
+        },
+        "organization": {
+            "id": 2,
+            "name": "TEST 123"
+        }
+    }
+}
+```
+
+### Possible Failures
+
+#### Invalid Application ID (Add URL)
+
+```json
+{
+    "message": "Application lookup failed. Check your ID.",
+    "success": false,
+    "responseCode": -1,
+    "object": null
+}
+```
+
+## Upload Scan
+
+### Success
+
+```json
+{
+    "message": "",
+    "success": true,
+    "responseCode": -1,
+    "object": {
+        "id": 56,
+        "importTime": 1401977632000,
+        "numberClosedVulnerabilities": 0,
+        "numberNewVulnerabilities": 84,
+        "numberOldVulnerabilities": 0,
+        "numberResurfacedVulnerabilities": 0,
+        "numberTotalVulnerabilities": 84,
+        "numberRepeatResults": 0,
+        "numberRepeatFindings": 0,
+        "numberInfoVulnerabilities": 16,
+        "numberLowVulnerabilities": 60,
+        "numberMediumVulnerabilities": 2,
+        "numberHighVulnerabilities": 6,
+        "numberCriticalVulnerabilities": 0,
+        "findings": [
+            {
+                "id": 4702,
+                "longDescription": null,
+                "attackString": "\"><script>alert(1);</script>",
+                "attackRequest": null,
+                "attackResponse": null,
+                "nativeId": "e66d13c89218d65c07a6ae237a4e37ff",
+                "displayId": null,
+                "surfaceLocation": {
+                    "id": 4702,
+                    "parameter": "uid",
+                    "path": "/bank/login.aspx"
+                },
+                "sourceFileLocation": null,
+                "dataFlowElements": null,
+                "calculatedUrlPath": "/bank/login.aspx",
+                "calculatedFilePath": "",
+                "dependency": null,
+                "severity": "3",
+                "vulnerabilityType": "Cross Site Scripting (Reflected)"
+            },
+            {
+                "id": 4703,
+                "longDescription": null,
+                "attackString": "",
+                "attackRequest": null,
+                "attackResponse": null,
+                "nativeId": "413d050c830daf7ccb4248efb369da36",
+                "displayId": null,
+                "surfaceLocation": {
+                    "id": 4703,
+                    "parameter": null,
+                    "path": "/images/icon_top.gif"
+                },
+                "sourceFileLocation": null,
+                "dataFlowElements": null,
+                "calculatedUrlPath": "/images/icon_top.gif",
+                "calculatedFilePath": "",
+                "dependency": null,
+                "severity": "1",
+                "vulnerabilityType": "X-Content-Type-Options header missing"
+            } // the rest omitted for brevity
+
+        ],
+        "scannerName": "OWASP Zed Attack Proxy"
+    }
+}
+```
