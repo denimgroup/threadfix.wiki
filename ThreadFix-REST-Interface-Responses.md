@@ -87,11 +87,22 @@ Any of the calls that have the ability to write to the Threadfix database can be
 
 ### Get Team Possible Failures
 
-#### Invalid ID Param
+#### Invalid Team ID
 
 ```json
 {
     "message": "Team Lookup failed.",
+    "success": false,
+    "responseCode": -1,
+    "object": null
+}
+```
+
+#### Invalid Team Name
+
+```json
+{
+    "message": "No team found with name 'TET123'",
     "success": false,
     "responseCode": -1,
     "object": null
