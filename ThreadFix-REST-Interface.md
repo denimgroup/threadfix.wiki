@@ -671,162 +671,42 @@ By Name:
   * [API Auth Error](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#api-auth-error)
   * [Restricted API Call Error](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#restricted-api-call-error)
 
-## Vulnerability Search
+### Vulnerability Search
 
-* URL: `/rest/vulnerabilities`
-* Method: POST
-* Parameters: Binds to [VulnerabilitySearchParameters](https://github.com/denimgroup/threadfix/blob/2.1M1/threadfix-entities/src/main/java/com/denimgroup/threadfix/data/entities/VulnerabilitySearchParameters.java)
-* Restricted: false
+#### `/rest/vulnerabilities`
 
+| Descriptor         | Value                         |
+|:-------------------|:------------------------------|
+| HTTP Method        | `POST`                         |
+| Description        | Returns the WAF rule text for one or all of the applications in a WAF. If the appId is -1, it will get rules for all apps. If the appId is a valid application ID, rules will be generated for that application. |
+| Restricted         | false                          |
+  
+##### Request Header Parameters
+
+| Parameter | Value    | Required | Description                                     |
+|:----------|:---------|:---------|:------------------------------------------------|
+| `Accept`  | `String` | yes      | A value of `application/json` must be provided. |
+
+##### Sample Calls
+
+* Requesting all critical, high and medium vulnerabilities with up to 200 returned
+    ```bash
+    curl --insecure -H 'Accept: application/json' https://host.com:8443/threadfix/rest/vulnerabilities?apiKey={apiKey} -X POST --data 'genericSeverities%5B0%5D.intValue=3&genericSeverities%5B1%5D.intValue=4&genericSeverities%5B2%5D.intValue=5&numberVulnerabilities=200&showOpen=false&showClosed=false&showFalsePositive=false&showHidden=false'
+    ``` 
+
+* Requesting vulnerabilities for Team ID 7 and Application ID 3:
+
+    ```bash
+    curl --insecure -H 'Accept: application/json' https://host.com:8443/threadfix/rest/vulnerabilities?apiKey={apiKey} -X POST --data 'teams%5B0%5D.id=7&applications%5B0%5D.id=3&showOpen=false&showClosed=false&showFalsePositive=false&showHidden=false'
+    ```
+
+#### Responses 
+##### Success
+  * [Example Vuln Search Results](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#success-14)
+
+### Notes
 The Vulnerability Search feature exposes lots of filtering functionality through the REST interface. 
 
-In the backend, ThreadFix binds the POST parameters to the [VulnerabilitySearchParameters](https://github.com/denimgroup/threadfix/blob/2.1M1/threadfix-entities/src/main/java/com/denimgroup/threadfix/data/entities/VulnerabilitySearchParameters.java) object using the x-www-url-form-encoded format of paramName=paramValue&nextParam=nextValue&etc. The ThreadFix CLI client provides a Java library to allow easier integration. The relevant code for transforming the various input parameters is [here](https://github.com/denimgroup/threadfix/blob/2.1M1/threadfix-cli/src/main/java/com/denimgroup/threadfix/remote/ThreadFixRestClientImpl.java#L279). For a description of the available input parameters, refer to the [CLI wiki page](https://github.com/denimgroup/threadfix/wiki/Command-Line-Interface#vulnerability-search).
+In the backend, ThreadFix binds the POST parameters to the [`VulnerabilitySearchParameters`](https://github.com/denimgroup/threadfix/blob/dev/threadfix-entities/src/main/java/com/denimgroup/threadfix/data/entities/VulnerabilitySearchParameters.java) object using the x-www-url-form-encoded format of paramName=paramValue&nextParam=nextValue&etc. The ThreadFix CLI client provides a Java library to allow easier integration. The relevant code for transforming the various input parameters is [here](https://github.com/denimgroup/threadfix/blob/dev/threadfix-cli/src/main/java/com/denimgroup/threadfix/remote/ThreadFixRestClientImpl.java#L279). For a description of the available input parameters, refer to the [CLI Wiki Page](https://github.com/denimgroup/threadfix/wiki/Command-Line-Interface#vulnerability-search).
 
 By default the search returns only 10 results. 
-
-Here is the returned Vulnerability format:
-
-```json
-{
-    "message": "",
-    "success": true,
-    "responseCode": -1,
-    "object": [
-        {
-            "id": 5360,
-            "defect": null,
-            "genericVulnerability": {
-                "id": 16,
-                "name": "Configuration",
-                "displayId": 16
-            },
-            "genericSeverity": {
-                "id": 4,
-                "intValue": 2
-            },
-            "active": true,
-            "isFalsePositive": false,
-            "hidden": false,
-            "findings": [
-                {
-                    "id": 5491,
-                    "longDescription": null,
-                    "attackString": "",
-                    "attackRequest": null,
-                    "attackResponse": null,
-                    "nativeId": "15883f05b959ce38702bd5492d8709ff",
-                    "displayId": null,
-                    "surfaceLocation": {
-                        "id": 5491,
-                        "parameter": null,
-                        "path": "/bank/login.aspx"
-                    },
-                    "sourceFileLocation": null,
-                    "dataFlowElements": [
-
-                    ],
-                    "calculatedUrlPath": "/bank/login.aspx",
-                    "calculatedFilePath": "",
-                    "dependency": null,
-                    "severity": "1",
-                    "vulnerabilityType": "X-Content-Type-Options header missing"
-                }
-            ],
-            "documents": [
-
-            ],
-            "path": "/bank/login.aspx",
-            "parameter": null,
-            "vulnerabilityComments": [
-
-            ],
-            "vulnId": "5360",
-            "channelNames": [
-                "OWASP Zed Attack Proxy"
-            ],
-            "team": {
-                "id": 117,
-                "name": "qzrvSkivgE"
-            },
-            "dependency": null,
-            "app": {
-                "id": 85,
-                "name": "WVkZPFwUrL"
-            }
-        },
-        {
-            "id": 5345,
-            "defect": null,
-            "genericVulnerability": {
-                "id": 79,
-                "name": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
-                "displayId": 79
-            },
-            "genericSeverity": {
-                "id": 2,
-                "intValue": 4
-            },
-            "active": true,
-            "isFalsePositive": false,
-            "hidden": false,
-            "findings": [
-                {
-                    "id": 5476,
-                    "longDescription": null,
-                    "attackString": "\"><script>alert(1);</script>",
-                    "attackRequest": null,
-                    "attackResponse": null,
-                    "nativeId": "e66d13c89218d65c07a6ae237a4e37ff",
-                    "displayId": null,
-                    "surfaceLocation": {
-                        "id": 5476,
-                        "parameter": "uid",
-                        "path": "/bank/login.aspx"
-                    },
-                    "sourceFileLocation": null,
-                    "dataFlowElements": [
-
-                    ],
-                    "calculatedUrlPath": "/bank/login.aspx",
-                    "calculatedFilePath": "",
-                    "dependency": null,
-                    "severity": "3",
-                    "vulnerabilityType": "Cross Site Scripting (Reflected)"
-                }
-            ],
-            "documents": [
-
-            ],
-            "path": "/bank/login.aspx",
-            "parameter": "uid",
-            "vulnerabilityComments": [
-
-            ],
-            "vulnId": "5345",
-            "channelNames": [
-                "OWASP Zed Attack Proxy"
-            ],
-            "team": {
-                "id": 117,
-                "name": "qzrvSkivgE"
-            },
-            "dependency": null,
-            "app": {
-                "id": 85,
-                "name": "WVkZPFwUrL"
-            }
-        }
-    ]
-}
-```
-curl example requesting all critical, high and medium vulnerabilities with up to 200 returned:
-
-> `curl --insecure -H 'Accept: application/json' 
-> https://host.com:8443/threadfix/rest/vulnerabilities?apiKey=Your-key-here -X POST --data 
-> 'genericSeverities%5B0%5D.intValue=3&genericSeverities%5B1%5D.intValue=4&genericSeverities%5B2%5D.intValue=5&numberVulnerabilities=200&showOpen=false&showClosed=false&showFalsePositive=false&showHidden=false'` 
-
-curl example requesting vulnerabilities for Team id 7 and application id 3:
-
-> `curl --insecure -H 'Accept: application/json' 
-> https://host.com:8443/threadfix/rest/vulnerabilities?apiKey=Your-key-here -X POST --data 
-> 'teams%5B0%5D.id=7&applications%5B0%5D.id=3&showOpen=false&showClosed=false&showFalsePositive=false&showHidden=false'`
