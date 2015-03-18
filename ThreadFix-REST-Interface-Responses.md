@@ -488,15 +488,53 @@ Any of the calls that have the ability to write to the Threadfix database can be
     "success": true,
     "responseCode": -1,
     "object": {
-        "id": 24,
-        "name": "Sample WAF",
-        "applications": [
-            {
-                "id": 75,
-                "name": "Sample Application"
-            }
-        ],
-        "wafTypeName": "Snort"
+        "id": 2,
+        "name": "Example WAF",
+        "wafTypeName": "mod_security",
+        "applications": []
     }
+}
+```
+
+### Possible Failures
+
+#### Invalid Name / WAF Type
+
+```json
+{
+    "message": "New WAF creation failed.",
+    "success": false,
+    "responseCode": -1,
+    "object": null
+}
+```
+
+## Get WAF
+
+### Success
+
+```json
+{
+    "message": "",
+    "success": true,
+    "responseCode": -1,
+    "object": {
+        "id": 2,
+        "name": "Example WAF",
+        "wafTypeName": "mod_security",
+        "applications": []
+    }
+}
+```
+
+### Possible Failures
+
+#### Invalid WAF ID
+```json
+{
+    "message": "WAF Lookup failed.",
+    "success": false,
+    "responseCode": -1,
+    "object": null
 }
 ```
