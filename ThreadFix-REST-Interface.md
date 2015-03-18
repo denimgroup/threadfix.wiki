@@ -675,11 +675,11 @@ By Name:
 
 #### `/rest/vulnerabilities`
 
-| Descriptor         | Value                         |
-|:-------------------|:------------------------------|
-| HTTP Method        | `POST`                         |
-| Description        | Returns the WAF rule text for one or all of the applications in a WAF. If the appId is -1, it will get rules for all apps. If the appId is a valid application ID, rules will be generated for that application. |
-| Restricted         | false                          |
+| Descriptor         | Value                                     |
+|:-------------------|:------------------------------------------|
+| HTTP Method        | `POST`                                    |
+| Description        | Returns filtered list of vulnerabilities. |
+| Restricted         | false                                     |
   
 ##### Request Header Parameters
 
