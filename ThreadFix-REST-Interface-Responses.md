@@ -108,3 +108,44 @@ Any of the calls that have the ability to write to the Threadfix database can be
     "object": null
 }
 ```
+
+### Get All Teams Success
+
+```json
+{
+    "message": "",
+    "success": true,
+    "responseCode": -1,
+    "object": [
+        {
+            "id": 11,
+            "infoVulnCount": 0,
+            "lowVulnCount": 0,
+            "mediumVulnCount": 0,
+            "highVulnCount": 0,
+            "criticalVulnCount": 0,
+            "totalVulnCount": 0,
+            "name": "Team 1",
+            "applications": [
+
+            ]
+        },
+        {
+            "id": 4,
+            "infoVulnCount": 16,
+            "lowVulnCount": 60,
+            "mediumVulnCount": 2,
+            "highVulnCount": 6,
+            "criticalVulnCount": 0,
+            "totalVulnCount": 84,
+            "name": "Team 2",
+            "applications": [
+                {
+                    "id": 4,
+                    "name": "Test 1"
+                }
+            ]
+        }
+    ]
+}
+```
