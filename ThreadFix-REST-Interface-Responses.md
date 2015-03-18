@@ -538,3 +538,39 @@ Any of the calls that have the ability to write to the Threadfix database can be
     "object": null
 }
 ```
+
+## Get All WAFs
+
+### Success
+
+```json
+{
+    "message": "",
+    "success": true,
+    "responseCode": -1,
+    "object": [
+        {
+            "id": 24,
+            "name": "Sample WAF 1",
+            "applications": [
+                {
+                    "id": 75,
+                    "name": "App 2"
+                }
+            ],
+            "wafTypeName": "Snort"
+        },
+        {
+            "id": 25,
+            "name": "Sample WAF 2",
+            "applications": [
+                {
+                    "id": 76,
+                    "name": "App 6"
+                }
+            ],
+            "wafTypeName": "Snort"
+        }
+    ]
+}
+```
