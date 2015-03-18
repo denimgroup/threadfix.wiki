@@ -574,3 +574,141 @@ Any of the calls that have the ability to write to the Threadfix database can be
     ]
 }
 ```
+
+## Vulnerability Search
+
+### Success
+
+```json
+{
+    "message": "",
+    "success": true,
+    "responseCode": -1,
+    "object": [
+        {
+            "id": 5360,
+            "defect": null,
+            "genericVulnerability": {
+                "id": 16,
+                "name": "Configuration",
+                "displayId": 16
+            },
+            "genericSeverity": {
+                "id": 4,
+                "intValue": 2
+            },
+            "active": true,
+            "isFalsePositive": false,
+            "hidden": false,
+            "findings": [
+                {
+                    "id": 5491,
+                    "longDescription": null,
+                    "attackString": "",
+                    "attackRequest": null,
+                    "attackResponse": null,
+                    "nativeId": "15883f05b959ce38702bd5492d8709ff",
+                    "displayId": null,
+                    "surfaceLocation": {
+                        "id": 5491,
+                        "parameter": null,
+                        "path": "/bank/login.aspx"
+                    },
+                    "sourceFileLocation": null,
+                    "dataFlowElements": [
+
+                    ],
+                    "calculatedUrlPath": "/bank/login.aspx",
+                    "calculatedFilePath": "",
+                    "dependency": null,
+                    "severity": "1",
+                    "vulnerabilityType": "X-Content-Type-Options header missing"
+                }
+            ],
+            "documents": [
+
+            ],
+            "path": "/bank/login.aspx",
+            "parameter": null,
+            "vulnerabilityComments": [
+
+            ],
+            "vulnId": "5360",
+            "channelNames": [
+                "OWASP Zed Attack Proxy"
+            ],
+            "team": {
+                "id": 117,
+                "name": "qzrvSkivgE"
+            },
+            "dependency": null,
+            "app": {
+                "id": 85,
+                "name": "WVkZPFwUrL"
+            }
+        },
+        {
+            "id": 5345,
+            "defect": null,
+            "genericVulnerability": {
+                "id": 79,
+                "name": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+                "displayId": 79
+            },
+            "genericSeverity": {
+                "id": 2,
+                "intValue": 4
+            },
+            "active": true,
+            "isFalsePositive": false,
+            "hidden": false,
+            "findings": [
+                {
+                    "id": 5476,
+                    "longDescription": null,
+                    "attackString": "\"><script>alert(1);</script>",
+                    "attackRequest": null,
+                    "attackResponse": null,
+                    "nativeId": "e66d13c89218d65c07a6ae237a4e37ff",
+                    "displayId": null,
+                    "surfaceLocation": {
+                        "id": 5476,
+                        "parameter": "uid",
+                        "path": "/bank/login.aspx"
+                    },
+                    "sourceFileLocation": null,
+                    "dataFlowElements": [
+
+                    ],
+                    "calculatedUrlPath": "/bank/login.aspx",
+                    "calculatedFilePath": "",
+                    "dependency": null,
+                    "severity": "3",
+                    "vulnerabilityType": "Cross Site Scripting (Reflected)"
+                }
+            ],
+            "documents": [
+
+            ],
+            "path": "/bank/login.aspx",
+            "parameter": "uid",
+            "vulnerabilityComments": [
+
+            ],
+            "vulnId": "5345",
+            "channelNames": [
+                "OWASP Zed Attack Proxy"
+            ],
+            "team": {
+                "id": 117,
+                "name": "qzrvSkivgE"
+            },
+            "dependency": null,
+            "app": {
+                "id": 85,
+                "name": "WVkZPFwUrL"
+            }
+        }
+    ]
+}
+```
