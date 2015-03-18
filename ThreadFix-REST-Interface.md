@@ -310,13 +310,13 @@ curl --insecure -H 'Accept: application/json' https://host.com:8443/threadfix/re
  * [API Auth Error](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#api-auth-error)
 
 
-#### `/rest/applications/{teamName}/lookup?name=AppName1`
+#### `/rest/applications/{teamName}/lookup?name={appName}`
 
-| Descriptor         | Value                                                            |
-|:-------------------|:-----------------------------------------------------------------|
-| HTTP Method        | `GET`                                                            |
-| Description        | This method retrieves an application using the given `teamName`. |
-| Restricted         | False                                                            |
+| Descriptor         | Value                                                                          |
+|:-------------------|:-------------------------------------------------------------------------------|
+| HTTP Method        | `GET`                                                                          |
+| Description        | This method retrieves an application using the given `teamName` and `appName`. |
+| Restricted         | False                                                                          |
 
 ##### Request Header Parameters
 
@@ -330,11 +330,11 @@ curl --insecure -H 'Accept: application/json' https://host.com:8443/threadfix/re
 |:-----------|:---------|:---------|:---------------------------------------------|
 | `name`     | `String` | yes      | The name of the application to be retrieved. |
 
-
 ##### Sample Call
 
 ```bash
 curl --insecure -H 'Accept: application/json' https://host.com:8443/threadfix/rest/applications/TEST123/lookup?apiKey={apiKey}&name=Example+App
+```
 
 #### Responses 
 ##### Success
@@ -346,22 +346,45 @@ curl --insecure -H 'Accept: application/json' https://host.com:8443/threadfix/re
 
 ### Set parameters
 
-* URL: `/rest/applications/{appId}/setParameters` (ex. 
-`/rest/applications/5/setParameters`)
-* Method: POST
-* Parameters: `frameworkType` (one of `"NONE"`, `"DETECT"`, `"JSP"`, 
-`"SPRING_MVC"`), `repositoryUrl` (String in URL format)
-* Restricted: false
+#### `/rest/applications/{appId}/setParameters`
 
-This method sets parameters for the Hybrid Analysis Mapping ThreadFix functionality. The range of possible frameworkType values will increase over time as more frameworks are added to ThreadFix. If you are interested in ThreadFix support for a new framework, please let us know! User feedback can help us to prioritize features.
+| Descriptor         | Value                                                                                |
+|:-------------------|:-------------------------------------------------------------------------------------|
+| HTTP Method        | `POST`                                                                               |
+| Description        | This method sets parameters for the Hybrid Analysis Mapping ThreadFix functionality. |
+| Restricted         | False                                                                                |
 
-curl example:
 
-> `curl --insecure -H 'Accept: application/json' -X POST --data 'framework=NONE&repositoryUrl=http://repo.example.com' 
-> https://host.com:8443/threadfix/rest/applications/3/setParameters?apiKey=Your-key-here`
+##### Request Header Parameters
+
+| Parameter | Value    | Required | Description                                        |
+|:----------|:---------|:---------|:---------------------------------------------------|
+| `Accept`  | `String` | yes      | A value of `application/json` must be provided.    |
+
+
+##### Request `POST` Data Parameters
+
+| Parameter       | Value    | Required | Description                                                        | Values                                        |
+|:----------------|:---------|:---------|:-------------------------------------------------------------------|:----------------------------------------------|
+| `frameworkType` | `String` | yes      | The web framework the app was built on.                            | `"NONE"`, `"DETECT"`, `"JSP"`, `"SPRING_MVC"` |
+| `repositoryUrl` | `String` | yes      | The git repository where the source code for the app can be found. ||
+
+
+##### Sample Call
+
+```bash
+curl --insecure -H 'Accept: application/json' -X POST --data 'frameworkType=NONE&repositoryUrl=http://repo.example.com' https://host.com:8443/threadfix/rest/applications/4/setParameters?apiKey={apiKey}
+```
+
+#### Responses 
+##### Success
+  * [Example set parameters](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#set-application-parameters-success)
+
+##### Possible Failures
+ * [API Auth Error](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#api-auth-error)
 
 ### Notes
- 
+The range of possible frameworkType values will increase over time as more frameworks are added to ThreadFix. If you are interested in ThreadFix support for a new framework, please let us know! User feedback can help us to prioritize features.
 
 ### Set WAF
 
