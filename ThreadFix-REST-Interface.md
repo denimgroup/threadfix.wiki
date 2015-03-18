@@ -116,7 +116,7 @@ These API methods are guaranteed to stay the same between versions. Additions or
 
 | Parameter | Value    | Required | Description                                        |
 |:----------|:---------|:---------|:---------------------------------------------------|
-| `Accept`  | `String` | yes      |   A value of `application/json` must be provided.  |
+| `Accept`  | `String` | yes      |  A value of `application/json` must be provided.  |
 
 ##### Request `POST` Data Parameters
 
@@ -132,7 +132,7 @@ curl --insecure -H 'Accept: application/json' -X POST --data 'name=TEST123' http
 
 #### Responses 
 ##### Success
-  * [Example team creation](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#create-team-success)
+  * [Example team creation](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#success)
 
 ##### Possible Failures
   * [Name Param Missing](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#name-param-missing)
@@ -143,11 +143,11 @@ curl --insecure -H 'Accept: application/json' -X POST --data 'name=TEST123' http
 
 #### `/rest/teams/{teamId}`
 
-| Descriptor         | Value                                                    |
-|:-------------------|:---------------------------------------------------------|
-| HTTP Method        | `GET`                                                    |
-| Description        | This method looks up a team using the given `teamId`.    |
-| Restricted         | False                                                    |
+| Descriptor         | Value                                      |
+|:-------------------|:-------------------------------------------|
+| HTTP Method        | `GET`                                      |
+| Description        | Retrieves a team using the given `teamId`. |
+| Restricted         | False                                      |
 
 ##### Request Header Parameters
 
@@ -164,7 +164,7 @@ curl --insecure -H 'Accept: application/json' https://host.com:8443/threadfix/re
 
 #### Responses 
 ##### Success
-  * [Example team retrieval](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#get-team-success)
+  * [Example team retrieval](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#success-1)
 
 ##### Possible Failures
   * [Invalid Team ID](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#invalid-team-id)
@@ -173,11 +173,11 @@ curl --insecure -H 'Accept: application/json' https://host.com:8443/threadfix/re
 
 #### `/rest/teams/lookup?name={name}`
 
-| Descriptor         | Value                                                    |
-|:-------------------|:---------------------------------------------------------|
-| HTTP Method        | `GET`                                                    |
-| Description        | This method looks up a team using the given `name`.      |
-| Restricted         | False                                                    |
+| Descriptor         | Value                                    |
+|:-------------------|:-----------------------------------------|
+| HTTP Method        | `GET`                                    |
+| Description        | Retrieves a team using the given `name`. |
+| Restricted         | False                                    |
 
 ##### Request Header Parameters
 
@@ -199,7 +199,7 @@ curl --insecure -H 'Accept: application/json' https://host.com:8443/threadfix/re
 
 #### Responses 
 ##### Success
-  * [Example team retrieval](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#get-team-success)
+  * [Example team retrieval](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#success-1)
 
 ##### Possible Failures
   * [Invalid Team Name](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#invalid-team-name)
@@ -209,11 +209,11 @@ curl --insecure -H 'Accept: application/json' https://host.com:8443/threadfix/re
 
 #### `/rest/teams/`
 
-| Descriptor         | Value                                                    |
-|:-------------------|:---------------------------------------------------------|
-| HTTP Method        | `GET`                                                    |
-| Description        | This method returns an array of teams.                   |
-| Restricted         | False                                                    |
+| Descriptor         | Value                    |
+|:-------------------|:-------------------------|
+| HTTP Method        | `GET`                    |
+| Description        | Retrieves all the teams. |
+| Restricted         | False                    |
 
 
 ##### Request Header Parameters
@@ -231,7 +231,7 @@ curl --insecure -H 'Accept: application/json' https://host.com:8443/threadfix/re
 
 #### Responses 
 ##### Success
-  * [Example teams retrieval](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#get-all-teams-success)
+  * [Example teams retrieval](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#success-2)
 
 ##### Possible Failures
   * [API Auth Error](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#api-auth-error)
@@ -242,11 +242,11 @@ curl --insecure -H 'Accept: application/json' https://host.com:8443/threadfix/re
 
 #### `/rest/teams/{teamId}/applications/new`
 
-| Descriptor         | Value                                                                        |
-|:-------------------|:-----------------------------------------------------------------------------|
-| HTTP Method        | `POST`                                                                       |
-| Description        | This method creates an application under the given team with id of `teamId`. |
-| Restricted         | True                                                                         |
+| Descriptor         | Value                                                            |
+|:-------------------|:-----------------------------------------------------------------|
+| HTTP Method        | `POST`                                                           |
+| Description        | Creates an application under the given team with id of `teamId`. |
+| Restricted         | True                                                             |
 
 
 ##### Request Header Parameters
@@ -271,7 +271,7 @@ curl --insecure -H 'Accept: application/json' -X POST --data 'name=Test%20App%20
 
 #### Responses 
 ##### Success
-  * [Example application creation](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#create-application-success)
+  * [Example application creation](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#success-3)
 
 ##### Possible Failures
   * [Application Name Param Missing](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#application-name-param-missing)
@@ -281,11 +281,11 @@ curl --insecure -H 'Accept: application/json' -X POST --data 'name=Test%20App%20
 
 #### `/rest/applications/{appId}`
 
-| Descriptor         | Value                                                       |
-|:-------------------|:------------------------------------------------------------|
-| HTTP Method        | `GET`                                                       |
-| Description        | This method looks up an application using the given `appId` |
-| Restricted         | False                                                       |
+| Descriptor         | Value                                                |
+|:-------------------|:-----------------------------------------------------|
+| HTTP Method        | `GET`                                                |
+| Description        | Retrieves up an application using the given `appId`. |
+| Restricted         | False                                                |
 
 
 ##### Request Header Parameters
@@ -303,7 +303,7 @@ curl --insecure -H 'Accept: application/json' https://host.com:8443/threadfix/re
 
 #### Responses 
 ##### Success
-  * [Example application retrieval](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#get-application-success)
+  * [Example application retrieval](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#success-4)
 
 ##### Possible Failures
  * [Invalid App ID / Name](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses##invalid-application-id--name)
@@ -312,11 +312,11 @@ curl --insecure -H 'Accept: application/json' https://host.com:8443/threadfix/re
 
 #### `/rest/applications/{teamName}/lookup?name={appName}`
 
-| Descriptor         | Value                                                                          |
-|:-------------------|:-------------------------------------------------------------------------------|
-| HTTP Method        | `GET`                                                                          |
-| Description        | This method retrieves an application using the given `teamName` and `appName`. |
-| Restricted         | False                                                                          |
+| Descriptor         | Value                                                              |
+|:-------------------|:-------------------------------------------------------------------|
+| HTTP Method        | `GET`                                                              |
+| Description        | Retrieves an application using the given `teamName` and `appName`. |
+| Restricted         | False                                                              |
 
 ##### Request Header Parameters
 
@@ -338,7 +338,7 @@ curl --insecure -H 'Accept: application/json' https://host.com:8443/threadfix/re
 
 #### Responses 
 ##### Success
-  * [Example application retrieval](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#get-application-success)
+  * [Example application retrieval](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#success-4)
 
 ##### Possible Failures
   * [Invalid App ID / Name](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses##invalid-application-id--name)
@@ -348,11 +348,11 @@ curl --insecure -H 'Accept: application/json' https://host.com:8443/threadfix/re
 
 #### `/rest/applications/{appId}/setParameters`
 
-| Descriptor         | Value                                                                                |
-|:-------------------|:-------------------------------------------------------------------------------------|
-| HTTP Method        | `POST`                                                                               |
-| Description        | This method sets parameters for the Hybrid Analysis Mapping ThreadFix functionality. |
-| Restricted         | False                                                                                |
+| Descriptor         | Value                                                                    |
+|:-------------------|:-------------------------------------------------------------------------|
+| HTTP Method        | `POST`                                                                   |
+| Description        | Sets parameters for the Hybrid Analysis Mapping ThreadFix functionality. |
+| Restricted         | False                                                                    |
 
 
 ##### Request Header Parameters
@@ -378,7 +378,7 @@ curl --insecure -H 'Accept: application/json' -X POST --data 'frameworkType=NONE
 
 #### Responses 
 ##### Success
-  * [Example set parameters](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#set-application-parameters-success)
+  * [Example set parameters](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#success-5)
 
 ##### Possible Failures
  * [API Auth Error](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#api-auth-error)
@@ -390,11 +390,11 @@ The range of possible frameworkType values will increase over time as more frame
 
 #### `/rest/applications/{appId}/setWaf?wafId={wafId}`
 
-| Descriptor         | Value                                                                    |
-|:-------------------|:-------------------------------------------------------------------------|
-| HTTP Method        | `POST`                                                                   |
-| Description        | This method sets the application's WAF to the WAF with the specified ID. |
-| Restricted         | True                                                                     |
+| Descriptor         | Value                                                        |
+|:-------------------|:-------------------------------------------------------------|
+| HTTP Method        | `POST`                                                       |
+| Description        | Sets the application's WAF to the WAF with the specified ID. |
+| Restricted         | True                                                         |
 
 
 ##### Request Header Parameters
@@ -419,113 +419,90 @@ curl --insecure -H 'Accept: application/json' -X POST --data https://host.com:84
 
 #### Responses 
 ##### Success
-  * [Example set parameters](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#set-application-waf-success)
+  * [Example set parameters](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#success-6)
 
 ##### Possible Failures
  * [Invalid WAF ID](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#invalid-waf-id)
  * [Invalid Application ID](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#invalid-application-id-waf)
  * [API Auth Error](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#api-auth-error)
+  * [Restricted API Call Error](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#restricted-api-call-error)
 
-### Set URL
+### Set Application URL
 
-* URL: `/rest/applications/{appId}/addUrl` (ex. `/rest/applications/13/addUrl`)
-* Method: POST
-* Parameters: `url` (String in URL format)
-* Restricted: false
+#### `/rest/applications/{appId}/addUrl`
 
-This method sets the application's URL. You can also do this in the application creation method.
+| Descriptor         | Value                       |
+|:-------------------|:--------------------------- |
+| HTTP Method        | `POST`                      |
+| Description        | Sets the application's URL. |
+| Restricted         | False                       |
 
-curl example:
 
-> `curl --insecure -H 'Accept: application/json' -X POST --data 'url=http://www.example-url.com' https://host.com:8443/threadfix/rest/applications/3/addUrl?apiKey=Your-key-here`
+##### Request Header Parameters
+
+| Parameter | Value    | Required | Description                                     |
+|:----------|:---------|:---------|:------------------------------------------------|
+| `Accept`  | `String` | yes      | A value of `application/json` must be provided. |
+
+##### Request `POST` Data Parameters
+
+| Parameter | Value    | Required | Description                                    |
+|:----------|:---------|:---------|:-----------------------------------------------|
+| `url`     | `String` | yes      | The url you want to assign to the application. |
+
+##### Sample Call
+
+```bash
+`curl --insecure -H 'Accept: application/json' -X POST --data 'url=http://www.example-url.com'
+https://host.com:8443/threadfix/rest/applications/1/addUrl?apiKey={apiKey}`
+```
+
+#### Responses 
+##### Success
+  * [Example set application URL](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#success-7)
+
+##### Possible Failures
+  * [Invalid Application Id](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#invalid-application-id-app-url)
+  * [API Auth Error](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#api-auth-error)
 
 ## Scan upload
 
-### Format
-
-```json
-{
-    "message": "",
-    "success": true,
-    "responseCode": -1,
-    "object": {
-        "id": 56,
-        "importTime": 1401977632000,
-        "numberClosedVulnerabilities": 0,
-        "numberNewVulnerabilities": 84,
-        "numberOldVulnerabilities": 0,
-        "numberResurfacedVulnerabilities": 0,
-        "numberTotalVulnerabilities": 84,
-        "numberRepeatResults": 0,
-        "numberRepeatFindings": 0,
-        "numberInfoVulnerabilities": 16,
-        "numberLowVulnerabilities": 60,
-        "numberMediumVulnerabilities": 2,
-        "numberHighVulnerabilities": 6,
-        "numberCriticalVulnerabilities": 0,
-        "findings": [
-            {
-                "id": 4702,
-                "longDescription": null,
-                "attackString": "\"><script>alert(1);</script>",
-                "attackRequest": null,
-                "attackResponse": null,
-                "nativeId": "e66d13c89218d65c07a6ae237a4e37ff",
-                "displayId": null,
-                "surfaceLocation": {
-                    "id": 4702,
-                    "parameter": "uid",
-                    "path": "/bank/login.aspx"
-                },
-                "sourceFileLocation": null,
-                "dataFlowElements": null,
-                "calculatedUrlPath": "/bank/login.aspx",
-                "calculatedFilePath": "",
-                "dependency": null,
-                "severity": "3",
-                "vulnerabilityType": "Cross Site Scripting (Reflected)"
-            },
-            {
-                "id": 4703,
-                "longDescription": null,
-                "attackString": "",
-                "attackRequest": null,
-                "attackResponse": null,
-                "nativeId": "413d050c830daf7ccb4248efb369da36",
-                "displayId": null,
-                "surfaceLocation": {
-                    "id": 4703,
-                    "parameter": null,
-                    "path": "/images/icon_top.gif"
-                },
-                "sourceFileLocation": null,
-                "dataFlowElements": null,
-                "calculatedUrlPath": "/images/icon_top.gif",
-                "calculatedFilePath": "",
-                "dependency": null,
-                "severity": "1",
-                "vulnerabilityType": "X-Content-Type-Options header missing"
-            } // the rest omitted for brevity
-
-        ],
-        "scannerName": "OWASP Zed Attack Proxy"
-    }
-}
-```
-
 ### Upload Scan
 
-* URL: `/rest/applications/{appId}/upload` (ex. `/rest/applications/6/upload`)
-* Method: POST
-* Parameters: `file` (file contents)
-* Restricted: false
+#### `/rest/applications/{appId}/upload`
 
-Uploads and processes the scan, then returns its JSON.
+| Descriptor         | Value                           |
+|:-------------------|:--------------------------------|
+| HTTP Method        | `POST`                          |
+| Description        | Uploads and processes the scan. |
+| Restricted         | False                           |
 
-curl example:
+##### Request Header Parameters
 
-> `curl --insecure -H 'Accept: application/json' -X POST --form file=@path/to/file/www_example-url_com_zap-scan.xml 
-> https://host.com:8443/threadfix/rest/applications/3/upload?apiKey=Your-key-here`
+| Parameter | Value    | Required | Description                                     |
+|:----------|:---------|:---------|:------------------------------------------------|
+| `Accept`  | `String` | yes      | A value of `application/json` must be provided. |
+
+##### Request `POST` Form Parameters
+
+| Parameter | Value    | Required | Description                                                  |
+|:----------|:---------|:---------|:-------------------------------------------------------------|
+| `file`     | `File`  | yes      | The scan you want to upload to the application in Threadfix. |
+
+##### Sample Call
+
+```bash
+`curl --insecure -H 'Accept: application/json' -X POST --form file=@path/to/file/www_example-url_com_zap-scan.xml
+https://host.com:8443/threadfix/rest/applications/3/upload?apiKey={apiKey}`
+```
+
+#### Responses 
+##### Success
+  * [Example upload scan](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#success-8)
+
+##### Possible Failures
+  * [Invalid Application Id](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#invalid-application-id-app-url)
+  * [API Auth Error](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#api-auth-error)
 
 ## WAF
 
