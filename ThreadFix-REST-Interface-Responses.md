@@ -1,0 +1,65 @@
+This page is dedicated to displaying the possible responses to the Threadfix REST Interface.
+
+# API Key
+
+### API Auth Error
+
+You should get an authentication error like the following for incorrect or missing API keys.
+
+```json
+{
+    "message": "Authentication failed, check your API Key.",
+    "success": false,
+    "responseCode": -1,
+    "object": null
+}
+```
+
+### Restricted API Call Error
+
+Any of the calls that have the ability to write to the Threadfix database can be restricted by editing the API Key accessing those calls to be a 'Restricted API Key'. You should get the following error if you make a restricted API call with a 'Restricted API Key'.
+
+```json
+{
+    "message": "The requested URL is restricted for your API Key.",
+    "success": false,
+    "responseCode": -1,
+    "object": null
+}
+```
+
+# Teams
+
+### Create Team Success
+
+```json
+{
+    "message": "",
+    "success": true,
+    "responseCode": -1,
+    "object": {
+        "id": 1,
+        "infoVulnCount": 0,
+        "lowVulnCount": 0,
+        "mediumVulnCount": 0,
+        "highVulnCount": 0,
+        "criticalVulnCount": 0,
+        "totalVulnCount": 0,
+        "name": "TEST123",
+        "applications": null
+    }
+}
+```
+
+### Create Team Possible Failures
+
+#### Name Param Missing
+
+```json
+{
+    "message": "\"name\" parameter was not present, new Team creation failed.",
+    "success": false,
+    "responseCode": -1,
+    "object": null
+}
+```
