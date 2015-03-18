@@ -30,7 +30,9 @@ Any of the calls that have the ability to write to the Threadfix database can be
 
 # Teams
 
-### Create Team Success
+## Create Team
+
+### Success
 
 ```json
 {
@@ -51,7 +53,7 @@ Any of the calls that have the ability to write to the Threadfix database can be
 }
 ```
 
-### Create Team Possible Failures
+### Possible Failures
 
 #### Name Param Missing
 
@@ -64,7 +66,9 @@ Any of the calls that have the ability to write to the Threadfix database can be
 }
 ```
 
-### Get Team Success
+## Get Team
+
+### Success
 
 ```json
 {
@@ -85,7 +89,7 @@ Any of the calls that have the ability to write to the Threadfix database can be
 }
 ```
 
-### Get Team Possible Failures
+### Possible Failures
 
 #### Invalid Team ID
 
@@ -109,7 +113,9 @@ Any of the calls that have the ability to write to the Threadfix database can be
 }
 ```
 
-### Get All Teams Success
+## Get All Teams
+
+### Success
 
 ```json
 {
@@ -152,7 +158,9 @@ Any of the calls that have the ability to write to the Threadfix database can be
 
 # Applications
 
-### Create Application Success
+## Create Application
+
+### Success
 
 ```json
 {
@@ -185,7 +193,7 @@ Any of the calls that have the ability to write to the Threadfix database can be
 }
 ```
 
-### Create Application Possible Failures
+### Possible Failures
 
 #### Application Name Param Missing
 
@@ -198,7 +206,9 @@ Any of the calls that have the ability to write to the Threadfix database can be
 }
 ```
 
-### Get Application Success
+## Get Application
+
+### Success
 
 ```json
 {
@@ -231,7 +241,7 @@ Any of the calls that have the ability to write to the Threadfix database can be
 }
 ```
 
-### Get Application Possible Failures
+### Possible Failures
 
 #### Invalid Application ID / Name
 
@@ -244,7 +254,9 @@ Any of the calls that have the ability to write to the Threadfix database can be
 }
 ```
 
-### Set Application Parameters Success
+## Set Application Parameters
+
+### Success
 
 ```json
 {
@@ -277,7 +289,9 @@ Any of the calls that have the ability to write to the Threadfix database can be
 }
 ```
 
-### Set Application WAF Success
+## Set Application WAF
+
+### Success
 
 ```json
 {
@@ -313,7 +327,7 @@ Any of the calls that have the ability to write to the Threadfix database can be
 }
 ```
 
-### Set Application WAF Possible Failures
+### Possible Failures
 
 #### Invalid WAF ID
 
