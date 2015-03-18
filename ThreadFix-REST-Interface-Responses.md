@@ -277,3 +277,62 @@ Any of the calls that have the ability to write to the Threadfix database can be
 }
 ```
 
+### Set Application WAF Success
+
+```json
+{
+    "message": "",
+    "success": true,
+    "responseCode": -1,
+    "object": {
+        "id": 4,
+        "name": "Test Name 1",
+        "url": null,
+        "uniqueId": null,
+        "applicationCriticality": {
+            "id": 1,
+            "name": "Low"
+        },
+        "grcApplication": null,
+        "scans": [],
+        "infoVulnCount": 0,
+        "lowVulnCount": 0,
+        "mediumVulnCount": 0,
+        "highVulnCount": 0,
+        "criticalVulnCount": 0,
+        "totalVulnCount": 0,
+        "waf": {
+            "id": 1,
+            "name": "DG mod_security"
+        },
+        "organization": {
+            "id": 2,
+            "name": "TEST 123"
+        }
+    }
+}
+```
+
+### Set Application WAF Possible Failures
+
+#### Invalid WAF ID
+
+```json
+{
+    "message": "WAF lookup failed. Check your ID.",
+    "success": false,
+    "responseCode": -1,
+    "object": null
+}
+```
+
+#### Invalid Application ID (WAF)
+
+```json
+{
+    "message": "Application lookup failed. Check your ID.",
+    "success": false,
+    "responseCode": -1,
+    "object": null
+}
+```
