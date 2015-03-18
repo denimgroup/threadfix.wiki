@@ -58,7 +58,7 @@ The JSON returned from these methods can be found at https://github.com/denimgro
 | Set WAF            | Returns the WAF. Sets the WAF of the specified Application. |
 | WAF Index          | Array of existing WAFs                                      |
 | New WAF            | New WAF with the given name and WAF type                    |
-| WAF Detail         | Requested WAF                                               |
+| Get WAF            | Requested WAF                                               |
 | Get WAF Rules      | Array of WAF Rules for requested WAF                        |
 | Upload WAF Log     | List of parsed Security Events from Log                     |
 | Add Manual Finding | JSON for the new Finding                                    |
@@ -635,31 +635,38 @@ By Name:
 ##### Possible Failures
   * [API Auth Error](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#api-auth-error)
 
-### Rules
+### Get WAF Rules
 
-* URL: `/rest/wafs/{wafId}/rules/app/{appId}` (ex. `/rest/wafs/3/rules/app/3` or
- `/rest/wafs/5/rules/app/-1`)
-* Method: GET
-* Restricted: true
+#### `/rest/wafs/{wafId}/rules/app/{appId}`
 
-This method returns the WAF rule text for one or all of the applications in a
- WAF. If the appId is `-1`, it will get rules for all apps. If the appId is a
- valid application ID, rules will be generated for that application. Otherwise,
- an error will be returned. The format is as follows:
+| Descriptor         | Value                         |
+|:-------------------|:------------------------------|
+| HTTP Method        | `GET`                         |
+| Description        | Returns the WAF rule text for one or all of the applications in a WAF. If the appId is -1, it will get rules for all apps. If the appId is a valid application ID, rules will be generated for that application. |
+| Restricted         | True                          |
+  
+##### Request Header Parameters
 
-```json
-{
-    "message": "",
-    "success": true,
-    "responseCode": -1,
-    "object": "Rules string blob"
-}
+| Parameter | Value    | Required | Description                                     |
+|:----------|:---------|:---------|:------------------------------------------------|
+| `Accept`  | `String` | yes      | A value of `application/json` must be provided. |
+
+
+##### Sample Call
+
+```bash
+`curl --insecure -H 'Accept: application/json' https://host.com:8443/threadfix/rest/wafs/1/rules/app/-1?apiKey={apiKey}`
 ```
 
-curl example:
+#### Responses 
+##### Success
+  * [Example WAFs retrieval](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#success-11)
 
-> `curl --insecure -H 'Accept: application/json' 
-> https://host.com:8443/threadfix/rest/wafs/1/rules/app/-1?apiKey=Your-key-here`
+##### Possible Failures
+  * Invalid Application ID
+  * Invalid WAF ID
+  * [API Auth Error](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#api-auth-error)
+  * [Restricted API Call Error](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#restricted-api-call-error)
 
 ## Vulnerability Search
 
