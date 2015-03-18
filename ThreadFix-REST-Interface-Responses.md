@@ -149,3 +149,97 @@ Any of the calls that have the ability to write to the Threadfix database can be
     ]
 }
 ```
+
+# Applications
+
+### Create Application Success
+
+```json
+{
+    "message": "",
+    "success": true,
+    "responseCode": -1,
+    "object": {
+        "id": 1,
+        "name": "Test App 1",
+        "url": "http://example.com",
+        "uniqueId": null,
+        "applicationCriticality": {
+            "id": 1,
+            "name": "Low"
+        },
+        "grcApplication": null,
+        "scans": null,
+        "infoVulnCount": 0,
+        "lowVulnCount": 0,
+        "mediumVulnCount": 0,
+        "highVulnCount": 0,
+        "criticalVulnCount": 0,
+        "totalVulnCount": 0,
+        "waf": null,
+        "organization": {
+            "id": 1,
+            "name": "TEST 123"
+        }
+    }
+}
+```
+
+### Create Application Possible Failures
+
+#### Application Name Param Missing
+
+```json
+{
+    "message": "New Team creation failed.",
+    "success": false,
+    "responseCode": -1,
+    "object": null
+}
+```
+
+### Get Application Success
+
+```json
+{
+    "message": "",
+    "success": true,
+    "responseCode": -1,
+    "object": {
+        "id": 1,
+        "name": "Test App 1",
+        "url": "http://example.com",
+        "uniqueId": null,
+        "applicationCriticality": {
+            "id": 1,
+            "name": "Low"
+        },
+        "grcApplication": null,
+        "scans": null,
+        "infoVulnCount": 0,
+        "lowVulnCount": 0,
+        "mediumVulnCount": 0,
+        "highVulnCount": 0,
+        "criticalVulnCount": 0,
+        "totalVulnCount": 0,
+        "waf": null,
+        "organization": {
+            "id": 1,
+            "name": "TEST 123"
+        }
+    }
+}
+```
+
+### Get Application Possible Failures
+
+#### Invalid Application ID / Name
+
+```json
+{
+    "message": "Application lookup failed. Check your ID.",
+    "success": false,
+    "responseCode": -1,
+    "object": null
+}
+```
