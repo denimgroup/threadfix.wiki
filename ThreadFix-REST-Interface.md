@@ -367,7 +367,7 @@ curl --insecure -H 'Accept: application/json' https://host.com:8443/threadfix/re
 | Parameter       | Value    | Required | Description                                                        | Values                                        |
 |:----------------|:---------|:---------|:-------------------------------------------------------------------|:----------------------------------------------|
 | `frameworkType` | `String` | yes      | The web framework the app was built on.                            | `"NONE"`, `"DETECT"`, `"JSP"`, `"SPRING_MVC"` |
-| `repositoryUrl` | `String` | yes      | The git repository where the source code for the app can be found. ||
+| `repositoryUrl` | `String` | yes      | The git repository where the source code for the app can be found. | N/A |
 
 
 ##### Sample Call
@@ -384,21 +384,47 @@ curl --insecure -H 'Accept: application/json' -X POST --data 'frameworkType=NONE
  * [API Auth Error](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#api-auth-error)
 
 ### Notes
-The range of possible frameworkType values will increase over time as more frameworks are added to ThreadFix. If you are interested in ThreadFix support for a new framework, please let us know! User feedback can help us to prioritize features.
+The range of possible frameworkType values will increase over time as more frameworks are added to ThreadFix. If you are interested in ThreadFix support for a new framework, please let us know! User feedback can help us to prioritize features. Email us at [support@threadfix.com](mailto:support@threadfix.com).
 
-### Set WAF
+### Set Application WAF
 
-* URL: `/rest/applications/{appId}/setWaf?wafId={wafId}` (ex. 
-`/rest/applications/67/setWaf?wafId=3`)
-* Method: POST
-* Parameters: `wafId` (Integer)
-* Restricted: true
+#### `/rest/applications/{appId}/setWaf?wafId={wafId}`
 
-This method sets the application's WAF to the WAF with the specified ID and returns the JSON for the application.
+| Descriptor         | Value                                                                    |
+|:-------------------|:-------------------------------------------------------------------------|
+| HTTP Method        | `POST`                                                                   |
+| Description        | This method sets the application's WAF to the WAF with the specified ID. |
+| Restricted         | True                                                                     |
 
-curl example:
 
-> `curl --insecure -H 'Accept: application/json' -X POST https://host.com:8443/threadfix/rest/applications/3/setWaf?wafId=1&apiKey=Your-key-here`
+##### Request Header Parameters
+
+| Parameter | Value    | Required | Description                                        |
+|:----------|:---------|:---------|:---------------------------------------------------|
+| `Accept`  | `String` | yes      | A value of `application/json` must be provided.    |
+
+
+##### Request Query Parameters
+
+| Parameter | Value    | Required | Description                                        |
+|:----------|:---------|:---------|:---------------------------------------------------|
+| `wafId`   | `Integer` | yes      | A value of `application/json` must be provided.    |
+
+
+##### Sample Call
+
+```bash
+curl --insecure -H 'Accept: application/json' -X POST --data https://host.com:8443/threadfix/rest/applications/3/setWaf?wafId=1&apiKey={apiKey}
+```
+
+#### Responses 
+##### Success
+  * [Example set parameters](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#set-application-waf-success)
+
+##### Possible Failures
+ * [Invalid WAF ID](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#invalid-waf-id)
+ * [Invalid Application ID](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#invalid-application-id-waf)
+ * [API Auth Error](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#api-auth-error)
 
 ### Set URL
 
