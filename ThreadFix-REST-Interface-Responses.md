@@ -475,3 +475,28 @@ Any of the calls that have the ability to write to the Threadfix database can be
     }
 }
 ```
+
+# WAF
+
+## Create WAF
+
+### Success
+
+```json
+{
+    "message": "",
+    "success": true,
+    "responseCode": -1,
+    "object": {
+        "id": 24,
+        "name": "Sample WAF",
+        "applications": [
+            {
+                "id": 75,
+                "name": "Sample Application"
+            }
+        ],
+        "wafTypeName": "Snort"
+    }
+}
+```
