@@ -687,6 +687,30 @@ By Name:
 |:----------|:---------|:---------|:------------------------------------------------|
 | `Accept`  | `String` | yes      | A value of `application/json` must be provided. |
 
+##### Request `POST` Data Parameters
+
+| Parameter                 | Value     | Required | Description                                              |
+|:--------------------------|:----------|:---------|:---------------------------------------------------------|
+| `genericVulnerabilities`  | `List`    | no       | Serialized list of generic vulnerability IDs.            |
+| `teams`                   | `List`    | no       | Serialized list of team IDs.                             |
+| `applications`            | `List`    | no       | Serialized list of application IDs.                      |
+| `channelTypes`            | `List`    | no       | Serialized list of scanner names.                        |
+| `genericSeverities`       | `List`    | no       | Serialized list of generic severity values.              |
+| `numberVulnerabilities`   | `Integer` | no       | Number of vulnerabilities to return.                     |
+| `parameter`               | `String`  | no       | Application input that the vulnerability affects.        |
+| `path`                    | `String`  | no       | Path to the webpage where the vulnerability was found.   |
+| `startDate`               | `Date`    | no       | Lower bound on scan dates.                               |
+| `endDate`                 | `Date`    | no       | Upper bound on scan dates.                               |
+| `showOpen`                | `Boolean` | no       | Flag to show all open vulnerabilities.                   |
+| `showClosed`              | `Boolean` | no       | Flag to show all closed vulnerabilities.                 |
+| `showFalsePositive`       | `Boolean` | no       | Flag to show any false positives from vulnerabilities.   |
+| `showHidden`              | `Boolean` | no       | Flag to show all hidden vulnerabilities.                 |
+| `numberMerged`            | `Integer` | no       | Number of vulnerabilities merged from different scans.   |
+| `showDefectPresent`       | `Boolean` | no       | Flag to show any vulnerabilities with a defect.          |
+| `showDefectNotPresent`    | `Boolean` | no       | Flag to show any vulnerabilities without a defect.       |
+| `showDefectOpen`          | `Boolean` | no       | Flag to show any vulnerabilities with open defects.      |
+| `showDefectClosed`        | `Boolean` | no       | Flag to show any vulnerabilities with closed defects.    |
+
 ##### Sample Calls
 
 * Requesting all critical, high and medium vulnerabilities with up to 200 returned
