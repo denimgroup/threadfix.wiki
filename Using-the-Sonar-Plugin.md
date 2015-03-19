@@ -1,5 +1,3 @@
-# The Sonar plugin has not yet been released!
-
 # Installation
 
 To install the ThreadFix Sonar plugin, put the jar in the extensions/plugins folder and restart Sonar. You can verify that the plugin was installed correctly by looking for the ThreadFix widget in the dashboard widget configuration.
