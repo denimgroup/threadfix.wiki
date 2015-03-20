@@ -4,7 +4,7 @@ When reporting errors or trying to debug unexpected behaviors in ThreadFix, it h
 For discussing errors or trying to debug other issues, the following resources are available:
 * [ThreadFix Google Group](https://groups.google.com/forum/?fromgroups#!forum/threadfix)
 * [ThreadFix GitHub Issue Tracker](https://github.com/denimgroup/threadfix/issues)
-* ThreadFix Enterprise customers should contact ThreadFix Support
+* ThreadFix Enterprise customers should contact [ThreadFix Support](mailto:support@threadfix.org)
 
 ## Log Messages
 
@@ -41,6 +41,6 @@ The following appender should be updated:
 
 ## System Error Messages
 
-ThreadFix attempts to trap error conditions and return sensible error messages to the user. In cases where unexpected Exceptions are thrown, these are trapped and the Exception messages are saved to the ThreadFix database. These messages can be found via the XYZ menu. See the screenshot below:
+ThreadFix attempts to trap error conditions and return sensible error messages to the user. In cases where unexpected Exceptions are thrown, these are trapped and the Exception messages are saved to the ThreadFix database. These messages can be found via the Configuration menu. See the screenshot below:
 
 [[/img/debugging_threadfix.png]]
