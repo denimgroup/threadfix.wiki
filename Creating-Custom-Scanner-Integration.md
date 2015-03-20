@@ -138,7 +138,7 @@ public class SampleScanFileImporter extends AbstractChannelImporter {
 }
 ```
 
-## Mappings file.
+## Mappings file
 This file is a csv file and must go in the `threadfix-importers/src/main/resources/mappings/scanner` folder. The contents should be as follows:
 
 ```CSV
