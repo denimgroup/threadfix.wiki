@@ -4,7 +4,7 @@ Describes setup and rule generation for Imperva SecureSphere.
 
 # Introduction 
 
-ThreadFix allows users to generate SecureSphere policies from any ThreadFix supported [Static Scanners], (https://github.com/denimgroup/threadfix/wiki/Static-Scanners) [Dynamic Scanners], (https://github.com/denimgroup/threadfix/wiki/Dynamic-Scanners) and [Remote Providers] (https://github.com/denimgroup/threadfix/wiki/Remote-Providers). To get an instance of ThreadFix running in your environment, check out this [section](https://github.com/denimgroup/threadfix/wiki/Home#running-threadfix). For more about the Imperva SecureSphere WAF, visit their site [here](http://www.imperva.com/products/wsc_web-application-firewall.html).
+ThreadFix allows users to generate SecureSphere policies from any ThreadFix supported [Static Scanners] (https://github.com/denimgroup/threadfix/wiki/Static-Scanners), [Dynamic Scanners] (https://github.com/denimgroup/threadfix/wiki/Dynamic-Scanners), and [Remote Providers] (https://github.com/denimgroup/threadfix/wiki/Remote-Providers). To get an instance of ThreadFix running in your environment, check out this [section](https://github.com/denimgroup/threadfix/wiki/Home#running-threadfix). For more about the Imperva SecureSphere WAF, visit their site [here](http://www.imperva.com/products/wsc_web-application-firewall.html).
 
 ## ThreadFix Configuration 
 
