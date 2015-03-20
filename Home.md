@@ -45,8 +45,6 @@ Please use the below links to find out more information about ThreadFix, get ste
      * [Modifying ThreadFix Scanner Support](https://github.com/denimgroup/threadfix/wiki/Modifying-ThreadFix-Scanner-Support)
      * [Creating Custom Scanner Integrations](https://github.com/denimgroup/threadfix/wiki/Creating-Custom-Scanner-Integration)
      * [Custom Defect Tracker Guide](https://github.com/denimgroup/threadfix/wiki/Custom-Defect-Tracker-Guide)
-   * **Development Tools**
-     * 
 
 #### Supported Tools
  * [Remote Providers](https://github.com/denimgroup/threadfix/wiki/Remote-Providers)
