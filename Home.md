@@ -52,7 +52,6 @@ Please use the below links to find out more information about ThreadFix, get ste
 #### Supported Tools
  * [Remote Providers](https://github.com/denimgroup/threadfix/wiki/Remote-Providers)
  * [WAF Types](https://github.com/denimgroup/threadfix/wiki/Waf-Types)
-    * [_Setup & Rule Generation for Imperva Secure Sphere_](https://github.com/denimgroup/threadfix/wiki/Imperva-SecureSphere-Support)
  * [Dynamic Scanners](https://github.com/denimgroup/threadfix/wiki/Dynamic-Scanners)
  * [Static Scanners](https://github.com/denimgroup/threadfix/wiki/Static-Scanners)
  * [Software Defect Trackers](https://github.com/denimgroup/threadfix/wiki/Software-Defect-Trackers)
@@ -68,9 +67,6 @@ Please use the below links to find out more information about ThreadFix, get ste
    * [Hybrid Analysis Mapping (HAM) Configuration](https://github.com/denimgroup/threadfix/wiki/Hybrid-Analysis-Mapping-Configuration)
    * [HAM Merging Process Explained](https://github.com/denimgroup/threadfix/wiki/HAM-Merging-Process-Explained)
    * [Writing HAM Integrations](https://github.com/denimgroup/threadfix/wiki/Writing-HAM-Integration)
-
-#### **ThreadFix Enterprise Plugins**
- * [Scan Agent](https://github.com/denimgroup/threadfix/wiki/Scan-Agent)
 
 #### Getting Involved
  * [Development Community](https://github.com/denimgroup/threadfix/wiki/ThreadFix-Development-Community)
