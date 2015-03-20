@@ -14,9 +14,7 @@ Please use the below links to find out more information about ThreadFix, get ste
  * [Getting Started](https://github.com/denimgroup/threadfix/wiki/Getting-Started)
  * [Configuring Permissions](https://github.com/denimgroup/threadfix/wiki/Permission-System)
  * [Automation](https://github.com/denimgroup/threadfix/wiki/Scan-Upload-Automation)
- * [Importing Unsupported Threadfix Data](https://github.com/denimgroup/threadfix/wiki/CSV2SSVL)
- * [Get Latest Code](https://github.com/denimgroup/threadfix/wiki/Latest-Development-Version)
- * [Database Upgrade Instructions](https://github.com/denimgroup/threadfix/wiki/Database-Upgrade-Instructions)
+ * [Importing Excel/CSV Data to Threadfix](https://github.com/denimgroup/threadfix/wiki/CSV2SSVL)
  * [**ThreadFix 2.1 Official Release Notes**](ThreadFix-2.1-Official-Release-Notes)
  * **Server Installation Guides**
   * [Ubuntu 12.04 Installation Guide](https://github.com/denimgroup/threadfix/wiki/Ubuntu-12.04-Installation-Guide)
@@ -28,6 +26,7 @@ Please use the below links to find out more information about ThreadFix, get ste
    * [IDE Plugins](https://github.com/denimgroup/threadfix/wiki/IDE-Plugins)
      * [Eclipse IDE Plugin](https://github.com/denimgroup/threadfix/wiki/Eclipse-IDE-Plugin)
      * [IntelliJ IDEA Plugin](https://github.com/denimgroup/threadfix/wiki/IntelliJ-IDEA-Plugin)
+   * [Sonar Plugin](https://github.com/denimgroup/threadfix/wiki/Using-the-Sonar-Plugin)
  
 #### Developing for Threadfix
  * **Setup**
@@ -47,7 +46,7 @@ Please use the below links to find out more information about ThreadFix, get ste
      * [Creating Custom Scanner Integrations](https://github.com/denimgroup/threadfix/wiki/Creating-Custom-Scanner-Integration)
      * [Custom Defect Tracker Guide](https://github.com/denimgroup/threadfix/wiki/Custom-Defect-Tracker-Guide)
    * **Development Tools**
-     * [Using Sonar Plugin](https://github.com/denimgroup/threadfix/wiki/Using-the-Sonar-Plugin)
+     * 
 
 #### Supported Tools
  * [Remote Providers](https://github.com/denimgroup/threadfix/wiki/Remote-Providers)
