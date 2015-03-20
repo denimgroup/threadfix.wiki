@@ -2,19 +2,19 @@
 Please use the below links to find out more information about ThreadFix, get step-by-step setup instructions for various features, find out if your organization uses one (or more) of the 20+ supported tools, test drive our latest beta features, file a bug or feature requests, and view the organizations that have become project contributors. We welcome all input and feedback.
 
 ### I'm here because I want to...
- * [Learn about Threadfix](https://github.com/denimgroup/threadfix/wiki/Frequently-Asked-Questions)
- * [Try Threadfix Out](#running-threadfix)
- * [Develop for Threadfix](#developing-for-threadfix)
- * [Figure out how Threadfix's bread and butter works](#vulnerability-management)
- * [Learn which tools and scanners Threadfix supports](#supported-tools)
- * [Get up-to-date with the latest on Threadfix](#buzz)
+ * [Learn about ThreadFix](https://github.com/denimgroup/threadfix/wiki/Frequently-Asked-Questions)
+ * [Try ThreadFix Out](#running-threadfix)
+ * [Develop for ThreadFix](#developing-for-threadfix)
+ * [Figure out how ThreadFix's bread and butter works](#vulnerability-management)
+ * [Learn which tools and scanners ThreadFix supports](#supported-tools)
+ * [Get up-to-date with the latest on ThreadFix](#buzz)
  * [Get Involved](#getting-involved)
 
-#### Running Threadfix
+#### Running ThreadFix
  * [Getting Started](https://github.com/denimgroup/threadfix/wiki/Getting-Started)
  * [Configuring Permissions](https://github.com/denimgroup/threadfix/wiki/Permission-System)
  * [Automation](https://github.com/denimgroup/threadfix/wiki/Scan-Upload-Automation)
- * [Importing Excel/CSV Data to Threadfix](https://github.com/denimgroup/threadfix/wiki/CSV2SSVL)
+ * [Importing Excel/CSV Data to ThreadFix](https://github.com/denimgroup/threadfix/wiki/CSV2SSVL)
  * [**ThreadFix 2.1 Official Release Notes**](ThreadFix-2.1-Official-Release-Notes)
  * **Server Installation Guides**
   * [Ubuntu 12.04 Installation Guide](https://github.com/denimgroup/threadfix/wiki/Ubuntu-12.04-Installation-Guide)
@@ -28,7 +28,7 @@ Please use the below links to find out more information about ThreadFix, get ste
      * [IntelliJ IDEA Plugin](https://github.com/denimgroup/threadfix/wiki/IntelliJ-IDEA-Plugin)
    * [Sonar Plugin](https://github.com/denimgroup/threadfix/wiki/Using-the-Sonar-Plugin)
  
-#### Developing for Threadfix
+#### Developing for ThreadFix
  * **Setup**
    * [Development Environment Setup](https://github.com/denimgroup/threadfix/wiki/Development-Environment-Setup)
    * [Using MySQL](https://github.com/denimgroup/threadfix/wiki/Using-MySQL)
@@ -36,13 +36,13 @@ Please use the below links to find out more information about ThreadFix, get ste
    * [Branching](https://github.com/denimgroup/threadfix/wiki/ThreadFix-Branching)
    * [Debugging](https://github.com/denimgroup/threadfix/wiki/Debugging-ThreadFix-Issues)
    * Interfacing
-     * [ThreadFix REST Interface](https://github.com/denimgroup/threadfix/wiki/Threadfix-REST-Interface)
+     * [ThreadFix REST Interface](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface)
      * [Command Line Interface](https://github.com/denimgroup/threadfix/wiki/Command-Line-Interface)
    * [Migrating From HSQL to MySQL](https://github.com/denimgroup/threadfix/wiki/Data-Migration-Tool)
    * Customize
-     * [Threadfix Event Model](https://github.com/denimgroup/threadfix/wiki/ThreadFix-Event-Model)
+     * [ThreadFix Event Model](https://github.com/denimgroup/threadfix/wiki/ThreadFix-Event-Model)
      * [Build a Custom Report](https://github.com/denimgroup/threadfix/wiki/Report-Plugins)
-     * [Modifying Threadfix Scanner Support](https://github.com/denimgroup/threadfix/wiki/Modifying-ThreadFix-Scanner-Support)
+     * [Modifying ThreadFix Scanner Support](https://github.com/denimgroup/threadfix/wiki/Modifying-ThreadFix-Scanner-Support)
      * [Creating Custom Scanner Integrations](https://github.com/denimgroup/threadfix/wiki/Creating-Custom-Scanner-Integration)
      * [Custom Defect Tracker Guide](https://github.com/denimgroup/threadfix/wiki/Custom-Defect-Tracker-Guide)
    * **Development Tools**
