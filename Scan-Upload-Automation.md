@@ -1,12 +1,12 @@
 ### Required:  
 * Scans to be uploaded  
-* ThreadFix command-line-interface(CLI)  
+* ThreadFix Command Line Interface (CLI)  
 
 ## ThreadFix CLI Configuration  
 In order to upload scans to ThreadFix you must set your API Key and your URL.  
 Issue these commands, substituting your ThreadFix API Key and URL:  
-* java -jar tfcli.jar --set key <apikey>  
-* java -jar tfcli.jar --set url <url>  
+* `java -jar tfcli.jar --set key <apikey>`  
+* `java -jar tfcli.jar --set url <url>`  
 
 ### Uploading 
 This method allows the upload of a scan file to an application.
