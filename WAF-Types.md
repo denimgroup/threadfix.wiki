@@ -8,10 +8,10 @@ To test the rule generation, we created a small network with an Ubuntu box runni
 
 Once we had the environment running, the testing loop was as follows:
 
- 1. Scan the site with w3af and skipfish
- 2. Upload the results to ThreadFix and generate WAF rules
- 3. Put those WAF rules into the WAF and restart it
- 4. Scan the site again with the same scanners
+ 1. Scan the site with w3af and skipfish.
+ 2. Upload the results to ThreadFix and generate WAF rules.
+ 3. Put those WAF rules into the WAF and restart it.
+ 4. Scan the site again with the same scanners.
  5. Upload the second round  of scans to ThreadFix and (hopefully) close out the vulnerabilities that had WAF rules generated.
 
 ##  Support Table 
