@@ -15,10 +15,11 @@ Please use the below links to find out more information about ThreadFix, get ste
 
 #### Running ThreadFix
  * [Getting Started](https://github.com/denimgroup/threadfix/wiki/Getting-Started)
+ * [Using MySQL](https://github.com/denimgroup/threadfix/wiki/Using-MySQL)
  * [Configuring Permissions](https://github.com/denimgroup/threadfix/wiki/Permission-System)
  * [Automation](https://github.com/denimgroup/threadfix/wiki/Scan-Upload-Automation)
+ * [ThreadFix REST Interface](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface)
  * [Importing Excel/CSV Data to ThreadFix](https://github.com/denimgroup/threadfix/wiki/CSV2SSVL)
- * [**ThreadFix 2.1 Official Release Notes**](ThreadFix-2.1-Official-Release-Notes)
  * **Server Installation Guides**
   * [Ubuntu 12.04 Installation Guide](https://github.com/denimgroup/threadfix/wiki/Ubuntu-12.04-Installation-Guide)
   * [Windows R2 Installation Guide](https://github.com/denimgroup/threadfix/wiki/Windows-R2-Installation-Guide)
@@ -38,11 +39,11 @@ Please use the below links to find out more information about ThreadFix, get ste
  * **Development**
    * [Branching](https://github.com/denimgroup/threadfix/wiki/ThreadFix-Branching)
    * [Debugging](https://github.com/denimgroup/threadfix/wiki/Debugging-ThreadFix-Issues)
-   * Interfacing
+   * [Migrating From HSQL to MySQL](https://github.com/denimgroup/threadfix/wiki/Data-Migration-Tool)
+   * **Interfacing**
      * [ThreadFix REST Interface](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface)
      * [Command Line Interface](https://github.com/denimgroup/threadfix/wiki/Command-Line-Interface)
-   * [Migrating From HSQL to MySQL](https://github.com/denimgroup/threadfix/wiki/Data-Migration-Tool)
-   * Customize
+   * **Customize**
      * [ThreadFix Event Model](https://github.com/denimgroup/threadfix/wiki/ThreadFix-Event-Model)
      * [Build a Custom Report](https://github.com/denimgroup/threadfix/wiki/Report-Plugins)
      * [Modifying ThreadFix Scanner Support](https://github.com/denimgroup/threadfix/wiki/Modifying-ThreadFix-Scanner-Support)
