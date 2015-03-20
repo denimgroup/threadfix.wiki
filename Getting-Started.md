@@ -147,10 +147,3 @@ To import changes, click “Update Defect Status” from the Application page.
 Once you've received the success message that "The Defect Tracker update request was submitted to the tracker" refresh the Application detail page. Scroll down and check the defect status for the vulnerabilities associated with the bug you just closed. Once the sync finishes, the “Marked closed by Tracker” field should be populated with a date.
 
 ![15.5closeddefect.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/getting_started/15.5closeddefect.png)
-
-## Conclusion
-
-That was a walkthrough of most of the basic functionality of ThreadFix. There were a few areas that weren’t shown:
-* Reporting
-* [ThreadFix REST interface] (https://github.com/denimgroup/threadfix/wiki/Threadfix-REST-Interface)
-* [User management] (https://github.com/denimgroup/threadfix/wiki/Permission-System) 
