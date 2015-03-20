@@ -46,9 +46,8 @@ http://www.f5.com/products/big-ip/application-security-manager.html
 
 #  Imperva SecureSphere 
 
-The Imperva SecureSphere platform includes a WAF. ThreadFix currently generates a policy file that imports correctly and creates SecureSphere vulnerabilities. These vulnerabilities can then be mitigated into SecureSphere rules. For more about this integration, visit [http://code.google.com/p/threadfix/wiki/ImpervaSupport this page].
+The [Imperva SecureSphere platform](http://www.imperva.com/products/ssp_securesphere-platform-overview.html) includes a WAF. ThreadFix currently generates a policy file that imports correctly and creates SecureSphere vulnerabilities. These vulnerabilities can then be mitigated into SecureSphere rules. For more about this integration, visit [this page](https://github.com/denimgroup/threadfix/wiki/Imperva-SecureSphere-Support).
 
-http://www.imperva.com/products/ssp_securesphere-platform-overview.html
 
 #  mod_security 
 
