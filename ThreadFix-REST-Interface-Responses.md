@@ -1,4 +1,4 @@
-This page is dedicated to displaying the possible responses to the Threadfix REST Interface.
+This page is dedicated to displaying the possible responses to the ThreadFix REST Interface.
 
 # API Key
 
@@ -17,7 +17,7 @@ You should get an authentication error like the following for incorrect or missi
 
 ### Restricted API Call Error
 
-Any of the calls that have the ability to write to the Threadfix database can be restricted by editing the API Key accessing those calls to be a 'Restricted API Key'. You should get the following error if you make a restricted API call with a 'Restricted API Key'.
+Any of the calls that have the ability to write to the ThreadFix database can be restricted by editing the API Key accessing those calls to be a 'Restricted API Key'. You should get the following error if you make a restricted API call with a 'Restricted API Key'.
 
 ```json
 {

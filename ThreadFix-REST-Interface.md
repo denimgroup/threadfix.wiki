@@ -78,7 +78,7 @@ After navigating to the API Keys page simply click the 'Create New Key' button. 
 
 You should get an authentication error like the following for incorrect or missing API keys: [API Auth Error](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#api-auth-error)
 
-Any of the calls that have the ability to write to the Threadfix database can be restricted by editing the API key accessing those calls to be a 'Restricted' API key. You should get the following error if you make a restricted call to the API with a 'Restricted' API key: [Restricted API Call Error](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#restricted-api-call-error)
+Any of the calls that have the ability to write to the ThreadFix database can be restricted by editing the API key accessing those calls to be a 'Restricted' API key. You should get the following error if you make a restricted call to the API with a 'Restricted' API key: [Restricted API Call Error](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#restricted-api-call-error)
 
 
 ## `RestResponse`
@@ -490,7 +490,7 @@ https://host.com:8443/threadfix/rest/applications/1/addUrl?apiKey={apiKey}`
 
 | Parameter | Value    | Required | Description                                                  |
 |:----------|:---------|:---------|:-------------------------------------------------------------|
-| `file`     | `File`  | yes      | The scan you want to upload to the application in Threadfix. |
+| `file`     | `File`  | yes      | The scan you want to upload to the application in ThreadFix. |
 
 ##### Sample Call
 

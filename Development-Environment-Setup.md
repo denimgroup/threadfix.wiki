@@ -205,18 +205,18 @@ contains ThreadFix source code.
     5.  Click, "Finish".
     6.  Select the Tomcat server and click the play button in the server panel.
 
-## Running Threadfix Without an IDE
+## Running ThreadFix Without an IDE
 
-If the goal is to just get a build of Threadfix running, and setting up a development environment is not a priority, you can run a Maven command from the command line to do so.
+If the goal is to just get a build of ThreadFix running, and setting up a development environment is not a priority, you can run a Maven command from the command line to do so.
 
 1. Open a terminal or a command prompt and navigate into the directory of the threadfix project that you cloned.
 2. Run the following command: `mvn clean install -P devTomcat`
 
-This will get you a basic build of the Threadfix project. If you're familiar with Maven you'll notice that we included the `devTomcat` profile. This profile starts a tomcat instance for Threadfix to run on. We have a couple other profiles that would be useful to run in conjunction with the `devTomcat` profile.
+This will get you a basic build of the ThreadFix project. If you're familiar with Maven you'll notice that we included the `devTomcat` profile. This profile starts a tomcat instance for ThreadFix to run on. We have a couple other profiles that would be useful to run in conjunction with the `devTomcat` profile.
 
 ### `hsqldb`
 
-The `hsqldb` profile ensures that your instance of Threadfix is running on an HSQL database instance. This profile copies a database properties file into the build directory during build time that includes the correct connection properties to an HSQL database.
+The `hsqldb` profile ensures that your instance of ThreadFix is running on an HSQL database instance. This profile copies a database properties file into the build directory during build time that includes the correct connection properties to an HSQL database.
 
 ```
 mvn clean install -P devTomcat,hsqldb
@@ -224,7 +224,7 @@ mvn clean install -P devTomcat,hsqldb
 
 ### `mysql`
 
-The `mysql` profile ensures that your instance of Threadfix is running on a MySQL database instance. You must first make sure that you have a MySQL instance set up on your machine. This profile copies a database properties file into the build directory during build time that includes the correct connection properties to a MySQL database.
+The `mysql` profile ensures that your instance of ThreadFix is running on a MySQL database instance. You must first make sure that you have a MySQL instance set up on your machine. This profile copies a database properties file into the build directory during build time that includes the correct connection properties to a MySQL database.
 
 ```
 mvn clean install -P devTomcat,mysql

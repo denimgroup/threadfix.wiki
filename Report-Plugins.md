@@ -1,7 +1,7 @@
-This is a walkthrough on how to implement your own report plugin for Threadfix.
+This is a walkthrough on how to implement your own report plugin for ThreadFix.
 
 ## Getting Started
-We have included a skeleton of the report plugin module in the Threadfix git repository. The skeleton module's name is `report-plugin`. In it you will find the following files:
+We have included a skeleton of the report plugin module in the ThreadFix git repository. The skeleton module's name is `report-plugin`. In it you will find the following files:
 
 * `PluginNameReport.java` *
 * `report-plugin.js` *
@@ -34,7 +34,7 @@ This file is an empty annotated class, the annotation containing all the metadat
 * Rename this property based on the name/description of report
 
 #### `locations`
-* All the places where this report can be displayed in Threadfix
+* All the places where this report can be displayed in ThreadFix
 * Available locations are found in the ReportLocation enum
  * `locations = { ReportLocation.TEAM, ReportLocation.APPLICATION }`
 
@@ -64,7 +64,7 @@ Relevant dependencies to have defined in your `pom.xml`:
 * `threadfix-entities`
 * `threadfix-data-access`
 
-In order to access Threadfix data, like scans, vulnerabilities, etc, you can use the service methods we've written. You can find these service interfaces in the `threadfix-service-interfaces` module. You can find the data entities the service methods return defined in the `threadfix-entities` module. If you plan to write some of your own services and you need DAO access, make sure to include the `threadfix-data-access` module in your `pom.xml`. To find examples on how we handle data access in Threadfix application, check out some of the controllers in the threadfix-main module (e.g. `TeamDetailPageController.java`).
+In order to access ThreadFix data, like scans, vulnerabilities, etc, you can use the service methods we've written. You can find these service interfaces in the `threadfix-service-interfaces` module. You can find the data entities the service methods return defined in the `threadfix-entities` module. If you plan to write some of your own services and you need DAO access, make sure to include the `threadfix-data-access` module in your `pom.xml`. To find examples on how we handle data access in ThreadFix application, check out some of the controllers in the threadfix-main module (e.g. `TeamDetailPageController.java`).
 
 ## How To Contribute
-Interested in contributing a report to Threadfix? Email us at [support@threadfix.com](mailto:support@threadfix.org) for how to submit.
+Interested in contributing a report to ThreadFix? Email us at [support@threadfix.com](mailto:support@threadfix.org) for how to submit.
