@@ -7,8 +7,11 @@ Please use the below links to find out more information about ThreadFix, get ste
  * [Develop for ThreadFix](#developing-for-threadfix)
  * [Figure out how ThreadFix's bread and butter works](#vulnerability-management)
  * [Learn which tools and scanners ThreadFix supports](#supported-tools)
- * [Get up-to-date with the latest on ThreadFix](#buzz)
  * [Get Involved](#getting-involved)
+ * **Get up-to-date with the latest on ThreadFix**
+   * [Press & News](http://www.threadfix.org/news/)
+   * [Blog Posts](http://www.threadfix.org/news/threadfix-blog-feed/)
+   * [Sign up for the Newsletter](http://www.threadfix.org/news/newsletters/)
 
 #### Running ThreadFix
  * [Getting Started](https://github.com/denimgroup/threadfix/wiki/Getting-Started)
@@ -72,7 +75,3 @@ Please use the below links to find out more information about ThreadFix, get ste
 #### Getting Involved
  * [Development Community](https://github.com/denimgroup/threadfix/wiki/ThreadFix-Development-Community)
  * [Report Bugs & Feedback](https://github.com/denimgroup/threadfix/wiki/Report-Bugs-&-Feedback)
-
-#### Buzz
- * [Blog Posts](https://github.com/denimgroup/threadfix/wiki/Blog-Posts)
- * [Press & News](https://github.com/denimgroup/threadfix/wiki/Press-&-News)
