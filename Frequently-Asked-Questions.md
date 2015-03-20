@@ -1,26 +1,26 @@
 Here are some frequently asked questions about ThreadFix
 
- * What is ThreadFix?
- * How does vulnerability merging work?
- * What tools does ThreadFix integrate with?
- * How is ThreadFix deployed?
- * Which databases does ThreadFix work with?
- * What are the System Requirements?
- * Is ThreadFix available for purchase?
- * How do I schedule a demo?
- * Where do I download the software?
- * Is ThreadFix available as Open Source?
- * What exactly is Hybrid Analysis Mapping (HAM)?
- * Can I customize ThreadFix?
- * What kinds of resources do you offer to help my organization get started using ThreadFix?
- * Can ThreadFix authenticate via LDAP or Active Directory?
- * How can I stay informed on latest ThreadFix news/development?
- * Where do I ask questions?
- * Where do I file bugs?
- * What if I find a security issue?
- * How can I become a ThreadFix Community contributor?
- * Can ThreadFix really map dynamic scan results to code locations in IDEs?
- * Can ThreadFix pre-seed Dynamic Scanners?
+ * [What is ThreadFix?](#what-is-threadfix)
+ * [How does vulnerability merging work?](#how-does-vulnerability-merging-work)
+ * [What tools does ThreadFix integrate with?](#what-tools-does-threadfix-integrate-with)
+ * [How is ThreadFix deployed?](#how-is-threadfix-deployed)
+ * [Which databases does ThreadFix work with?](#which-databases-does-threadfix-work-with)
+ * [What are the System Requirements?](#is-threadfix-available-for-purchase)
+ * [Is ThreadFix available for purchase?](#is-threadfix-available-for-purchase)
+ * [How do I schedule a demo?](#how-do-i-schedule-a-demo)
+ * [Where do I download the software?](#where-do-i-download-the-software)
+ * [Is there an Open Source version of ThreadFix?](#is-there-an-open-source-version-of-threadfix)
+ * [What exactly is Hybrid Analysis Mapping (HAM)?](#what-exactly-is-hybrid-analysis-mapping-ham)
+ * [Can I customize ThreadFix?](#can-i-customize-threadfix)
+ * [What kinds of resources do you offer to help my organization get started using ThreadFix?](#what-kinds-of-resources-do-you-offer-to-help-my-organization-get-started-using-threadfix)
+ * [Can ThreadFix authenticate via LDAP or Active Directory?](#can-threadfix-authenticate-via-ldap-or-active-directory)
+ * [How can I stay informed on latest ThreadFix news/development?](#how-can-i-stay-informed-on-latest-threadfix-newsdevelopment)
+ * [Where do I ask questions?](#where-do-i-ask-questions)
+ * [Where do I file bugs?](#where-do-i-file-bugs)
+ * [What if I find a security issue?](#what-if-i-find-a-security-issue)
+ * [How can I become a ThreadFix Community contributor?](#how-can-i-become-a-threadfix-community-contributor)
+ * [Can ThreadFix really map dynamic scan results to code locations in IDEs?](#can-threadfix-really-map-dynamic-scan-results-to-code-locations-in-ides)
+ * [Can ThreadFix pre-seed Dynamic Scanners?](#can-threadfix-pre-seed-dynamic-scanners)
 
 #### What is ThreadFix?
 ThreadFix is an application vulnerability management platform that provides a window into the state of your application security program and helps bridge the communications gap between security and software development teams.
@@ -49,7 +49,7 @@ Contact Denim Group to schedule a demo [here](http://www.threadfix.org/product-t
 #### Where do I download the software?
 Most users start out with the ThreadFix 2.1 Community Edition. A ZIP download is available on our download page. For development purposes, or if you’d like to track the progress of development, visit our [ThreadFix Community GitHub project page](https://github.com/denimgroup/threadfix/).
 
-#### Is ThreadFix available as Open Source?
+#### Is there an Open Source version of ThreadFix?
 Yes, our ThreadFix Community Edition is open source and is available under a Mozilla Public License (MPL) 2.0. You can track development progress on the ThreadFix Community GitHub project page. If you are interested in contributing to the ThreadFix open source project, please send a project contributor request to [support@threadfix.org](mailto:support@threadfix.org). We will email you a software contributor agreement. Please review, sign, and email back to [support@threadfix.org](mailto:support@threadfix.org).
 
 #### What exactly is Hybrid Analysis Mapping (HAM)?
