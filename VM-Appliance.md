@@ -1,1 +1,0 @@
-Please [contact us](mailto:support@threadfix.org) for more information about ThreadFix Enterprise Edition.
