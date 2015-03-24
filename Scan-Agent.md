@@ -11,6 +11,7 @@ This is an introduction to the Scan Agent feature in ThreadFix Enterprise. Below
   * API key generated
  * ThreadFix Scan Agent
  * Supported Scanner
+ * .scanagtcfg File For Scanner
 
 # Supported Scanners
 
@@ -40,6 +41,22 @@ _Note: All three components must be in the same directory for the scan agent to 
  * "Input working directory" refers to the directory that the scans will be written to.
 
 ## Configure Scanners
+
+### Creating .scanagtcfg File
+
+This file is created in order for the scanner to have access to an appropriate login sequence, and other relevant data for scanning an application.
+
+##### Base Setup for Each Scanner
+
+1. Connect scanner to application URL (ZAP and Burp require proxy setup). 
+2. Configure login sequence for URL if necessary.
+3. Crawl/Spider the site. Let this process finish. Make sure that the endpoints looks correct.
+4. If scanner automatically kicks off crawling/scanning, pause/stop the scanner once the scanning process has begun.
+5. Save the state of the scanner as scanner.scanagtcfg, where scanner can be one of the following: zap, burp, appscan, or acunetix. 
+
+NOTE: ZAP will output a series of files. These files should be compressed into a .zip file. Then the zip should be renamed to zap.scanagtcfg.
+
+The .scanagtcfg must then be uploaded under the 'Files' tab under the application in your active ThreadFix instance. 
 
 ### OWASP Zed Attack Proxy
 
