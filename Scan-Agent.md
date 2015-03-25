@@ -67,6 +67,7 @@ This file is created in order for the scanner to have access to an appropriate l
 ### Acunetix
 
 `java -jar scanagent.jar -cs acunetix`
+
 ![ScanAgentAcunetixConfig.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/scan_agent/ScanAgentAcunetixConfig.png)
 
 ## Queue Scan
