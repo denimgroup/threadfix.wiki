@@ -25,7 +25,7 @@ See also: [Dynamic Scanners] (Dynamic-Scanners)
 | [HP Fortify](#hp-fortify)   | 3.5     |                   |       |    ✔    |                  |
 | [IBM Security AppScan Source](#ibm-rational-appscan-source-edition) | 8.6  |  |  | ✔ |         |
 | [Microsoft CAT.NET](#microsoft-catnet) | 1.1.1.9 |        |       |    ✔    |                  |
-| PMD                         |         |                   |       |         |                  |
+| PMD                         |         |                   |       |    ✔    |                  |
 | [Veracode](#veracode)       | SaaS    |                   |       |    ✔    |                  |
 | [WhiteHat](#whitehat)       | SaaS    |                   |       |    ✔    |                  |
 
