@@ -13,17 +13,17 @@ Once ThreadFix is up and running, go to http://localhost:8080/threadfix in a web
 ### Firefox 
 Click "I understand the risks," click "Add Exception…", click "Confirm Security Exception"
 
-![firefox-untrusted-connection.PNG](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/getting_started/firefox-untrusted-connection.png)
+![firefox-untrusted-connection.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/getting_started/firefox-untrusted-connection.png)
 
 ### Internet Explorer 
 Click “Continue to this website.” There will be a red address bar but you can ignore it.
 
-![ie-untrusted-connection.PNG](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/getting_started/ie-untrusted-connection.PNG)
+![ie-untrusted-connection.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/getting_started/ie-untrusted-connection.png)
 
 ### Chrome
 Click the "Advanced" link and then click "Proceed to localhost (unsafe)"
 
-![chrome-untrusted-connection.PNG](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/getting_started/chrome-untrusted-connection.png)
+![chrome-untrusted-connection.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/getting_started/chrome-untrusted-connection.png)
 
 ## Create a new User 
 
