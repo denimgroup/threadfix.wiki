@@ -31,15 +31,13 @@ See also: [Dynamic Scanners] (Dynamic-Scanners)
 
 # Scanners 
 
-##  Brakeman 
+##  [Brakeman](https://github.com/presidentbeef/brakeman) 
 
 Brakeman is a static analysis tool for Ruby on Rails projects. The ThreadFix importer was built around one scan, but recognizes all of the vulns that the files in the /lib/brakeman/checks folder can generate. The tested version was 1.6.0.
 
 The ThreadFix Brakeman importer accepts the JSON output of Brakeman as its input.
 
-https://github.com/presidentbeef/brakeman
-
-## FindBugs 
+## [FindBugs](http://findbugs.sourceforge.net/) 
 
 The FindBugs importer only imports the 9 bugs that are in the Security category. All other bugs will be ignored. This importer is fairly simple and shouldn't run into any problems, but also hasn't been tested extensively.
 
@@ -47,9 +45,7 @@ This importer was built with scans from 1.3.9 but the format of 2.0 is the same.
 
 The FindBugs importer accepts the FindBugs XML output as input.
 
-http://findbugs.sourceforge.net/
-
-## HP Fortify 
+## [HP Fortify](https://www.fortify.com/) 
 
 The Fortify importer has a complicated system for parsing the web parameters out of FPR result files and probably still contains bugs for some cases. It also only has vulnerability types that we have seen before and vulnerabilities from the outdated list here:
 
@@ -61,13 +57,11 @@ This importer works with scans from the Fortify 3.5 FPR format.
 
 ThreadFix accepts the Fortify FPR format as input.
 
-https://www.fortify.com/
-
 ## IBM Rational AppScan Source Edition 
 
 The IBM Rational AppScan Source Edition importer is an alpha-level importer. We are actively looking to work with more result files to improve our support for the format.
 
-## Microsoft CAT.NET 
+## [Microsoft CAT.NET](http://www.microsoft.com/download/en/details.aspx?id=19968)
 
 The CAT.NET importer is constructed from one scan. There are only 8 types found by CAT.NET and we have support for all of them, but the parameter and path parsing could break on newly seen input.
 
@@ -75,8 +69,6 @@ The CAT.NET version works with scans from the 1.1.1.9 release of CAT.NET.
 
 ThreadFix accepts the CAT.NET XML format as input.
 
-http://www.microsoft.com/download/en/details.aspx?id=19968
+## [Veracode](http://www.veracode.com/) 
 
-## Veracode 
-
-For more information on support for importing data from Veracode, please see the [Remote Providers Veracode](https://github.com/denimgroup/threadfix/wiki/Remote-Providers#veracode) wiki page.
+For more information on support for importing data from Veracode, please see the [Remote Providers](https://github.com/denimgroup/threadfix/wiki/Remote-Providers#veracode) wiki page.
