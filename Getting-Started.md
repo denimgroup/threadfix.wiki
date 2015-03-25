@@ -18,7 +18,7 @@ Click "I understand the risks," click "Add Exception…", click "Confirm Securit
 ### Internet Explorer 
 Click “Continue to this website.” There will be a red address bar but you can ignore it.
 
-![ie-untrusted-connection.PNG](http://wiki.threadfix.googlecode.com/git/ie-untrusted-connection.PNG)
+![ie-untrusted-connection.PNG](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/getting_started/ie-untrusted-connection.PNG)
 
 ### Chrome
 Click the "Advanced" link and then click "Proceed to localhost (unsafe)"
