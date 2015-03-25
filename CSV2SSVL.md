@@ -10,20 +10,19 @@ CSV2SSVL allows the user to get data from CSV or Excel files into ThreadFix by u
 
 First of all, you must have data in the CSV or Excel formats.
 
-Second, the file must contain a unique ID for each vulnerability. This can just be the line number, but the SSVL format requires a "Native ID." This can be your external tool's ID or your internal tracking ID. As long as the ID maintains consistency between runs, ThreadFix will be able to track the vulnerabilities just like normal scanner exports.
+Second, the file must contain a unique ID for each vulnerability. This can just be the line number, but the SSVL format requires a `NativeID`. This can be your external tool's ID or your internal tracking ID. As long as the ID maintains consistency between runs, ThreadFix will be able to track the vulnerabilities just like normal scanner exports.
 
-Third, CSV2SSVL requires that vulnerability types be in the [numeric CWE format](http://cwe.mitre.org/). If you have text names for vulnerabilities, you will need to convert them to numbers in order to get that information into ThreadFix.
+Third, the CSV2SSVL tool requires that vulnerability types be in the [numeric CWE format](http://cwe.mitre.org/). If you have text names for vulnerabilities, you will need to convert them to numbers in order to get that information into ThreadFix.
 
-Fourth, your Java version must be at least 7 for this JAR to run.
+Lastly, your Java version must be at least 7 for this JAR to run.
 
 ## After
 
-CSV2SSVL produces a SSVL file, but you must also upload the scan file to ThreadFix, manually or through our [command line interface](https://github.com/denimgroup/threadfix/wiki/Command-Line-Interface).
-
+The CSV2SSVL tool produces an SSVL file, but you must also upload the scan file to ThreadFix, manually or through our [command line interface](https://github.com/denimgroup/threadfix/wiki/Command-Line-Interface) tool.
 
 # How to Run
 
-We have packaged CSV2SSVL as a command-line JAR file. An interactive prompt walks the user through configuration if run with no arguments. At the end of the interactive session, the user can export the configuration to a file to be reused later. CSV2SSVL will also print the command to reuse configuration.
+We have packaged the CSV2SSVL tool as a command-line JAR file. An interactive prompt walks the user through configuration, if run with no arguments. At the end of the interactive session, the user can export the configuration to a file to be reused later. CSV2SSVL will also print the command to reuse configuration.
 
 ## Interactive mode
 
@@ -35,7 +34,7 @@ The steps for interactive configuration are:
 
 ### 1. Optionally load configuration
 
-CSV2SSVL will allow the user to load an existing configuration file if one is present. If a configuration file is entered, then CSV2SSVL will check the configuration file and only prompt for steps 2 and 3 if necessary.
+CSV2SSVL will allow the user to load an existing configuration file if one is present. If a configuration file is entered, then CSV2SSVL will check the configuration file and only prompt for steps 2 and 3, if necessary.
 
 ### 2. Get header information (column names)
 
@@ -47,10 +46,10 @@ If the first line of the file contains vulnerability data, then CSV2SSVL will pr
 
 CSV2SSVL has a list of default column names. If your file uses other names for its column headers, then CSV2SSVL needs to be configured to recognize your header names properly. For instance, CSV2SSVL needs the CWE ID for each line. If your file has the CWE ID in the "Vulnerability Type" column instead of the "CWE" column, then CSV2SSVL will fail to parse the data.
 
-After header names are entered, CSV2SSVL checks its header configuration and prints results to the user. 
+After header names are entered, CSV2SSVL checks its header configuration and prints its results to the user. 
 
 Before configuration
-```
+```bash
 Failure: configured header 'Severity' for field 'Severity' was not found in headers.
 Failure: configured header 'CWE' for field 'CWE' was not found in headers.
 Failure: configured header 'Source' for field 'Source' was not found in headers.
@@ -64,7 +63,7 @@ Failure: configured header 'LongDescription' for field 'LongDescription' was not
 
 If there are failures where there shouldn't be, answering 'y' to the next question will prompt you with each of these questions:
 
-```
+```bash
 Please input the name of the header for Severity (One of 'Information', 'Low', 'Medium', 'High', 'Critical' or a number from 1 to 5) or 'skip' to keep default value (Severity)
 Please input the name of the header for CWE (number, ex. 79) or 'skip' to keep default value (CWE)
 Please input the name of the header for Source (Origin of finding ex. Manual Testing or 'skip' to keep default value (Source)
@@ -76,7 +75,7 @@ Please input the name of the header for Long Description or 'skip' to keep defau
 ```
 
 After answering with the correct column names for each piece of information, the configuration check will run again. If done correctly, it should look something like this:
-```
+```bash
 Success: configured header 'severity' for field 'Severity' was not found in headers.
 Success: configured header 'VulnType' for field 'CWE' was found in headers.
 Success: configured header 'Scanner' for field 'Source' was found in headers.
