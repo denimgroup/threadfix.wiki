@@ -119,7 +119,7 @@ These API methods are guaranteed to stay the same between versions. Additions or
 
 | Parameter | Value    | Required | Description                                        |
 |:----------|:---------|:---------|:---------------------------------------------------|
-| `Accept`  | `String` | yes      |  A value of `application/json` must be provided.  |
+| `Accept`  | `String` | yes      |  A value of `application/json` must be provided.   |
 
 ##### Request `POST` Data Parameters
 
