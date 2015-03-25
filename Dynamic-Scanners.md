@@ -17,7 +17,7 @@ See also: [Static Scanners](https://github.com/denimgroup/threadfix/wiki/Static-
 | [Acunetix](#acunetix-wvs)       | 8       |                   |      |    ✔    |                  |
 | [Arachni](#arachni)             | 0.4.6   |                   |      |    ✔    |                  |
 | [Burp Suite](#burp-suite)       | 1.4     |                   |      |    ✔    |                  |
-| Hailstorm                       | SaaS    |                   |      |    ✔    |                  |
+| [Hailstorm](#cenzictrustwave-hailstorm)   | SaaS    |         |      |    ✔    |                  |
 | Contrast                        | SaaS    |                   |      |    ✔    |                  |
 | [HP WebInspect](#hp-webinspect) | 9.1     |                   |      |    ✔    |                  |
 | [IBM AppScan](#ibm-rational-appscan) | 8.7 |                  |      |    ✔    |                  |
@@ -53,6 +53,7 @@ The Burp importer current supports all of the vulnerability types that Burp can 
 The Burp importer accepts the XML output as input. After you are done scanning, navigate to scanner -> results, then highlight the results in the left panel that you want to include, then right click and select “report selected issues.” In that menu pick XML and keep the default options.
 
 ## [Cenzic/Trustwave Hailstorm](https://www.trustwave.com/Products/Application-Security/App-Scanner-Family/)
+For more information on support for importing data from Hailstorm, please see the Cenzic/Trustwave Hailstorm section on the [Remote Providers](https://github.com/denimgroup/threadfix/wiki/Remote-Providers#cenzictrustwave-hailstorm) wiki page.
 
 ## [HP WebInspect](https://download.hpsmartupdate.com/webinspect/) 
 
@@ -116,7 +117,7 @@ For more information on support for importing data from Veracode, please see the
 
 ## [WhiteHat Sentinel](https://www.whitehatsec.com/sentinel_services/sentinel_services.html)
 
-For more information on support for importing data from WhiteHat, please see the WhiteHat Sentinel section on the [RemoteProviders] (https://github.com/denimgroup/threadfix/wiki/Remote-Providers) wiki page.
+For more information on support for importing data from WhiteHat, please see the WhiteHat Sentinel section on the [RemoteProviders](https://github.com/denimgroup/threadfix/wiki/Remote-Providers#whitehat-sentinel) wiki page.
 
 ## [w3af](http://w3af.sourceforge.net/)
 
