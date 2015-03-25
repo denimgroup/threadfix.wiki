@@ -212,6 +212,12 @@ If the goal is to just get a build of ThreadFix running, and setting up a develo
 1. Open a terminal or a command prompt and navigate into the directory of the threadfix project that you cloned.
 2. Run the following command: `mvn clean install -P devTomcat`
 
+_Note: if you wish to run ThreadFix on a different port than the default 8080 add the following parameter to your mvn command._
+
+```
+-Dcargo.servlet.port=<Port>
+``` 
+
 This will get you a basic build of the ThreadFix project. If you're familiar with Maven you'll notice that we included the `devTomcat` profile. This profile starts a tomcat instance for ThreadFix to run on. We have a couple other profiles that would be useful to run in conjunction with the `devTomcat` profile.
 
 ### `hsqldb`
