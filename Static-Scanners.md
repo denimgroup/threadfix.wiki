@@ -18,9 +18,9 @@ See also: [Dynamic Scanners] (Dynamic-Scanners)
 |:--------------------------- |:-------:|:-----------------:|:-----:|:-------:| :---------------:|
 | [Brakeman](#brakeman)       | 1.9.3   |                   |   ✔   |         |                  |
 | Checkmarx                   | 7.8     |                   |       |    ✔    |                  |
-| Clang                       |         |                   |       |         |                  |
-| Cppcheck                    |         |                   |       |         |                  |
-| Dependency Check            |         |                   |       |         |                  |
+| Clang                       |         |                   |   ✔   |         |                  |
+| Cppcheck                    |         |                   |   ✔   |         |                  |
+| Dependency Check            |         |                   |   ✔   |         |                  |
 | [FindBugs](#findbugs)       | 1.3.9   |                   |       |    ✔    |                  |
 | [HP Fortify](#hp-fortify)   | 3.5     |                   |       |    ✔    |                  |
 | [IBM Security AppScan Source](#ibm-rational-appscan-source-edition) | 8.6  |  |  | ✔ |         |
