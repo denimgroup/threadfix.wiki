@@ -8,7 +8,7 @@ A dynamic or black-box scanner does not have access to the source code of the ta
 
 For information on importing data from SaaS providers such as Veracode or WhiteHat please see the [Remote Providers] (https://github.com/denimgroup/threadfix/wiki/Remote-Providers) page.
 
-Related article: [Static Scanners](https://github.com/denimgroup/threadfix/wiki/Static-Scanners)
+See also: [Static Scanners](https://github.com/denimgroup/threadfix/wiki/Static-Scanners)
 
 ## Support Table 
 
