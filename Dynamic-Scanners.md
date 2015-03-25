@@ -62,8 +62,7 @@ This importer was built using results from the 9.10 version of WebInspect.
 
 The WebInspect importer accepts the XML output as input. Click Export -> Details -> Full to get the right format.
 
-## [IBM Rational AppScan](http://www-01.ibm.com/software/info/esd/esdsearch/index2.jsp
-)
+## [IBM Rational AppScan](http://www-01.ibm.com/software/info/esd/esdsearch/index2.jsp)
 
 We have made a list of 2002 AppScan vulnerabilities. It should be a complete set but may not include any vulnerabilities from AppScan updates. It was sufficient for the scan files that we have but may need to be expanded.
 
