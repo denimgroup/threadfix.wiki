@@ -22,19 +22,19 @@ Check the [GettingStartedV2 getting started] document in order to get the applic
 
 ### For Windows:
 
-![1_eclipseLoadPlug.png](http://wiki.threadfix.googlecode.com/git/1_eclipseLoadPlug.png)
+![1_eclipseLoadPlug.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/eclipse_plugin/1_eclipseLoadPlug.png)
 
 To install the ThreadFix plugin navigate to your IDE's location in the file system. The location depends on where you install Eclipse. Locate the plugins folder and move the Eclipse plugin JAR file into this folder.
 
 ### For Macs: 
 
-![1_eclipseLoadPlug.png](http://wiki.threadfix.googlecode.com/git/1_eclipseLoadPlug.png)
+![1_eclipseLoadPlug.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/eclipse_plugin/1_eclipseLoadPlug.png)
 
 To install the ThreadFix plugin navigate to your IDE's location in your file system, right click the IDE in the applications > Options > Show In Finder
 
 Move the ThreadFix Eclipse plugin JAR file into the plugins folder.
 
-![2_eclipseMenu.png](http://wiki.threadfix.googlecode.com/git/2_eclipseMenu.png)
+![2_eclipseMenu.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/eclipse_plugin/2_eclipseMenu.png)
 
 Startup Eclipse and you should see a ThreadFix menu containing:
  * Configure 
@@ -46,7 +46,7 @@ Startup Eclipse and you should see a ThreadFix menu containing:
 
 ## Configure 
 
-![3_eclipseConfig.png](http://wiki.threadfix.googlecode.com/git/3_eclipseConfig.png)
+![3_eclipseConfig.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/eclipse_plugin/3_eclipseConfig.png)
 
 In order for ThreadFix to communicate with Eclipse we need to configure it, do so by going to ThreadFix > Configure and type in the URL location of ThreadFix and an API key from ThreadFix.
 
@@ -56,16 +56,16 @@ Once that is done select the Team and Application you are working on .
 
 ## Import Vulnerabilities 
 
-![4_eclipseImport.png](http://wiki.threadfix.googlecode.com/git/4_eclipseImport.png)
+![4_eclipseImport.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/eclipse_plugin/4_eclipseImport.png)
 
 Now we are ready to import vulnerabilities for the application you selected. Make sure the application is in your workspace and go to ThreadFix > Import ThreadFix Results.
 
 Eclipse will ask you to verify the URL and API key, once that is done it will prompt you letting you know it is importing ThreadFix findings.
 
-![5_eclipseImportDone.png]( http://wiki.threadfix.googlecode.com/git/5_eclipseImportDone.png)
+![5_eclipseImportDone.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/eclipse_plugin/5_eclipseImportDone.png)
 
 ThreadFix will display the vulnerability information from the application you selected and if you have the applications scan defects sent to a defect tracker, the URL will show as well.
 
-![6_eclipseSymbol.png](http://wiki.threadfix.googlecode.com/git/6_eclipseSymbol.png)
+![6_eclipseSymbol.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/eclipse_plugin/6_eclipseSymbol.png)
 
 You can double click on a vulnerability and it will take you to a "DG" marker in your source code where the vulnerability occurred.
