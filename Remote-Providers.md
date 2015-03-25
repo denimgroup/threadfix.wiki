@@ -16,21 +16,17 @@ Remote Providers are an interface that ThreadFix uses to import scans from SaaS 
 
 # Scanners 
 
-## QualysGuard WAS 
+## [QualysGuard WAS](http://www.qualys.com/products/qg_suite/was/)
 
 QualysGuard WAS integration has been improved and will now import all of the scans that the application has. The vulnerability mappings should also now be up to date.
 
-To use the QualysGuard integration, follow the steps below using your QualysGuard username and password.
+To use the QualysGuard integration, [follow these steps](#configuring-qualysguard) using your QualysGuard username and password.
 
-http://www.qualys.com/products/qg_suite/was/
-
-## WhiteHat Sentinel 
+## [WhiteHat Sentinel](https://www.whitehatsec.com/sentinel_services/sentinel_services.html) 
 
 To get started using the Sentinel integration, follow the steps below using your WhiteHat supplied API key.
 
-https://www.whitehatsec.com/sentinel_services/sentinel_services.html
-
-Once you have an API key, follow [these instructions](https://github.com/denimgroup/threadfix/wiki/Remote-Providers#configuring-whitehat) 
+Once you have an API key, follow [these instructions](#configuring-whitehat) to configure WhiteHat in ThreadFix.
 
 ### WhiteHat and ThreadFix parsing styles (ThreadFix 2.1M2 and later)
 
@@ -91,17 +87,17 @@ Choose ThreadFix style if you want to correlate WhiteHat results with results fr
 
 Choose WhiteHat style if it is necessary that ThreadFix numbers match WhiteHat numbers. This can cause problems when attempting to merge results from other tools.
 
-## Veracode 
+## [Veracode](http://www.veracode.com/)
 
 Veracode's SaaS platform supports both static and dynamic results, and the platform offers an XML API for retrieving vulnerability data. 
 
 Veracode support works fairly well and we should have mappings for all of the vulnerabilities. Additionally, mitigated false positives are now imported as such.
 
-http://www.veracode.com/
+In order to configure Veracode in ThreadFix, please [follow these instructions](#configuring-veracode).
 
 # Configuring QualysGuard 
 
- 1. Click the Gear Icon   icon in the top navigation.
+ 1. Click the Gear icon in the top navigation.
  2. Select 'Remote Providers' from the drop down menu.
  3. Click the 'Configure' button for QualysGuard.
 
@@ -181,4 +177,4 @@ NOTE: If you enter an invalid API key, you will receive the following error mess
 
 # Conclusion 
 
-Please let us know if you encounter any problems.
+Please let us know if you encounter any problems on the [Report Bugs & Feedback](https://github.com/denimgroup/threadfix/wiki/Report-Bugs-&-Feedback) page.
