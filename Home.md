@@ -15,10 +15,11 @@ Please use the below links to find out more information about ThreadFix, get ste
 
 #### Running ThreadFix
  * [Getting Started](https://github.com/denimgroup/threadfix/wiki/Getting-Started)
+ * [Using MySQL](https://github.com/denimgroup/threadfix/wiki/Using-MySQL)
  * [Configuring Permissions](https://github.com/denimgroup/threadfix/wiki/Permission-System)
  * [Automation](https://github.com/denimgroup/threadfix/wiki/Scan-Upload-Automation)
+ * [ThreadFix REST Interface](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface)
  * [Importing Excel/CSV Data to ThreadFix](https://github.com/denimgroup/threadfix/wiki/CSV2SSVL)
- * [**ThreadFix 2.1 Official Release Notes**](ThreadFix-2.1-Official-Release-Notes)
  * **Server Installation Guides**
   * [Ubuntu 12.04 Installation Guide](https://github.com/denimgroup/threadfix/wiki/Ubuntu-12.04-Installation-Guide)
   * [Windows R2 Installation Guide](https://github.com/denimgroup/threadfix/wiki/Windows-R2-Installation-Guide)
@@ -38,11 +39,11 @@ Please use the below links to find out more information about ThreadFix, get ste
  * **Development**
    * [Branching](https://github.com/denimgroup/threadfix/wiki/ThreadFix-Branching)
    * [Debugging](https://github.com/denimgroup/threadfix/wiki/Debugging-ThreadFix-Issues)
-   * Interfacing
+   * [Migrating From HSQL to MySQL](https://github.com/denimgroup/threadfix/wiki/Data-Migration-Tool)
+   * **Interfacing**
      * [ThreadFix REST Interface](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface)
      * [Command Line Interface](https://github.com/denimgroup/threadfix/wiki/Command-Line-Interface)
-   * [Migrating From HSQL to MySQL](https://github.com/denimgroup/threadfix/wiki/Data-Migration-Tool)
-   * Customize
+   * **Customize**
      * [ThreadFix Event Model](https://github.com/denimgroup/threadfix/wiki/ThreadFix-Event-Model)
      * [Build a Custom Report](https://github.com/denimgroup/threadfix/wiki/Report-Plugins)
      * [Modifying ThreadFix Scanner Support](https://github.com/denimgroup/threadfix/wiki/Modifying-ThreadFix-Scanner-Support)
@@ -52,7 +53,6 @@ Please use the below links to find out more information about ThreadFix, get ste
 #### Supported Tools
  * [Remote Providers](https://github.com/denimgroup/threadfix/wiki/Remote-Providers)
  * [WAF Types](https://github.com/denimgroup/threadfix/wiki/Waf-Types)
-    * [_Setup & Rule Generation for Imperva Secure Sphere_](https://github.com/denimgroup/threadfix/wiki/Imperva-SecureSphere-Support)
  * [Dynamic Scanners](https://github.com/denimgroup/threadfix/wiki/Dynamic-Scanners)
  * [Static Scanners](https://github.com/denimgroup/threadfix/wiki/Static-Scanners)
  * [Software Defect Trackers](https://github.com/denimgroup/threadfix/wiki/Software-Defect-Trackers)
@@ -62,15 +62,10 @@ Please use the below links to find out more information about ThreadFix, get ste
 
 #### Vulnerability Management
  * [Vulnerability Merging](https://github.com/denimgroup/threadfix/wiki/Vulnerability-Merging)
- * [Vulnerability Format](https://github.com/denimgroup/threadfix/wiki/Vulnerability-Format)
- * [CWE Mapping](https://github.com/denimgroup/threadfix/wiki/CWE-Mapping)
  * Hybrid Analysis Mapping (HAM)
    * [Hybrid Analysis Mapping (HAM) Configuration](https://github.com/denimgroup/threadfix/wiki/Hybrid-Analysis-Mapping-Configuration)
    * [HAM Merging Process Explained](https://github.com/denimgroup/threadfix/wiki/HAM-Merging-Process-Explained)
    * [Writing HAM Integrations](https://github.com/denimgroup/threadfix/wiki/Writing-HAM-Integration)
-
-#### **ThreadFix Enterprise Plugins**
- * [Scan Agent](https://github.com/denimgroup/threadfix/wiki/Scan-Agent)
 
 #### Getting Involved
  * [Development Community](https://github.com/denimgroup/threadfix/wiki/ThreadFix-Development-Community)
