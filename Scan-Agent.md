@@ -9,9 +9,9 @@ This is an introduction to the Scan Agent feature in ThreadFix Enterprise. Below
   * Setup instructions can be found in our [Getting Started Guide](https://github.com/denimgroup/threadfix/wiki/Getting-Started)
   * Application with URL set
   * API key generated
- * ThreadFix Scan Agent
- * Supported Scanner
- * `.scanagtcfg` File For Scanner
+ * ThreadFix Scan Agent jar
+ * Supported scanner
+ * `.scanagtcfg` file for scanner
 
 # Supported Scanners
 
