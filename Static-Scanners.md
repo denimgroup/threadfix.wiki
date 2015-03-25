@@ -6,11 +6,7 @@ This page describes the currently supported static scanners.
 
 Static or white-box scanners analyze the code of an application and attempt to diagnose vulnerabilities that way.
 
-For information on importing data from SaaS providers such as Veracode please see the following page:
-
- * [Remote Providers] (Remote-Providers)
-
-See also: [Dynamic Scanners] (Dynamic-Scanners)
+See also: [Dynamic Scanners](Dynamic-Scanners), [Remote Providers](Remote-Providers)
 
 ## Support Table 
 
