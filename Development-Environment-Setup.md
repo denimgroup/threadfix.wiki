@@ -9,11 +9,11 @@ This page describes the steps for configuring the ThreadFix development environm
 To compile ThreadFix, download and install the following dependencies:
 
  *  *Java JDK 7:* ThreadFix currently does not support Java 8. Be sure to 
-    download the Java 7 JDK. [Download](http://www.oracle.com/technetwork/java/javase/downloads/index.html). This guide was written with 64-bit Java, but 32 should also work.
+    [download the Java 7 JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html). This guide was written with 64-bit Java, but 32-bit Java should also work.
  *  *Apache Tomcat 7:* [Download](http://tomcat.apache.org/download-70.cgi).
  *  *Maven:* [Download](http://maven.apache.org/download.cgi).
   
-It is recommended that you download and install one of these IDE's, as it will
+It is recommended that you download and install one of the following IDEs, as it will
 simplify compilation and development:
 
  *  *IntelliJ IDEA, Ultimate Edition:* The Community Edition of IntelliJ IDEA 
@@ -23,21 +23,20 @@ simplify compilation and development:
   
 ##  Cloning the Git repository
 
-From the command line (using Git bash if necessary), run the following command:
+From the command line (using Git bash in Windows, if necessary), run the following command:
 
-```
+```git
 git clone https://github.com/denimgroup/threadfix.git
 ```
 
-This will create a directory named `threadfix` in the current directory that 
-contains ThreadFix source code.
+This will create a directory named `threadfix` in the current directory that contains ThreadFix source code.
 
 ## IntelliJ IDEA Setup Instructions
 
 1.  *Import the ThreadFix project.*
 
     1.  From the "File" menu, select, "Import Project".
-    2.  Navigate to the root `threadfix` directory, and select "`pom.xml`".
+    2.  Navigate to the root `threadfix` directory, and select `pom.xml`.
     3.  Click "Next" on the first two pages.
     4.  On the Java SDK page, select the JDK that you downloaded earlier. If 
         Java 7 JDK does not appear as an option, click the green "+" button 
@@ -60,7 +59,7 @@ contains ThreadFix source code.
 
 3.  *Configure the database.*
 
-    1.  Open the `src/main/resources/jdbc.properties` file, located under the
+    1.  Open the `src/main/resources/jdbc.properties` file, located in the
         `threadfix-main` module.
     2.  Change the `hibernate.hbm2ddl.auto` property to "`create`".
     
@@ -79,102 +78,102 @@ contains ThreadFix source code.
     3.  Select the `threadfix` directory.
     4.  Leave all of the check boxes selected, and click "Finish".
 
-    You will see a bunch of errors. These will be resolved in the next steps.
+    You will see a bunch of errors. These errors will be resolved in the next steps.
 
 2.  *Ignore maven plugins*  
     1. Create a file named `lifecycle-mapping-metadata.xml` with the following contents:
     ```xml
-<?xml version="1.0" encoding="UTF-8"?>
-<lifecycleMappingMetadata>
-  <pluginExecutions>
-    <pluginExecution>
-      <pluginExecutionFilter>
-        <groupId>org.codehaus.mojo</groupId>
-        <artifactId>buildnumber-maven-plugin</artifactId>
-        <goals>
-          <goal>create-timestamp</goal>
-        </goals>
-        <versionRange>[0.0,)</versionRange>
-      </pluginExecutionFilter>
-      <action>
-        <ignore />
-      </action>
-    </pluginExecution>
+    <?xml version="1.0" encoding="UTF-8"?>
+    <lifecycleMappingMetadata>
+      <pluginExecutions>
+        <pluginExecution>
+          <pluginExecutionFilter>
+            <groupId>org.codehaus.mojo</groupId>
+            <artifactId>buildnumber-maven-plugin</artifactId>
+            <goals>
+              <goal>create-timestamp</goal>
+            </goals>
+            <versionRange>[0.0,)</versionRange>
+          </pluginExecutionFilter>
+          <action>
+            <ignore />
+          </action>
+        </pluginExecution>
 
-    <pluginExecution>
-      <pluginExecutionFilter>
-        <groupId>org.apache.maven.plugins</groupId>
-        <artifactId>maven-jar-plugin</artifactId>
-        <goals>
-          <goal>jar</goal>
-        </goals>
-        <versionRange>[0.0,)</versionRange>
-      </pluginExecutionFilter>
-      <action>
-        <ignore />
-      </action>
-    </pluginExecution>
+        <pluginExecution>
+          <pluginExecutionFilter>
+            <groupId>org.apache.maven.plugins</groupId>
+            <artifactId>maven-jar-plugin</artifactId>
+            <goals>
+              <goal>jar</goal>
+            </goals>
+            <versionRange>[0.0,)</versionRange>
+          </pluginExecutionFilter>
+          <action>
+            <ignore />
+          </action>
+        </pluginExecution>
+    
+        <pluginExecution>
+          <pluginExecutionFilter>
+            <groupId>org.apache.maven.plugins</groupId>
+            <artifactId>maven-dependency-plugin</artifactId>
+            <goals>
+              <goal>list</goal>
+            </goals>
+            <versionRange>[0.0,)</versionRange>
+          </pluginExecutionFilter>
+          <action>
+            <ignore />
+          </action>
+        </pluginExecution>
+    
+        <pluginExecution>
+          <pluginExecutionFilter>
+            <groupId>org.zeroturnaround</groupId>
+            <artifactId>jrebel-maven-plugin</artifactId>
+            <goals>
+              <goal>generate</goal>
+            </goals>
+            <versionRange>[0.0,)</versionRange>
+          </pluginExecutionFilter>
+          <action>
+            <ignore />
+          </action>
+        </pluginExecution>
 
-    <pluginExecution>
-      <pluginExecutionFilter>
-        <groupId>org.apache.maven.plugins</groupId>
-        <artifactId>maven-dependency-plugin</artifactId>
-        <goals>
-          <goal>list</goal>
-        </goals>
-        <versionRange>[0.0,)</versionRange>
-      </pluginExecutionFilter>
-      <action>
-        <ignore />
-      </action>
-    </pluginExecution>
+        <pluginExecution>
+          <pluginExecutionFilter>
+            <groupId>org.codehaus.mojo</groupId>
+            <artifactId>gwt-maven-plugin</artifactId>
+            <goals>
+              <goal>compile</goal>
+            </goals>
+            <versionRange>[0.0,)</versionRange>
+          </pluginExecutionFilter>
+          <action>
+            <ignore />
+          </action>
+        </pluginExecution>
 
-    <pluginExecution>
-      <pluginExecutionFilter>
-        <groupId>org.zeroturnaround</groupId>
-        <artifactId>jrebel-maven-plugin</artifactId>
-        <goals>
-          <goal>generate</goal>
-        </goals>
-        <versionRange>[0.0,)</versionRange>
-      </pluginExecutionFilter>
-      <action>
-        <ignore />
-      </action>
-    </pluginExecution>
+        <pluginExecution>
+          <pluginExecutionFilter>
+            <groupId>org.apache.maven.plugins</groupId>
+            <artifactId>maven-dependency-plugin</artifactId>
+            <goals>
+              <goal>copy-dependencies</goal>
+              <goal>unpack</goal>
+            </goals>
+            <versionRange>[0.0,)</versionRange>
+          </pluginExecutionFilter>
+          <action>
+            <ignore />
+          </action>
+        </pluginExecution>
 
-    <pluginExecution>
-      <pluginExecutionFilter>
-        <groupId>org.codehaus.mojo</groupId>
-        <artifactId>gwt-maven-plugin</artifactId>
-        <goals>
-          <goal>compile</goal>
-        </goals>
-        <versionRange>[0.0,)</versionRange>
-      </pluginExecutionFilter>
-      <action>
-        <ignore />
-      </action>
-    </pluginExecution>
-
-    <pluginExecution>
-      <pluginExecutionFilter>
-        <groupId>org.apache.maven.plugins</groupId>
-        <artifactId>maven-dependency-plugin</artifactId>
-        <goals>
-          <goal>copy-dependencies</goal>
-          <goal>unpack</goal>
-        </goals>
-        <versionRange>[0.0,)</versionRange>
-      </pluginExecutionFilter>
-      <action>
-        <ignore />
-      </action>
-    </pluginExecution>
-
-  </pluginExecutions>
-</lifecycleMappingMetadata>
-```
+      </pluginExecutions>
+    </lifecycleMappingMetadata>
+    ```
     2. Open File / Preferences (Clover + , on OS X) of STS
     3. Expand Maven on the left panel
     4. Click "Lifecycle Mappings"
@@ -207,24 +206,24 @@ contains ThreadFix source code.
 
 ## Running ThreadFix Without an IDE
 
-If the goal is to just get a build of ThreadFix running, and setting up a development environment is not a priority, you can run a Maven command from the command line to do so.
+If your goal is to just get the latest build of ThreadFix running, and setting up a development environment is not a priority, you can run a Maven command to do so.
 
-1. Open a terminal or a command prompt and navigate into the directory of the threadfix project that you cloned.
+1. Open a terminal or a command prompt and navigate into the directory of the ThreadFix project that you cloned.
 2. Run the following command: `mvn clean install -P devTomcat`
 
 _Note: if you wish to run ThreadFix on a different port than the default 8080 add the following parameter to your mvn command._
 
-```
+```bash
 -Dcargo.servlet.port=<Port>
 ``` 
 
-This will get you a basic build of the ThreadFix project. If you're familiar with Maven you'll notice that we included the `devTomcat` profile. This profile starts a tomcat instance for ThreadFix to run on. We have a couple other profiles that would be useful to run in conjunction with the `devTomcat` profile.
+This will get you a basic build of the ThreadFix project. If you're familiar with Maven you'll notice that we included the `devTomcat` profile. This profile starts a tomcat instance for ThreadFix to run on. There exist two other profiles that would be useful to run in conjunction with the `devTomcat` profile.
 
 ### `hsqldb`
 
 The `hsqldb` profile ensures that your instance of ThreadFix is running on an HSQL database instance. This profile copies a database properties file into the build directory during build time that includes the correct connection properties to an HSQL database.
 
-```
+```bash
 mvn clean install -P devTomcat,hsqldb
 ``` 
 
@@ -232,11 +231,11 @@ mvn clean install -P devTomcat,hsqldb
 
 The `mysql` profile ensures that your instance of ThreadFix is running on a MySQL database instance. You must first make sure that you have a MySQL instance set up on your machine. This profile copies a database properties file into the build directory during build time that includes the correct connection properties to a MySQL database.
 
-```
+```bash
 mvn clean install -P devTomcat,mysql
 ``` 
 
-To learn more about Maven build profiles check the official Maven documentation [here](http://maven.apache.org/guides/introduction/introduction-to-profiles.html).  
+To learn more about Maven build profiles, check out the official Maven documentation [here](http://maven.apache.org/guides/introduction/introduction-to-profiles.html).  
 
 ##  Post-Configuration 
 
