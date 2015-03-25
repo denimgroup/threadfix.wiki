@@ -30,19 +30,19 @@ In order to use the IntelliJ Plugin make sure to have the following requisites s
 Click the menu and you should see
 
 
-![intellijPlugin1.png](http://wiki.threadfix.googlecode.com/git/intellijPlugin1.png)
+![intellijPlugin1.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/intellij_plugin/intellijPlugin1.png)
 
 ## Configure
 
 In order to configure ThreadFix click the ThreadFix Menu and Select Import Markers.
 
-![intellijPlugin2.png](http://wiki.threadfix.googlecode.com/git/intellijPlugin2.png)
+![intellijPlugin2.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/intellij_plugin/intellijPlugin2.png)
 
 * 	Select the location ThreadFix is running at
 * 	Use your API key to access ThreadFix
 * 	Choose the application from the drop down menu that you have open in IntelliJ
 
-![intellijPlugin32.png](http://wiki.threadfix.googlecode.com/git/intellijPlugin32.png)
+![intellijPlugin3.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/intellij_plugin/intellijPlugin3.png)
 
 ## Tool Window
 
@@ -50,7 +50,7 @@ In order to see the Tool Menu hit the ThreadFix Menu and select Show ThreadFix T
 
 A menu will pop up showing Vulnerabilities from ThreadFix similar to this:
 
-![intellijPlugin4.png](http://wiki.threadfix.googlecode.com/git/intellijPlugin4.png)
+![intellijPlugin4.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/intellij_plugin/intellijPlugin4.png)
 
 **Markers**
 
@@ -58,6 +58,6 @@ Double click on Vulnerability in the tool window in order to bring up a marker o
 
 It will look similar to this:
 
-![intellijPlugin5.png](http://wiki.threadfix.googlecode.com/git/intellijPlugin5.png)
+![intellijPlugin5.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/intellij_plugin/intellijPlugin5.png)
 
 If you happen to close IntelliJ ThreadFix will get a query on startup of IntelliJ in order to keep vulnerability information up to date.
