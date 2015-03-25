@@ -21,7 +21,7 @@ See also: [Static Scanners](https://github.com/denimgroup/threadfix/wiki/Static-
 | Contrast                        | SaaS    |                   |      |    ✔    |                  |
 | [HP WebInspect](#hp-webinspect) | 9.1     |                   |      |    ✔    |                  |
 | [IBM AppScan](#ibm-rational-appscan) | 8.7 |                  |      |    ✔    |                  |
-| [IBM AppScan Enterprise](#ibm-rational-appscan-enterprise) | 8.7 |   |    ✔    |                  |
+| [IBM AppScan Enterprise](#ibm-rational-appscan-enterprise) | 8.7 | | |    ✔    |                  |
 | [Netsparker](#mavituna-security-netsparker) | 2.0        |    |      |    ✔    |                  |
 | NTO Spider                      | 6.2     |                   |      |    ✔    |                  |
 | [OWASP ZAProxy](#owasp-zed-attack-proxy)  | 1.3.2        |    |      |    ✔    |                  |
