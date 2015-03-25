@@ -11,7 +11,7 @@ This is an introduction to the Scan Agent feature in ThreadFix Enterprise. Below
   * API key generated
  * ThreadFix Scan Agent
  * Supported Scanner
- * .scanagtcfg File For Scanner
+ * `.scanagtcfg` File For Scanner
 
 # Supported Scanners
 
