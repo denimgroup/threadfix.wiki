@@ -81,99 +81,101 @@ This will create a directory named `threadfix` in the current directory that con
     You will see a bunch of errors. These errors will be resolved in the next steps.
 
 2.  *Ignore maven plugins*  
+
     1. Create a file named `lifecycle-mapping-metadata.xml` with the following contents:
-    ```xml
-    <?xml version="1.0" encoding="UTF-8"?>
-    <lifecycleMappingMetadata>
-      <pluginExecutions>
-        <pluginExecution>
-          <pluginExecutionFilter>
-            <groupId>org.codehaus.mojo</groupId>
-            <artifactId>buildnumber-maven-plugin</artifactId>
-            <goals>
-              <goal>create-timestamp</goal>
-            </goals>
-            <versionRange>[0.0,)</versionRange>
-          </pluginExecutionFilter>
-          <action>
-            <ignore />
-          </action>
-        </pluginExecution>
+      
+      ```xml
+      <?xml version="1.0" encoding="UTF-8"?>
+      <lifecycleMappingMetadata>
+        <pluginExecutions>
+          <pluginExecution>
+            <pluginExecutionFilter>
+              <groupId>org.codehaus.mojo</groupId>
+              <artifactId>buildnumber-maven-plugin</artifactId>
+              <goals>
+                <goal>create-timestamp</goal>
+              </goals>
+              <versionRange>[0.0,)</versionRange>
+            </pluginExecutionFilter>
+            <action>
+              <ignore />
+            </action>
+          </pluginExecution>
 
-        <pluginExecution>
-          <pluginExecutionFilter>
-            <groupId>org.apache.maven.plugins</groupId>
-            <artifactId>maven-jar-plugin</artifactId>
-            <goals>
-              <goal>jar</goal>
-            </goals>
-            <versionRange>[0.0,)</versionRange>
-          </pluginExecutionFilter>
-          <action>
-            <ignore />
-          </action>
-        </pluginExecution>
-    
-        <pluginExecution>
-          <pluginExecutionFilter>
-            <groupId>org.apache.maven.plugins</groupId>
-            <artifactId>maven-dependency-plugin</artifactId>
-            <goals>
-              <goal>list</goal>
-            </goals>
-            <versionRange>[0.0,)</versionRange>
-          </pluginExecutionFilter>
-          <action>
-            <ignore />
-          </action>
-        </pluginExecution>
-    
-        <pluginExecution>
-          <pluginExecutionFilter>
-            <groupId>org.zeroturnaround</groupId>
-            <artifactId>jrebel-maven-plugin</artifactId>
-            <goals>
-              <goal>generate</goal>
-            </goals>
-            <versionRange>[0.0,)</versionRange>
-          </pluginExecutionFilter>
-          <action>
-            <ignore />
-          </action>
-        </pluginExecution>
+          <pluginExecution>
+            <pluginExecutionFilter>
+              <groupId>org.apache.maven.plugins</groupId>
+              <artifactId>maven-jar-plugin</artifactId>
+              <goals>
+                <goal>jar</goal>
+              </goals>
+              <versionRange>[0.0,)</versionRange>
+            </pluginExecutionFilter>
+            <action>
+              <ignore />
+            </action>
+          </pluginExecution>
+      
+          <pluginExecution>
+            <pluginExecutionFilter>
+              <groupId>org.apache.maven.plugins</groupId>
+              <artifactId>maven-dependency-plugin</artifactId>
+              <goals>
+                <goal>list</goal>
+              </goals>
+              <versionRange>[0.0,)</versionRange>
+            </pluginExecutionFilter>
+            <action>
+              <ignore />
+            </action>
+          </pluginExecution>
+      
+          <pluginExecution>
+            <pluginExecutionFilter>
+              <groupId>org.zeroturnaround</groupId>
+              <artifactId>jrebel-maven-plugin</artifactId>
+              <goals>
+                <goal>generate</goal>
+              </goals>
+              <versionRange>[0.0,)</versionRange>
+            </pluginExecutionFilter>
+            <action>
+              <ignore />
+            </action>
+          </pluginExecution>
 
-        <pluginExecution>
-          <pluginExecutionFilter>
-            <groupId>org.codehaus.mojo</groupId>
-            <artifactId>gwt-maven-plugin</artifactId>
-            <goals>
-              <goal>compile</goal>
-            </goals>
-            <versionRange>[0.0,)</versionRange>
-          </pluginExecutionFilter>
-          <action>
-            <ignore />
-          </action>
-        </pluginExecution>
+          <pluginExecution>
+            <pluginExecutionFilter>
+              <groupId>org.codehaus.mojo</groupId>
+              <artifactId>gwt-maven-plugin</artifactId>
+              <goals>
+                <goal>compile</goal>
+              </goals>
+              <versionRange>[0.0,)</versionRange>
+            </pluginExecutionFilter>
+            <action>
+              <ignore />
+            </action>
+          </pluginExecution>
 
-        <pluginExecution>
-          <pluginExecutionFilter>
-            <groupId>org.apache.maven.plugins</groupId>
-            <artifactId>maven-dependency-plugin</artifactId>
-            <goals>
-              <goal>copy-dependencies</goal>
-              <goal>unpack</goal>
-            </goals>
-            <versionRange>[0.0,)</versionRange>
-          </pluginExecutionFilter>
-          <action>
-            <ignore />
-          </action>
-        </pluginExecution>
+          <pluginExecution>
+            <pluginExecutionFilter>
+              <groupId>org.apache.maven.plugins</groupId>
+              <artifactId>maven-dependency-plugin</artifactId>
+              <goals>
+                <goal>copy-dependencies</goal>
+                <goal>unpack</goal>
+              </goals>
+              <versionRange>[0.0,)</versionRange>
+            </pluginExecutionFilter>
+            <action>
+              <ignore />
+            </action>
+          </pluginExecution>
 
-      </pluginExecutions>
-    </lifecycleMappingMetadata>
-    ```
+        </pluginExecutions>
+      </lifecycleMappingMetadata>
+      ```
     2. Open File / Preferences (Clover + , on OS X) of STS
     3. Expand Maven on the left panel
     4. Click "Lifecycle Mappings"
