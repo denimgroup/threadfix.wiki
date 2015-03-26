@@ -10,20 +10,20 @@ See also: [Dynamic Scanners](Dynamic-Scanners), [Remote Providers](Remote-Provid
 
 ## Support Table 
 
-| Scanner Name                | Version | Under Development | Beta  | Release | Vendor Certified |
-|:--------------------------- |:-------:|:-----------------:|:-----:|:-------:| :---------------:|
-| [Brakeman](#brakeman)       | 1.9.3   |                   |   ✔   |         |                  |
-| Checkmarx                   | 7.8     |                   |       |    ✔    |                  |
-| Clang                       |         |                   |   ✔   |         |                  |
-| Cppcheck                    |         |                   |   ✔   |         |                  |
-| Dependency Check            |         |                   |   ✔   |         |                  |
-| [FindBugs](#findbugs)       | 1.3.9   |                   |       |    ✔    |                  |
-| [HP Fortify](#hp-fortify)   | 3.5     |                   |       |    ✔    |                  |
-| [IBM Security AppScan Source](#ibm-rational-appscan-source-edition) | 8.6  |  |  | ✔ |         |
-| [Microsoft CAT.NET](#microsoft-catnet) | 1.1.1.9 |        |       |    ✔    |                  |
-| PMD                         |         |                   |   ✔   |         |                  |
-| [Veracode](#veracode)       | SaaS    |                   |       |    ✔    |                  |
-| [WhiteHat](#whitehat)       | SaaS    |                   |       |    ✔    |                  |
+| Scanner Name                | Version  | Under Development | Beta  | Release | Vendor Certified |
+|:--------------------------- |:--------:|:-----------------:|:-----:|:-------:| :---------------:|
+| [Brakeman](#brakeman)       | 3.0.2    |                   |   ✔   |         |                  |
+| Checkmarx                   | 7.8      |                   |       |    ✔    |                  |
+| Clang                       |          |                   |   ✔   |         |                  |
+| Cppcheck                    |          |                   |   ✔   |         |                  |
+| Dependency Check            |          |                   |   ✔   |         |                  |
+| [FindBugs](#findbugs)       | 3.0.1    |                   |       |    ✔    |                  |
+| [HP Fortify](#hp-fortify)   | 4        |                   |       |    ✔    |                  |
+| [IBM Security AppScan Source](#ibm-rational-appscan-source-edition) | 8.6  |  |  | ✔ |          |
+| [Microsoft CAT.NET](#microsoft-catnet) | 1.1.1.9 |        |       |    ✔    |                   |
+| PMD                         |          |                   |   ✔   |         |                  |
+| [Veracode](#veracode)       | SaaS     |                   |       |    ✔    |                  |
+| [WhiteHat](#whitehat)       | SaaS     |                   |       |    ✔    |                  |
 
 # Scanners 
 
