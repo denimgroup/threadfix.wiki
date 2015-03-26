@@ -53,7 +53,7 @@ This importer works with scans from the Fortify 3.5 FPR format.
 
 ThreadFix accepts the Fortify FPR format as input.
 
-## IBM Rational AppScan Source Edition 
+## [IBM Rational AppScan Source Edition](http://www-03.ibm.com/software/products/en/appscan-source) 
 
 The IBM Rational AppScan Source Edition importer is an alpha-level importer. We are actively looking to work with more result files to improve our support for the format.
 
