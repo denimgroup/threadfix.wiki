@@ -14,14 +14,14 @@ This support currently includes two functions. The first is to bundle and export
 For more information on how to use a ThreadFix Defect Tracker visit the [Configuration](https://github.com/denimgroup/threadfix/wiki/Getting-Started#configuring-a-defect-tracker), Export Bugs and [Import Defect Status](https://github.com/denimgroup/threadfix/wiki/Getting-Started#importing-defect-status-from-the-defect-tracker) sections in our [Getting Started Guide](https://github.com/denimgroup/threadfix/wiki/Getting-Started):
 
 ## Support Table 
-| Scanner Name | Version | Under Development | Beta | Release | Vendor Certified |
-| :----------- |:-------:| :----------------:| :---:| :------:| :---------------:|
-| HP Quality Center | 11.52 | |  | ✔ | |
-| Version One | | |  | ✔ | |
-| [Bugzilla](#bugzilla) | 4.2.1 | |  | ✔ | |
-| [Jira OnDemand(#jira) | | |  | ✔ | |
-| [Jira OnPremise](#jira) | | |  | ✔ | |
-| [Microsoft TFS](#microsoft-tfs) | 2012 | |  | ✔ | |
+| Scanner Name                         | Version | Under Development | Beta | Release | Vendor Certified |
+| :----------------------------------- |:-------:| :----------------:| :---:| :------:| :---------------:|
+| HP Quality Center                    | 11.52   |                   |      |    ✔    |                  |
+| Version One                          |         |                   |      |    ✔    |                  |
+| [Bugzilla](#bugzilla)                | 4.2.1   |                   |      |    ✔    |                  |
+| [Jira OnDemand](#jira)               |         |                   |      |    ✔    |                  |
+| [Jira OnPremise](#jira)              |         |                   |      |    ✔    |                  |
+| [Microsoft TFS](#microsoft-tfs)      | 2012    |                   |      |    ✔    |                  |
 
 # [Bugzilla](http://www.bugzilla.org) 
 
@@ -49,4 +49,4 @@ Mac OS X also seems to allow TFS to write the files it needs by default. If not,
 
 ## Linux 
 
-On Ubuntu the directory /usr/share/tomcat7/.microsoft will need to be created. This directory will need to be accessible by the tomcat7 user (`sudo chown tomcat7:tomcat7 .microsoft` should do it).
+On Ubuntu the directory /usr/share/tomcat7/.microsoft will need to be created. This directory will need to be accessible by the tomcat7 user. Run `sudo chown tomcat7:tomcat7 .microsoft`
