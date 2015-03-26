@@ -14,7 +14,7 @@ See also: [Dynamic Scanners](Dynamic-Scanners), [Remote Providers](Remote-Provid
 |:--------------------------- |:--------:|:-----------------:|:-----:|:-------:| :---------------:|
 | [Brakeman](#brakeman)       | 3.0.2    |                   |   ✔   |         |                  |
 | Checkmarx                   | 7.8      |                   |       |    ✔    |                  |
-| Clang                       |          |                   |   ✔   |         |                  |
+| Clang                       | 10.5     |                   |   ✔   |         |                  |
 | Cppcheck                    |          |                   |   ✔   |         |                  |
 | Dependency Check            |          |                   |   ✔   |         |                  |
 | [FindBugs](#findbugs)       | 3.0.1    |                   |       |    ✔    |                  |
