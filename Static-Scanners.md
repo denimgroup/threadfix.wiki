@@ -28,15 +28,15 @@ See also: [Dynamic Scanners](Dynamic-Scanners), [Remote Providers](Remote-Provid
 # Scanners 
 
 ##  [Brakeman](https://github.com/presidentbeef/brakeman) 
-Brakeman is a static analysis tool for Ruby on Rails projects. The ThreadFix importer was built around one scan, but recognizes all of the vulns that the files in the /lib/brakeman/checks folder can generate. The tested version was 1.6.0.
+Brakeman is a static analysis tool for Ruby on Rails projects. The ThreadFix importer was built around one scan, but recognizes all of the vulns that the files in the /lib/brakeman/checks folder can generate. The tested version was 3.0.2.
+
+The ThreadFix Brakeman importer accepts the JSON output of Brakeman as its input.
 
 ## [Clang](http://clang-analyzer.llvm.org/)
 The Clang Static Analyzer is a source code analysis tool that finds bugs in C, C++, and Objective-C programs. The ThreadFix importer was built using clang version 3.5 (checker-276).  The importer accepts the Clang-Archive.ZIP file as input, then the importer searches the ZIP archive and parses the “report-*.HTML” files for the findings.
 
 ## [Cppcheck](http://cppcheck.sourceforge.net/)
 Cppcheck is a static analysis tool for C/C++ code. The ThreadFix importer was built using a scan from Cppcheck version 1.67.  Cppcheck can generate the output in XML format. There is an old XML format (version 1) and a new XML format (version 2). The ThreadFix importer was written to accept the new version of the CPPCheck XML output as input.
-
-The ThreadFix Brakeman importer accepts the JSON output of Brakeman as its input.
 
 ## [FindBugs](http://findbugs.sourceforge.net/) 
 
