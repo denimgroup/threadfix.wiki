@@ -6,9 +6,7 @@ This page describes the currently supported dynamic scanners.
 
 A dynamic or black-box scanner does not have access to the source code of the target application. Instead, it finds vulnerabilities by interacting with the program as a user would and conducting various tests.
 
-For information on importing data from SaaS providers such as Veracode or WhiteHat please see the [Remote Providers] (https://github.com/denimgroup/threadfix/wiki/Remote-Providers) page.
-
-See also: [Static Scanners](https://github.com/denimgroup/threadfix/wiki/Static-Scanners)
+See also: [Static Scanners](https://github.com/denimgroup/threadfix/wiki/Static-Scanners), [Remote Providers](https://github.com/denimgroup/threadfix/wiki/Remote-Providers)
 
 ## Support Table 
 
