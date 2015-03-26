@@ -117,7 +117,7 @@ For more information on support for importing data from Veracode, please see the
 
 ## [WhiteHat Sentinel](https://www.whitehatsec.com/sentinel_services/sentinel_services.html)
 
-For more information on support for importing data from WhiteHat, please see the WhiteHat Sentinel section on the [RemoteProviders](https://github.com/denimgroup/threadfix/wiki/Remote-Providers#whitehat-sentinel) wiki page.
+For more information on support for importing data from WhiteHat, please see the WhiteHat Sentinel section on the [Remote Providers](https://github.com/denimgroup/threadfix/wiki/Remote-Providers#whitehat-sentinel) wiki page.
 
 ## [w3af](http://w3af.sourceforge.net/)
 
