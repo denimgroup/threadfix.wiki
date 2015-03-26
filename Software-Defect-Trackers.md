@@ -41,15 +41,15 @@ ThreadFix [version 1.2 and newer] supports integration with Microsoft TFS 2012.
 
 ## Windows
 
-Most of the time Windows will allow TFS to store data on the file system. If for some reason this doesn't work, the directory that TFS uses is C:\Users\UserName\AppData\Local\Microsoft\Team Foundation\4.0. It should be sufficient to create the Microsoft folder and make it writable by Java / Tomcat.
+Most of the time Windows will allow TFS to store data on the file system. If for some reason this doesn't work, the directory that TFS uses is `C:\Users\UserName\AppData\Local\Microsoft\Team Foundation\4.0`. It should be sufficient to create the Microsoft folder and make it writable by Java / Tomcat.
 
 ## Mac OS X 
 
-Mac OS X also seems to allow TFS to write the files it needs by default. If not, creating the directory {$USER_RUNNING_TOMCAT_HOME}/Library/Application Support/Microsoft/ should fix it.
+Mac OS X also seems to allow TFS to write the files it needs by default. If not, creating the directory `{$USER_RUNNING_TOMCAT_HOME}/Library/Application Support/Microsoft/` should fix it.
 
 ## Linux 
 
-On Ubuntu the directory /usr/share/tomcat7/.microsoft will need to be created. This directory will need to be accessible by the tomcat7 user. Run:
+On Ubuntu the directory `/usr/share/tomcat7/.microsoft` will need to be created. This directory will need to be accessible by the tomcat7 user. Run:
 
 ```bash
 sudo chown tomcat7:tomcat7 .microsoft
