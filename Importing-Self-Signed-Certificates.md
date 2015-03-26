@@ -33,7 +33,7 @@ Root CAs will allow ThreadFix to talk to all sites with certificates pointing to
 
 Next we'll use the keytool program to import the certificate.
 
-The keytool is found in either {JDK_HOME}/jre/bin or {JRE_HOME}/bin, for JDKs and JREs respectively. Its cacerts store will usually be in {JRE_HOME}/lib/security. Note that the ThreadFix zip distribution uses a JRE, and its keytool is located in /path/to/threadfix/java/bin. The correct ThreadFix zip cacerts store is at /path/to/threadfix/java/lib/security/cacerts.
+The keytool is found in either `{JDK_HOME}/jre/bin` or `{JRE_HOME}/bin`, for JDKs and JREs respectively. Its cacerts store will usually be in `{JRE_HOME}/lib/security`. Note that the ThreadFix zip distribution uses a JRE, and its keytool is located in `/path/to/threadfix/java/bin`. The correct ThreadFix zip cacerts store is at `/path/to/threadfix/java/lib/security/cacerts`.
 
 Once the tool is located, the command is:
 
@@ -41,7 +41,7 @@ Once the tool is located, the command is:
 
 The keytool will ask you for a password (default is "changeit") and ask whether you want to trust the cert. Enter "y" when prompted. 
 
-The cacerts file is located by default at /System/Library/Frameworks/JavaVM.framework/Home/lib/security on a Mac OS X system, and /path/to/JRE/lib/security on Linux and Windows.
+The cacerts file is located by default at `/System/Library/Frameworks/JavaVM.framework/Home/lib/security` on a Mac OS X system, and `/path/to/JRE/lib/security` on Linux and Windows.
 
 You may also need to restart tomcat, if you have already started it.
 
