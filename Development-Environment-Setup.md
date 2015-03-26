@@ -241,15 +241,13 @@ To learn more about Maven build profiles, check out the official Maven documenta
 
 ##  Post-Configuration 
 
-In a web browser, navigate to:
-
-http://localhost:8080/threadfix/login.jsp
+In a web browser, navigate to: [`http://localhost:8080/threadfix/login.jsp`](http://localhost:8080/threadfix/login.jsp)
 
 If you don't see a login screen with the ThreadFix logo, something went wrong. If you do then great, you've got ThreadFix setup!
 
-If you want more information about what to do from here, please check out our [Getting Started Guide](https://github.com/denimgroup/threadfix/wiki/Getting-Started#create-a-new-user). Skip to the Create A New User section to skip the package configuration section.
+If you want more information about what to do from here, please check out our [Getting Started Guide](https://github.com/denimgroup/threadfix/wiki/Getting-Started). Skip to the '[Create A New User](https://github.com/denimgroup/threadfix/wiki/Getting-Started#create-a-new-user)' section to skip the package configuration section.
 
-Good luck! Please log any bugs to the [GitHub issue tracker](https://github.com/denimgroup/threadfix/issues?state=open)
+Good luck! Please log any bugs to the [GitHub issue tracker](https://github.com/denimgroup/threadfix/issues?state=open).
 
 And please join the ThreadFix Google Group to post issues and request technical support:
 https://groups.google.com/group/threadfix
