@@ -241,8 +241,6 @@ To learn more about Maven build profiles, check out the official Maven documenta
 
 ##  Post-Configuration 
 
-###  Log in and edit the user accounts 
-
 In a web browser, navigate to:
 
 http://localhost:8080/threadfix/login.jsp
