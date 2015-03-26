@@ -27,7 +27,12 @@ Click the "Advanced" link and then click "Proceed to localhost (unsafe)"
 
 ## Create a new User 
 
-Once you get past the SSL certificate, you can log in with the username “user” and the password “password”. Your first step should be to create a new user account with a name and password of your choice. To add a new user, click the cog in the right corner of the header bar to reveal the configuration pages, then “Manage Users,” then “Add User,” pick a name and password, and submit the form by clicking "Create User".
+Once you get past the SSL certificate, you can log in with the following credentials:
+
+  * Username: `user`
+  * Password: `password`
+
+Your first step after logging in should be to create a new user account with a name and password of your choice. To add a new user, click the cog in the right corner of the header bar to reveal the configuration pages, then “Manage Users,” then “Add User,” pick a name and password, and submit the form by clicking "Create User".
 
 ![CreateanewUser.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/getting_started/CreateanewUser.png)
 
