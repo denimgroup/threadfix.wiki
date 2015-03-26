@@ -12,18 +12,18 @@ See also: [Static Scanners](https://github.com/denimgroup/threadfix/wiki/Static-
 
 | Scanner Name                    | Version | Under Development | Beta | Release | Vendor Certified |
 |:--------------------------------|:-------:|:-----------------:|:----:|:-------:| :---------------:|
-| [Acunetix](#acunetix-wvs)       | 8       |                   |      |    ✔    |                  |
-| [Arachni](#arachni)             | 0.4.6   |                   |      |    ✔    |                  |
-| [Burp Suite](#burp-suite)       | 1.4     |                   |      |    ✔    |                  |
+| [Acunetix](#acunetix-wvs)       | 9.5     |                   |      |    ✔    |                  |
+| [Arachni](#arachni)             | 1.0.6   |                   |      |    ✔    |                  |
+| [Burp Suite](#burp-suite)       | 1.6.12  |                   |      |    ✔    |                  |
 | [Hailstorm](#cenzictrustwave-hailstorm)   | SaaS    |         |      |    ✔    |                  |
 | Contrast                        | SaaS    |                   |      |    ✔    |                  |
-| [HP WebInspect](#hp-webinspect) | 9.1     |                   |      |    ✔    |                  |
-| [IBM AppScan](#ibm-rational-appscan) | 8.7 |                  |      |    ✔    |                  |
+| [HP WebInspect](#hp-webinspect) | 10.3    |                   |      |    ✔    |                  |
+| [IBM AppScan](#ibm-rational-appscan) | 9.0.1.1 |              |      |    ✔    |                  |
 | [IBM AppScan Enterprise](#ibm-rational-appscan-enterprise) | 8.7 | | |    ✔    |                  |
-| [Netsparker](#mavituna-security-netsparker) | 2.0        |    |      |    ✔    |                  |
+| [Netsparker](#mavituna-security-netsparker) | 3.5        |    |      |    ✔    |                  |
 | NTO Spider                      | 6.2     |                   |      |    ✔    |                  |
 | [OWASP ZAProxy](#owasp-zed-attack-proxy)  | 1.3.2        |    |      |    ✔    |                  |
-| Sonatype                        |         |                   |      |    ✔    |                  |
+| Sonatype                        | SaaS    |                   |      |    ✔    |                  |
 | [Skipfish](#skipfish)           | 2.08    |                   |      |    ✔    |                  |
 | [Nessus](#tenable-nessus)       | 4.4     |                   |      |    ✔    |                  |
 | [Qualys WAS](#qualys-was)       | SaaS    |                   |      |    ✔    |                  |
