@@ -3,11 +3,11 @@ This page outlines the ThreadFix Defect Tracker [tool] support
 # Introduction 
 
 ThreadFix currently supports five Defect Trackers:
- * HP Quality Center
- * JIRA [On Premise, On Demand]
- * Microsoft Team Foundation Server
- * Version One
- * Bugzilla
+ * [HP Quality Center](http://www8.hp.com/us/en/software-solutions/quality-center-quality-management/)
+ * [JIRA](http://www.atlassian.com/software/jira/) [On Premise, On Demand]
+ * [Microsoft Team Foundation Server](http://www.microsoft.com/en-us/download/details.aspx?id=38185)
+ * [Version One](http://www.versionone.com/)
+ * [Bugzilla](http://www.bugzilla.org)
 
 This support currently includes two functions. The first is to bundle and export ThreadFix vulnerabilities into the Defect Tracker defect format. The second is to pull the current status of the defect from the Tracker and update the ThreadFix vulnerabilities.
 
@@ -18,37 +18,28 @@ For more information on how to use a ThreadFix Defect Tracker visit the [Configu
 | :----------- |:-------:| :----------------:| :---:| :------:| :---------------:|
 | HP Quality Center | 11.52 | |  | ✔ | |
 | Version One | | |  | ✔ | |
-| Bugzilla | 4.2.1 | |  | ✔ | |
-| Jira OnDemand | | |  | ✔ | |
-| Jira OnPremise | | |  | ✔ | |
-| Microsoft Team Foundation Server | 2012 | |  | ✔ | |
+| [Bugzilla](#bugzilla) | 4.2.1 | |  | ✔ | |
+| [Jira OnDemand(#jira) | | |  | ✔ | |
+| [Jira OnPremise](#jira) | | |  | ✔ | |
+| [Microsoft TFS](#microsoft-tfs) | 2012 | |  | ✔ | |
 
-
-# Bugzilla 
+# [Bugzilla](http://www.bugzilla.org) 
 
 Current Bugzilla support [4.2.1] was tested on both versions 3 and 4 and works for both of them, although feedback on real-world performance would be very valuable.
 
 When ThreadFix asks for a Defect Tracker URL, be sure to give it a working RPC Bugzilla URL. This should look something like this:
 
-http://bugzillaserveraddress:8080/bugzilla/xmlrpc.cgi
+http://<bugzilla-server-address>:8080/bugzilla/xmlrpc.cgi
 
-Here is the Bugzilla page:
+# [JIRA](http://www.atlassian.com/software/jira/) 
 
-http://www.bugzilla.org/
+Current JIRA support uses the JIRA REST interface and may not work with older JIRA installations. We tested it using an Atlassian-hosted instance.
 
-# Jira 
+# [Microsoft TFS](http://www.microsoft.com/en-us/download/details.aspx?id=38185) 
 
-Current Jira support uses the Jira REST interface and may not work with older Jira installations. We tested it using an Atlassian-hosted instance.
+ThreadFix [version 1.2 and newer] supports integration with Microsoft TFS 2012.
 
-Here is the Jira page:
-
-http://www.atlassian.com/software/jira/
-
-# Microsoft TFS 
-
-ThreadFix [version 1.2 and newer] supports integration with Microsoft TFS 2012.  Click [**here**] (https://github.com/denimgroup/threadfix/wiki/Microsoft-TFS-Integration) to view step by step instructions for configuring Microsoft TFS as an associated defect tracker inside ThreadFix.
-
-## Microsoft Windows 
+## Windows
 
 Most of the time Windows will allow TFS to store data on the file system. If for some reason this doesn't work, the directory that TFS uses is C:\Users\UserName\AppData\Local\Microsoft\Team Foundation\4.0. It should be sufficient to create the Microsoft folder and make it writable by Java / Tomcat.
 
@@ -58,4 +49,4 @@ Mac OS X also seems to allow TFS to write the files it needs by default. If not,
 
 ## Linux 
 
-On Ubuntu the directory /usr/share/tomcat7/.microsoft will need to be created. This directory will need to be accessible by the tomcat7 user (sudo "chown tomcat7:tomcat7 .microsoft" should do it).
+On Ubuntu the directory /usr/share/tomcat7/.microsoft will need to be created. This directory will need to be accessible by the tomcat7 user (`sudo chown tomcat7:tomcat7 .microsoft` should do it).
