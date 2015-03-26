@@ -12,18 +12,17 @@ Install and Launch
 
 # Install ThreadFix Plugin 
 
-Go to File > Load Add-On File > choose threadfix-release-1.zap
+  1. Go to File > Load Add-On File > choose threadfix-release-1.zap
 
-![9_zaploadon.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/zap_plugin/9_zaploadon.png)
+    ![9_zaploadon.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/zap_plugin/9_zaploadon.png)
 
-Notice under the Tools menu there are two new ThreadFix options:
- * ThreadFix: Export Scan
- * ThreadFix: Import Endpoints
+  2. Notice under the Tools menu there are two new ThreadFix options:
+    * ThreadFix: Export Scan
+    * ThreadFix: Import Endpoints
 
-If ThreadFix menus are not present, restart Zap.
+    If ThreadFix menus are not present, restart Zap.
 
-![10_zaptools.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/zap_plugin/10_zaptools.png)
-
+    ![10_zaptools.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/zap_plugin/10_zaptools.png)
 
 ---------------------------------------
 
@@ -34,7 +33,7 @@ In order to continue make sure of the following:
  * The Application is linked to its source code
  * API key is present
 
-If not, check the [getting started](https://github.com/denimgroup/threadfix/wiki/Getting-Started#configuring-a-team) guide in order to get the Team and Application set up.
+If these things are not set up, check the [getting started](https://github.com/denimgroup/threadfix/wiki/Getting-Started#configuring-a-team) guide in order to get the Team and Application set up.
 
   1. Choose ThreadFix: Import Endpoints. This will bring up the menu below, fill in the URL for ThreadFix and an API key from ThreadFix
 
@@ -50,9 +49,7 @@ If not, check the [getting started](https://github.com/denimgroup/threadfix/wiki
 
     ![4_zaprunEndpointscan.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/zap_plugin/4_zaprunEndpointscan.png)
 
-
 Once it is complete you can [export the scan to ThreadFix](#threadfix-export-scan).
-
 
 # ThreadFix: Export Scan 
 
