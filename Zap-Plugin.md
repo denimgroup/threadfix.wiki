@@ -8,14 +8,13 @@ Download the latest build of OWASP ZAP application from https://sourceforge.net/
 
 Install and Launch
 
-![1_zapMain.png](http://wiki.threadfix.googlecode.com/git/1_zapMain.png)
+![1_zapMain.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/zap_plugin/1_zapMain.png)
 
 # Install ThreadFix Plugin 
 
-
-![9_zaploadon.png](http://wiki.threadfix.googlecode.com/git/9_zaploadon.png)
-
 Go to File > Load Add-On File > choose threadfix-release-1.zap
+
+![9_zaploadon.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/zap_plugin/9_zaploadon.png)
 
 Notice under the Tools menu there are two new ThreadFix options:
  * ThreadFix: Export Scan
@@ -23,7 +22,7 @@ Notice under the Tools menu there are two new ThreadFix options:
 
 If ThreadFix menus are not present, restart Zap.
 
-![10_zaptools.png](http://wiki.threadfix.googlecode.com/git/10_zaptools.png)
+![10_zaptools.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/zap_plugin/10_zaptools.png)
 
 
 ---------------------------------------
@@ -31,51 +30,42 @@ If ThreadFix menus are not present, restart Zap.
 # ThreadFix: Import Endpoints 
 
 In order to continue make sure of the following:
- * Team is setup and an Application is setup
- * The application is linked to its source code
- * API key is present 
+ * A Team with an Application is set up
+ * The Application is linked to its source code
+ * API key is present
 
-If not check the [getting started](https://github.com/denimgroup/threadfix/wiki/Getting-Started) document in order to get the application setup.
+If not, check the [getting started](https://github.com/denimgroup/threadfix/wiki/Getting-Started#configuring-a-team) guide in order to get the Team and Application set up.
 
-![2_zapimportEnd.png](http://wiki.threadfix.googlecode.com/git/2_zapimportEnd.png)
+  1. Choose ThreadFix: Import Endpoints. This will bring up the menu below, fill in the URL for ThreadFix and an API key from ThreadFix
 
-Choose ThreadFix: Import Endpoints
+    ![2_zapimportEnd.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/zap_plugin/2_zapimportEnd.png)
 
-This will bring up the menu above, fill in the URL for ThreadFix and an API key from ThreadFix
+  2. Choose the Application in ThreadFix you would like to get endpoints from.
 
-Choose the Application in ThreadFix you would like to get endpoints from
+  3. Provide the URL for the application. Zap will import endpoints from the source code, begin the spider by pressing play.
 
-Provide the URL for the application
+    ![3_zapimportSuccess.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/zap_plugin/3_zapimportSuccess.png)
 
-![3_zapimportSuccess.png](http://wiki.threadfix.googlecode.com/git/3_zapimportSuccess.png)
+  4. Once the spider is done choose the Active Scan tab and select the site you would like to scan, click play. Zap will begin the scan and the bar indicator will show you the progress of the scan
 
-Zap will import endpoints from the source code, begin the spider by pressing play
-
-
-![4_zaprunEndpointscan.png](http://wiki.threadfix.googlecode.com/git/4_zaprunEndpointscan.png)
+    ![4_zaprunEndpointscan.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/zap_plugin/4_zaprunEndpointscan.png)
 
 
-Once the spider is done choose the Active Scan tab and select the site you would like to scan, click play
-
-Zap will begin the scan and the bar indicator will show you the progress of the scan
-
-Once it is complete you can export the scan to ThreadFix
+Once it is complete you can [export the scan to ThreadFix](#threadfix-export-scan).
 
 
 # ThreadFix: Export Scan 
 
-![5_zapexportScan.png]( http://wiki.threadfix.googlecode.com/git/5_zapexportScan.png)
+  1. In order to export the scan done by Zap go to Tools > ThreadFix: Export Scan.
+  2. Fill out the URL and API key fields.
+  3. Choose the application from ThreadFix.
 
-In order to export the scan done by Zap go to Tools > ThreadFix: Export Scan
+    ![5_zapexportScan.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/zap_plugin/5_zapexportScan.png)
 
-Fill out the URL and API key fields
+  4. ThreadFix will take the scan from Zap and upload it.
 
-Choose the application from ThreadFix
+   ![7_zapscanUpload.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/zap_plugin/7_zapscanUpload.png)
 
-![7_zapscanUpload.png](http://wiki.threadfix.googlecode.com/git/7_zapscanUpload.png)
+  5. The finished product.
 
-ThreadFix will take the scan from Zap and upload it.
-
-![8_zapshowscan.png](http://wiki.threadfix.googlecode.com/git/8_zapshowscan.png)
-
-The finished product
+   ![8_zapshowscan.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/zap_plugin/8_zapshowscan.png)
