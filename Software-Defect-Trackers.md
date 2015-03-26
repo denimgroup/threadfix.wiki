@@ -4,7 +4,7 @@ This page outlines the ThreadFix Defect Tracker [tool] support
 
 ThreadFix currently supports five Defect Trackers:
  * [HP Quality Center](http://www8.hp.com/us/en/software-solutions/quality-center-quality-management/)
- * [JIRA](http://www.atlassian.com/software/jira/) [On Premise, On Demand]
+ * [JIRA [On Premise, On Demand]](http://www.atlassian.com/software/jira/)
  * [Microsoft Team Foundation Server](http://www.microsoft.com/en-us/download/details.aspx?id=38185)
  * [Version One](http://www.versionone.com/)
  * [Bugzilla](http://www.bugzilla.org)
