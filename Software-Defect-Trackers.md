@@ -49,4 +49,8 @@ Mac OS X also seems to allow TFS to write the files it needs by default. If not,
 
 ## Linux 
 
-On Ubuntu the directory /usr/share/tomcat7/.microsoft will need to be created. This directory will need to be accessible by the tomcat7 user. Run `sudo chown tomcat7:tomcat7 .microsoft`
+On Ubuntu the directory /usr/share/tomcat7/.microsoft will need to be created. This directory will need to be accessible by the tomcat7 user. Run:
+
+```bash
+sudo chown tomcat7:tomcat7 .microsoft
+```
