@@ -18,7 +18,7 @@ See also: [Dynamic Scanners](Dynamic-Scanners), [Remote Providers](Remote-Provid
 | Cppcheck                    |          |                   |   ✔   |         |                  |
 | Dependency Check            |          |                   |   ✔   |         |                  |
 | [FindBugs](#findbugs)       | 3.0.1    |                   |       |    ✔    |                  |
-| [HP Fortify](#hp-fortify)   | 4        |                   |       |    ✔    |                  |
+| [HP Fortify](#hp-fortify)   | 4.0      |                   |       |    ✔    |                  |
 | [IBM Security AppScan Source](#ibm-rational-appscan-source-edition) | 8.6  |  |  | ✔ |          |
 | [Microsoft CAT.NET](#microsoft-catnet) | 1.1.1.9 |        |       |    ✔    |                   |
 | PMD                         |          |                   |   ✔   |         |                  |
@@ -49,7 +49,7 @@ https://www.fortify.com/vulncat/en/vulncat/index.html
 
 There are probably vulnerability types that we have not seen. If this importer misses anything please let us know and we'll patch the importer until it performs correctly.
 
-This importer works with scans from the Fortify 3.5 FPR format.
+This importer works with scans from the Fortify 4.0 FPR format.
 
 ThreadFix accepts the Fortify FPR format as input.
 
