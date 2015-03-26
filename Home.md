@@ -57,7 +57,6 @@ Please use the below links to find out more information about ThreadFix, get ste
  * [Static Scanners](https://github.com/denimgroup/threadfix/wiki/Static-Scanners)
  * [Software Defect Trackers](https://github.com/denimgroup/threadfix/wiki/Software-Defect-Trackers)
    * [Defect Tracker Guide](https://github.com/denimgroup/threadfix/wiki/Defect-Tracker-Guide)
-   * [Microsoft Team Foundation Server](https://github.com/denimgroup/threadfix/wiki/Microsoft-TFS-Integration)
    * [_Importing Self Signed Certificates_](https://github.com/denimgroup/threadfix/wiki/Importing-Self-Signed-Certificates)
 
 #### Vulnerability Management
