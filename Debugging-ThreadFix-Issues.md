@@ -12,12 +12,12 @@ ThreadFix also uses Log4j to log events to text files. The default logging level
 
 ### Location of Log Messages
 
-These log files can be found in $CATALINA_HOME/logs/ in the standard Tomcat installation. Note that these log files are typically configured to roll over on a daily basis, with older log files being named with the date when they were created. The log files are:
-* threadfix.log - ThreadFix-specific logging messages. Look here first.
-* catalina
-* localhost
-* manager
-* host-manager
+These log files can be found in `$CATALINA_HOME/logs/` in the standard Tomcat installation. Note that these log files are typically configured to roll over on a daily basis, with older log files being named with the date when they were created. The log files are:
+* `threadfix.log` - ThreadFix-specific logging messages. Look here first.
+* `catalina`
+* `localhost`
+* `manager`
+* `host-manager`
 
 ### Increasing the Amount of Logging
 
@@ -27,7 +27,7 @@ The log4j configuration file is located at $CATALINA_HOME/webapps/threadfix/clas
 
 The following appender should be updated:
 
-```
+```xml
 <appender name="FILE" class="org.apache.log4j.DailyRollingFileAppender">
         <param name="file" value="threadfix.log" />
         <param name="datePattern" value="'.'yyyy-MM" />
