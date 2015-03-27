@@ -10,28 +10,33 @@ See also: [Dynamic Scanners](Dynamic-Scanners), [Remote Providers](Remote-Provid
 
 ## Support Table 
 
-| Scanner Name                | Version | Under Development | Beta  | Release | Vendor Certified |
-|:--------------------------- |:-------:|:-----------------:|:-----:|:-------:| :---------------:|
-| [Brakeman](#brakeman)       | 1.9.3   |                   |   ✔   |         |                  |
-| Checkmarx                   | 7.8     |                   |       |    ✔    |                  |
-| Clang                       |         |                   |   ✔   |         |                  |
-| Cppcheck                    |         |                   |   ✔   |         |                  |
-| Dependency Check            |         |                   |   ✔   |         |                  |
-| [FindBugs](#findbugs)       | 1.3.9   |                   |       |    ✔    |                  |
-| [HP Fortify](#hp-fortify)   | 3.5     |                   |       |    ✔    |                  |
-| [IBM Security AppScan Source](#ibm-rational-appscan-source-edition) | 8.6  |  |  | ✔ |         |
-| [Microsoft CAT.NET](#microsoft-catnet) | 1.1.1.9 |        |       |    ✔    |                  |
-| PMD                         |         |                   |   ✔   |         |                  |
-| [Veracode](#veracode)       | SaaS    |                   |       |    ✔    |                  |
-| [WhiteHat](#whitehat)       | SaaS    |                   |       |    ✔    |                  |
+| Scanner Name                | Version  | Under Development | Beta  | Release | Vendor Certified |
+|:--------------------------- |:--------:|:-----------------:|:-----:|:-------:| :---------------:|
+| [Brakeman](#brakeman)       | 3.0.2    |                   |   ✔   |         |                  |
+| Checkmarx                   | 7.8      |                   |       |    ✔    |                  |
+| [Clang](#clang)             | 3.5      |                   |   ✔   |         |                  |
+| [Cppcheck](#cppcheck)       | 1.67     |                   |   ✔   |         |                  |
+| Dependency Check            |          |                   |   ✔   |         |                  |
+| [FindBugs](#findbugs)       | 3.0.1    |                   |       |    ✔    |                  |
+| [HP Fortify](#hp-fortify)   | 4.0      |                   |       |    ✔    |                  |
+| [IBM Security AppScan Source](#ibm-rational-appscan-source-edition) | 8.6  |  |  | ✔ |          |
+| [Microsoft CAT.NET](#microsoft-catnet) | 1.1.1.9 |        |       |    ✔    |                   |
+| PMD                         |          |                   |   ✔   |         |                  |
+| [Veracode](#veracode)       | SaaS     |                   |       |    ✔    |                  |
+| [WhiteHat](#whitehat)       | SaaS     |                   |       |    ✔    |                  |
 
 # Scanners 
 
 ##  [Brakeman](https://github.com/presidentbeef/brakeman) 
-
-Brakeman is a static analysis tool for Ruby on Rails projects. The ThreadFix importer was built around one scan, but recognizes all of the vulns that the files in the /lib/brakeman/checks folder can generate. The tested version was 1.6.0.
+Brakeman is a static analysis tool for Ruby on Rails projects. The ThreadFix importer was built around one scan, but recognizes all of the vulns that the files in the /lib/brakeman/checks folder can generate. The tested version was 3.0.2.
 
 The ThreadFix Brakeman importer accepts the JSON output of Brakeman as its input.
+
+## [Clang](http://clang-analyzer.llvm.org/)
+The Clang Static Analyzer is a source code analysis tool that finds bugs in C, C++, and Objective-C programs. The ThreadFix importer was built using clang version 3.5 (checker-276).  The importer accepts the Clang-Archive.ZIP file as input, then the importer searches the ZIP archive and parses the “report-*.HTML” files for the findings.
+
+## [Cppcheck](http://cppcheck.sourceforge.net/)
+Cppcheck is a static analysis tool for C/C++ code. The ThreadFix importer was built using a scan from Cppcheck version 1.67.  Cppcheck can generate the output in XML format. There is an old XML format (version 1) and a new XML format (version 2). The ThreadFix importer was written to accept the new version of the CPPCheck XML output as input.
 
 ## [FindBugs](http://findbugs.sourceforge.net/) 
 
@@ -49,11 +54,11 @@ https://www.fortify.com/vulncat/en/vulncat/index.html
 
 There are probably vulnerability types that we have not seen. If this importer misses anything please let us know and we'll patch the importer until it performs correctly.
 
-This importer works with scans from the Fortify 3.5 FPR format.
+This importer works with scans from the Fortify 4.0 FPR format.
 
 ThreadFix accepts the Fortify FPR format as input.
 
-## IBM Rational AppScan Source Edition 
+## [IBM Rational AppScan Source Edition](http://www-03.ibm.com/software/products/en/appscan-source) 
 
 The IBM Rational AppScan Source Edition importer is an alpha-level importer. We are actively looking to work with more result files to improve our support for the format.
 

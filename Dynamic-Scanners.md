@@ -6,25 +6,24 @@ This page describes the currently supported dynamic scanners.
 
 A dynamic or black-box scanner does not have access to the source code of the target application. Instead, it finds vulnerabilities by interacting with the program as a user would and conducting various tests.
 
-For information on importing data from SaaS providers such as Veracode or WhiteHat please see the [Remote Providers] (https://github.com/denimgroup/threadfix/wiki/Remote-Providers) page.
-
-See also: [Static Scanners](https://github.com/denimgroup/threadfix/wiki/Static-Scanners)
+See also: [Static Scanners](https://github.com/denimgroup/threadfix/wiki/Static-Scanners), [Remote Providers](https://github.com/denimgroup/threadfix/wiki/Remote-Providers)
 
 ## Support Table 
 
 | Scanner Name                    | Version | Under Development | Beta | Release | Vendor Certified |
 |:--------------------------------|:-------:|:-----------------:|:----:|:-------:| :---------------:|
-| [Acunetix](#acunetix-wvs)       | 8       |                   |      |    ✔    |                  |
-| [Arachni](#arachni)             | 0.4.6   |                   |      |    ✔    |                  |
-| [Burp Suite](#burp-suite)       | 1.4     |                   |      |    ✔    |                  |
+| [Acunetix](#acunetix-wvs)       | 9.5     |                   |      |    ✔    |                  |
+| [Arachni](#arachni)             | 1.0.6   |                   |      |    ✔    |                  |
+| [Burp Suite](#burp-suite)       | 1.6.12  |                   |      |    ✔    |                  |
 | [Hailstorm](#cenzictrustwave-hailstorm)   | SaaS    |         |      |    ✔    |                  |
 | Contrast                        | SaaS    |                   |      |    ✔    |                  |
-| [HP WebInspect](#hp-webinspect) | 9.1     |                   |      |    ✔    |                  |
-| [IBM AppScan](#ibm-rational-appscan) | 8.7 |                  |      |    ✔    |                  |
+| [HP WebInspect](#hp-webinspect) | 10.3    |                   |      |    ✔    |                  |
+| [IBM AppScan](#ibm-rational-appscan) | 9.0.1.1 |              |      |    ✔    |                  |
 | [IBM AppScan Enterprise](#ibm-rational-appscan-enterprise) | 8.7 | | |    ✔    |                  |
-| [Netsparker](#mavituna-security-netsparker) | 2.0        |    |      |    ✔    |                  |
+| [Netsparker](#mavituna-security-netsparker) | 3.5        |    |      |    ✔    |                  |
 | NTO Spider                      | 6.2     |                   |      |    ✔    |                  |
 | [OWASP ZAProxy](#owasp-zed-attack-proxy)  | 1.3.2        |    |      |    ✔    |                  |
+| Sonatype                        | SaaS    |                   |      |    ✔    |                  |
 | [Skipfish](#skipfish)           | 2.08    |                   |      |    ✔    |                  |
 | [Nessus](#tenable-nessus)       | 4.4     |                   |      |    ✔    |                  |
 | [Qualys WAS](#qualys-was)       | SaaS    |                   |      |    ✔    |                  |
@@ -117,7 +116,7 @@ For more information on support for importing data from Veracode, please see the
 
 ## [WhiteHat Sentinel](https://www.whitehatsec.com/sentinel_services/sentinel_services.html)
 
-For more information on support for importing data from WhiteHat, please see the WhiteHat Sentinel section on the [RemoteProviders](https://github.com/denimgroup/threadfix/wiki/Remote-Providers#whitehat-sentinel) wiki page.
+For more information on support for importing data from WhiteHat, please see the WhiteHat Sentinel section on the [Remote Providers](https://github.com/denimgroup/threadfix/wiki/Remote-Providers#whitehat-sentinel) wiki page.
 
 ## [w3af](http://w3af.sourceforge.net/)
 
