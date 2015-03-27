@@ -19,7 +19,7 @@ Please use the below links to find out more information about ThreadFix, get ste
  * [Configuring Permissions](https://github.com/denimgroup/threadfix/wiki/Permission-System)
  * [Automation](https://github.com/denimgroup/threadfix/wiki/Scan-Upload-Automation)
  * [ThreadFix REST Interface](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface)
- * [Importing Excel/CSV Data to ThreadFix](https://github.com/denimgroup/threadfix/wiki/CSV2SSVL)
+ * [Importing Excel/CSV Data to ThreadFix](https://github.com/denimgroup/threadfix/wiki/SSVL-Converter)
  * **Server Installation Guides**
   * [Ubuntu 12.04 Installation Guide](https://github.com/denimgroup/threadfix/wiki/Ubuntu-12.04-Installation-Guide)
   * [Windows R2 Installation Guide](https://github.com/denimgroup/threadfix/wiki/Windows-R2-Installation-Guide)
