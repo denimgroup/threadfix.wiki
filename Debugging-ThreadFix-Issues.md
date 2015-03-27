@@ -8,7 +8,7 @@ For discussing errors or trying to debug other issues, the following resources a
 
 ## Log Messages
 
-ThreadFix also uses Log4j to log events to text files. The default logging level is set to INFO. In addition, Tomcat logs its operations as well as STDOUT and STDERR.
+ThreadFix also uses Log4j to log events to text files. The default logging level is set to `INFO`. In addition, Tomcat logs its operations as well as `STDOUT` and `STDERR`.
 
 ### Location of Log Messages
 
