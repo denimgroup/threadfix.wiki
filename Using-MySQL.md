@@ -35,18 +35,18 @@ First, if ThreadFix doesn't have a folder in tomcat/webapps, unzip the threadfix
 * Create a backup of the current properties file. `cp jdbc.properties jdbc.properties.bak`  
 * Copy the MySQL properties over the HSQL properties file. `cp jdbc.properties.mysql jdbc.properties`  
 * *Fields that need to be changed:*  
-  * jdbc.username (MySQL username)  
-  * jdbc.password (MySQL password)  
-  * hibernate.hbm2ddl.auto (Simply change the `hibernate.hbm2ddl.auto` option from 'update' to 'create'.)  
+  * `jdbc.username` (MySQL username)  
+  * `jdbc.password` (MySQL password)  
+  * `hibernate.hbm2ddl.auto` (Simply change the `hibernate.hbm2ddl.auto` option from 'update' to 'create'.)  
  
 **After ThreadFix has started successfully change the create option back to update! If the create option is still in place the database will be scratched each time ThreadFix is started.** 
 
 # Running ThreadFix  
 Now that the configuration is complete start ThreadFix by starting your Tomcat service or running the start script in the ThreadFix zip package.  
 
-Once ThreadFix is started open your web browser and navigate to http://localhost:8080/threadfix  
+Once ThreadFix is started open your web browser and navigate to [`http://localhost:8080/threadfix`](http://localhost:8080/threadfix)  
 
 The ThreadFix login page will appear.  
-* Username: user  
-* Password: password  
+* Username: `user`  
+* Password: `password`  
 **Change default login credentials as soon as possible**
