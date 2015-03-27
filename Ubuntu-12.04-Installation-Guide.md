@@ -13,7 +13,8 @@ Run the command: `sudo apt-get install tomcat7`
 
 After installing tomcat change the configuration to ensure tomcat is using the correct version of java and has enough memory. Open the 'tomcat7' file located `/etc/default/tomcat7` using a text editor and change the following lines.  
 * Uncomment out the line `JAVA_HOME=/usr/lib/jvm/openjdk-6-jdk` and use the location of your Java7 installation.  
-* Change the memory option on the line `JAVA_OPTS="-Djava.awt.headless=true -Xmx128m -XX:+UseConcMarkSweeGC"`. We recommend 4GB(`-Xmx4096m`) minimum.  
+* Change the memory option on the line `JAVA_OPTS="-Djava.awt.headless=true -Xmx128m -XX:+UseConcMarkSweeGC"`. We recommend 4GB(`-Xmx4096m`) minimum.
+* If you wish to designate a specific location for ThreadFix's temporary scratch folder, simply add "-Dthreadfix.scratchFolder=<Path/to/Scratch/Folder>", where "<Path/to/Scratch/folder>" is the location where temp files will be stored during scan uploads.  The full JAVA_OPTS will then be: `JAVA_OPTS="-Djava.awt.headless=true -Xmx128m -XX:+UseConcMarkSweeGC -Dthreadfix.scratchFolder=<Path/to/Scratch/Folder>"`
 
 ### Install MySQL (Highly Recommended)   
 Run the command: `sudo apt-get install mysql-server` and `sudo apt-get install mysql-client`
