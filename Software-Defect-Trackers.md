@@ -31,8 +31,6 @@ When ThreadFix asks for a Defect Tracker URL, be sure to give it a working RPC B
 
 http://{bugzilla-server-address}:8080/bugzilla/xmlrpc.cgi
 
-# [HP Quality Center](http://www8.hp.com/us/en/software-solutions/quality-center-quality-management/)
-
 # [JIRA](http://www.atlassian.com/software/jira/) 
 
 Current JIRA support uses the JIRA REST interface and may not work with older JIRA installations. We tested it using an Atlassian-hosted instance.
@@ -56,5 +54,3 @@ On Ubuntu the directory `/usr/share/tomcat7/.microsoft` will need to be created.
 ```bash
 sudo chown tomcat7:tomcat7 .microsoft
 ```
-
-# [Version One](http://www.versionone.com/)
