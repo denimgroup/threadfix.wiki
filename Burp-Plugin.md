@@ -12,49 +12,54 @@ Install and launch the application.
 
 ![](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/burp_plugin_1.png)
 
-Go to Extender tab > Add > choose threadfix-release-1.jar   
+### Go to Extender tab > Add > choose threadfix-release-1.jar   
 
 ![](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/burp_plugin_2.png)  
 
-New ThreadFix tab will be presented and there are two buttons:
-+ ThreadFix: Import Endpoints   
-+ ThreadFix: Export Scan 
+### A new ThreadFix tab will be presented with two buttons:
++ ThreadFix > Import Endpoints   
++ ThreadFix > Export Scan 
 
 ![](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/burp_plugin_3.png)
 
-## ThreadFix: Import Endpoints 
+## Import Endpoints 
 **Please ensure that the following are set up correctly in ThreadFix before continuing.**   
-+ Team is setup and an Application is setup
-+ The application is linked to its source code
-+ API key is present  
++ A Team with an Application is setup
++ The Application is linked to its source code
++ You've created an API key and it is accessible
+
 If you are unsure about any of the above please visit the [Getting Started](https://github.com/denimgroup/threadfix/wiki/Getting-Started) page for more information.
+
+ 1. **Choose the Threadfix tab then click Import Endpoints. The menu below should be displayed.**
+ 2. **Fill in the URL for ThreadFix and a corresponding API Key from ThreadFix.**
 
 ![](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/burp_plugin_4.png)
 
-Choose ThreadFix: Import Endpoints   
-The menu above should be displayed. Fill in the URL for ThreadFix and a corresponding API Key from ThreadFix. Choose the application from ThreadFix you would like to get endpoints from. Provide the URL for the application.  
+ 3. **Choose the application from ThreadFix you would like to get endpoints from.**
 
 ![](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/burp_plugin_5.png)  
+
+ 4. **Provide the URL for the application.**
 ![](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/burp_plugin_6.png)  
 
-Burp will import endpoints from the source code, begin the spider by choosing Spider from Target tab.
+Burp will import endpoints from the source code. Begin the spider by choosing Spider from the Target tab.
 
 ![](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/burp_plugin_7.png)
 
-Burp will begin scanning, when the spider has finished scanning the host, and will show progress while scanning.   
-Once the scan is complete you will be able to export this scan to ThreadFix.
+Burp will then begin scanning and will show its progress. Once the scan is complete you will be able to export this scan to ThreadFix.
 
-## ThreadFix: Export Scan
+## Export Scan
 
-Select ThreadFix(tab) -> Export Scan(button).  
-Enter the correct URL and API key.  
-Choose the application from those on ThreadFix.   
+ 1. Select ThreadFix(tab) -> Export Scan(button).  
+ 2. Enter the correct URL and API key.  
+ 3. Choose the application for you wish to export a scan to Threadfix.   
+
 ![](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/burp_plugin_5.png)
 
-A pop up should be displayed informing you that the export was successful.
+ 4. A pop up should be displayed informing you that the export was successful.
 
 ![](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/burp_plugin_8.png)
 
-Check ThreadFix to verify that the scan was uploaded.
+ 5. Check ThreadFix to verify that the scan was uploaded.
 
 ![](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/burp_plugin_9.png) 

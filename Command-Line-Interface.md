@@ -1,56 +1,63 @@
-This page describes the ThreadFix command line interface. 
+This page describes the ThreadFix Command Line Interface. 
 
 ----
-The backend can be included as a library by copying the code in util/command-line-interface/ and using the methods in ThreadFixRestClient.java.
+The backend can be included as a library by copying the code in util/command-line-interface/ and using the methods in `ThreadFixRestClient.java`.
 
-The compiled version is included with the zip distribution under command-line-interface and its use is described below.
+The compiled version is included with the [zip distribution](http://www.threadfix.org/download/) under command-line-interface and its use is described below.
 
 # Details 
 
-In order to use most of the methods, you must set your API key and potentially your URL too, if you aren't using
-
-http://localhost:8080/threadfix/
+In order to use most of the methods, you must set your API key and potentially your URL too, if you aren't using http://localhost:8080/threadfix/.
 
 In order to do that, issue these commands, substituting your ThreadFix API key and URL:
 
-`java -jar tfcli.jar --set key <apikey>`
+```bash
+java -jar tfcli.jar --set key <apikey>
+java -jar tfcli.jar --set url <url>
+```
 
-`java -jar tfcli.jar --set url <url>`
+Here's an example:
 
+```bash
+java -jar tfcli.jar --set key 7xo58j2lnogk24k7r2kb4
+java -jar tfcli.jar --set url http://localhost:8080/threadfix/rest
+```
 Be sure to include /rest at the end of the URL, or it will not work. 
 
-All of the rest of the commands should be prefaced with **java -jar tfcli.jar**.
+All of the rest of the commands should be prefaced with **`java -jar tfcli.jar`**.
 
 ##  Create 
 
+### Team
   * `-ct, --create-team <Team Name>`
-Use the name you want for your team.
+  * Use the name you want for your team.
 
-    **Example:**
-    ```
+    #### Example:
+    ```bash
     denimgroup$ java -jar tfcli.jar --create-team TeamName2
     INFO [main] CommandLineParser.main(84) | Creating a Team with the name TeamName2.
     INFO [main] CommandLineParser.printOutput(287) | Operation successful, printing JSON output.
-    {"name":"TeamName2","createdDate":"Mar 11, 2014 2:39:07 PM","modifiedDate":"Mar 11, 2014 2:39:07             PM","active":true,"id":21}
+    {"name":"TeamName2","createdDate":"Mar 11, 2014 2:39:07 PM","modifiedDate":"Mar 11, 2014 2:39:07 PM","active":true,"id":21}
     ```
 
+### Application
   * `-ca, --create-app <Team ID> <Application Name> <Application Url>`
-Get the Team ID either by looking at the returned JSON from the create team method, your browser's URL after organization/ or by using the search-team method.
+  * Get the Team ID either by looking at the returned JSON from the create team method, your browser's URL after `organization/` or by using the search-team method.
 
-    **Example:**
-    ```
+    #### Example:
+    ```bash
     denimgroup$ java -jar tfcli.jar --create-app 21 Application2 http://test.com
     INFO [main] CommandLineParser.main(101) | Creating an Application with the name Application2.
     INFO [main] CommandLineParser.printOutput(287) | Operation successful, printing JSON output
 {"name":"Application2","frameworkType":"DETECT","sourceCodeAccessLevel":"DETECT","url":"http://test.com","applicationCriticality":{"name":"Low","id":1},"createdDate":"Mar 11, 2014 2:51:17 PM","modifiedDate":"Mar 11, 2014 2:51:17 PM","active":true,"id":13}
     ```
 
-
+### WAF
   * `-cw, --create-waf <name> <type name>`
-Type name should be one of "mod_security", "Snort", "Imperva SecureSphere", "DenyAll rWeb", or "BIG-IP ASM"
+  * `type name` should be one of "mod_security", "Snort", "Imperva SecureSphere", "DenyAll rWeb", or "BIG-IP ASM"
 
-    **Example:**
-    ```
+    #### Example:
+    ```bash
     denimgroup$ java -jar tfcli.jar --create-waf mod_sec1 mod_security
     INFO [main] CommandLineParser.main(92) | Creating a Waf with the name mod_sec1.
     INFO [main] CommandLineParser.printOutput(287) | Operation successful, printing JSON output.
@@ -58,49 +65,51 @@ Type name should be one of "mod_security", "Snort", "Imperva SecureSphere", "Den
     ```
 
 ## Search 
+
+### Team
 These methods allow team lookup by id or name.
   * `-st, --search-team id <Team ID>`
   * `-st, --search-team name <Team Name>`
 
-    **Example:**
-    ```
+    #### Example:
+    ```bash
     denimgroup$ java -jar tfcli.jar --search-team id 21
     INFO [main] CommandLineParser.main(205) | Searching for team with the id 21.
     INFO [main] CommandLineParser.printOutput(287) | Operation successful, printing JSON output.
     {"name":"TeamName2","applications":[{"name":"Application2","frameworkType":"DETECT","sourceCodeAccessLevel":"DETECT","url":"http://test.com","applicationCriticality":{"name":"Low","id":1},"createdDate":"Mar 11, 2014 2:55:26 PM","modifiedDate":"Mar 11, 2014 2:55:26 PM","active":true,"id":13}],"createdDate":"Mar 11, 2014 2:55:26 PM","modifiedDate":"Mar 11, 2014 2:55:26 PM","active":true,"id":21}
     ```
 
+### Application
 These methods allow application lookup by id or name.
   * `-sa, --search-app id <Application ID>`
   * `-sa, --search-app name <Application Name> <Team Name>`
 
-    **Example:**
-    ```
+    #### Example:
+    ```bash
     denimgroup$ java -jar tfcli.jar --search-app name Application2 TeamName2
     INFO [main] CommandLineParser.main(246) | Searching for application with the name Application2 of team    TeamName2
-    {"name":"Application2","frameworkType":"DETECT","sourceCodeAccessLevel":"DETECT","url":"http://test.com","applicationCriticality":{"name":"Low","id":1},"createdDate":"Mar 11, 2014 3:04:44 PM","modifiedDate":"Mar 11, 2014 3:04:44 PM","active":true,"id":13}
+{"name":"Application2","frameworkType":"DETECT","sourceCodeAccessLevel":"DETECT","url":"http://test.com","applicationCriticality":{"name":"Low","id":1},"createdDate":"Mar 11, 2014 3:04:44 PM","modifiedDate":"Mar 11, 2014 3:04:44 PM","active":true,"id":13}
     ```
 
-
+### WAF
 These methods allow WAF lookup by id or name.
   * `-sw, --search-waf id <WAF ID>`
   * `-sw, --search-waf name <WAF Name>`
 
-
-    **Example:**
-    ```
+    #### Example:
+    ```bash
     denimgroup$ java -jar tfcli.jar --search-waf id 1
     INFO [main] CommandLineParser.main(220) | Searching for WAF with the id 1.
-    INFO [main] CommandLineParser.printOutput(287) | Operation successful, printing JSON output.
-    {"name":"mod_sec1","wafType":`{"name":"mod_security","initialId":100000,"id":2},"currentId":100000,"canDelete":true,"createdDate":"Mar 11, 2014 3:06:09 PM","modifiedDate":"Mar 11, 2014 3:06:09 PM","active":true,"id":1}
+    INFO [main] CommandLineParser.printOutput(287) | Operation successful, printing JSON output
+{"name":"mod_sec1","wafType":`{"name":"mod_security","initialId":100000,"id":2},"currentId":100000,"canDelete":true,"createdDate":"Mar 11, 2014 3:06:09 PM","modifiedDate":"Mar 11, 2014 3:06:09 PM","active":true,"id":1}
     ```
 
 ## Upload  
 This method allows the upload of a scan file to an application.
   * `-u, --upload <Application ID> <File Path>`
    
-    **Example:**
-    ```
+    #### Example:
+    ```bash
     denimgroup$ java -jar tfcli.jar --upload 1 /Users/denimgroup/Desktop/threadpak/ThreadFix/test-scans/w3af-demo-site-2.xml
     INFO [main] CommandLineParser.main(193) | Uploading /Users/denimgroup/Desktop/threadpak/ThreadFix/test-scans/w3af-demo-site-2.xml to Application 1.
     INFO [main] CommandLineParser.printOutput(287) | Operation successful, printing JSON output.
@@ -111,8 +120,8 @@ This method allows the upload of a scan file to an application.
 This method allows the retrieval of rules corresponding to a WAF.
   * `-r, --rules <WAF ID>`
 
-    **Example:**
-    ```
+    #### Example:
+    ```bash
     denimgroup$ java -jar tfcli.jar --rules 1
     INFO [main] CommandLineParser.main(258) | Downloading rules from WAF with ID 1.
     INFO [main] CommandLineParser.printOutput(287) | Operation successful, printing JSON output.
@@ -128,7 +137,7 @@ If you wish to create a team that has the name "Big Team", or any team that is c
   * `java -jar tfcli.jar -ct 'New Team'` , this will create a team called "New Team"
 
 For the help menu and the full list of commands use:
-  * `java -jar tfcli.jar -help`
+  * `java -jar tfcli.jar --help`
 
 # Scripting 
 
@@ -140,114 +149,138 @@ The Vulnerability Search feature exposes lots of filtering functionality through
 
 The following section describes the arguments that the command line client accepts. Search is invoked from the command line using 
 
-`java -jar tfcli.jar -search <arg1> <arg2> ...`
+`java -jar tfcli.jar --search <arg1> <arg2> ...`
 
 The arguments can be combined, so `genericVulnerabilityIds=23,67 numberResults=100 scannerNames=Arachni,w3af` will return up to 100 Arachni or w3af vulnerabilities with CWE 23 or 67.
 
 ## Vulnerability Type
 
-`genericVulnerabilityIds=79,89`
+ * `genericVulnerabilityIds`
+ * **Default:** All types
+ * This parameter allows filtering on the CWE type attached to the Vulnerability. CWE IDs can be found on the CWE website here: http://cwe.mitre.org.
 
-Default: All types
-
-This parameter allows filtering on the CWE type attached to the Vulnerability. CWE IDs can be found on the CWE website here: http://cwe.mitre.org.
+    #### Example:
+    ```bash
+    denimgroup$ java -jar tfcli.jar --search genericVulnerabilityIds=79,89
+    ```
 
 ## Team
 
-`teamIds=1,2,3,4,5`
+ * `teamIds`
+ * **Default:** All Teams
+ * This parameter allows filtering on Teams. Single or multiple Team IDs are accepted. Team IDs can be obtained using the search team method.
 
-Default: All Teams
-
-This parameter allows filtering on Teams. Single or multiple Team IDs are accepted. Team IDs can be obtained using the search team method. 
+    ```bash
+    denimgroup$ java -jar tfcli.jar --search teamIds=1,2,3,4,5
+    ```
 
 ## Application
 
-`applicationIds=1,2,3,4,5`
+ * `applicationIds`
+ * **Default:** All Applications
+ * This parameter allows filtering on Applications. Single or multiple Application IDs are accepted. Application IDs can be obtained using the search application method.
 
-Default: All Applications
-
-This parameter allows filtering on Applications. Single or multiple Application IDs are accepted. Application IDs can be obtained using the search application method.
+    ```bash
+    denimgroup$ java -jar tfcli.jar --search applicationIds=1,2,3,4,5
+    ```
 
 ## Scanner Type
 
-`scannerNames=Arachni,IBM Rational Appscan`
+ * `scannerNames`
+ * **Default:** All Scanner Types
+ * This parameter allows filtering on Scanner Types. Single or multiple scanner names are accepted. This parameter accepts spaces, so `tfcli.jar -search scannerNames=Fortify 360, IBM Rational Appscan applicationIds=1,3` will parse correctly. The scanner name that ThreadFix accepts can be found using the ThreadFix web UI.
 
-Default: All Scanner Types
-
-This parameter allows filtering on Scanner Types. Single or multiple scanner names are accepted. This parameter accepts spaces, so `tfcli.jar -search scannerNames=Fortify 360, IBM Rational Appscan applicationIds=1,3` will parse correctly. The scanner name that ThreadFix accepts can be found using the ThreadFix web UI. 
+    ```bash
+    denimgroup$ java -jar tfcli.jar --search scannerNames=Arachni,IBM Rational Appscan
+    ``` 
 
 ## Severity
 
-`genericSeverityValues=2,4,5`
+ * `genericSeverityValues`
+ * **Default:** All Severities
+ * This parameter allows filtering based on the generic severity assigned to the Vulnerability. Single or multiple severity integer values are accepted. Integer values for the severities are as follows:
+   * 1 = Info
+   * 2 = Low
+   * 3 = Medium
+   * 4 = High
+   * 5 = Critical
 
-Default: All Severities
 
-This parameter allows filtering based on the generic severity assigned to the Vulnerability. Single or multiple severity integer values are accepted. Integer values for the severities are as follows:
-
-1 = Info
-2 = Low
-3 = Medium
-4 = High
-5 = Critical
+    ```bash
+    denimgroup$ java -jar tfcli.jar --search genericSeverityValues=2,4,5
+    ```
 
 ## Number of Results
 
-`numberVulnerabilities=245`
+ * `numberVulnerabilities`
+ * This parameter controls the number of results returned by the search.
 
-Default: 10
-
-This parameter controls the number of results returned by the search.
+    ```bash
+    denimgroup$ java -jar tfcli.jar --search numberVulnerabilities=245
+    ```
 
 ## Parameter
 
-`parameter=username`
+ * `parameter`
+ * **Default:** any parameter
+ * This parameter will filter on parameters. Submitting `parameter=name` will match vulnerabilities with the parameter `username` or the parameter `firstName`.
 
-Default: any parameter
-
-This parameter will filter on parameters. Submitting `parameter=name` will match vulnerabilities with the parameter `username` or the parameter `firstName`.
+    ```bash
+    denimgroup$ java -jar tfcli.jar --search parameter=username
+    ```
 
 ## Path
 
-`path=login.jsp`
+ * `path`
+ * **Default:** any path
+ * This parameter will filter on path. Submitting `path=login.jsp` will match vulnerabilities with the path `/login.jsp` or the parameter `/demosite/login.jsp`.
 
-Default: any path
-
-This parameter will filter on path. Submitting `path=login.jsp` will match vulnerabilities with the path `/login.jsp` or the parameter `/demosite/login.jsp`.
+    ```bash
+    denimgroup$ java -jar tfcli.jar --search path=login.jsp
+    ```
 
 ## Start Date
 
-`startDate=13-May-2009`
+ * `startDate`
+ * **Default:** any date
+ * This parameter limits results to those whose first appearance was after the specified date. The value currently must match the pattern given above.
 
-Default: any date
-
-This parameter limits results to those whose first appearance was after the specified date. The value currently must match the pattern given above.
+    ```bash
+    denimgroup$ java -jar tfcli.jar --search startDate=13-May-2009
+    ```
 
 ## End Date
 
-`endDate=13-May-2009`
+ * `endDate`
+ * **Default:** any date
+ * This parameter limits results to those whose first appearance was before the specified date. The value currently must match the pattern given above.
 
-Default: any date
-
-This parameter limits results to those whose first appearance was before the specified date. The value currently must match the pattern given above.
+    ```bash
+    denimgroup$ java -jar tfcli.jar --search endDate=13-May-2009
+    ```
 
 ## Vulnerability status
 
-`showOpen=true`
-`showClosed=true`
-`showFalsePositive=true`
-`showHidden=true`
+ * `showOpen`
+ * `showClosed=true`
+ * `showFalsePositive=true`
+ * `showHidden=true`
+ * **Default:** showOpen is true, the others are false.
+ * All four states can be toggled on and off. Specifying `showClosed=true showHidden=true` will show you only hidden and closed vulnerabilities.
 
-Default: showOpen is true, the others are false.
-
-All four states can be toggled on and off. Specifying `showClosed=true showHidden=true` will show you only hidden and closed vulnerabilities.
+    ```bash
+    denimgroup$ java -jar tfcli.jar --search showClosed=true showHidden=true
+    ```
 
 ## Number Merged
 
-`numberMerged=3`
+ * `numberMerged`
+ * **Default:** No restriction on number merged
+ * This method limits the results to only merged vulnerabilities. These are vulnerabilities with multiple scan findings.  The number is a lower bound, so `numberMerged=4` shows only vulnerabilities with four or more merged results.
 
-Default: No restriction on number merged
-
-This method limits the results to only merged vulnerabilities. These are vulnerabilities with multiple scan findings.  The number is a lower bound, so `numberMerged=4` shows only vulnerabilities with four or more merged results.
+    ```bash
+    denimgroup$ java -jar tfcli.jar --search numberMerged=3
+    ```
 
 ## Returned Vulnerability Format
 
