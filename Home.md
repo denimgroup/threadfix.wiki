@@ -43,11 +43,11 @@ Please use the below links to find out more information about ThreadFix, get ste
    * **Interfacing**
      * [ThreadFix REST Interface](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface)
      * [Command Line Interface](https://github.com/denimgroup/threadfix/wiki/Command-Line-Interface)
-   * **Customize**
+   * **Plugin Development**
      * [ThreadFix Event Model](https://github.com/denimgroup/threadfix/wiki/ThreadFix-Event-Model)
-     * [Build a Custom Report](https://github.com/denimgroup/threadfix/wiki/Report-Plugins)
-     * [Modifying ThreadFix Scanner Support](https://github.com/denimgroup/threadfix/wiki/Modifying-ThreadFix-Scanner-Support)
-     * [Creating Custom Scanner Integrations](https://github.com/denimgroup/threadfix/wiki/Creating-Custom-Scanner-Integration)
+     * [Report Plugin Developemt](https://github.com/denimgroup/threadfix/wiki/Report-Plugin-Developemt)
+     * [Scanner Plugin Development](https://github.com/denimgroup/threadfix/wiki/Scanner-Plugin-Development)
+     * [Remote Provider Plugin Development](https://github.com/denimgroup/threadfix/wiki/Remote-Provider-Plugin-Development)
      * [Custom Defect Tracker Guide](https://github.com/denimgroup/threadfix/wiki/Custom-Defect-Tracker-Guide)
 
 #### Supported Tools
