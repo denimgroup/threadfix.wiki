@@ -1,9 +1,9 @@
-This page details how to manually map unmapped vulnerabilities in ThreadFix.
+This page details how to manually map unmapped Findings in ThreadFix.
 ----------------------------------
 
 # Introduction
 
-Occasionally, you will upload a scan into ThreadFix and find that no vulnerabilities show up. Now, how can this be so when you know your scan file had vulnerabilities listed in it. It's because none of those vulnerabilities were able to be mapped to a CWE ID. In this scenario, you'll notice that you have a few items under the 'Unmapped Findings' tab on the Application detail page.
+Occasionally, you will upload a scan into ThreadFix and find that no Findings seem to have been uploaded into the system. Now, how can this be so when you know your scan file had vulnerabilities listed in it? It's because none of those vulnerabilities were able to be mapped to a CWE ID. In this scenario, you'll notice that you have a few items under the 'Unmapped Findings' tab on the Application detail page.
 
 ![man_mapping_vuln_1.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/man_mapping_vulns/man_mapping_vuln_1.png)
 
