@@ -20,9 +20,9 @@ Create a new user, specifically for ThreadFix, in MySQL. To create a new user ru
 * `GRANT ALL PRIVILIGES ON threadfix.* TO '<username>'@'%' IDENTIFIED BY '<password>';`  
 * `FLUSH PRIVILIGES;`  
 
-Replace 'username' and 'password' with your desired credentials.  
+Replace '`username`' and '`password`' with your desired credentials.  
 
-More information on creating users in MySQL can be found here: [Adding Users ](http://dev.mysql.com/doc/refman/4.1/en/adding-users.html) 
+More information on creating users in MySQL can be found here: [Adding Users](http://dev.mysql.com/doc/refman/4.1/en/adding-users.html) 
 
 #### Update MySQL Character Set
 MySQL does not, by default, support the full Unicode character set. ThreadFix requires the MySQL character set to updated to utf8mb4. Set by step instructions on that process can be found [here](https://mathiasbynens.be/notes/mysql-utf8mb4). 
@@ -31,7 +31,7 @@ MySQL does not, by default, support the full Unicode character set. ThreadFix re
 
 First, if ThreadFix doesn't have a folder in tomcat/webapps, unzip the threadfix.war file to a folder named threadfix. Starting the server will unzip the WAR automatically.
 
-* Navigate to tomcat/webapps/threadfix/WEB-INF/classes.  
+* Navigate to `tomcat/webapps/threadfix/WEB-INF/classes`  
 * Create a backup of the current properties file. `cp jdbc.properties jdbc.properties.bak`  
 * Copy the MySQL properties over the HSQL properties file. `cp jdbc.properties.mysql jdbc.properties`  
 * *Fields that need to be changed:*  
