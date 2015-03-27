@@ -72,9 +72,9 @@ If tomcat is not currently running use the command:
 Wait for ThreadFix to start completely.  
 * `INFO: Server startup in X ms` will be your indicator  
 
-Now that ThreadFix is started open your web browser and navigate to http://localhost:8080/threadfix  
+Now that ThreadFix is started open your web browser and navigate to [`http://localhost:8080/threadfix`](http://localhost:8080/threadfix)  
 
 The ThreadFix login page will appear.  
-* Username: user  
-* Password: password  
+* Username: `user`  
+* Password: `password`  
 **Change default login credentials as soon as possible**
