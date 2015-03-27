@@ -61,6 +61,7 @@ Please use the below links to find out more information about ThreadFix, get ste
 
 #### Vulnerability Management
  * [Vulnerability Merging](https://github.com/denimgroup/threadfix/wiki/Vulnerability-Merging)
+ * [Manually Mapping Vulnerabilities](https://github.com/denimgroup/threadfix/wiki/Manually-Mapping-Vulnerabilities)
  * Hybrid Analysis Mapping (HAM)
    * [Hybrid Analysis Mapping (HAM) Configuration](https://github.com/denimgroup/threadfix/wiki/Hybrid-Analysis-Mapping-Configuration)
    * [HAM Merging Process Explained](https://github.com/denimgroup/threadfix/wiki/HAM-Merging-Process-Explained)
