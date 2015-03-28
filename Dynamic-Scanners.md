@@ -22,7 +22,7 @@ See also: [Static Scanners](https://github.com/denimgroup/threadfix/wiki/Static-
 | [IBM AppScan Enterprise](#ibm-rational-appscan-enterprise) | 8.7 | | |    ✔    |                  |
 | [Netsparker](#mavituna-security-netsparker) | 3.5        |    |      |    ✔    |                  |
 | NTO Spider                      | 6.2     |                   |      |    ✔    |                  |
-| [OWASP ZAProxy](#owasp-zed-attack-proxy)  | 1.3.2        |    |      |    ✔    |                  |
+| [OWASP ZAProxy](#owasp-zed-attack-proxy)  | 2.3.1        |    |      |    ✔    |                  |
 | Sonatype                        | SaaS    |                   |      |    ✔    |                  |
 | [Skipfish](#skipfish)           | 2.08    |                   |      |    ✔    |                  |
 | [Nessus](#tenable-nessus)       | 4.4     |                   |      |    ✔    |                  |
