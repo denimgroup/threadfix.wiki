@@ -16,7 +16,7 @@ See also: [Dynamic Scanners](Dynamic-Scanners), [Remote Providers](Remote-Provid
 | Checkmarx                   | 7.8      |                   |       |    ✔    |                  |
 | [Clang](#clang)             | 3.5      |                   |   ✔   |         |                  |
 | [Cppcheck](#cppcheck)       | 1.67     |                   |   ✔   |         |                  |
-| Dependency Check            |          |                   |   ✔   |         |                  |
+| Dependency Check            | 1.29     |                   |   ✔   |         |                  |
 | [FindBugs](#findbugs)       | 3.0.1    |                   |       |    ✔    |                  |
 | [HP Fortify](#hp-fortify)   | 4.0      |                   |       |    ✔    |                  |
 | [IBM Security AppScan Source](#ibm-rational-appscan-source-edition) | 8.6  |  |  | ✔ |          |
