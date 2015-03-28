@@ -4,7 +4,7 @@ This is a walkthrough on how to implement your own WAF plugin for ThreadFix.
 
 ### Setup
 
-There are a few things you need to do before you can start to write or edit scanner support.
+There are a few things you need to do before you can start to write or edit WAF support.
 
 * Set up a development environment as described [here](https://github.com/denimgroup/threadfix/wiki/Development-Environment-Setup). 
 * Set up a Team with an Application with at least one scan file uploaded containing vulnerabilities. If you're not sure about how to do that, check out our [getting started guide](https://github.com/denimgroup/threadfix/wiki/Getting-Started#demo).
