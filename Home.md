@@ -48,7 +48,7 @@ Please use the below links to find out more information about ThreadFix, get ste
      * [Report Plugin Developemt](https://github.com/denimgroup/threadfix/wiki/Report-Plugin-Developemt)
      * [Scanner Plugin Development](https://github.com/denimgroup/threadfix/wiki/Scanner-Plugin-Development)
      * [Remote Provider Plugin Development](https://github.com/denimgroup/threadfix/wiki/Remote-Provider-Plugin-Development)
-     * [Custom Defect Tracker Guide](https://github.com/denimgroup/threadfix/wiki/Custom-Defect-Tracker-Guide)
+     * [Defect Tracker Plugin Development](https://github.com/denimgroup/threadfix/wiki/Defect-Tracker-Plugin-Development)
 
 #### Supported Tools
  * [Remote Providers](https://github.com/denimgroup/threadfix/wiki/Remote-Providers)
