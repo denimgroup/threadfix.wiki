@@ -26,6 +26,32 @@ When implementing your WAF plugin, remember to rename these files to match the n
 
 Found in `com/denimgroup/threadfix/service/waf/`
 
+This class is a RealTimeProtectionGenerator subclass. This is the file that will handle generating WAF rules for your usage.
+
+#### `getSupportedVulnerabilityTypes()`
+Returns the vulnerability types that your WAF would be able to generate rules for.
+
+#### `getVulnerabilitiesWithParameters()`
+Returns the vulnerability types that normally deal with input paramters that your WAF would be able to generate rules for.
+
+#### `generateRuleWithParameter()`
+Uses the `getVulnerabilitiesWithParameters()` method to determine which vulnerabilities to creates a rules for and returns those rules. Normally occurs in `POST` requests.
+
+#### `getVulnerabilitiesWithPayloadInUrl()`
+Returns the vulnerability types that normally deal with payloads in the url that your WAF would be able to generate rules for. Normally occurs in `GET` requests.
+
+#### `generateRuleWithPayloadInUrl()`
+Uses the `getVulnerabilitiesWithPayloadInUrl()` method to determine which vulnerabilities to create a rule for and returns those rules.
+
+#### `getVulnerabilitiesAtExactUrl()`
+Returns the vulnerability types that normally deal with blocking all requests to a specific url that your WAF would be able to generate rules for.
+
+#### `generateRuleForExactUrl()`
+Uses the `getVulnerabilitiesAtExactUrl()` method to determine which vulnerabilities to create a rule for and returns those rules.
+
+#### `makeRule()`
+Develop your own WAF rules based on specific vulnerabilities in your Application.  
+
 ### `SampleImporterUpdater.java`
 
 Found in `com/denimgroup/threadfix/importer/update/impl/`
