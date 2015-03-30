@@ -25,11 +25,11 @@ See also: [Static Scanners](https://github.com/denimgroup/threadfix/wiki/Static-
 | [OWASP ZAProxy](#owasp-zed-attack-proxy)  | 2.3.1        |    |      |    ✔    |                  |
 | Sonatype                        | SaaS    |                   |      |    ✔    |                  |
 | [Skipfish](#skipfish)           | 2.08    |                   |      |    ✔    |                  |
-| [Nessus](#tenable-nessus)       | 4.4     |                   |      |    ✔    |                  |
+| [Nessus](#tenable-nessus)       | 6.2.1   |                   |      |    ✔    |                  |
 | [Qualys WAS](#qualys-was)       | SaaS    |                   |      |    ✔    |                  |
 | [Veracode](#veracode)           | SaaS    |                   |      |    ✔    |                  |
 | [WhiteHat Sentinel](#whitehat-sentinel) | SaaS    |           |      |    ✔    |                  |
-| [w3af](#w3af)                   | 1.4     |                   |      |    ✔    |                  |
+| [w3af](#w3af)                   | 1.6.0.5 |                   |      |    ✔    |                  |
 
 # Scanners 
 
