@@ -93,7 +93,7 @@ Choose the scanner type
 
 #Settings
 
-In addition to the properties set during configuration, the `scanagent.properties` file contains additional fields that can be set by manually editing the file.
+In addition to the properties set during configuration, there are other fields in `scanagent.properties` that can be modified by manually editing the file.
 
 ### Additional Scan Agent Properties
   * `scanagent.pollInterval`: time in seconds to wait between polling for new tasks
