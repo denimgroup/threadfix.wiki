@@ -68,6 +68,7 @@ Please use the below links to find out more information about ThreadFix, get ste
    * [HAM Merging Process Explained](https://github.com/denimgroup/threadfix/wiki/HAM-Merging-Process-Explained)
    * [Writing HAM Integrations](https://github.com/denimgroup/threadfix/wiki/Writing-HAM-Integration)
  * [Analytics & Reports](https://github.com/denimgroup/threadfix/wiki/Analytics-&-Reports)
+ * [Web Application Firewall (WAF)](https://github.com/denimgroup/threadfix/wiki/WAF-guide)
 
 #### Getting Involved
  * [Development Community](https://github.com/denimgroup/threadfix/wiki/ThreadFix-Development-Community)
