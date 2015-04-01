@@ -67,6 +67,7 @@ Please use the below links to find out more information about ThreadFix, get ste
    * [Hybrid Analysis Mapping (HAM) Configuration](https://github.com/denimgroup/threadfix/wiki/Hybrid-Analysis-Mapping-Configuration)
    * [HAM Merging Process Explained](https://github.com/denimgroup/threadfix/wiki/HAM-Merging-Process-Explained)
    * [Writing HAM Integrations](https://github.com/denimgroup/threadfix/wiki/Writing-HAM-Integration)
+ * [Analytics & Reports](https://github.com/denimgroup/threadfix/wiki/Analytics-&-Reports)
 
 #### Getting Involved
  * [Development Community](https://github.com/denimgroup/threadfix/wiki/ThreadFix-Development-Community)
