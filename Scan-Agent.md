@@ -41,6 +41,8 @@ _Note: All three components must be in the same directory for the scan agent to 
  * ThreadFix API Key can be generated in ThreadFix.
  * "Input working directory" refers to the directory that the scans will be written to.
 
+This process will udpate the 'scanagent.properties' file in your working directory to included the entered configuration information. If the file does not exist, it will be generated. There are additional properties which can be set or altered. For further information, consult the comments in the 'scanagent.properties' file, or see the bottom of this page under 'Settings'.
+
 ## Configure Scanners
 
 ### Creating `.scanagtcfg` file
