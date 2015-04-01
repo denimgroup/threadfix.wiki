@@ -7,7 +7,7 @@
 * Download and install the latest JDK for Windows x64. [here] (www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html)  
 * Update your path and create a new JAVA_HOME environment variable.  
 
-### Instal Tomcat 7  
+### Install Tomcat 7  
 * Download and run the Tomcat 7 Windows Service Installer located [here](supergsego.com/apache/tomcat/tomcat-7/v7.0.57/bin/apache-tomcat-7.0.57.exe).  
 
 **Register Tomcat to run as a service.**
@@ -26,7 +26,9 @@ You can verify that Tomcat is running as a service by opening your Services Wind
 * Run the 'Monitor Tomcat' application that was installed with Tomcat.  
 * Right click on the feather and cog icon that appears in your taskbar and select 'configure'.  
 * Click on the 'Java' tab and make sure that the Java Classpath matches the location of where you have previously installed Java 7.  
-* In this tab you can change your memory options for Tomcat. We recommend a minimum of 4GB (4096MB).  
+* In this tab you can change your memory options for Tomcat. We recommend a minimum of 4GB (4096MB).
+* If you wish to designate a scratch folder for storing temporary files during scan upload, you may add "`-Dthreadfix.scratchFolder=<Path/to/Scratch/Folder>`".  Alternatively, you may add the following line to the catalina.bat file (located in the "bin" folder of your Tomcat installation) after the line that says "setlocal" near the beginning of the script: 
+`set "CATALINA_OPTS=%CATALINA_OPTS% -Dthreadfix.scratchFolder=<Path/to/Scratch/Folder>"`
 
 ### Install MySQL(optional)  
 * Download and install the latest version of MySQL.  
