@@ -30,7 +30,7 @@ The icons indicated in the picture will allow you to (from left to right) view c
 
 Clicking 'View More' will bring you to a Vulnerability Details page that gives you options for editing your manual finding, adding comments to it, or attaching supporting files.  This page also provides a good overview of the finding and its associated vulnerability type.
 
-![](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/manual_findings/findingoptions.PNG)
+![](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/manual_findings/findingoptions.png)
 
 The 'View Finding' link will bring you to a page with information specifically about your manual finding.
 
