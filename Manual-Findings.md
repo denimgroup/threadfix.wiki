@@ -4,7 +4,7 @@ Importing vulnerabilities from scanner files is quick and convenient, but Thread
 
 The first thing you will want to do is navigate to your application's detail page.  Click 'Teams', then your application's name.  Once on the application detail page, click the 'Action' dropdown next to your application's name and select 'Add Manual Finding'.  Here, you choose whether your manual finding is 'Static' or 'Dynamic' and fill out the appropriate fields.
 
-![](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/manual_findings/nav.PNG)
+![](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/manual_findings/nav.png)
 
 Here is what adding a 'Dynamic' finding looks like:
 
@@ -18,7 +18,7 @@ The 'CWE' is the vulnerability category that best represents the threat that you
 
 Click the 'Submit Finding' button.  You will see a success message stating that a manual finding has been added to the application.
 
-https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/manual_findings/createsuccess.PNG
+![](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/manual_findings/createsuccess.PNG)
 
 #Viewing Manual Findings
 
@@ -38,4 +38,4 @@ The 'View Finding' link will bring you to a page with information specifically a
 
 Additionally, any manual findings that you add to an application on a given day will also be collected under the 'Scans' tab on your application's detail page as a manual scan.
 
-![](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/manual_findings/manualscan.PNG)
+![](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/manual_findings/manualscan.png)
