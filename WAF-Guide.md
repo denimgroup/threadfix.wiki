@@ -20,9 +20,13 @@ Click the 'Create WAF' button and then input a name for your WAF and select the 
 
 ##### Attaching WAF to Application
 
-Navigate to the application detail page for the application which you wish to generate WAF rules for. Click 'Action' -> 'Edit/Delete' -> 'Set WAF'. Select the WAF you have created in the previous step or create a WAF if you wish to. Save your changes. 
+Navigate to the application detail page for the application which you wish to generate WAF rules for. Click 'Action' -> 'Edit/Delete' -> 'Set WAF'.
 
-![](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/waf_guide/attach-waf.png) ![](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/waf_guide/select-waf.png)
+![](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/waf_guide/attach-waf.png) 
+
+ Select the WAF you have created in the previous step or create a WAF if you wish to. Save your changes. 
+
+![](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/waf_guide/select-waf.png)
 
 ##### Generating WAF Rules
 
