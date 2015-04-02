@@ -79,7 +79,7 @@ Allows user to create or edit filters for sorting vulnerabilities.
 
 ## Submit Defects
 
-Allows user to submit bugs to the defect tracker assigned to an application.  User must have "Manage Applications" permission to assign a defect tracker to an applicaiton.
+Allows user to submit bugs to the defect tracker assigned to an application.  User must have "Manage Applications" permission to assign a defect tracker to an application.
 
 ## Upload Scans
 

@@ -49,6 +49,7 @@ Please use the below links to find out more information about ThreadFix, get ste
      * [Scanner Plugin Development](https://github.com/denimgroup/threadfix/wiki/Scanner-Plugin-Development)
      * [Remote Provider Plugin Development](https://github.com/denimgroup/threadfix/wiki/Remote-Provider-Plugin-Development)
      * [Defect Tracker Plugin Development](https://github.com/denimgroup/threadfix/wiki/Defect-Tracker-Plugin-Development)
+     * [WAF Plugin Development](https://github.com/denimgroup/threadfix/wiki/WAF-Plugin-Development)
 
 #### Supported Tools
  * [Remote Providers](https://github.com/denimgroup/threadfix/wiki/Remote-Providers)
@@ -66,6 +67,8 @@ Please use the below links to find out more information about ThreadFix, get ste
    * [Hybrid Analysis Mapping (HAM) Configuration](https://github.com/denimgroup/threadfix/wiki/Hybrid-Analysis-Mapping-Configuration)
    * [HAM Merging Process Explained](https://github.com/denimgroup/threadfix/wiki/HAM-Merging-Process-Explained)
    * [Writing HAM Integrations](https://github.com/denimgroup/threadfix/wiki/Writing-HAM-Integration)
+ * [Analytics & Reports](https://github.com/denimgroup/threadfix/wiki/Analytics-&-Reports)
+ * [Web Application Firewall (WAF)](https://github.com/denimgroup/threadfix/wiki/WAF-guide)
 
 #### Getting Involved
  * [Development Community](https://github.com/denimgroup/threadfix/wiki/ThreadFix-Development-Community)
