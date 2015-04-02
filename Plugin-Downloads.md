@@ -1,9 +1,7 @@
-Below you will find the latest versions of the ThreadFix plugins. These plugins work ONLY with the ThreadFix 2.0 Official Community Edition. If you are currently running an earlier version you will need to [**download the ThreadFix 2.0 Official here**] (http://www.threadfix.org/download/)  
+As of [ThreadFix 2.2](http://www.threadfix.org/download/), we've started hosting all plugin downloads in the ThreadFix application itself. You can find them all on the Tools page.
 
-| Plugin  | Details | Uploaded       | Size | Compatible Version | 
-| :-------------: |:-------------: |:-------------:| -----------------:| ----:|
-| [Burp Suite Plugin] (http://9fd265fea8850ee0d292-a3bc3263c21b6ad6db6861002c3d99c8.r64.cf1.rackcdn.com/ThreadFix-BurpPlugin-2.0FINAL.zip)      | [Wiki] (/Burp-Plugin) |  Feb 25th              |    5.9MB               | ThreadFix 2.0 Official     |
-| [Endpoint CLI] (http://9fd265fea8850ee0d292-a3bc3263c21b6ad6db6861002c3d99c8.r64.cf1.rackcdn.com/ThreadFix-EndpointCLI-2.0FINAL.zip)      | [Wiki] (/Endpoint-CLI) | Feb 25th             |    5.5MB               | ThreadFix 2.0 Official     |
-| [IntelliJ IDEA Plugin] (http://9fd265fea8850ee0d292-a3bc3263c21b6ad6db6861002c3d99c8.r64.cf1.rackcdn.com/ThreadFix-IntelliJPlugin-2.0FINAL.zip)      | [Wiki] (/IntelliJ-IDEA-Plugin) | Feb 25th              |    5.9MB               | ThreadFix 2.0 Official     |
-| [Eclipse Plugin] (http://9fd265fea8850ee0d292-a3bc3263c21b6ad6db6861002c3d99c8.r64.cf1.rackcdn.com/ThreadFix-EclipsePlugin-2.0FINAL.zip) | [Wiki] (/Eclipse-IDE-Plugin) | Feb 25th              |   6.7MB                | ThreadFix 2.0 Official  |
-| [Zap Plugin] (http://9fd265fea8850ee0d292-a3bc3263c21b6ad6db6861002c3d99c8.r64.cf1.rackcdn.com/ThreadFix-ZapPlugin-2.0FINAL.zip)      | [Wiki] (/Zap-Plugin) | Feb 25th              |    5.7MB               | ThreadFix 2.0 Official      |
+  1. To get there, click on the white configuration cog in the rightmost section of the header and click "Download Tools."
+     ![plugin_downloads_01.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/plugin_downloads/plugin_downloads_01.png)
+
+  2. Here's the tools page:
+     ![plugin_downloads_02.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/plugin_downloads/plugin_downloads_02.png)
