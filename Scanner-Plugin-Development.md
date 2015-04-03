@@ -46,7 +46,7 @@ This is a Spring annotation that details the metadata for the scanner. It has se
   	  An array of JSON properties. Default is `{}`.
   * `startingXMLTags`:
       An array detailing the scan result's startingXMLTags. Default is `{}`.
-  * `startingXMLTagSets`: 
+  * `startingXMLTagSets`: A set of arrays detailing the scan result's possible startingXMLTags. Default is `{}`.
   * `zipItems`:
       An array of the zip items if the scan result format is `ZIP`. Default is `{}`. 
 
