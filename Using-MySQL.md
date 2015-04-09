@@ -16,9 +16,9 @@ Create a new user, specifically for ThreadFix, in MySQL. To create a new user ru
 * `CREATE DATABASE threadfix CHARACTER SET = utf8mb4 COLLATE = utf8mb4_unicode_ci;`
 * `CREATE USER '<username>'@'localhost' IDENTIFIED BY '<password>';`  
 * `CREATE USER '<username>'@'%' IDENTIFIED BY '<password>';`  
-* `GRANT ALL PRIVILIGES ON threadfix.* TO '<username>'@'localhost' IDENTIFIED BY '<password>';`  
-* `GRANT ALL PRIVILIGES ON threadfix.* TO '<username>'@'%' IDENTIFIED BY '<password>';`  
-* `FLUSH PRIVILIGES;`  
+* `GRANT ALL PRIVILEGES ON threadfix.* TO '<username>'@'localhost' IDENTIFIED BY '<password>';`  
+* `GRANT ALL PRIVILEGES ON threadfix.* TO '<username>'@'%' IDENTIFIED BY '<password>';`  
+* `FLUSH PRIVILEGES;`  
 
 Replace '`username`' and '`password`' with your desired credentials.  
 
