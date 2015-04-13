@@ -9,16 +9,16 @@ To switch ThreadFix to use MySQL instead of HSQL, you'll need to have a couple t
 
 Once you have these things, you can start with the instructions in the next section.
 
-These instructions refer to the latest ThreadFix Community zip package, although they should be easy to adapt for other environments.
+These instructions refer to the latest ThreadFix Community zip package, although they should be easy to adapt for other environments.  Note:  For 4-byte Unicode support, MySQL must be at least version 5.5.3 or later.
 
 # MySQL Configuration  
 Create a new user, specifically for ThreadFix, in MySQL. To create a new user run the following commands:  
-* `CREATE DATABASE threadfix;`
+* `CREATE DATABASE threadfix CHARACTER SET = utf8mb4 COLLATE = utf8mb4_unicode_ci;`
 * `CREATE USER '<username>'@'localhost' IDENTIFIED BY '<password>';`  
 * `CREATE USER '<username>'@'%' IDENTIFIED BY '<password>';`  
-* `GRANT ALL PRIVILIGES ON threadfix.* TO '<username>'@'localhost' IDENTIFIED BY '<password>';`  
-* `GRANT ALL PRIVILIGES ON threadfix.* TO '<username>'@'%' IDENTIFIED BY '<password>';`  
-* `FLUSH PRIVILIGES;`  
+* `GRANT ALL PRIVILEGES ON threadfix.* TO '<username>'@'localhost' IDENTIFIED BY '<password>';`  
+* `GRANT ALL PRIVILEGES ON threadfix.* TO '<username>'@'%' IDENTIFIED BY '<password>';`  
+* `FLUSH PRIVILEGES;`  
 
 Replace '`username`' and '`password`' with your desired credentials.  
 
@@ -26,6 +26,8 @@ More information on creating users in MySQL can be found here: [Adding Users](ht
 
 #### Update MySQL Character Set
 MySQL does not, by default, support the full Unicode character set. ThreadFix requires the MySQL character set to updated to utf8mb4. Set by step instructions on that process can be found [here](https://mathiasbynens.be/notes/mysql-utf8mb4). 
+
+Note: If you used the CREATE DATABASE command above then the character set will already be set to utf8mb4 already so an update will not be necessary.
 
 # ThreadFix Configuration 
 
