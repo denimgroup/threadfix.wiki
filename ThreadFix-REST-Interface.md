@@ -698,17 +698,13 @@ By Name:
 | `longDescription` | `String` | yes      | General description of the issue.                               |
 | `severity`        | `Integer`| yes      | How severe the issue is.                                        |
 | `nativeId`        | `String` | no       | Specific identifier for vulnerability.                          |
-| `parameter`       | `String` | yes*     | Request parameter for vulnerability.                            |
-| `filePath`        | `String` | yes      | (Static only)Location of source file.                           |
-| `column`          | `Integer`| yes      | (Static only)Column number for finding vulnerability source.    |
-| `lineText`        | `String` | yes      | (Static only)Specific line text to finding vulnerability.       |
+| `parameter`       | `String` | no       | Request parameter for vulnerability.                            |
+| `filePath`        | `String` | no       | (Static only)Location of source file.                           |
+| `column`          | `Integer`| no       | (Static only)Column number for finding vulnerability source.    |
+| `lineText`        | `String` | no       | (Static only)Specific line text to finding vulnerability.       |
 | `lineNumber`      | `Integer`| no       | (Static only)Specific source line number to find vulnerability. |
-| `fullUrl`         | `String` | yes*     | (Dynamic only)Absolute URL to the page with the vulnerability.  |
-| `path`            | `String` | yes      | (Dynamic only)Relative path to vulnerability page.              |
-
-*`parameter` is required for dynamic findings if you do not provide `fullUrl`.
-`fullUrl` is required for static findings, and for dynamic findings with no provided `parameter`.
-
+| `fullUrl`         | `String` | no       | (Dynamic only)Absolute URL to the page with the vulnerability.  |
+| `path`            | `String` | no       | (Dynamic only)Relative path to vulnerability page.              |
 
 ##### Sample Call
 
@@ -721,6 +717,16 @@ Dynamic Finding
 ```bash
 curl --insecure -H 'Accept: application/json' -X POST --data 'isStatic=false&vulnType=Location&longDescription=This%20should%20be%20addressed.&severity=3&nativeId=24&parameter=store&fullUrl=www.samplewebsite.com%2Fstore%2F3&path=%2Fstore%2F3' http://localhost:8080/threadfix/rest/applications/1/addFinding?apiKey={apiKey}
 ```
+
+#### Responses 
+##### Success
+  * [Submitting Static Finding](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#success-13)
+  * [Submitting Static Finding](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#success-14)
+
+##### Possible Failures
+  * [Description Param Missing](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#description-param-missing)
+  * [Vulnerability Type Param Missing](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#vulntype-param-missing)
+
 ### Vulnerability Search
 
 #### `/rest/vulnerabilities`
