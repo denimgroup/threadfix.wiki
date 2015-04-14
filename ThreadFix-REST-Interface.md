@@ -720,6 +720,7 @@ curl --insecure -H 'Accept: application/json' -X POST --data isStatic=true&vulnT
 Dynamic Finding
 ```bash
 curl --insecure -H 'Accept: application/json' -X POST --data 'isStatic=false&vulnType=Location&longDescription=This%20should%20be%20addressed.&severity=3&nativeId=24&parameter=store&fullUrl=www.samplewebsite.com%2Fstore%2F3&path=%2Fstore%2F3' http://localhost:8080/threadfix/rest/applications/1/addFinding?apiKey={apiKey}
+```
 ### Vulnerability Search
 
 #### `/rest/vulnerabilities`
