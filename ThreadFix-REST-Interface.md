@@ -671,6 +671,55 @@ By Name:
   * [API Auth Error](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#api-auth-error)
   * [Restricted API Call Error](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#restricted-api-call-error)
 
+### Add Manual Finding
+
+#### `/rest/applications/{appId}/addFinding`
+
+| Descriptor         | Value                                                        |
+|:-------------------|:-------------------------------------------------------------|
+| HTTP Method        | `POST`                                                       |
+| Description        | Creates a manual finding with given properties.              |
+| Restricted         | True                                                         |
+
+
+##### Request Header Parameters
+
+| Parameter | Value    | Required | Description                                        |
+|:----------|:---------|:---------|:---------------------------------------------------|
+| `Accept`  | `String` | yes      | A value of `application/json` must be provided.    |
+
+
+##### Request `POST` Data Parameters
+
+| Parameter         | Value    | Required | Description                                                     |
+|:------------------|:---------|:---------|:----------------------------------------------------------------|
+| `isStatic`        | `Boolean`| yes      | Whether the finding is static or manual.                        |
+| `vulnType`        | `String` | yes      | Name of CWE vulnerability.                                      |
+| `longDescription` | `String` | yes      | General description of the issue.                               |
+| `severity`        | `Integer`| yes      | How severe the issue is.                                        |
+| `nativeId`        | `String` | no       | Specific identifier for vulnerability.                          |
+| `parameter`       | `String` | yes*     | Request parameter for vulnerability.                            |
+| `filePath`        | `String` | yes      | (Static only)Location of source file.                           |
+| `column`          | `Integer`| yes      | (Static only)Column number for finding vulnerability source.    |
+| `lineText`        | `String` | yes      | (Static only)Specific line text to finding vulnerability.       |
+| `lineNumber`      | `Integer`| no       | (Static only)Specific source line number to find vulnerability. |
+| `fullUrl`         | `String` | yes*     | (Dynamic only)Absolute URL to the page with the vulnerability.  |
+| `path`            | `String` | yes      | (Dynamic only)Relative path to vulnerability page.              |
+
+*`parameter` is required for dynamic findings if you do not provide `fullUrl`.
+`fullUrl` is required for static findings, and for dynamic findings with no provided `parameter`.
+
+
+##### Sample Call
+
+Static Finding
+```bash
+curl --insecure -H 'Accept: application/json' -X POST --data isStatic=true&vulnType=Location&longDescription=This%20should%20be%20addressed.&severity=3&nativeId=24&parameter=store&filePath=C%3A%5CsampleCode%5Chome&column=2&lineText=findStore()&lineNumber=234' http://localhost:8080/threadfix/rest/applications/1/addFinding?apiKey={apiKey}
+```
+
+Dynamic Finding
+```bash
+curl --insecure -H 'Accept: application/json' -X POST --data 'isStatic=false&vulnType=Location&longDescription=This%20should%20be%20addressed.&severity=3&nativeId=24&parameter=store&fullUrl=www.samplewebsite.com%2Fstore%2F3&path=%2Fstore%2F3' http://localhost:8080/threadfix/rest/applications/1/addFinding?apiKey={apiKey}
 ### Vulnerability Search
 
 #### `/rest/vulnerabilities`
