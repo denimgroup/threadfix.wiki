@@ -621,6 +621,108 @@ Any of the calls that have the ability to write to the ThreadFix database can be
 }
 ```
 
+# Manual Findings
+
+## Add Static Manual Finding
+
+### Success
+
+```json
+{  
+    "message":"",
+    "success":true,
+    "responseCode":-1,
+    "object":{  
+        "id":12,
+        "longDescription":"This should be addressed.",
+        "attackString":null,
+        "attackRequest":null,
+        "attackResponse":null,
+        "nativeId":"24",
+        "displayId":null,
+        "surfaceLocation":{  
+            "id":12,
+            "parameter":"store",
+            "path":null
+        },
+        "sourceFileLocation":null,
+        "dataFlowElements":[  
+            {  
+                "id":9,
+                "sourceFileName":"C:\\sampleCode\\home",
+                "lineNumber":234,
+                "columnNumber":2,
+                "lineText":"findStore()"
+            }
+        ],
+        "calculatedUrlPath":"",
+        "calculatedFilePath":"C:\\sampleCode\\home",
+        "dependency":null,
+        "severity":"Info",
+        "vulnerabilityType":"Location"
+    }
+}
+```
+
+### Possible Failures
+
+#### Description Param Missing
+
+```json
+{  
+    "message":"The longDescription parameter needs to be set to a String between 1 and 2047 characters long.",
+    "success":false,
+    "responseCode":-1,
+    "object":null
+}
+```
+
+## Add Dynamic Manual Finding
+
+### Success
+
+```json
+{
+    "message":"",
+    "success":true,
+    "responseCode":-1,
+    "object":{
+        "id":11,
+        "longDescription":"This should be addressed.",
+        "attackString":null,
+        "attackRequest":null,
+        "attackResponse":null,
+        "nativeId":"24",
+        "displayId":null,
+        "surfaceLocation":{
+            "id":11,
+            "parameter":"store",
+            "path":"/store/3"
+        },
+        "sourceFileLocation":null,
+        "dataFlowElements":null,
+        "calculatedUrlPath":"/store/3",
+        "calculatedFilePath":"",
+        "dependency":null,
+        "severity":"Info",
+        "vulnerabilityType":"Location"
+    }
+}
+```
+
+### Possible Failures
+
+#### VulnType Param Missing
+
+```json
+{  
+    "message":"The vulnType parameter needs to be set to a valid CWE vulnerability name.",
+    "success":false,
+    "responseCode":-1,
+    "object":null
+}
+```
+
 ## Vulnerability Search
 
 ### Success
