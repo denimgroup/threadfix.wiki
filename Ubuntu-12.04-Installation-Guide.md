@@ -1,0 +1,1 @@
+This page has been expanded and moved [here](https://github.com/denimgroup/threadfix/wiki/Ubuntu-and-Debian-Installation-Guide).
