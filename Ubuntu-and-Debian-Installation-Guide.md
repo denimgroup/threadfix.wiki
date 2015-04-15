@@ -1,3 +1,6 @@
+# Installing ThreadFix Manually
+These instructions have been confirmed for Ubuntu 12.04
+
 ## Required and recommended software:  
 * Java7 (Required)  
 * Tomcat7  (Required)    
@@ -78,3 +81,63 @@ The ThreadFix login page will appear.
 * Username: `user`  
 * Password: `password`  
 **Change default login credentials as soon as possible**
+
+# Installing With A Debian Package
+The Debian package installer has been tested on Ubuntu 14.04 and Debian 7.8.0.
+
+## Download and install the Debian package
+You can download the package [here](http://)(link coming soon). The package depends on both Java 7 and Tomcat 7, so these should be automatically installed with the package if they are not present already. There are many methods of installing a Debian package and you can use your preferred method. Below are instructions for a few ways depending on your environment.
+
+### Installing in Ubuntu with a GUI
+In Ubuntu, double clicking the package will open it in Ubuntu Software Center. From there you can click the `Install` button.
+
+### Installing in Debian with a GUI
+In Debian, you can right click the file and click `Open With GDebi Package Installer`. In the Package Installer window you can click the `Insatall Package` button.
+
+### Installing from the command line
+Using gdebi makes installing a downloaded package much easier. If it is not already installed, run this command:
+
+    sudo apt-get install gdebi-core
+
+When gdebi is installed you can run the following command to install ThreadFix and it's dependencies:
+
+    sudo gdebi <path/to/threadfix/debian/package>
+
+## Configuring Tomcat 7
+You may need to change the configuration to ensure Tomcat is using the correct version of Java and has enough memory. To make these changes to Tomcat, open `/etc/default/tomcat7` using a text editor with super user privelages.
+
+### Use Java 7
+You will need to ensure that Tomcat is using Java 7. On Ubuntu 14.04, this should be the default behavior. On Debian 7.8.0, Tomcat 7 uses Java 6 by default. Uncomment out this line:
+
+    #JAVA_HOME=/usr/lib/jvm/openjdk-6-jdk
+
+and change the location to your Java 7 installation, which will probably be located in `/usr/lib/jvm`. It should look something like this:
+
+    JAVA_HOME=/usr/lib/jvm/java-7-openjdk-amd64
+
+### Increase memory
+You should also change the Java memory settings for Tomcat. Change the memory option on this line:
+
+    JAVA_OPTS="-Djava.awt.headless=true -Xmx128m -XX:+UseConcMarkSweeGC"
+
+We recommend 4GB (`-Xmx4096m`) minimum.
+
+### Temporary scratch folder
+By default, ThreadFix will store temporary files in `/etc/threadfix/scratch`. If you would like to use another directory for ThreadFix's temporary scratch folder, simply add `-Dthreadfix.scratchFolder=<Path/to/Scratch/Folder>`, where `<Path/to/Scratch/folder>` is the location where temp files will be stored during scan uploads. The full JAVA_OPTS will then be:
+
+    JAVA_OPTS="-Djava.awt.headless=true -Xmx128m -XX:+UseConcMarkSweeGC -Dthreadfix.scratchFolder=<Path/to/Scratch/Folder>"
+
+### Restart Tomcat
+After making any changes to `/etc/default/tomcat7` you will need to restart Tomcat
+
+    sudo service tomcat7 restart
+
+After Tomcat has restarted you can open your web browser and navigate to [`http://localhost:8080/threadfix`](http://localhost:8080/threadfix). It may take a little while for the page to load the first time.
+
+## Logging Configuration
+ThreadFix uses `/var/log/tomcat7/threadfix-app-log.log` for logging. You change to location of this log file by using your preferred text editor to modify `/usr/share/threadfix/threadfix/WEB-INF/classes/log4j.xml`. Change `/var/log/tomcat7/threadfix-app-log.log` to the file path you would like to use on this line:
+
+    <param name="file" value="/var/log/tomcat7/threadfix-app-log.log" />
+
+## Database Configuration
+(coming soon)
