@@ -693,18 +693,20 @@ By Name:
 
 | Parameter         | Value    | Required | Description                                                     |
 |:------------------|:---------|:---------|:----------------------------------------------------------------|
-| `isStatic`        | `Boolean`| yes      | Whether the finding is static or manual.                        |
+| `isStatic`        | `Boolean`| no       | Whether the finding is static or manual.                        |
 | `vulnType`        | `String` | yes      | Name of CWE vulnerability.                                      |
 | `longDescription` | `String` | yes      | General description of the issue.                               |
-| `severity`        | `Integer`| yes      | How severe the issue is.                                        |
+| `severity`        | `Integer`| yes      | Severity level from 0-                                        |
 | `nativeId`        | `String` | no       | Specific identifier for vulnerability.                          |
-| `parameter`       | `String` | no       | Request parameter for vulnerability.                            |
-| `filePath`        | `String` | no       | (Static only)Location of source file.                           |
+| `parameter`       | `String` | no*      | Request parameter for vulnerability.                            |
+| `filePath`        | `String` | no*      | (Static only)Location of source file.                           |
 | `column`          | `Integer`| no       | (Static only)Column number for finding vulnerability source.    |
 | `lineText`        | `String` | no       | (Static only)Specific line text to finding vulnerability.       |
 | `lineNumber`      | `Integer`| no       | (Static only)Specific source line number to find vulnerability. |
 | `fullUrl`         | `String` | no       | (Dynamic only)Absolute URL to the page with the vulnerability.  |
 | `path`            | `String` | no       | (Dynamic only)Relative path to vulnerability page.              |
+
+*Static manual findings require either parameter or filePath to be present.
 
 ##### Sample Call
 
