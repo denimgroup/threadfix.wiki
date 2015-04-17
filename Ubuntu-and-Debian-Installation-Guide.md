@@ -92,7 +92,7 @@ You can download the package [here](http://)(link coming soon). The package depe
 In Ubuntu, double clicking the package will open it in Ubuntu Software Center. From there you can click the `Install` button.
 
 ### Installing in Debian with a GUI
-In Debian, you can right click the file and click `Open With GDebi Package Installer`. In the Package Installer window you can click the `Insatall Package` button.
+In Debian, you can right click the file and click `Open With GDebi Package Installer`. In the Package Installer window you can click the `Install Package` button.
 
 ### Installing from the command line
 Using gdebi makes installing a downloaded package much easier. If it is not already installed, run this command:
