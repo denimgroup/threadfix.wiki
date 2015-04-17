@@ -712,7 +712,7 @@ By Name:
 
 Static Finding
 ```bash
-curl --insecure -H 'Accept: application/json' -X POST --data isStatic=true&vulnType=Location&longDescription=This%20should%20be%20addressed.&severity=3&nativeId=24&parameter=store&filePath=C%3A%5CsampleCode%5Chome&column=2&lineText=findStore()&lineNumber=234' http://localhost:8080/threadfix/rest/applications/1/addFinding?apiKey={apiKey}
+curl --insecure -H 'Accept: application/json' -X POST --data 'isStatic=true&vulnType=Location&longDescription=This%20should%20be%20addressed.&severity=3&nativeId=24&parameter=store&filePath=C%3A%5CsampleCode%5Chome&column=2&lineText=findStore()&lineNumber=234' http://localhost:8080/threadfix/rest/applications/1/addFinding?apiKey={apiKey}
 ```
 
 Dynamic Finding
