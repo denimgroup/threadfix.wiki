@@ -12,7 +12,7 @@ See also: [Dynamic Scanners](Dynamic-Scanners), [Remote Providers](Remote-Provid
 
 | Scanner Name                | Version  | Under Development | Beta  | Release | Vendor Certified |
 |:--------------------------- |:--------:|:-----------------:|:-----:|:-------:| :---------------:|
-| [Brakeman](#brakeman)       | 3.0.2    |                   |   ✔   |         |                  |
+| [Brakeman](#brakeman)       | 3.0.2    |                   |       |    ✔    |                  |
 | Checkmarx                   | 7.8      |                   |       |    ✔    |                  |
 | [Clang](#clang)             | 3.5      |                   |   ✔   |         |                  |
 | [Cppcheck](#cppcheck)       | 1.67     |                   |   ✔   |         |                  |
