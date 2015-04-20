@@ -1,4 +1,4 @@
-You can set certain custom properties by modifying the `custom.properties` file located in `threadfix/threadfix-main/src/main/resources/`.
+You can set certain custom properties by modifying the `custom.properties` file located in `threadfix/threadfix-main/src/main/resources/`, or for WAR deployments, in `tomcat/webapps/threadfix/WEB-INF/classes/`.
 
 ## VersionOne
 ThreadFix allows you to override the default behavior for creating defects in VersionOne.  If you set `versionOne.includeAll=true`, ThreadFix will only query and display VersionOne fields that are required to submit defects.  This can significantly improve load times, especially on VersionOne instances with large amounts of data.
