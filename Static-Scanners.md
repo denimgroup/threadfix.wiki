@@ -23,6 +23,7 @@ See also: [Dynamic Scanners](Dynamic-Scanners), [Remote Providers](Remote-Provid
 | [Microsoft CAT.NET](#microsoft-catnet) | 1.1.1.9 |        |       |    ✔    |                   |
 | PMD                         |          |                   |   ✔   |         |                  |
 | [Veracode](#veracode)       | SaaS     |                   |       |    ✔    |                  |
+| Virtual Forge Code Profiler | 3.7.0    |                   |       |         |       ✔          |
 | [WhiteHat](#whitehat)       | SaaS     |                   |       |    ✔    |                  |
 
 # Scanners 
