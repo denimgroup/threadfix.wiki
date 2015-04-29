@@ -52,3 +52,11 @@ The ThreadFix login page will appear.
 * Username: `user`  
 * Password: `password`  
 **Change default login credentials as soon as possible**
+
+###Red Hat Enterprise Linux Users
+Hibernate uses foreign key constraints in MySQL.  Some ThreadFix users running older versions of Red Hat Enterprise Linux have reported issues with these foreign key constraints not being supported.  To override the default database behavior and assign a supported database engine, execute these SQL commands on your ThreadFix database:
+```
+ALTER TABLE Application ENGINE = InnoDB;
+ALTER TABLE RemoteProviderType ENGINE = InnoDB;
+ALTER TABLE VulnerabilityComment ENGINE = InnoDB;
+```
