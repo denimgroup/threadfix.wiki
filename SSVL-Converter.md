@@ -14,7 +14,7 @@ Second, the file must contain a unique ID for each vulnerability. This can just 
 
 Third, the SSVL Converter tool requires that vulnerability types be in the [numeric CWE format](http://cwe.mitre.org/). If you have text names for vulnerabilities, you will need to convert them to numbers in order to get that information into ThreadFix.
 
-Lastly, your Java version must be at least 7 for this JAR to run.
+Lastly, your Java version should be at least 8.
 
 ## After
 
