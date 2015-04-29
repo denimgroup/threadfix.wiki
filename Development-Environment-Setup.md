@@ -8,8 +8,8 @@ This page describes the steps for configuring the ThreadFix development environm
 
 To compile ThreadFix, download and install the following dependencies:
 
- *  *Java JDK 7:* ThreadFix currently does not support Java 8. Be sure to 
-    [download the Java 7 JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html). This guide was written with 64-bit Java, but 32-bit Java should also work.
+ *  *Java JDK 8:* Be sure to 
+    [download the Java 8 JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html). This guide was written with 64-bit Java, but 32-bit Java should also work.
  *  *Apache Tomcat 7:* [Download](http://tomcat.apache.org/download-70.cgi).
  *  *Maven:* [Download](http://maven.apache.org/download.cgi).
   
@@ -39,9 +39,9 @@ This will create a directory named `threadfix` in the current directory that con
     2.  Navigate to the root `threadfix` directory, and select `pom.xml`.
     3.  Click "Next" on the first two pages.
     4.  On the Java SDK page, select the JDK that you downloaded earlier. If 
-        Java 7 JDK does not appear as an option, click the green "+" button 
+        Java 8 JDK does not appear as an option, click the green "+" button 
         in the top-left corner, and add a new JDK. You will need to select 
-        the location where you installed Java 7. Finally, click, "Next".
+        the location where you installed Java 8. Finally, click, "Next".
     5.  Set the project name and path, then click, "Finish".
 
 2.  *Configure the Tomcat deployment.*
