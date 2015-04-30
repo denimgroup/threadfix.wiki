@@ -417,7 +417,7 @@ The range of possible frameworkType values will increase over time as more frame
 ##### Sample Call
 
 ```bash
-curl --insecure -H 'Accept: application/json' -X POST --data https://host.com:8443/threadfix/rest/applications/3/setWaf?wafId=1&apiKey={apiKey}
+curl --insecure -H 'Accept: application/json' -X POST --data 'wafId=1' https://host.com:8443/threadfix/rest/applications/3/setWaf?apiKey={apiKey}
 ```
 
 #### Responses 
