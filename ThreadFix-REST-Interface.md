@@ -391,7 +391,7 @@ The range of possible frameworkType values will increase over time as more frame
 
 ### Set WAF
 
-#### `/rest/applications/{appId}/setWaf?wafId={wafId}`
+#### `/rest/applications/{appId}/setWaf`
 
 | Descriptor         | Value                                                        |
 |:-------------------|:-------------------------------------------------------------|
@@ -407,11 +407,11 @@ The range of possible frameworkType values will increase over time as more frame
 | `Accept`  | `String` | yes      | A value of `application/json` must be provided.    |
 
 
-##### Request Query Parameters
+##### Request `POST` Data Parameters
 
 | Parameter | Value    | Required | Description                                        |
 |:----------|:---------|:---------|:---------------------------------------------------|
-| `wafId`   | `Integer` | yes      | A value of `application/json` must be provided.    |
+| `wafId`   | `Integer` | yes      | waf identifier   |
 
 
 ##### Sample Call
