@@ -619,7 +619,44 @@ Any of the calls that have the ability to write to the ThreadFix database can be
     "responseCode": -1,
     "object": null
 }
+```  
+
+## Upload WAF Log  
+
+### Success
+
+```json
+{
+    "message": "",
+    "success": true,
+    "responseCode": -1,
+    "object": [
+        {
+            "id": 295
+        },
+        {
+            "id": 296,
+        },
+        //removed for brevity
+        {
+            "id": 588,
+        },  
+    ]
+}
 ```
+
+### Possible Failures
+
+#### Invalid WAF ID
+
+```json
+{
+    "message": "WAF Lookup failed.",
+    "success": false,
+    "responseCode": -1,
+    "object": null
+}
+```  
 
 # Manual Findings
 
