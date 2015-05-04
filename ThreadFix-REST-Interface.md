@@ -673,7 +673,41 @@ By Name:
 
 ### Upload WAF Logs  
 
-#### `/rest/wafs/{wafId}/rules/app/{appId}`
+#### `/rest/wafs/{wafId}/uploadLog`  
+
+| Descriptor         | Value                           |
+|:-------------------|:--------------------------------|
+| HTTP Method        | `POST`                          |
+| Description        | Uploads WAF log.                |
+| Restricted         | True                            |
+
+##### Request Header Parameters  
+
+| Parameter | Value    | Required | Description                                     |
+|:----------|:---------|:---------|:------------------------------------------------|
+| `Accept`  | `String` | yes      | A value of `application/json` must be provided. |
+
+##### Request `POST` Form Parameters
+
+| Parameter | Value    | Required | Description                                             |
+|:----------|:---------|:---------|:--------------------------------------------------------|
+| `file`     | `File`  | yes      | The WAF log you want to upload to the WAF in ThreadFix. |
+
+##### Sample Call
+
+```bash
+`curl --insecure -H 'Accept: application/json' -X POST --form file=@path/to/file/www_example-url_com_zap-scan.xml
+https://host.com:8443/threadfix/rest/applications/3/upload?apiKey={apiKey}`
+```
+
+#### Responses 
+##### Success
+
+##### Possible Failures
+  * Invalid WAF ID
+  * File does not exist.
+  * [API Auth Error](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#api-auth-error)
+  * [Restricted API Call Error](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#restricted-api-call-error)   
 
 ### Add Manual Finding
 
