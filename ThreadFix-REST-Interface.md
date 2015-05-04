@@ -696,8 +696,8 @@ By Name:
 ##### Sample Call
 
 ```bash
-`curl --insecure -H 'Accept: application/json' -X POST --form file=@path/to/file/www_example-url_com_zap-scan.xml
-https://host.com:8443/threadfix/rest/applications/3/upload?apiKey={apiKey}`
+`curl --insecure -H 'Accept: application/json' -X POST --form file=@path/to/file/sample_waf_log
+https://host.com:8443/threadfix/rest/wafs/{wafId}/uploadLogs?apiKey={apiKey}`
 ```
 
 #### Responses 
