@@ -671,7 +671,9 @@ By Name:
   * [API Auth Error](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#api-auth-error)
   * [Restricted API Call Error](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#restricted-api-call-error)  
 
-### Upload WAF Logs
+### Upload WAF Logs  
+
+#### `/rest/wafs/{wafId}/rules/app/{appId}`
 
 ### Add Manual Finding
 
