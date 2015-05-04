@@ -702,7 +702,7 @@ https://host.com:8443/threadfix/rest/wafs/{wafId}/uploadLogs?apiKey={apiKey}`
 
 #### Responses 
 ##### Success  
-  * [Submitting Static Finding](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#success-12)
+  * [Upload WAF Log](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#success-13)
 
 ##### Possible Failures
   * Invalid WAF ID
