@@ -2,20 +2,27 @@
 These instructions have been confirmed for Ubuntu 12.04
 
 ## Required and recommended software:
-* Java7 (Required)
-* Tomcat7  (Required)
+* Java 8 (Required)
+* Tomcat 7  (Required)
 * MySQL  (Highly Recommended)
 
-### Install Java7:
-Run the command: `sudo apt-get install openjdk-7-jre`
+### Install Java 8:
+Java 8 can be obtained from the official Oracle [download page](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html).
 
-If you already have Java installed make sure you are running Java 7. You can check which version of Java you are using by running the command: `java -version`
+Alternatively, you can install it via a PPA repository.  Open up a terminal and enter the following commands.
+```
+sudo add-apt-repository ppa:webupd8team/java
+sudo apt-get update
+sudo apt-get install oracle-java8-installer
+```
 
-### Install Tomcat7
+If you already have Java installed make sure you are running Java 8. You can check which version of Java you are using by running the command: `java -version`
+
+### Install Tomcat 7
 Run the command: `sudo apt-get install tomcat7`
 
 After installing tomcat change the configuration to ensure tomcat is using the correct version of java and has enough memory. Open the 'tomcat7' file located `/etc/default/tomcat7` using a text editor and change the following lines.
-* Uncomment out the line `JAVA_HOME=/usr/lib/jvm/openjdk-6-jdk` and use the location of your Java7 installation.
+* Uncomment out the line `JAVA_HOME=/usr/lib/jvm/openjdk-6-jdk` and use the location of your Java 8 installation.
 * Change the memory option on the line `JAVA_OPTS="-Djava.awt.headless=true -Xmx128m -XX:+UseConcMarkSweeGC"`. We recommend 4GB(`-Xmx4096m`) minimum.
 * If you wish to designate a specific location for ThreadFix's temporary scratch folder, simply add "`-Dthreadfix.scratchFolder=<Path/to/Scratch/Folder>`", where "`<Path/to/Scratch/folder>`" is the location where temp files will be stored during scan uploads.  The full JAVA_OPTS will then be: `JAVA_OPTS="-Djava.awt.headless=true -Xmx128m -XX:+UseConcMarkSweeGC -Dthreadfix.scratchFolder=<Path/to/Scratch/Folder>"`
 
@@ -86,7 +93,7 @@ The ThreadFix login page will appear.
 The Debian package installer has been tested on Ubuntu 14.04 and Debian 7.8.0.
 
 ## Download and install the Debian package
-You can download the package [here](http://)(link coming soon). The package depends on both Java 7 and Tomcat 7, so these should be automatically installed with the package if they are not present already. There are many methods of installing a Debian package and you can use your preferred method. Below are instructions for a few ways depending on your environment.
+You can download the package [here](http://)(link coming soon). The package depends on both Java 8 and Tomcat 7, so these should be automatically installed with the package if they are not present already. There are many methods of installing a Debian package and you can use your preferred method. Below are instructions for a few ways depending on your environment.
 
 ### Installing in Ubuntu with a GUI
 In Ubuntu, double clicking the package will open it in Ubuntu Software Center. From there you can click the `Install` button.
@@ -106,14 +113,18 @@ When gdebi is installed you can run the following command to install ThreadFix a
 ## Configuring Tomcat 7
 You may need to change the configuration to ensure Tomcat is using the correct version of Java and has enough memory. To make these changes to Tomcat, open `/etc/default/tomcat7` using a text editor with super user privelages.
 
-### Use Java 7
-You will need to ensure that Tomcat is using Java 7. On Ubuntu 14.04, this should be the default behavior. On Debian 7.8.0, Tomcat 7 uses Java 6 by default. Uncomment out this line:
+### Use Java 8
+You will need to ensure that Tomcat is using Java 8.  On Ubuntu, if you installed via the PPA repository, you can simply run this command:
+
+`sudo apt-get install oracle-java8-set-default`
+
+On Debian 7.8.0, Tomcat 7 uses Java 6 by default. Uncomment out this line:
 
     #JAVA_HOME=/usr/lib/jvm/openjdk-6-jdk
 
-and change the location to your Java 7 installation, which will probably be located in `/usr/lib/jvm`. It should look something like this:
+and change the location to your Java 8 installation, which will probably be located in `/usr/lib/jvm`. It should look something like this:
 
-    JAVA_HOME=/usr/lib/jvm/java-7-openjdk-amd64
+    JAVA_HOME=/usr/lib/jvm/java-8-openjdk-amd64
 
 ### Increase memory
 You should also change the Java memory settings for Tomcat. Change the memory option on this line:
