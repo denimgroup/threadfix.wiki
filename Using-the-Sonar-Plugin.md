@@ -1,5 +1,7 @@
 # Installation
 
+The ThreadFix SonarQube plugin can be downloaded from the "Download Tools" page inside of ThreadFix.
+
 To install the ThreadFix Sonar plugin, put the jar in the extensions/plugins folder and restart Sonar. You can verify that the plugin was installed correctly by looking for the ThreadFix widget in the dashboard widget configuration.
 
 # Configuration (Server)
