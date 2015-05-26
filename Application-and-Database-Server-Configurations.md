@@ -1,5 +1,5 @@
 If you decide to use a MySQL database for ThreadFix there are numerous configuration options. We will show two common options below.
-# Data and Application Configurations 
+# Configurations 
 Supported DBS:  
 * [MySQL Configuration Guide](https://github.com/denimgroup/threadfix/wiki/Using-MySQL)  
   
