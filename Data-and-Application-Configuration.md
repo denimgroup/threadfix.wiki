@@ -13,7 +13,7 @@ If resources are limited, MySQL can deployed on the same server that the applica
 ![dbs_app_together](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/dbs_application_configuration/dbs_app_together.png)
 
 ## Separate Application & Database Server (Recommended)  
-If you are able, we recommend that the Application and the Database are deployed on separate machines. Besides the added security, performance is improved as well.  
+If you are able, we recommend that the Application and the Database be deployed on separate machines. Besides the added security, performance is improved as well.  
 
 ![dbs_app_separte](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/dbs_application_configuration/dbs_app_seperate.png)  
 _Note: Ensure that the ThreadFix user connecting to the Database in this configuration has the correct remote privileges. More information [here](https://dev.mysql.com/doc/refman/5.1/en/connection-access.html)._
