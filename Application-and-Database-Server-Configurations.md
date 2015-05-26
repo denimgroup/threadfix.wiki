@@ -12,7 +12,7 @@ If resources are limited, MySQL can deployed on the same server that the applica
 
 ![dbs_app_together](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/dbs_application_configuration/dbs_app_together.png)
 
-## Separate Application & Database Server (Recommended)  
+## Separate Application & Database Servers (Recommended)  
 If you are able, we recommend that the Application and the Database be deployed on separate machines. Besides the added security, performance is improved as well.  
 
 ![dbs_app_separte](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/dbs_application_configuration/dbs_app_seperate.png)  
