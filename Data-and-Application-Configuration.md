@@ -1,11 +1,11 @@
 If you decide to use a MySQL database for ThreadFix there are numerous configuration options. We will show two common options below.
 # Data and Application Configurations 
 Supported DBS:  
-* [MySQL](https://github.com/denimgroup/threadfix/wiki/Using-MySQL)  
+* [MySQL Configuration Guide](https://github.com/denimgroup/threadfix/wiki/Using-MySQL)  
   
 Supported OS' for Application Servers:  
-* [Windows R2](https://github.com/denimgroup/threadfix/wiki/Windows-R2-Installation-Guide)  
-* [Ubuntu & Debian](https://github.com/denimgroup/threadfix/wiki/Ubuntu-and-Debian-Installation-Guide)
+* [Windows R2 Installation Guide](https://github.com/denimgroup/threadfix/wiki/Windows-R2-Installation-Guide)  
+* [Ubuntu & Debian Installation Guide](https://github.com/denimgroup/threadfix/wiki/Ubuntu-and-Debian-Installation-Guide)
  
 ## Everything On One Server  
 If resources are limited, MySQL can deployed on the same server that the application is deployed.  
