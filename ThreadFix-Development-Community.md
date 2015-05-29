@@ -9,10 +9,19 @@ Denim Group would like recognize the following organizations and individuals for
 
   * [**Automation Domination**] (https://github.com/automationdomination)
 
+![pearson-logo.png]
+(https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/tf_dev_community/pearson-logo.png)
+
+* [**Pearson**] (https://www.pearson.com/) is an international media company with businesses in education, strategic business information, international television production and consumer publishing.
+
 ![logo_rackspace.jpg](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/tf_dev_community/logo_rackspace.jpg)
   
   * [**Rackspace®**] (http://www.rackspace.com) is the global leader in hybrid cloud and founder of OpenStack®, the open-source operating system for the cloud. Hundreds of thousands of customers look to Rackspace to deliver the best-fit infrastructure for their IT needs, leveraging a product portfolio that allows workloads to run where they perform best—whether on the public cloud, private cloud, dedicated servers, or a combination of platforms.
 
+![samsung-logo.jpeg]
+(https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/tf_dev_community/samsung-logo.jpeg)
+
+  * [**Samsung Strategy and Innovation Center (SSIC)**](http://www.samsung.com/us/ssic/) is a global organization within Samsung's Device Solutions division focused on identifying and nurturing new technologies in health and wellness, cloud infrastructure, mobile privacy, Internet of Things, and other related areas. SSIC's mission is to develop and accelerate groundbreaking technologies through open innovation working in collaboration with entrepreneurs and strategic partners to enhance people's lives and help make the world a better place.
 
 ## Individual Contributors
 
