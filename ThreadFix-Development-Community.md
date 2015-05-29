@@ -26,4 +26,4 @@ Denim Group would like recognize the following organizations and individuals for
 ![logo_intellij_idea.gif] (https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/tf_dev_community/logo_intellij_idea.gif)
 
 ## How Can I Become a ThreadFix Community Contributor?
-If you or your organization would like get involved in the ThreadFix project, please contact our Product Manager, Brian Mather, at brian@denimgroup.com or 210-572-4400 for more details.
+If you or your organization would like get involved in the ThreadFix project, please contact support@threadfix.org or call 210-572-4400 for more details.
