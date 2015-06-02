@@ -49,7 +49,7 @@ All of the rest of the commands should be prefaced with **`java -jar tfcli.jar`*
     denimgroup$ java -jar tfcli.jar --create-app 21 Application2 http://test.com
     INFO [main] CommandLineParser.main(101) | Creating an Application with the name Application2.
     INFO [main] CommandLineParser.printOutput(287) | Operation successful, printing JSON output
-{"name":"Application2","frameworkType":"DETECT","sourceCodeAccessLevel":"DETECT","url":"http://test.com","applicationCriticality":{"name":"Low","id":1},"createdDate":"Mar 11, 2014 2:51:17 PM","modifiedDate":"Mar 11, 2014 2:51:17 PM","active":true,"id":13}
+	{"name":"Application2","frameworkType":"DETECT","sourceCodeAccessLevel":"DETECT","url":"http://test.com","applicationCriticality":{"name":"Low","id":1},"createdDate":"Mar 11, 2014 2:51:17 PM","modifiedDate":"Mar 11, 2014 2:51:17 PM","active":true,"id":13}
     ```
 
 ### WAF
@@ -64,6 +64,18 @@ All of the rest of the commands should be prefaced with **`java -jar tfcli.jar`*
     {"name":"mod_sec1","wafType": {"name":"mod_security","initialId":100000,"id":2},"currentId":100000,"canDelete":true,"createdDate":"Mar 11, 2014 2:53:06 PM","modifiedDate":"Mar 11, 2014 2:53:06 PM","active":true,"id":1}
     ```
 
+### Tag
+  * `-ctg, --create-tag <Tag Name> <[isCommentTag]>`
+  * User the name you want for new tag. `isCommentTag` is optional ,is true or false depends on the new tag you are creating is Vulnerability Comment Tag or Application Tag.
+
+    #### Example:
+    ```bash
+    denimgroup$ java -jar tfcli.jar --create-tag newTagFromRest
+    INFO [main] CommandLineParser.processTagRequest(311) | Creating a tag with the name tagFromRest
+	INFO [main] CommandLineParser.printOutput(388) | Operation successful, printing JSON output.
+	{"message":"","success":true,"responseCode":-1,"object":{"id":22,"name":"tagFromRest","enterpriseTag":false,"tagForComment":false,"defaultJsonFilter":null}}
+    ```
+	
 ## Search 
 
 ### Team
@@ -80,9 +92,10 @@ These methods allow team lookup by id or name.
     ```
 
 ### Application
-These methods allow application lookup by id or name.
+These methods allow application lookup by id, name, or uniqueId.
   * `-sa, --search-app id <Application ID>`
   * `-sa, --search-app name <Application Name> <Team Name>`
+  * `-sa, --search-app uniqueId <UniqueId> <Team Name>`
 
     #### Example:
     ```bash
@@ -102,6 +115,19 @@ These methods allow WAF lookup by id or name.
     INFO [main] CommandLineParser.main(220) | Searching for WAF with the id 1.
     INFO [main] CommandLineParser.printOutput(287) | Operation successful, printing JSON output
 {"name":"mod_sec1","wafType":`{"name":"mod_security","initialId":100000,"id":2},"currentId":100000,"canDelete":true,"createdDate":"Mar 11, 2014 3:06:09 PM","modifiedDate":"Mar 11, 2014 3:06:09 PM","active":true,"id":1}
+    ```
+
+### Tag
+You can lookup for all tags in system or lookup by id/name.
+  * `-tg, --tags`
+  * `-stg, --search-tag id <Tag ID>`
+  * `-stg, --search-tag name <Tag Name>`  
+
+    #### Example:
+    ```bash
+    INFO [main] CommandLineParser.processTagRequest(324) | Searching for tag with the id 22.
+	INFO [main] CommandLineParser.printOutput(388) | Operation successful, printing JSON output.
+	{"message":"","success":true,"responseCode":-1,"object":{"id":22,"name":"tagFromRest","enterpriseTag":false,"tagForComment":false,"defaultJsonFilter":null}}
     ```
 
 ## Upload  
@@ -127,6 +153,81 @@ This method allows the retrieval of rules corresponding to a WAF.
     INFO [main] CommandLineParser.printOutput(287) | Operation successful, printing JSON output.
     ```
 
+## Update Application
+
+### Queue Scan
+This method allows to queue a scan for the given applicationId with the given scanner type.
+  * `-q, --queueScan <ApplicationId> <Scanner Name>`
+  * `Scanner Name` can be short or full name of a scanner supported by [Scan Agent](https://github.com/denimgroup/threadfix/wiki/Scan-Agent) 
+
+    #### Example:
+    ```bash
+	denimgroup$ java -jar tfcli.jar --queueScan 1 acunetix
+    INFO [main] CommandLineParser.main(166) | Queueing a scan.
+	{"message":"","success":true,"responseCode":-1,"object":{"id":1,"active":true,"scanStatuses":[{"id":1,"active":true,"message":"Scan queued at: 02-06-15:16:19:610 -0500"}],"scanner":"acunetix","version":null,"createTime":1433279990610,"startTime":null,"endTime":null,"timeoutTime":1433323190610,"status":1,"scanAgentInfo":"<Junk Scan Agent Info>","secureKey":null,"scannerShortName":"acunetix","taskStatus":"STATUS_QUEUED","statusString":"QUEUED"}}
+    ```
+
+### Add Url
+This method allows to add URL for the given ApplicationId. 
+  * `-au, --addAppUrl <ApplicationId> <Application Url>`
+
+    #### Example:
+    ```bash
+	denimgroup$ java -jar tfcli.jar --au 1 http://testfire.net/
+    INFO [main] CommandLineParser.main(176) | Adding url to applicationId 1
+	{"message":"","success":true,"responseCode":-1,"object":{"id":1,"name":"app","url":"http://testfire.net/","uniqueId":null,"applicationCriticality":{"id":2,"name":"Medium"},"grcApplication":null,"scans":[{"id":1,"importTime":1339512696000,"numberClosedVulnerabilities":0,"numberNewVulnerabilities":25,"numberOldVulnerabilities":0,"numberResurfacedVulnerabilities":0,"numberTotalVulnerabilities":25,"numberRepeatResults":0,"numberRepeatFindings":0,"numberInfoVulnerabilities":9,"numberLowVulnerabilities":4,"numberMediumVulnerabilities":6,"numberHighVulnerabilities":0,"numberCriticalVulnerabilities":6,"fileName":null,"originalFileName":"testaspnet.xml","scannerName":"Acunetix WVS"}],"infoVulnCount":9,"lowVulnCount":4,"mediumVulnCount":6,"highVulnCount":0,"criticalVulnCount":6,"totalVulnCount":25,"tags":[{"id":1,"name":"test","enterpriseTag":false,"tagForComment":false,"defaultJsonFilter":null}],"waf":null,"organization":{"id":1,"name":"team"}}}
+    ```  
+
+### Set Task Config File
+This method allows to save the scan configuration for the given applicationId with the given scanner type.
+  * `-stc, --setTaskConfig <ApplicationId> <Scanner Name> <file>`
+  * `Scanner Name` can be short or full name of a scanner supported by [Scan Agent](https://github.com/denimgroup/threadfix/wiki/Scan-Agent) 
+  * `file` File path to scanner config file
+
+    #### Example:
+    ```bash
+	denimgroup$ java -jar tfcli.jar --setTaskConfig 1 webinspect \path\to\webinpsect_setting.xml
+    INFO [main] CommandLineParser.main(185) | Setting task config
+	{"message":"","success":true,"responseCode":-1,"object":"Scan configuration for scanner: webinspect saved for appId: 1"}
+    ```  
+  
+### Set Parameters
+This method allows to set scan parameters. Available parameters can be found with --printScanOptions.
+  * `-sp, --setParameters <ApplicationId> <Framework Type> <[Repository Url]>`
+  * `Repository Url` is optional. 
+  
+    #### Example:
+    ```bash
+	denimgroup$ java -jar tfcli.jar --setParameters 1 STRUTS
+	INFO [main] CommandLineParser.main(143) | Setting parameters for application 1 to Framework Type: STRUTS
+	INFO [main] CommandLineParser.printOutput(388) | Operation successful, printing JSON output.
+	{"message":"","success":true,"responseCode":-1,"object":{"id":1,"name":"app","url":"http://testfire.net/","uniqueId":null,"applicationCriticality":{"id":2,"name":"Medium"},"grcApplication":null,"scans":[{"id":1,"importTime":1339512696000,"numberClosedVulnerabilities":0,"numberNewVulnerabilities":25,"numberOldVulnerabilities":0,"numberResurfacedVulnerabilities":0,"numberTotalVulnerabilities":25,"numberRepeatResults":0,"numberRepeatFindings":0,"numberInfoVulnerabilities":9,"numberLowVulnerabilities":4,"numberMediumVulnerabilities":6,"numberHighVulnerabilities":0,"numberCriticalVulnerabilities":6,"fileName":null,"originalFileName":"testaspnet.xml","scannerName":"Acunetix WVS"}],"infoVulnCount":9,"lowVulnCount":4,"mediumVulnCount":6,"highVulnCount":0,"criticalVulnCount":6,"totalVulnCount":25,"tags":[{"id":1,"name":"test","enterpriseTag":false,"tagForComment":false,"defaultJsonFilter":null}],"waf":null,"organization":{"id":1,"name":"team"}}}
+    ```    
+
+### Add Tag
+This method allows to add Tag for the given applicationId.
+  * `-aat, --addAppTag <Application ID> <Tag ID>`
+  
+    #### Example:
+    ```bash
+	denimgroup$ java -jar tfcli.jar --addAppTag 1 18
+    INFO [main] CommandLineParser.processTagRequest(342) | Adding TagId 18 to ApplicationId 1.
+	INFO [main] CommandLineParser.printOutput(388) | Operation successful, printing JSON output.
+	{"message":"","success":true,"responseCode":-1,"object":{"id":1,"name":"app","url":"http://testfire.net/","uniqueId":null,"applicationCriticality":{"id":2,"name":"Medium"},"grcApplication":null,"scans":[{"id":1,"importTime":1339512696000,"numberClosedVulnerabilities":0,"numberNewVulnerabilities":25,"numberOldVulnerabilities":0,"numberResurfacedVulnerabilities":0,"numberTotalVulnerabilities":25,"numberRepeatResults":0,"numberRepeatFindings":0,"numberInfoVulnerabilities":9,"numberLowVulnerabilities":4,"numberMediumVulnerabilities":6,"numberHighVulnerabilities":0,"numberCriticalVulnerabilities":6,"fileName":null,"originalFileName":"testaspnet.xml","scannerName":"Acunetix WVS"}],"infoVulnCount":9,"lowVulnCount":4,"mediumVulnCount":6,"highVulnCount":0,"criticalVulnCount":6,"totalVulnCount":25,"tags":[{"id":1,"name":"test","enterpriseTag":false,"tagForComment":false,"defaultJsonFilter":null},{"id":18,"name":"appRest1","enterpriseTag":false,"tagForComment":false,"defaultJsonFilter":null}],"waf":null,"organization":{"id":1,"name":"team"}}}
+    ```  
+
+### Remove Tag	
+This method allows to remove Tag for the given applicationId.
+  * `-rat, --removeAppTag <Application ID> <Tag ID>`
+
+    #### Example:
+    ```bash
+	denimgroup$ java -jar tfcli.jar --removeAppTag 1 18
+    INFO [main] CommandLineParser.processTagRequest(353) | Removing TagId 18 from ApplicationId 1.
+	INFO [main] CommandLineParser.printOutput(388) | Operation successful, printing JSON output.
+	{"message":"","success":true,"responseCode":-1,"object":{"id":1,"name":"app","url":"http://testfire.net/","uniqueId":null,"applicationCriticality":{"id":2,"name":"Medium"},"grcApplication":null,"scans":[{"id":1,"importTime":1339512696000,"numberClosedVulnerabilities":0,"numberNewVulnerabilities":25,"numberOldVulnerabilities":0,"numberResurfacedVulnerabilities":0,"numberTotalVulnerabilities":25,"numberRepeatResults":0,"numberRepeatFindings":0,"numberInfoVulnerabilities":9,"numberLowVulnerabilities":4,"numberMediumVulnerabilities":6,"numberHighVulnerabilities":0,"numberCriticalVulnerabilities":6,"fileName":null,"originalFileName":"testaspnet.xml","scannerName":"Acunetix WVS"}],"infoVulnCount":9,"lowVulnCount":4,"mediumVulnCount":6,"highVulnCount":0,"criticalVulnCount":6,"totalVulnCount":25,"tags":[{"id":1,"name":"test","enterpriseTag":false,"tagForComment":false,"defaultJsonFilter":null}],"waf":null,"organization":{"id":1,"name":"team"}}}
+    ```
+  
 # Notes 
 All commands except for set can be reduced to their first letter, and all object names can as well. Application Channel is reduced to `ac` to prevent collision with `a` from Application. The following commands are both valid.
   * `java -jar tfcli.jar -ct TestTeam`
