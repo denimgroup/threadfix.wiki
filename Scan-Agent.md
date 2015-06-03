@@ -11,7 +11,7 @@ This is an introduction to the Scan Agent feature in ThreadFix Enterprise. Below
   * API key generated
  * ThreadFix Scan Agent jar
  * Supported scanner
- * `.scanagtcfg` file for scanner
+ * Config file for scanner
 
 # Supported Scanners
 
@@ -19,6 +19,7 @@ This is an introduction to the Scan Agent feature in ThreadFix Enterprise. Below
  * [Burp Suite](http://portswigger.net/burp/)
  * [OWASP Zed Attack Proxy](https://code.google.com/p/zaproxy/)
  * [Acunetix Web Vulnerability Scanner](http://www.acunetix.com/vulnerability-scanner/)
+ * [WebInspect](http://www8.hp.com/us/en/software-solutions/webinspect-dynamic-analysis-dast/)
  * Support for additional scanners will be available later this year, sign up for our ThreadFix Newsletter [here](http://www.threadfix.org/news/newsletters/) to stay up to date on all the latest news and new features. 
 
 # Details
@@ -26,7 +27,8 @@ This is an introduction to the Scan Agent feature in ThreadFix Enterprise. Below
 The scan agent zip contains three components:
  * `scanagent.jar`
  * `scanagent.properties`
- * `zapStarter.jar`
+ * `zapStarter.jar` if you are running ZAP.
+ * `burp-agent.jar` if you are running Burp.
 
 _Note: All three components must be in the same directory for the scan agent to work properly._
 
@@ -45,7 +47,7 @@ This process will udpate the 'scanagent.properties' file in your working directo
 
 ## Configure Scanners
 
-### Creating `.scanagtcfg` file
+### Creating config file
 
 This file is created in order for the scanner to have access to an appropriate login sequence, and other relevant data for scanning an application.
 
@@ -55,10 +57,22 @@ This file is created in order for the scanner to have access to an appropriate l
  2. Configure login sequence for URL if necessary.
  3. Crawl/Spider the site. Let this process finish. Make sure that the endpoints look correct.
  4. If scanner automatically kicks off crawling/scanning, pause/stop the scanner once the scanning process has  begun.
- 5. Save the state of the scanner as `scanner.scanagtcfg`, where scanner can be one of the following: zap, burp, appscan, or acunetix.  
-  _Note: ZAP will output a series of files. These files should be compressed into a .zip file. Then the zip should be renamed to `zap.scanagtcfg`._
- 6. Upload the `.scanagtcfg` file under the 'Files' tab on the application page in your active ThreadFix instance. 
+ 5. Save the state of the scanner. There are two ways to name a config file.
+	* `scanner.scanagtcfg`, where scanner can be one of the following: zap, burp, appscan, acunetix, or webinspect.  
+	* Whatever you want to name if you don't want to remember `scanner.scanagtcfg` format. But ThreadFix can't automatically detect, so you will have to select it for each Scan Queue Task.
 
+  _Note: ZAP will output a series of files. These files should be compressed into a .zip file. Then if you want, you can rename to `zap.scanagtcfg`._
+ 6. Upload the config file under the 'Files' tab on the application page in your active ThreadFix instance. 
+
+### Configuring Scanner
+There are two ways to setup scanners:
+
+	* `java -jar scanagent.jar -cs`, then Scan Agent will display a dialog for you to choose Scanner.
+
+![scan_agent_tf_config1.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/scan_agent/scan_agent_tf_config1.png)
+	
+	* `java -jar scanagent.jar -cs <Scanner Name>`. Below is details for each scanner.
+ 
 ### OWASP Zed Attack Proxy
 
 `java -jar scanagent.jar -cs zap`
@@ -72,20 +86,59 @@ This file is created in order for the scanner to have access to an appropriate l
 
 ![ScanAgentAcunetixConfig.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/scan_agent/ScanAgentAcunetixConfig.png)
 
+### IBM Security AppScan Standard
+
+`java -jar scanagent.jar -cs appscan`
+
+![scan_agent_appscan_config.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/scan_agent/scan_agent_appscan_config.png)
+
+### Burp Suite
+
+`java -jar scanagent.jar -cs burp`
+
+![scan_agent_burp_config.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/scan_agent/scan_agent_burp_config.png)
+
+### WebInspect
+
+`java -jar scanagent.jar -cs webinspect`
+
+![scan_agent_webinspect_config.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/scan_agent/scan_agent_webinspect_config.png)
+
 ## Queue Scan
 
 Navigate to the application in ThreadFix that a scan should be queued up for.
 
 ![EmptyScanQueueTab.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/scan_agent/EmptyScanQueueTab.png)
 
-Click the scan queue tab and click add new
+Click the scan agent task tab and click add new task
 
-![QueueZapScanAgent.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/scan_agent/QueueZapScanAgent.png)
-![QueueAcunetixScanAgent.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/scan_agent/QueueAcunetixScanAgent.png)
+![QueueWebInspectScanAgent.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/scan_agent/QueueWebInspectScanAgent.png)
 
 Choose the scanner type
 
+![QueueWebInspectScanAgent2.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/scan_agent/QueueWebInspectScanAgent2.png)
+
+Choose or upload new the scanner config file. This step will not be necessary if you uploaded config file with name format `scanner.scanagtcfg`, ThreadFix will automatically attach this config file to Scan Queue Task for you.
+
 ![QueuedScanAgent.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/scan_agent/QueuedScanAgent.png)
+
+## Schedule Scan
+
+Navigate to the application in ThreadFix that a scan should be scheduled up for. This will tell ThreadFix to create new Scan Queue Task everyday or every week.
+
+![EmptyScanScheduleTab.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/scan_agent/EmptyScanScheduleTab.png)
+
+Click the scheduled scan tab and click schedule new scan
+
+![ScheduleWebInspectScanAgent.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/scan_agent/ScheduleWebInspectScanAgent.png)
+
+Choose the scanner type
+
+![ScheduleWebInspectScanAgent2.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/scan_agent/ScheduleWebInspectScanAgent2.png)
+
+Choose or upload new the scanner config file. This step will not be necessary if you uploaded config file with name format `scanner.scanagtcfg`, ThreadFix will automatically attach this config file to Scan Queue Task for you.
+
+![ScheduledScanAgent.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/scan_agent/ScheduledScanAgent.png)
 
 ## Run scan agent
 
