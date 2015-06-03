@@ -158,13 +158,14 @@ This method allows the retrieval of rules corresponding to a WAF.
 ### Queue Scan
 This method allows to queue a scan for the given applicationId with the given scanner type.
   * `-q, --queueScan <ApplicationId> <Scanner Name>`
-  * `Scanner Name` can be short or full name of a scanner supported by [Scan Agent](https://github.com/denimgroup/threadfix/wiki/Scan-Agent) 
+  * `Scanner Name` is name of a scanner supported by [Scan Agent](https://github.com/denimgroup/threadfix/wiki/Scan-Agent), can be one of the following: Acunetix WVS, IBM Rational AppScan, Burp Suite, OWASP Zed Attack Proxy, or WebInspect. 
 
     #### Example:
     ```bash
-	denimgroup$ java -jar tfcli.jar --queueScan 1 acunetix
+	denimgroup$ java -jar tfcli.jar --queueScan 1 'Acunetix WVS'
     INFO [main] CommandLineParser.main(166) | Queueing a scan.
-	{"message":"","success":true,"responseCode":-1,"object":{"id":1,"active":true,"scanStatuses":[{"id":1,"active":true,"message":"Scan queued at: 02-06-15:16:19:610 -0500"}],"scanner":"acunetix","version":null,"createTime":1433279990610,"startTime":null,"endTime":null,"timeoutTime":1433323190610,"status":1,"scanAgentInfo":"<Junk Scan Agent Info>","secureKey":null,"scannerShortName":"acunetix","taskStatus":"STATUS_QUEUED","statusString":"QUEUED"}}
+{"message":"","success":true,"responseCode":-1,"object":{"id":5,"active":true,"scanStatuses":[{"id":7,"active":true,"message":"Scan queued at: 03-06-15:16:07:77 -0500"}],"scanner":"'Acunetix","version":null,"createTime":1433365646077,"startTime":null,"endTime":null,"timeoutTime":1433408846077,"status":1,"scanAgentInfo":null,"secureKey":null,"scanConfig":null,"statusString":"QUEUED","taskStatus":"STATUS_QUEUED","scannerShortName":null}}
+
     ```
 
 ### Add Url
