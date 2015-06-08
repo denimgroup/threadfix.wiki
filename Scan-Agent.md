@@ -58,8 +58,8 @@ This file is created in order for the scanner to have access to an appropriate l
  3. Crawl/Spider the site. Let this process finish. Make sure that the endpoints look correct.
  4. If scanner automatically kicks off crawling/scanning, pause/stop the scanner once the scanning process has  begun.
  5. Save the state of the scanner. There are two ways to name a config file.
-	* `scanner.scanagtcfg`, where scanner can be one of the following: zap, burp, appscan, acunetix, or webinspect.  
-	* Whatever you want to name if you don't want to remember `scanner.scanagtcfg` format. But ThreadFix can't automatically detect, so you will have to select it for each Scan Queue Task.
+	* `<scanner>.scanagtcfg`, where <scanner> can be one of the following: zap, burp, appscan, acunetix, or webinspect.  
+	* Whatever you want to name it if you don't want to remember the `<scanner>.scanagtcfg` format, but ThreadFix can't automatically detect the file, so you will have to select it for each Scan Queue Task.
 
   _Note: ZAP will output a series of files. These files should be compressed into a .zip file. Then if you want, you can rename to `zap.scanagtcfg`._
  6. Upload the config file under the 'Files' tab on the application page in your active ThreadFix instance. 
@@ -71,7 +71,7 @@ There are two ways to setup scanners:
 
 ![scan_agent_tf_config1.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/scan_agent/scan_agent_tf_config1.png)
 	
-	* `java -jar scanagent.jar -cs <Scanner Name>`. Below is details for each scanner.
+	* `java -jar scanagent.jar -cs <Scanner Name>`. Below are details for each scanner.
  
 ### OWASP Zed Attack Proxy
 
