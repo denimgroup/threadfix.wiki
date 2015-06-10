@@ -12,7 +12,7 @@ Install and launch the application.
 
 ![](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/burp_plugin_1.png)
 
-### Go to Extender tab > Add > choose threadfix-release-1.jar   
+### Go to Extender tab > Add > choose threadfix-release-2.jar   
 
 ![](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/burp_plugin_2.png)  
 
