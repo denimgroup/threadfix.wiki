@@ -41,7 +41,7 @@ The following appender should be updated:
 
 These two loggers should also be updated to debug:
 
-```
+```xml
     <logger name="org.apache">
         <level value="DEBUG"/>
     </logger>
