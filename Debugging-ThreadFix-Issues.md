@@ -23,7 +23,7 @@ These log files can be found in `$CATALINA_HOME/logs/` in the standard Tomcat in
 
 The default ThreadFix level of INFO is sufficient to debug most normal operations and error conditions. However, in certain cases there may be value in having access to more in-depth logging information. To increase the level of logging, simply update the log4j configuration file and restart Tomcat.
 
-The log4j configuration file is located at `$CATALINA_HOME/webapps/threadfix/classes/log4j.xml`
+The log4j configuration file is located at `$CATALINA_HOME/webapps/threadfix/WEB-INF/classes/log4j.xml`
 
 The following appender should be updated:
 
