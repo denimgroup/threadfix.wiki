@@ -39,6 +39,18 @@ The following appender should be updated:
 </appender>
 ```
 
+These two loggers should also be updated to debug:
+
+```
+    <logger name="org.apache">
+        <level value="DEBUG"/>
+    </logger>
+    
+    <logger name="org.springframework">
+        <level value="DEBUG"/>
+    </logger>
+```
+
 ## System Error Messages
 
 ThreadFix attempts to trap error conditions and return sensible error messages to the user. In cases where unexpected Exceptions are thrown, these are trapped and the Exception messages are saved to the ThreadFix database. These messages can be found via the Configuration menu. See the screenshot below:
