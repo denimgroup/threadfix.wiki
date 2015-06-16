@@ -6,7 +6,7 @@ This page describes the currently supported static scanners.
 
 Static or white-box scanners analyze the code of an application and attempt to diagnose vulnerabilities that way.
 
-See also: [Dynamic Scanners](Dynamic-Scanners), [Remote Providers](Remote-Providers), [Component Lifecycle Management](Component-Lifecycle-Management)
+See also: [Dynamic Scanners](Dynamic-Scanners), [Remote Providers](Remote-Providers), [Component Lifecycle Management Tools](Component-Lifecycle-Management-Tools)
 
 ## Support Table 
 
