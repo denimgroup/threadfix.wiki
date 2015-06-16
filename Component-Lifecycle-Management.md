@@ -12,7 +12,7 @@ See also: [Static Scanners](Static-Scanners), [Dynamic Scanners](Dynamic-Scanner
 
 | Scanner Name                | Version  | Under Development | Beta  | Release | Vendor Certified |
 |:--------------------------- |:--------:|:-----------------:|:-----:|:-------:| :---------------:|
-| Dependency Check            | 1.29     |                   |   ✔   |         |                  |
+| Dependency Check            | 1.29     |                   |       |    ✔    |                  |
 | Sonatype Nexus              | X.X.X    |                   |       |    ✔    |                  |
 
 
