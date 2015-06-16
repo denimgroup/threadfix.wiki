@@ -8,7 +8,7 @@ See also: [Static Scanners](Static-Scanners), [Dynamic Scanners](Dynamic-Scanner
 | Scanner Name                         | Under Development | Beta  | Release | Vendor Certified |
 |:------------------------------------ |:-----------------:|:-----:|:-------:| :---------------:|
 | [Dependency Check] (#dependency-check)            |                   |       |    ✔    |                  |
-| [Sonatype Nexus] (#sonatype-nexus)                      |                   |       |    ✔    |                  |
+| [Sonatype] (#sonatype-nexus)                      |                   |       |    ✔    |                  |
 
 # Tools  
 
