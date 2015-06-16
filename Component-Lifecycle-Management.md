@@ -6,7 +6,7 @@ This page describes the currently supported Component Lifecycle Management (CLM)
 
 TODO  
 
-See also: [Static Scanners](Static-Scanners),[Dynamic Scanners](Dynamic-Scanners), [Remote Providers](Remote-Providers)
+See also: [Static Scanners](Static-Scanners), [Dynamic Scanners](Dynamic-Scanners), [Remote Providers](Remote-Providers)
 
 ## Support Table 
 
