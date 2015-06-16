@@ -56,6 +56,7 @@ Please use the below links to find out more information about ThreadFix, get ste
  * [WAF Types](https://github.com/denimgroup/threadfix/wiki/Waf-Types)
  * [Dynamic Scanners](https://github.com/denimgroup/threadfix/wiki/Dynamic-Scanners)
  * [Static Scanners](https://github.com/denimgroup/threadfix/wiki/Static-Scanners)
+ * [Dependency Check](https://github.com/denimgroup/threadfix/wiki/Dependency-Check)
  * [Software Defect Trackers](https://github.com/denimgroup/threadfix/wiki/Software-Defect-Trackers)
    * [Defect Tracker Guide](https://github.com/denimgroup/threadfix/wiki/Defect-Tracker-Guide)
    * [_Importing Self Signed Certificates_](https://github.com/denimgroup/threadfix/wiki/Importing-Self-Signed-Certificates)
