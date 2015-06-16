@@ -5,10 +5,10 @@ See also: [Static Scanners](Static-Scanners), [Dynamic Scanners](Dynamic-Scanner
 
 ## Support Table 
 
-| Scanner Name                         | Under Development | Beta  | Release | Vendor Certified |
-|:------------------------------------ |:-----------------:|:-----:|:-------:| :---------------:|
-| [Dependency Check] (#dependency-check)            |                   |       |    ✔    |                  |
-| [Sonatype] (#sonatype-nexus)                      |                   |       |    ✔    |                  |
+| Scanner Name                         | Version | Under Development | Beta  | Release | Vendor Certified |
+|:------------------------------------ |:-------:|:-----------------:|:-----:|:-------:| :---------------:|
+| [Dependency Check] (#dependency-check) | 1.29 |                   |       |    ✔    |                  |
+| [Sonatype] (#sonatype-nexus) | SaaS |                   |       |    ✔    |                  |
 
 # Tools  
 
