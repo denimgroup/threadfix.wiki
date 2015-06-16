@@ -10,10 +10,10 @@ See also: [Static Scanners](Static-Scanners), [Dynamic Scanners](Dynamic-Scanner
 
 ## Support Table 
 
-| Scanner Name                | Under Development | Beta  | Release | Vendor Certified |
-|:--------------------------- |:-----------------:|:-----:|:-------:| :---------------:|
-| Dependency Check            |                   |       |    ✔    |                  |
-| Sonatype Nexus              |                   |       |    ✔    |                  |
+| Scanner Name                         | Under Development | Beta  | Release | Vendor Certified |
+|:------------------------------------ |:-----------------:|:-----:|:-------:| :---------------:|
+| [Dependency Check] (dependency-check)            |                   |       |    ✔    |                  |
+| Sonatype Nexus                       |                   |       |    ✔    |                  |
 
 # Tools  
 
