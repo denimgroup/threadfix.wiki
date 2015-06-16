@@ -23,7 +23,6 @@ See also: [Static Scanners](https://github.com/denimgroup/threadfix/wiki/Static-
 | [Netsparker](#mavituna-security-netsparker) | 3.5        |    |      |    ✔    |                  |
 | NTO Spider                      | 6.2     |                   |      |    ✔    |                  |
 | [OWASP ZAProxy](#owasp-zed-attack-proxy)  | 2.3.1        |    |      |    ✔    |                  |
-| Sonatype                        | SaaS    |                   |      |    ✔    |                  |
 | [Skipfish](#skipfish)           | 2.08    |                   |      |    ✔    |                  |
 | [Nessus](#tenable-nessus)       | 6.2.1   |                   |      |    ✔    |                  |
 | [Qualys WAS](#qualys-was)       | SaaS    |                   |      |    ✔    |                  |
