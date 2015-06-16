@@ -1,6 +1,6 @@
 This page is a simple demo that walks through basic ThreadFix functionality and initial setup.
 
-## First steps 
+## Start ThreadFix
 
 After [downloading](http://www.threadfix.org/download/) the zip file, getting ThreadFix running is easy. 
 
