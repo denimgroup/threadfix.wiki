@@ -23,6 +23,8 @@ Denim Group would like recognize the following organizations and individuals for
 
   * [**Samsung Strategy and Innovation Center (SSIC)**](http://www.samsung.com/us/ssic/) is a global organization within Samsung's Device Solutions division focused on identifying and nurturing new technologies in health and wellness, cloud infrastructure, mobile privacy, Internet of Things, and other related areas. SSIC's mission is to develop and accelerate groundbreaking technologies through open innovation working in collaboration with entrepreneurs and strategic partners to enhance people's lives and help make the world a better place.
 
+See more about how [Samsung is using ThreadFix and contributing back to the project](https://blog.samsungsami.io/development/security/2015/06/16/getting-security-up-to-speed.html).
+
 ## Individual Contributors
 
   * [**Bob Rich**] (https://github.com/bobrich)
