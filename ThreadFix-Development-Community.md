@@ -14,6 +14,8 @@ Denim Group would like recognize the following organizations and individuals for
 
 * [**Pearson**] (https://www.pearson.com/) is an international media company with businesses in education, strategic business information, international television production and consumer publishing.
 
+See more about how [Pearson is using ThreadFix and contributing back to the project](http://www.denimgroup.com/blog/denim_group/2015/06/threadfix-pearson.html).
+
 ![logo_rackspace.jpg](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/tf_dev_community/logo_rackspace.jpg)
   
   * [**Rackspace®**] (http://www.rackspace.com) is the global leader in hybrid cloud and founder of OpenStack®, the open-source operating system for the cloud. Hundreds of thousands of customers look to Rackspace to deliver the best-fit infrastructure for their IT needs, leveraging a product portfolio that allows workloads to run where they perform best—whether on the public cloud, private cloud, dedicated servers, or a combination of platforms.
