@@ -10,11 +10,11 @@ ThreadFix parses scan files from various scanners. These scans come into the HAM
 
 ### Detect the framework
 
-If the type has not been configured in the application edit modal, we need to figure out which parser to use. Given a source root, we need to figure out which framework it is. Since we only support Spring MVC and JSP applications currently, we look for Spring configuration files and JSP files to determine which framework parsing library to use.
+If the type has not been configured in the application edit modal, we need to figure out which parser to use. Given a source root, we need to figure out which framework it is. This involves looking for framework configuration files and various file extensions to determine which framework parsing library to use.
 
 ### Parse source code
 
-First, we have to find all relevant framework files. For Spring this is Spring context files, @Controller files, and Entity files. For JSPs this is the .jsp files. Then expand this information into Endpoint objects:
+First, we have to find all relevant framework files. For Spring this is Spring context files, @Controller files, and Entity files. For JSPs this is the .jsp files. Other frameworks use other files. Then we expand this information into Endpoint objects:
 
 ```java
 public interface Endpoint extends Comparable<Endpoint> {
