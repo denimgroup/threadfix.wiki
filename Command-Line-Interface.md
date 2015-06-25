@@ -66,14 +66,14 @@ All of the rest of the commands should be prefaced with **`java -jar tfcli.jar`*
 
 ### Tag
   * `-ctg, --create-tag <Tag Name> <[tagType]>`
-  * User the name you want for new tag. `tagType` is optional ,is Application/Vulnerability or Comment. By default will create Application tag.
+  * User the name you want for new tag. `tagType` is optional , should be one of Application, Vulnerability, or Comment. By default ThreadFix will create Application tag.
 
     #### Example:
     ```bash
-    denimgroup$ java -jar tfcli.jar --create-tag newTagFromRest
-    INFO [main] CommandLineParser.processTagRequest(311) | Creating a tag with the name tagFromRest
-	INFO [main] CommandLineParser.printOutput(388) | Operation successful, printing JSON output.
-	{"message":"","success":true,"responseCode":-1,"object":{"id":22,"name":"tagFromRest","enterpriseTag":false,"tagForComment":false,"defaultJsonFilter":null}}
+    denimgroup$ java -jar tfcli.jar --create-tag newAppTagFromRest Application
+    INFO [main] CommandLineParser.processTagRequest(324) | Creating a tag with the name newAppTagFromRest
+INFO [main] CommandLineParser.printOutput(428) | Operation successful, printing JSON output.
+{"message":"","success":true,"responseCode":-1,"object":{"id":32,"name":"newAppTagFromRest","tagForComment":false,"type":"APPLICATION"}}
     ```
 	
 ## Search 
