@@ -65,8 +65,8 @@ All of the rest of the commands should be prefaced with **`java -jar tfcli.jar`*
     ```
 
 ### Tag
-  * `-ctg, --create-tag <Tag Name> <[isCommentTag]>`
-  * User the name you want for new tag. `isCommentTag` is optional ,is true or false depends on the new tag you are creating is Vulnerability Comment Tag or Application Tag.
+  * `-ctg, --create-tag <Tag Name> <[tagType]>`
+  * User the name you want for new tag. `tagType` is optional ,is Application/Vulnerability or Comment. By default will create Application tag.
 
     #### Example:
     ```bash
