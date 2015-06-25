@@ -228,7 +228,34 @@ This method allows to remove Tag for the given applicationId.
 	INFO [main] CommandLineParser.printOutput(388) | Operation successful, printing JSON output.
 	{"message":"","success":true,"responseCode":-1,"object":{"id":1,"name":"app","url":"http://testfire.net/","uniqueId":null,"applicationCriticality":{"id":2,"name":"Medium"},"grcApplication":null,"scans":[{"id":1,"importTime":1339512696000,"numberClosedVulnerabilities":0,"numberNewVulnerabilities":25,"numberOldVulnerabilities":0,"numberResurfacedVulnerabilities":0,"numberTotalVulnerabilities":25,"numberRepeatResults":0,"numberRepeatFindings":0,"numberInfoVulnerabilities":9,"numberLowVulnerabilities":4,"numberMediumVulnerabilities":6,"numberHighVulnerabilities":0,"numberCriticalVulnerabilities":6,"fileName":null,"originalFileName":"testaspnet.xml","scannerName":"Acunetix WVS"}],"infoVulnCount":9,"lowVulnCount":4,"mediumVulnCount":6,"highVulnCount":0,"criticalVulnCount":6,"totalVulnCount":25,"tags":[{"id":1,"name":"test","enterpriseTag":false,"tagForComment":false,"defaultJsonFilter":null}],"waf":null,"organization":{"id":1,"name":"team"}}}
     ```
-  
+
+## Others
+
+### Update Tag
+This method allows to update new name to a tag for the given tagId.
+  * `-utg, --update-tag <tagId> <new name>`
+
+    #### Example:
+    ```bash
+	denimgroup$ java -jar tfcli.jar --utg 33 newTagName
+    INFO [main] CommandLineParser.processTagRequest(381) | Updating name of TagId 33 to newTagName.
+INFO [main] CommandLineParser.printOutput(428) | Operation successful, printing JSON output.
+{"message":"","success":true,"responseCode":-1,"object":{"id":33,"name":"newTagName","tagForComment":true,"type":"COMMENT"}}
+
+    ```  
+
+### Remove Tag
+This method allows to remove a tag for the given tagId.
+  * `-rtg, --remove-tag <tagId>`
+
+    #### Example:
+    ```bash
+	denimgroup$ java -jar tfcli.jar --rtg 34
+    INFO [main] CommandLineParser.processTagRequest(391) | Removing TagId 34.
+INFO [main] CommandLineParser.printOutput(428) | Operation successful, printing JSON output.
+{"message":"","success":true,"responseCode":-1,"object":"Tag deleted successfully"}
+
+    ```  
 # Notes 
 All commands except for set can be reduced to their first letter, and all object names can as well. Application Channel is reduced to `ac` to prevent collision with `a` from Application. The following commands are both valid.
   * `java -jar tfcli.jar -ct TestTeam`
