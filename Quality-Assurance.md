@@ -95,7 +95,7 @@ The ThreadFix regression testing pattern abstracts specific Selenium interaction
 
 In addition the automated integration suite, ThreadFix employs automated unit tests to ensure method-level integrity of its source code.  Our unit test suite also uses JUnit to support assertion checking, and a full unit test run is triggered on every new build after Jenkins detects a change to the source code repository.  
 
-This suite is particularly integral to maintaining consistent performance for ThreadFix’s Hybrid Analysis Mapping functionality.
+This suite is particularly integral to maintaining consistent performance for ThreadFix’s [Hybrid Analysis Mapping](https://github.com/denimgroup/threadfix/wiki/Hybrid-Analysis-Mapping-Configuration) functionality.
 
 ## Manual Testing
 
