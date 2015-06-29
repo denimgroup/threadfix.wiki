@@ -10,7 +10,7 @@ ThreadFix employs several useful tools and testing techniques when performing qu
 
 ## Continuous Integration
 
-The ThreadFix team maintains a suite of automated build and testing jobs using the Jenkins continuous integration tools.  These jobs are developed to:
+The ThreadFix team maintains a suite of automated build and testing jobs using the Jenkins continuous integration tools.  These jobs are sorted by their scheduling below.
 
 #### Daily Tasks
 * Run Nightly Regression Tests on Dev Code for Different Editions and DBMSs
