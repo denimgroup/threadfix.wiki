@@ -1,4 +1,3 @@
-# ThreadFix Quality Assurance Plan
 ThreadFix employs several useful tools and testing techniques when performing quality assurance testing on the application.  These processes are always expanding to meet the evolving needs of our project. 
 
 ## Table of Contents
