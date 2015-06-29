@@ -12,13 +12,13 @@ ThreadFix employs several useful tools and testing techniques when performing qu
 
 The ThreadFix team maintains a suite of automated build and testing jobs using the Jenkins continuous integration tools.  These jobs are developed to:
 
-### Daily Tasks
+#### Daily Tasks
 * Run Nightly Regression Tests on Dev Code for Different Editions and DBMSs
     * MySQL and HSQL
     * Enterprise and Community Versions
 * Run Checkmarx Security Scan
 
-### Weekly Tasks
+#### Weekly Tasks
 * Run Weekly Regression Tests on Stable Code for Different Versions and DBMSs
     * MySQL and HSQL
     * Enterprise and Community Versions
@@ -26,13 +26,13 @@ The ThreadFix team maintains a suite of automated build and testing jobs using t
 * Run Veracode Security Scan
 * Deploy Fresh Instance of Open Source Test Application
 
-### Continuous Tasks
+#### Continuous Tasks
 * Poll the Source Code Repo for Changes Every 10 Minutes to Trigger a Unit Test Run
     * Build from Latest Source Code
     * Run Full Unit Test Suite Against Latest Build
 * Merge Dev Branches to QA Branches
 
-### Triggered Tasks
+#### Triggered Tasks
 * Create Application Artifacts and Zip Packages from Latest Source Code
     * Dev, Stabilization, and Stable Branches
 
