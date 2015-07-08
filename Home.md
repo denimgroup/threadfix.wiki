@@ -22,7 +22,7 @@ Please use the below links to find out more information about ThreadFix, get ste
  * [Importing Excel/CSV Data to ThreadFix](https://github.com/denimgroup/threadfix/wiki/SSVL-Converter)
  * **Server Installation Guides**
   * [Ubuntu and Debian Installation Guide](https://github.com/denimgroup/threadfix/wiki/Ubuntu-and-Debian-Installation-Guide)
-  * [Windows R2 Installation Guide](https://github.com/denimgroup/threadfix/wiki/Windows-R2-Installation-Guide)
+  * [Windows 2012 R2 Installation Guide](https://github.com/denimgroup/threadfix/wiki/Windows-2012-R2-Installation-Guide)
  * **ThreadFix Community Plugins**
    * [Scanner Plugins](https://github.com/denimgroup/threadfix/wiki/Scanner-Plugins)
      * [OWASP ZAP Plugin](https://github.com/denimgroup/threadfix/wiki/Zap-Plugin)
