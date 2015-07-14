@@ -136,7 +136,7 @@ We recommend 4GB (`-Xmx4096m`) minimum.
 ### Temporary scratch folder
 By default, ThreadFix will store temporary files in `/etc/threadfix/scratch`. If you would like to use another directory for ThreadFix's temporary scratch folder, simply add `-Dthreadfix.scratchFolder=<Path/to/Scratch/Folder>`, where `<Path/to/Scratch/folder>` is the location where temp files will be stored during scan uploads. The full JAVA_OPTS will then be:
 
-    JAVA_OPTS="-Djava.awt.headless=true -Xmx128m -XX:+UseConcMarkSweeGC -Dthreadfix.scratchFolder=<Path/to/Scratch/Folder>"
+    JAVA_OPTS="-Djava.awt.headless=true -Xmx128m -XX:+UseConcMarkSweepGC -Dthreadfix.scratchFolder=<Path/to/Scratch/Folder>"
 
 ### Restart Tomcat
 After making any changes to `/etc/default/tomcat7` you will need to restart Tomcat
