@@ -74,7 +74,7 @@ sonar.sources=[PATH_TO_SOURCES]
 
 ``` xml
 <properties>
-    <!-- Active the ThreadFix Quality Profile -->
+    <!-- Activate the ThreadFix Quality Profile -->
     <sonar.profile>ThreadFix</sonar.profile>
 
     <!-- This is the url of your installation with /rest/ at the end. -->
