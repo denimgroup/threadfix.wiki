@@ -48,7 +48,7 @@ To use the ThreadFix server mode, you must set the following parameters in your 
 ### sonar-project.properties
 
 ```
-# Active the ThreadFix Quality Profile
+# Activate the ThreadFix Quality Profile
 sonar.profile=ThreadFix
 
 # This is the url of your installation with /rest/ at the end.
@@ -99,7 +99,7 @@ To use the ThreadFix local mode, you must set one of the following parameters in
 
 ### sonar-runner.properties
 ```
-# Active the ThreadFix Quality Profile
+# Activate the ThreadFix Quality Profile
 sonar.profile=ThreadFix
 
 # These are the full file paths:
@@ -114,7 +114,7 @@ threadfix.localDirectories=/path/to/scan/files/directory
 
 ``` xml
 <properties>
-    <!-- Active the ThreadFix Quality Profile -->
+    <!-- Activate the ThreadFix Quality Profile -->
     <sonar.profile>ThreadFix</sonar.profile>
 
     <!-- These are the full file paths: -->
