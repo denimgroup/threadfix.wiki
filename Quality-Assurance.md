@@ -40,7 +40,7 @@ The ThreadFix team maintains a suite of automated build and testing jobs using t
 
 ![](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/qa_guide/test_env.png)
 
-## Automated Integration Testing
+## Automated Integration and Regression Testing
 
 ThreadFix currently uses a suite of over 400 automated integration tests to monitor the integrity of the ThreadFix application on a daily and weekly basis.  This suite employs the JUnit framework and uses Selenium for automated browser interactions.  These tests are maintained in the dev-qa, stabilization-qa, and stable-qa branches of the ThreadFix source repository.
 
