@@ -3,7 +3,7 @@ ThreadFix employs several useful tools and testing techniques when performing qu
 ## Table of Contents
 * Continuous Integration
 * Automated Testing Environment
-* Automated Integration Testing
+* Automated Integration and Regression Testing
 * Automated Unit Testing
 * Manual Testing
 * Deliverable Integrity Testing
