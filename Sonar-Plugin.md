@@ -102,6 +102,7 @@ Similarly, to use Sonar with ThreadFix in local mode, you must navigate to the d
 # Activate the ThreadFix Quality Profile
 sonar.profile=ThreadFix
 
+# Enter one or more of the following.
 # These are the full file paths:
 threadfix.localFiles=/path/to/file.xml,/path/to/other/file.xml
 
