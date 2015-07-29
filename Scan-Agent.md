@@ -58,8 +58,8 @@ This file is created in order for the scanner to have access to an appropriate l
  3. Crawl/Spider the site. Let this process finish. Make sure that the endpoints look correct.
  4. If scanner automatically kicks off crawling/scanning, pause/stop the scanner once the scanning process has  begun.
  5. Save the state of the scanner. There are two ways to name a config file.
-	* `<scanner>.scanagtcfg`, where <scanner> can be one of the following: zap, burp, appscan, acunetix, or webinspect.  
-	* Whatever you want to name it if you don't want to remember the `<scanner>.scanagtcfg` format, but ThreadFix can't automatically detect the file, so you will have to select it for each Scan Queue Task.
+	* `<scanner>.scanagtcfg`, where <scanner> can be one of the following: zap, burp, appscan, acunetix, or webinspect. **The name must be all lower-case or ThreadFix will not recognize the file.**
+	* In the next version of ThreadFix, any file name can be used. The user will be able to select any document attached to the application as the configuration file.
 
   _Note: ZAP will output a series of files. These files should be compressed into a .zip file. Then if you want, you can rename to `zap.scanagtcfg`._
  6. Upload the config file under the 'Files' tab on the application page in your active ThreadFix instance. 
