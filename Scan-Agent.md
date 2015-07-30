@@ -61,8 +61,8 @@ This file is created in order for the scanner to have access to an appropriate l
 	* `<scanner>.scanagtcfg`, where <scanner> can be one of the following: zap, burp, appscan, acunetix, or webinspect. **The name must be all lower-case or ThreadFix will not recognize the file.**
 	* In the next version of ThreadFix, any file name can be used. The user will be able to select any document attached to the application as the configuration file.
 
-  _Note: ZAP will output a series of files. These files should be compressed into a .zip file. Then if you want, you can rename to `zap.scanagtcfg`._
-  _Note: For an Acunetix configuration file, choose the 'Save Scan Results' option and change the name of the resulting file to `acunetix.scanagtcfg`._
+  _Note: ZAP will output a series of files. These files should be compressed into a .zip file. Then if you want, you can rename to `zap.scanagtcfg`._  
+  _For an Acunetix configuration file, choose the 'Save Scan Results' option and change the name of the resulting file to `acunetix.scanagtcfg`._
  6. Upload the config file under the 'Files' tab on the application page in your active ThreadFix instance. 
 
 ### Configuring Scanner
