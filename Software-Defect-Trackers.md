@@ -58,3 +58,8 @@ On Ubuntu the directory `/usr/share/tomcat7/.microsoft` will need to be created.
 ```bash
 sudo chown tomcat7:tomcat7 .microsoft
 ```
+
+
+# [Version One](http://www.versionone.com/) 
+
+User must have the `team member` role in Version One.
