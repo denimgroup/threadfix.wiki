@@ -35,6 +35,11 @@ http://{bugzilla-server-address}:8080/bugzilla/xmlrpc.cgi
 
 Current JIRA support uses the JIRA REST interface and may not work with older JIRA installations. We tested it using an Atlassian-hosted instance.
 
+Note: captcha cannot be enabled, and the JIRA user must have the following permissions:
+* Browse Projects
+* Create Issues
+* Assign Issues
+
 # [Microsoft TFS](http://www.microsoft.com/en-us/download/details.aspx?id=38185) 
 
 ThreadFix [version 1.2 and newer] supports integration with Microsoft TFS 2012.
