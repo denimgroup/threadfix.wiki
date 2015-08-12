@@ -31,6 +31,9 @@ When ThreadFix asks for a Defect Tracker URL, be sure to give it a working RPC B
 
 http://{bugzilla-server-address}:8080/bugzilla/xmlrpc.cgi
 
+Note: The user in Bugzilla must be in the following groups:
+* editbugs
+
 # [JIRA](http://www.atlassian.com/software/jira/) 
 
 Current JIRA support uses the JIRA REST interface and may not work with older JIRA installations. We tested it using an Atlassian-hosted instance.
