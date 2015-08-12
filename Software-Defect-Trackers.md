@@ -27,10 +27,6 @@ For more information on how to use a ThreadFix Defect Tracker visit the [Configu
 
 Current Bugzilla support [4.2.1] was tested on both versions 3 and 4 and works for both of them, although feedback on real-world performance would be very valuable.
 
-When ThreadFix asks for a Defect Tracker URL, be sure to give it a working RPC Bugzilla URL. This should look something like this:
-
-http://{bugzilla-server-address}:8080/bugzilla/xmlrpc.cgi
-
 Note: The user in Bugzilla must be in the following groups:
 * editbugs
 
