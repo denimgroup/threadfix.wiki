@@ -38,7 +38,19 @@ ThreadFix is currently deployed as an on premise web application. ThreadFix Comm
 ThreadFix Community Edition comes packaged with an HSQL database. Most production installations of ThreadFix use MySQL database for scalability. Documentation is available for [migrating the ThreadFix database to use MySQL](https://github.com/denimgroup/threadfix/wiki/Data-Migration-Tool). Because ThreadFix uses Hibernate for data access, other database engines can also be supported. Please contact us if you are interested in running ThreadFix with another database back-end.
 
 #### What are the System Requirements?
-ThreadFix currently runs on most modern Windows, Mac, and Linux platforms. ThreadFix is a [JEE](http://en.wikipedia.org/wiki/Java_Platform,_Enterprise_Edition) based application using the Java Spring framework and Hibernate. ThreadFix requires Java 8, and is most thoroughly tested with the Tomcat 7 servlet engine. 20GB of disk space is recommended 4GB RAM (8GB recommended), etc.
+ThreadFix currently runs on most modern Windows, Mac, and Linux platforms. ThreadFix is a [JEE](http://en.wikipedia.org/wiki/Java_Platform,_Enterprise_Edition) based application using the Java Spring framework and Hibernate. ThreadFix requires Java 8, and is most thoroughly tested with the Tomcat 7 servlet engine.  
+
+##### Recommended Application Server Specifications:  
+* Ubuntu 12+ (most supported OS)
+* 80GB disk space  
+* 16GB RAM 
+
+#####Recommended Database Server Specifications:
+* Ubuntu 12+ (most supported OS)
+* 250GB disk space  
+* 8GB RAM 
+
+_Note these specifications are for Enterprise level deployments_
 
 #### Is ThreadFix available for purchase?
 The Community Edition is freely available under the Mozilla Public License (MPL) 2.0. ThreadFix Enterprise is a commercial product with expanded features intended for multi-user deployments. Visit our [pricing page](http://www.threadfix.org/pricing/) to compare features.
