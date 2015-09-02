@@ -26,7 +26,7 @@ After installing tomcat change the configuration to ensure tomcat is using the c
 * Change the memory option on the line `JAVA_OPTS="-Djava.awt.headless=true -Xmx128m -XX:+UseConcMarkSweeGC"`. We recommend 4GB(`-Xmx4096m`) minimum.
 * If you wish to designate a specific location for ThreadFix's temporary scratch folder, simply add "`-Dthreadfix.scratchFolder=<Path/to/Scratch/Folder>`", where "`<Path/to/Scratch/folder>`" is the location where temp files will be stored during scan uploads.  The full JAVA_OPTS will then be: `JAVA_OPTS="-Djava.awt.headless=true -Xmx128m -XX:+UseConcMarkSweeGC -Dthreadfix.scratchFolder=<Path/to/Scratch/Folder>"`
 
-To ensure that Tomcat starts correct make sure that the `tomcat` users owns all the required folders. This can be done using the following command.  
+To ensure that Tomcat starts correctly make sure that the `tomcat` users owns all the required folders. This can be done using the following command.  
 `chown -R tomcat:tomcat <TOMCAT_HOME>`
 
 ### Installing MySQL (Highly Recommended)
