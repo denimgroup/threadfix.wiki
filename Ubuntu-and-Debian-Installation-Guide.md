@@ -2,7 +2,7 @@
 These instructions have been confirmed for Ubuntu 12.04
 
 ## Required and recommended software:
-* Java 8 (Required)
+* Java 8 (Recommended) / Java 7 (Required)
 * Tomcat 7  (Required)
 * MySQL  (Highly Recommended)
 
@@ -17,6 +17,8 @@ sudo apt-get install oracle-java8-installer
 ```
 
 If you already have Java installed make sure you are running Java 8. You can check which version of Java you are using by running the command: `java -version`
+
+_Note: if you are unable to access external PPAs then use Java 7._
 
 ### Install Tomcat 7
 Run the command: `sudo apt-get install tomcat7`
