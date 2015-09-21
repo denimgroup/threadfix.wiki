@@ -18,7 +18,7 @@ sudo apt-get install oracle-java8-installer
 
 If you already have Java installed make sure you are running Java 8. You can check which version of Java you are using by running the command: `java -version`
 
-_Note: if you are unable to access external PPAs then use Java 7._
+_Note: if you are unable to access external PPAs use Java 7._
 
 ### Install Tomcat 7
 Run the command: `sudo apt-get install tomcat7`
