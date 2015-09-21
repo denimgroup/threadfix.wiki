@@ -1,6 +1,6 @@
 ## Required Software  
-* Java 8
-* Tomcat 7  
+* Java 8 (Recommended) / Java 7 (Required)
+* Tomcat 7 (Required)
 * MySQL (optional, highly recommended)  
 
 ### Install Java 8
@@ -26,7 +26,7 @@ You can verify that Tomcat is running as a service by opening your Services Wind
 * Run the 'Monitor Tomcat' application that was installed with Tomcat.  
 * Right click on the feather and cog icon that appears in your taskbar and select 'configure'.  
 * Click on the 'Java' tab and make sure that the Java Classpath matches the location of where you have previously installed Java 8.  
-* In this tab you can change your memory options for Tomcat. We recommend a minimum of 4GB (4096MB).
+* In this tab you can change your memory options for Tomcat. We recommend a minimum of 8GB (8g).
 * If you wish to designate a scratch folder for storing temporary files during scan upload, you may add "`-Dthreadfix.scratchFolder=<Path/to/Scratch/Folder>`".  Alternatively, you may add the following line to the catalina.bat file (located in the "bin" folder of your Tomcat installation) after the line that says "setlocal" near the beginning of the script: 
 `set "CATALINA_OPTS=%CATALINA_OPTS% -Dthreadfix.scratchFolder=<Path/to/Scratch/Folder>"`
 
