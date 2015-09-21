@@ -24,6 +24,7 @@ Run the command: `sudo apt-get install tomcat7`
 After installing tomcat change the configuration to ensure tomcat is using the correct version of java and has enough memory. Open the 'tomcat7' file located `/etc/default/tomcat7` using a text editor and change the following lines.
 * Uncomment out the line `JAVA_HOME=/usr/lib/jvm/openjdk-6-jdk` and use the location of your Java 8 installation.
 * Change the memory option on the line `JAVA_OPTS="-Djava.awt.headless=true -Xmx128m -XX:+UseConcMarkSweeGC"`. We recommend 8GB(`-Xmx8g`) minimum.
+* If you have not installed Tomcat as a service you will need to modify/create a setenv.sh script that will run on Tomcat's start up. More info [here.|https://tomcat.apache.org/tomcat-7.0-doc/RUNNING.txt]
 * If you wish to designate a specific location for ThreadFix's temporary scratch folder, simply add "`-Dthreadfix.scratchFolder=<Path/to/Scratch/Folder>`", where "`<Path/to/Scratch/folder>`" is the location where temp files will be stored during scan uploads.  The full JAVA_OPTS will then be: `JAVA_OPTS="-Djava.awt.headless=true -Xmx128m -XX:+UseConcMarkSweeGC -Dthreadfix.scratchFolder=<Path/to/Scratch/Folder>"`
 
 To ensure that Tomcat starts correctly make sure that the `tomcat` users owns all the required folders. This can be done using the following command.  
