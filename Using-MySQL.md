@@ -43,8 +43,8 @@ First, if ThreadFix doesn't have a folder in tomcat/webapps, unzip the threadfix
  
 **After ThreadFix has started successfully change the create option back to update! If the create option is still in place the database will be scratched each time ThreadFix is started.**
 
-Note: When recreating a fresh database from scratch, it is advisable to drop any previous database named "threadfix" (This will DELETE all data in that database!  Make sure to back up existing records if you want to keep them!), and then create it again.  This ensures no leftover records interfere with ThreadFix's database initialization process.  To do so:
-`DROP DATABASE threadfix;`
+Note: When recreating a fresh database from scratch, it is advisable to drop any previous database named "threadfix" (This will DELETE all data in that database!  Make sure to back up existing records if you want to keep them!), and then create it again.  This ensures no leftover records interfere with ThreadFix's database initialization process.  To do so:  
+`DROP DATABASE threadfix;`  
 `CREATE DATABASE threadfix;`
 
 # Running ThreadFix  
