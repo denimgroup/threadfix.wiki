@@ -1,0 +1,1 @@
+This is a placeholder for the guide to using policies in ThreadFix Enterprise.
