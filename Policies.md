@@ -16,7 +16,7 @@ Now, if this application has any open critical vulnerabilities, its policy statu
 
 The Policies Page can be accessed by navigating to the cog menu in the top right, then hovering over "Customize", and lastly clicking "Policies".
 
-![Navigation](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/policies/navigation.png)
+![Navigation](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/policies/navigation.PNG)
 
 ## Filter Creation
 
@@ -54,7 +54,7 @@ The sample application in the screenshot below contained two critical open vulne
 
 This also shows up on the application detail page.
 
-![Attached Policy](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/policies/policyapppage.png)
+![Attached Policy](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/policies/policyapppage.PNG)
 
 ## Policy Updates
 
