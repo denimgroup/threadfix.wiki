@@ -10,7 +10,7 @@
 ### Install Tomcat 7  
 * Download and run the Tomcat 7 Windows Service Installer located [here](supergsego.com/apache/tomcat/tomcat-7/v7.0.57/bin/apache-tomcat-7.0.57.exe).  
 
-**Register Tomcat to run as a service.**
+**Configuring Tomcat as a Windows Service**
 * Open a power shell  
 * Run the following command from your Tomcat 'bin' directory.
 
@@ -46,7 +46,18 @@ You can verify that Tomcat is running as a service by opening your Services Wind
 More information on creating users and their permissions in MySQL can be found [here](dev.mysql.com/doc/refman/4.1/en/adding-users.html).  
 
 #### Update MySQL Character Set
-MySQL does not, by default, support the full Unicode character set. ThreadFix requires the MySQL character set to updated to utf8mb4. Set by step instructions on that process can be found [here](https://mathiasbynens.be/notes/mysql-utf8mb4).  
+MySQL does not, by default, support the full Unicode character set. ThreadFix requires the MySQL character set to updated to utf8mb4. Set by step instructions on that process can be found [here](https://mathiasbynens.be/notes/mysql-utf8mb4).
+
+**Configuring MySQL as a Windows Service**
+* Shut down your MySQL instance.  One way of accomplishing this is:
+`mysqladmin -u root -p shutdown`
+And then entering your root MySQL password in.
+* Next, run the following code, making sure to include the _full_ path to the mysqld executable, not a relative path:  
+`<Full Path to mysqld> --install`  
+A sample call would be:  
+`"C:\Program Files\MySQL\MySQL Server 5.1\bin\mysqld" --install`  
+* More information can be found [here](https://dev.mysql.com/doc/refman/5.1/en/windows-start-service.html).
+
 
 ## Install ThreadFix  
 If you have the ‘Monitor Tomcat’ application running you can right click on the icon in the taskbar and stop the service.  
