@@ -24,17 +24,17 @@ The first step is to create a relevant filter for your policy.  This will define
 
 The easiest way to create a new filter from this page is to go to the Filters tab.  Any filters that you have made for sorting through vulnerabilities in the past will carry over to this menu.
 
-![Filters Tab](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/policies/filters.png)
+![Filters Tab](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/policies/filters.PNG)
 
 To create a new filter, select the options from the dropdowns on the left.  For this example, we'll expand "Field Controls", then select "Critical" in the Severity category, and "Open" in the Status category (this should be selected by default).  We will then enter a filter name in the field on the right, and click the "Save" button.
 
-![Create Filter](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/policies/filtercreate.png)
+![Create Filter](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/policies/filtercreate.PNG)
 
 ## Policy Creation
 
 Next, we will create the actual policy.  Go to the "Policies" tab and click the "Create Policy" button.  From here, you will enter the name of your policy and the associated filter that we just created.  (Note the "Create Filter" button in the top right.  Even if we hadn't created the filter first, you can easily access the filters section by clicking here.)  Lastly, click "Create Policy".
 
-![Create Policy](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/policies/policycreate.png)
+![Create Policy](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/policies/policycreate.PNG)
 
 ## Policy Settings
 
@@ -50,7 +50,7 @@ From this page, you can also click the dropdown arrow, then search for an applic
 
 The sample application in the screenshot below contained two critical open vulnerabilities, so the status initially shows as "FAIL".
 
-![Attached Policy](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/policies/policylist.png)
+![Attached Policy](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/policies/policylist.PNG)
 
 This also shows up on the application detail page.
 
