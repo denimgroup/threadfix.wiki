@@ -272,6 +272,8 @@ For the help menu and the full list of commands use:
 
 A common task may be to automate a scan at a specific time each day and then upload the results to ThreadFix. This can be accomplished by finding the ID of the correct Application and using it with the upload method. To find the ID of your Application, either look at the JSON as you create the object from the command line, or search by type name using the search application method.
 
+Another tool to address automation and scripting needs is the [ThreadFix REST Interface](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface).
+
 # Vulnerability Search
 
 The Vulnerability Search feature exposes lots of filtering functionality through the REST interface. 
