@@ -1,14 +1,14 @@
-If you decide to use a MySQL database for ThreadFix there are numerous configuration options. We will show two common options below.
+If you decide to use a MySQL database for ThreadFix, there are numerous configuration options. We will show two common options below.
 # Configurations 
 Supported DBS:  
 * [MySQL Configuration Guide](https://github.com/denimgroup/threadfix/wiki/Using-MySQL)  
   
-Supported OS' for Application Servers:  
+Supported Operating Systems for Application Servers:  
 * [Windows R2 Installation Guide](https://github.com/denimgroup/threadfix/wiki/Windows-R2-Installation-Guide)  
 * [Ubuntu & Debian Installation Guide](https://github.com/denimgroup/threadfix/wiki/Ubuntu-and-Debian-Installation-Guide)
  
 ## Everything On One Server  
-If resources are limited, MySQL can deployed on the same server that the application is deployed.  
+If resources are limited, MySQL can be deployed on the same server as the application.  
 
 ![dbs_app_together](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/dbs_application_configuration/dbs_app_together.png)
 
