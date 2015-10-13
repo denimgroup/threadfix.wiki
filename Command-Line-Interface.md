@@ -34,10 +34,10 @@ All of the rest of the commands should be prefaced with **`java -jar tfcli.jar`*
 
     #### Example:
     ```bash
-    denimgroup$ java -jar tfcli.jar --create-team TeamName2
-    INFO [main] CommandLineParser.main(84) | Creating a Team with the name TeamName2.
-    INFO [main] CommandLineParser.printOutput(287) | Operation successful, printing JSON output.
-    {"name":"TeamName2","createdDate":"Mar 11, 2014 2:39:07 PM","modifiedDate":"Mar 11, 2014 2:39:07 PM","active":true,"id":21}
+    denimgroup$ java -jar tfcli.jar --create-team TeamName
+INFO [main] CommandLineParser.main(112) | Creating a Team with the name TeamName.
+INFO [main] CommandLineParser.printOutput(496) | Operation successful, printing JSON output.
+{"message":"","success":true,"responseCode":-1,"object":{"id":30,"infoVulnCount":0,"lowVulnCount":0,"mediumVulnCount":0,"highVulnCount":0,"criticalVulnCount":0,"totalVulnCount":0,"name":"TeamName","applications":null}}
     ```
 
 ### Application
@@ -46,10 +46,10 @@ All of the rest of the commands should be prefaced with **`java -jar tfcli.jar`*
 
     #### Example:
     ```bash
-    denimgroup$ java -jar tfcli.jar --create-app 21 Application2 http://test.com
-    INFO [main] CommandLineParser.main(101) | Creating an Application with the name Application2.
-    INFO [main] CommandLineParser.printOutput(287) | Operation successful, printing JSON output
-	{"name":"Application2","frameworkType":"DETECT","sourceCodeAccessLevel":"DETECT","url":"http://test.com","applicationCriticality":{"name":"Low","id":1},"createdDate":"Mar 11, 2014 2:51:17 PM","modifiedDate":"Mar 11, 2014 2:51:17 PM","active":true,"id":13}
+    denimgroup$ java -jar tfcli.jar --create-app 30 Application http://test.com
+INFO [main] CommandLineParser.main(129) | Creating an Application with the name Application.
+INFO [main] CommandLineParser.printOutput(496) | Operation successful, printing JSON output.
+{"message":"","success":true,"responseCode":-1,"object":{"id":30,"name":"Application","url":"http://test.com","uniqueId":null,"applicationCriticality":{"id":1,"name":"Low"},"scans":[],"infoVulnCount":0,"lowVulnCount":0,"mediumVulnCount":0,"highVulnCount":0,"criticalVulnCount":0,"totalVulnCount":0,"tags":[],"waf":null,"organization":{"name":"TeamName","id":30}}}
     ```
 
 ### WAF
@@ -58,10 +58,9 @@ All of the rest of the commands should be prefaced with **`java -jar tfcli.jar`*
 
     #### Example:
     ```bash
-    denimgroup$ java -jar tfcli.jar --create-waf mod_sec1 mod_security
-    INFO [main] CommandLineParser.main(92) | Creating a Waf with the name mod_sec1.
-    INFO [main] CommandLineParser.printOutput(287) | Operation successful, printing JSON output.
-    {"name":"mod_sec1","wafType": {"name":"mod_security","initialId":100000,"id":2},"currentId":100000,"canDelete":true,"createdDate":"Mar 11, 2014 2:53:06 PM","modifiedDate":"Mar 11, 2014 2:53:06 PM","active":true,"id":1}
+    INFO [main] CommandLineParser.main(120) | Creating a Waf with the name mod_sec1.
+INFO [main] CommandLineParser.printOutput(496) | Operation successful, printing JSON output.
+{"message":"","success":true,"responseCode":-1,"object":{"id":30,"name":"mod_sec1","wafTypeName":"mod_security","applications":[]}}
     ```
 
 ### Tag
@@ -70,10 +69,10 @@ All of the rest of the commands should be prefaced with **`java -jar tfcli.jar`*
 
     #### Example:
     ```bash
-    denimgroup$ java -jar tfcli.jar --create-tag newAppTagFromRest Application
-    INFO [main] CommandLineParser.processTagRequest(324) | Creating a tag with the name newAppTagFromRest
-INFO [main] CommandLineParser.printOutput(428) | Operation successful, printing JSON output.
-{"message":"","success":true,"responseCode":-1,"object":{"id":32,"name":"newAppTagFromRest","tagForComment":false,"type":"APPLICATION"}}
+    denimgroup$ java -jar tfcli.jar --create-tag AppTag Application
+INFO [main] CommandLineParser.processTagRequest(392) | Creating a tag with the name AppTag
+INFO [main] CommandLineParser.printOutput(496) | Operation successful, printing JSON output.
+{"message":"","success":true,"responseCode":-1,"object":{"id":6,"name":"AppTag","type":"APPLICATION"}}
     ```
 	
 ## Search 
@@ -85,10 +84,10 @@ These methods allow team lookup by id or name.
 
     #### Example:
     ```bash
-    denimgroup$ java -jar tfcli.jar --search-team id 21
-    INFO [main] CommandLineParser.main(205) | Searching for team with the id 21.
-    INFO [main] CommandLineParser.printOutput(287) | Operation successful, printing JSON output.
-    {"name":"TeamName2","applications":[{"name":"Application2","frameworkType":"DETECT","sourceCodeAccessLevel":"DETECT","url":"http://test.com","applicationCriticality":{"name":"Low","id":1},"createdDate":"Mar 11, 2014 2:55:26 PM","modifiedDate":"Mar 11, 2014 2:55:26 PM","active":true,"id":13}],"createdDate":"Mar 11, 2014 2:55:26 PM","modifiedDate":"Mar 11, 2014 2:55:26 PM","active":true,"id":21}
+    denimgroup$ java -jar tfcli.jar --search-team id 30
+INFO [main] CommandLineParser.main(244) | Searching for team with the id 30.
+INFO [main] CommandLineParser.printOutput(496) | Operation successful, printing JSON output.
+{"message":"","success":true,"responseCode":-1,"object":{"id":30,"infoVulnCount":0,"lowVulnCount":0,"mediumVulnCount":0,"highVulnCount":0,"criticalVulnCount":0,"totalVulnCount":0,"name":"TeamName","applications":[{"id":30,"name":"Application","url":"http://test.com","applicationCriticality":{"id":1,"name":"Low"}}]}}
     ```
 
 ### Application
@@ -99,9 +98,9 @@ These methods allow application lookup by id, name, or uniqueId.
 
     #### Example:
     ```bash
-    denimgroup$ java -jar tfcli.jar --search-app name Application2 TeamName2
-    INFO [main] CommandLineParser.main(246) | Searching for application with the name Application2 of team    TeamName2
-{"name":"Application2","frameworkType":"DETECT","sourceCodeAccessLevel":"DETECT","url":"http://test.com","applicationCriticality":{"name":"Low","id":1},"createdDate":"Mar 11, 2014 3:04:44 PM","modifiedDate":"Mar 11, 2014 3:04:44 PM","active":true,"id":13}
+    denimgroup$ java -jar tfcli.jar --search-app name Application TeamName
+INFO [main] CommandLineParser.main(285) | Searching for application with the name Application of team TeamName
+{"message":"","success":true,"responseCode":-1,"object":{"id":30,"name":"Application","url":"http://test.com","uniqueId":null,"applicationCriticality":{"id":1,"name":"Low"},"scans":[],"infoVulnCount":0,"lowVulnCount":0,"mediumVulnCount":0,"highVulnCount":0,"criticalVulnCount":0,"totalVulnCount":0,"tags":[],"waf":null,"organization":{"name":"TeamName","id":30}}}
     ```
 
 ### WAF
@@ -111,10 +110,10 @@ These methods allow WAF lookup by id or name.
 
     #### Example:
     ```bash
-    denimgroup$ java -jar tfcli.jar --search-waf id 1
-    INFO [main] CommandLineParser.main(220) | Searching for WAF with the id 1.
-    INFO [main] CommandLineParser.printOutput(287) | Operation successful, printing JSON output
-{"name":"mod_sec1","wafType":`{"name":"mod_security","initialId":100000,"id":2},"currentId":100000,"canDelete":true,"createdDate":"Mar 11, 2014 3:06:09 PM","modifiedDate":"Mar 11, 2014 3:06:09 PM","active":true,"id":1}
+    denimgroup$ java -jar tfcli.jar --search-waf id 30
+INFO [main] CommandLineParser.main(259) | Searching for WAF with the id 30.
+INFO [main] CommandLineParser.printOutput(496) | Operation successful, printing JSON output.
+{"message":"","success":true,"responseCode":-1,"object":{"id":30,"name":"mod_sec1","wafTypeName":"mod_security","applications":[]}}
     ```
 
 ### Tag
@@ -125,9 +124,10 @@ You can lookup for all tags in system or lookup by id/name.
 
     #### Example:
     ```bash
-    INFO [main] CommandLineParser.processTagRequest(324) | Searching for tag with the id 22.
-	INFO [main] CommandLineParser.printOutput(388) | Operation successful, printing JSON output.
-	{"message":"","success":true,"responseCode":-1,"object":{"id":22,"name":"tagFromRest","enterpriseTag":false,"tagForComment":false,"defaultJsonFilter":null}}
+    denimgroup$ java -jar tfcli.jar --search-tag id 6
+INFO [main] CommandLineParser.processTagRequest(410) | Searching for tag with the id 6.
+INFO [main] CommandLineParser.printOutput(496) | Operation successful, printing JSON output.
+{"message":"","success":true,"responseCode":-1,"object":{"id":6,"name":"AppTag","type":"APPLICATION"}}
     ```
 
 ## Upload  
@@ -136,10 +136,10 @@ This method allows the upload of a scan file to an application.
    
     #### Example:
     ```bash
-    denimgroup$ java -jar tfcli.jar --upload 1 /Users/denimgroup/Desktop/threadpak/ThreadFix/test-scans/w3af-demo-site-2.xml
-    INFO [main] CommandLineParser.main(193) | Uploading /Users/denimgroup/Desktop/threadpak/ThreadFix/test-scans/w3af-demo-site-2.xml to Application 1.
-    INFO [main] CommandLineParser.printOutput(287) | Operation successful, printing JSON output.
-    {"importTime":{"year":2013,"month":8,"dayOfMonth":16,"hourOfDay":9,"minute":30,"second":39},"numberClosedVulnerabilities":0,"numberNewVulnerabilities":1,"numberOldVulnerabilities":0,"numberResurfacedVulnerabilities":0,"numberTotalVulnerabilities":1,"numberHiddenVulnerabilities":0,"numberRepeatResults":0,"numberRepeatFindings":0,"numberInfoVulnerabilities":0,"numberLowVulnerabilities":0,"numberMediumVulnerabilities":0,"numberHighVulnerabilities":1,"numberCriticalVulnerabilities":0,"numberOldVulnerabilitiesInitiallyFromThisChannel":0,"findings":[{"channelVulnerability":{"channelType":{"name":"w3af","url":"http://w3af.sourceforge.net/","version":"1.0-rc6","exportInfo":"The w3af importer needs a configured XML output plugin. The w3af standard scripts contain one called script-xml_output.w3af which generates a valid xml configuration for ThreadFix.","id":19},"name":"Unhandled error in web application","code":"Unhandled error in web application","id":4010},"nativeId":"b7332f6bfad9240f7bc712b3b3579a9f","channelSeverity":{"name":"Medium","code":"Medium","numericValue":3,"id":27},"surfaceLocation":{"path":"/demo/","port":0,"id":45},"numberMergedResults":2,"entryPointLineNumber":-1,"isStatic":false,"isFirstFindingForVuln":false,"isMarkedFalsePositive":false,"calculatedUrlPath":"/","createdDate":"Mar 11, 2014 4:10:51 PM","modifiedDate":"Mar 11, 2014 4:10:51 PM","active":true,"id":45},{"channelVulnerability":{"channelType":{"name":"w3af","url":"http://w3af.sourceforge.net/","version":"1.0-rc6","exportInfo":"The w3af importer needs a configured XML output plugin. The w3af standard scripts contain one called script-xml_output.w3af which generates a valid xml configuration for ThreadFix.","id":19},"name":"OS commanding vulnerability","code":"OS commanding vulnerability","id":3993},"nativeId":"7defd04bac3089120e2187d1c28fccb3","channelSeverity":{"name":"High","code":"High","numericValue":4,"id":29},"surfaceLocation":{"parameter":"fileName","path":"/demo/OSCommandInjection2.php","port":0,"id":46},"numberMergedResults":1,"entryPointLineNumber":-1,"isStatic":false,"isFirstFindingForVuln":false,"isMarkedFalsePositive":false,"calculatedUrlPath":"/OSCommandInjection2.php","createdDate":"Mar 11, 2014 4:10:51 PM","modifiedDate":"Mar 11, 2014 4:10:51 PM","active":true,"id":46}],"id":3}
+    denimgroup$ java -jar tfcli.jar --upload 30 C:\example\path\w3af-demo-site-2.xml
+INFO [main] CommandLineParser.main(232) | Uploading C:\\example\\path\\w3af-demo-site-2.xml to Application 30.
+INFO [main] CommandLineParser.printOutput(496) | Operation successful, printing JSON output.
+{"message":"","success":true,"responseCode":-1,"object":{"id":14,"importTime":1309962639000,"numberClosedVulnerabilities":0,"numberNewVulnerabilities":2,"numberOldVulnerabilities":0,"numberResurfacedVulnerabilities":0,"numberTotalVulnerabilities":2,"numberRepeatResults":0,"numberRepeatFindings":0,"numberInfoVulnerabilities":0,"numberLowVulnerabilities":0,"numberMediumVulnerabilities":1,"numberHighVulnerabilities":1,"numberCriticalVulnerabilities":0,"findings":[{"id":485,"longDescription":null,"attackString":null,"attackRequest":"","attackResponse":"","nativeId":"b7332f6bfad9240f7bc712b3b3579a9f","displayId":null,"surfaceLocation":{"id":485,"parameter":null,"path":"/demo/","humanLocation":"http://example.url/demo/"},"sourceFileLocation":null,"dataFlowElements":null,"calculatedUrlPath":"/","calculatedFilePath":"","dependency":null,"severity":"Medium","vulnerabilityType":"Unhandled error in web application"},{"id":486,"longDescription":null,"attackString":null,"attackRequest":"","attackResponse":"","nativeId":"7defd04bac3089120e2187d1c28fccb3","displayId":null,"surfaceLocation":{"id":486,"parameter":"fileName","path":"/demo/OSCommandInjection2.php","humanLocation":"http://example.url/demo/OSCommandInjection2.php"},"sourceFileLocation":null,"dataFlowElements":null,"calculatedUrlPath":"/OSCommandInjection2.php","calculatedFilePath":"","dependency":null,"severity":"High","vulnerabilityType":"OS commanding vulnerability"}],"fileName":null,"originalFileNames":["w3af-demo-site-2.xml"],"savedFileNames":null,"scannerName":"w3af","unmappedFindings":[]}}
     ```
 
 ## Rules 
@@ -148,9 +148,10 @@ This method allows the retrieval of rules corresponding to a WAF.
 
     #### Example:
     ```bash
-    denimgroup$ java -jar tfcli.jar --rules 1
-    INFO [main] CommandLineParser.main(258) | Downloading rules from WAF with ID 1.
-    INFO [main] CommandLineParser.printOutput(287) | Operation successful, printing JSON output.
+    denimgroup$ java -jar tfcli.jar --rules 30
+INFO [main] CommandLineParser.main(319) | Downloading all rules from WAF with ID 30.
+INFO [main] CommandLineParser.printOutput(496) | Operation successful, printing JSON output.
+{"message":"","success":true,"responseCode":-1,"object":"SecRule REQUEST_URI \"^\\/demo\\/OSCommandInjection2\\.php\"\"phase:2,chain,deny,msg:'OS Command Injection attempt: /demo/OSCommandInjection2.php [fileName]',id:'100000',severity:'2'\"\nSecRule ARGS:fileName \"&|\\||;|%7C|%26|%3B\"\n\n"}
     ```
 
 ## Update Application
@@ -162,9 +163,9 @@ This method allows to queue a scan for the given applicationId with the given sc
 
     #### Example:
     ```bash
-	denimgroup$ java -jar tfcli.jar --queueScan 1 'Acunetix WVS'
-    INFO [main] CommandLineParser.main(166) | Queueing a scan.
-{"message":"","success":true,"responseCode":-1,"object":{"id":5,"active":true,"scanStatuses":[{"id":7,"active":true,"message":"Scan queued at: 03-06-15:16:07:77 -0500"}],"scanner":"'Acunetix","version":null,"createTime":1433365646077,"startTime":null,"endTime":null,"timeoutTime":1433408846077,"status":1,"scanAgentInfo":null,"secureKey":null,"scanConfig":null,"statusString":"QUEUED","taskStatus":"STATUS_QUEUED","scannerShortName":null}}
+	denimgroup$ java -jar tfcli.jar --queueScan 30 acunetix
+INFO [main] CommandLineParser.main(197) | Queueing a scan.
+{"message":"","success":true,"responseCode":-1,"object":{"id":2,"active":true,"scanStatuses":[{"id":2,"active":true,"message":"Scan queued at: 13-10-15:12:40:827 -0500"}],"scanner":"Acunetix WVS","version":null,"createTime":1444758023827,"startTime":null,"endTime":null,"timeoutTime":1444801223827,"status":1,"scanAgentInfo":null,"secureKey":null,"scanAgentInstanceSecureKey":null,"scanConfig":null,"targetUrl":"http://test.com","scannerShortName":"acunetix","statusString":"QUEUED","taskStatus":"STATUS_QUEUED"}}
 
     ```
 
@@ -174,9 +175,9 @@ This method allows to add URL for the given ApplicationId.
 
     #### Example:
     ```bash
-	denimgroup$ java -jar tfcli.jar --au 1 http://testfire.net/
-    INFO [main] CommandLineParser.main(176) | Adding url to applicationId 1
-	{"message":"","success":true,"responseCode":-1,"object":{"id":1,"name":"app","url":"http://testfire.net/","uniqueId":null,"applicationCriticality":{"id":2,"name":"Medium"},"grcApplication":null,"scans":[{"id":1,"importTime":1339512696000,"numberClosedVulnerabilities":0,"numberNewVulnerabilities":25,"numberOldVulnerabilities":0,"numberResurfacedVulnerabilities":0,"numberTotalVulnerabilities":25,"numberRepeatResults":0,"numberRepeatFindings":0,"numberInfoVulnerabilities":9,"numberLowVulnerabilities":4,"numberMediumVulnerabilities":6,"numberHighVulnerabilities":0,"numberCriticalVulnerabilities":6,"fileName":null,"originalFileName":"testaspnet.xml","scannerName":"Acunetix WVS"}],"infoVulnCount":9,"lowVulnCount":4,"mediumVulnCount":6,"highVulnCount":0,"criticalVulnCount":6,"totalVulnCount":25,"tags":[{"id":1,"name":"test","enterpriseTag":false,"tagForComment":false,"defaultJsonFilter":null}],"waf":null,"organization":{"id":1,"name":"team"}}}
+	denimgroup$ java -jar tfcli.jar --addAppUrl 30 http://testfire.net/
+INFO [main] CommandLineParser.main(212) | Adding url to applicationId 30
+{"message":"","success":true,"responseCode":-1,"object":{"id":30,"name":"Application","url":"http://testfire.net/","uniqueId":null,"applicationCriticality":{"id":1,"name":"Low"},"scans":[{"id":14,"importTime":1309962639000,"numberClosedVulnerabilities":0,"numberNewVulnerabilities":2,"numberOldVulnerabilities":0,"numberResurfacedVulnerabilities":0,"numberTotalVulnerabilities":2,"numberRepeatResults":0,"numberRepeatFindings":0,"numberInfoVulnerabilities":0,"numberLowVulnerabilities":0,"numberMediumVulnerabilities":1,"numberHighVulnerabilities":1,"numberCriticalVulnerabilities":0,"fileName":null,"originalFileNames":["w3af-demo-site-2.xml"],"savedFileNames":[],"scannerName":"w3af"}],"infoVulnCount":0,"lowVulnCount":0,"mediumVulnCount":1,"highVulnCount":1,"criticalVulnCount":0,"totalVulnCount":2,"tags":[{"id":6,"name":"AppTag","type":"APPLICATION"}],"waf":{"name":"mod_sec1","id":30},"organization":{"name":"TeamName","id":30}}}
     ```  
 
 ### Set Task Config File
@@ -199,10 +200,10 @@ This method allows to set scan parameters. Available parameters can be found wit
   
     #### Example:
     ```bash
-	denimgroup$ java -jar tfcli.jar --setParameters 1 STRUTS
-	INFO [main] CommandLineParser.main(143) | Setting parameters for application 1 to Framework Type: STRUTS
-	INFO [main] CommandLineParser.printOutput(388) | Operation successful, printing JSON output.
-	{"message":"","success":true,"responseCode":-1,"object":{"id":1,"name":"app","url":"http://testfire.net/","uniqueId":null,"applicationCriticality":{"id":2,"name":"Medium"},"grcApplication":null,"scans":[{"id":1,"importTime":1339512696000,"numberClosedVulnerabilities":0,"numberNewVulnerabilities":25,"numberOldVulnerabilities":0,"numberResurfacedVulnerabilities":0,"numberTotalVulnerabilities":25,"numberRepeatResults":0,"numberRepeatFindings":0,"numberInfoVulnerabilities":9,"numberLowVulnerabilities":4,"numberMediumVulnerabilities":6,"numberHighVulnerabilities":0,"numberCriticalVulnerabilities":6,"fileName":null,"originalFileName":"testaspnet.xml","scannerName":"Acunetix WVS"}],"infoVulnCount":9,"lowVulnCount":4,"mediumVulnCount":6,"highVulnCount":0,"criticalVulnCount":6,"totalVulnCount":25,"tags":[{"id":1,"name":"test","enterpriseTag":false,"tagForComment":false,"defaultJsonFilter":null}],"waf":null,"organization":{"id":1,"name":"team"}}}
+	denimgroup$ java -jar tfcli.jar --setParameters 30 STRUTS
+INFO [main] CommandLineParser.main(174) | Setting parameters for application 30 to Framework Type: STRUTS
+INFO [main] CommandLineParser.printOutput(496) | Operation successful, printing JSON output.
+{"message":"","success":true,"responseCode":-1,"object":{"id":30,"name":"Application","url":"http://testfire.net/","uniqueId":null,"applicationCriticality":{"id":1,"name":"Low"},"scans":[{"id":14,"importTime":1309962639000,"numberClosedVulnerabilities":0,"numberNewVulnerabilities":2,"numberOldVulnerabilities":0,"numberResurfacedVulnerabilities":0,"numberTotalVulnerabilities":2,"numberRepeatResults":0,"numberRepeatFindings":0,"numberInfoVulnerabilities":0,"numberLowVulnerabilities":0,"numberMediumVulnerabilities":1,"numberHighVulnerabilities":1,"numberCriticalVulnerabilities":0,"fileName":null,"originalFileNames":["w3af-demo-site-2.xml"],"savedFileNames":[],"scannerName":"w3af"}],"infoVulnCount":0,"lowVulnCount":0,"mediumVulnCount":1,"highVulnCount":1,"criticalVulnCount":0,"totalVulnCount":2,"tags":[{"id":6,"name":"AppTag","type":"APPLICATION"}],"waf":{"name":"mod_sec1","id":30},"organization":{"name":"TeamName","id":30}}}
     ```    
 
 ### Add Tag
@@ -211,10 +212,10 @@ This method allows to add Tag for the given applicationId.
   
     #### Example:
     ```bash
-	denimgroup$ java -jar tfcli.jar --addAppTag 1 18
-    INFO [main] CommandLineParser.processTagRequest(342) | Adding TagId 18 to ApplicationId 1.
-	INFO [main] CommandLineParser.printOutput(388) | Operation successful, printing JSON output.
-	{"message":"","success":true,"responseCode":-1,"object":{"id":1,"name":"app","url":"http://testfire.net/","uniqueId":null,"applicationCriticality":{"id":2,"name":"Medium"},"grcApplication":null,"scans":[{"id":1,"importTime":1339512696000,"numberClosedVulnerabilities":0,"numberNewVulnerabilities":25,"numberOldVulnerabilities":0,"numberResurfacedVulnerabilities":0,"numberTotalVulnerabilities":25,"numberRepeatResults":0,"numberRepeatFindings":0,"numberInfoVulnerabilities":9,"numberLowVulnerabilities":4,"numberMediumVulnerabilities":6,"numberHighVulnerabilities":0,"numberCriticalVulnerabilities":6,"fileName":null,"originalFileName":"testaspnet.xml","scannerName":"Acunetix WVS"}],"infoVulnCount":9,"lowVulnCount":4,"mediumVulnCount":6,"highVulnCount":0,"criticalVulnCount":6,"totalVulnCount":25,"tags":[{"id":1,"name":"test","enterpriseTag":false,"tagForComment":false,"defaultJsonFilter":null},{"id":18,"name":"appRest1","enterpriseTag":false,"tagForComment":false,"defaultJsonFilter":null}],"waf":null,"organization":{"id":1,"name":"team"}}}
+	denimgroup$ java -jar tfcli.jar --addAppTag 30 6
+INFO [main] CommandLineParser.processTagRequest(428) | Adding TagId 6 to ApplicationId 30.
+INFO [main] CommandLineParser.printOutput(496) | Operation successful, printing JSON output.
+{"message":"","success":true,"responseCode":-1,"object":{"id":30,"name":"Application","url":"http://test.com","uniqueId":null,"applicationCriticality":{"id":1,"name":"Low"},"tags":[{"id":6,"name":"AppTag","type":"APPLICATION"}],"team":{"name":"TeamName","id":30}}}
     ```  
 
 ### Remove Tag	
@@ -223,10 +224,10 @@ This method allows to remove Tag for the given applicationId.
 
     #### Example:
     ```bash
-	denimgroup$ java -jar tfcli.jar --removeAppTag 1 18
-    INFO [main] CommandLineParser.processTagRequest(353) | Removing TagId 18 from ApplicationId 1.
-	INFO [main] CommandLineParser.printOutput(388) | Operation successful, printing JSON output.
-	{"message":"","success":true,"responseCode":-1,"object":{"id":1,"name":"app","url":"http://testfire.net/","uniqueId":null,"applicationCriticality":{"id":2,"name":"Medium"},"grcApplication":null,"scans":[{"id":1,"importTime":1339512696000,"numberClosedVulnerabilities":0,"numberNewVulnerabilities":25,"numberOldVulnerabilities":0,"numberResurfacedVulnerabilities":0,"numberTotalVulnerabilities":25,"numberRepeatResults":0,"numberRepeatFindings":0,"numberInfoVulnerabilities":9,"numberLowVulnerabilities":4,"numberMediumVulnerabilities":6,"numberHighVulnerabilities":0,"numberCriticalVulnerabilities":6,"fileName":null,"originalFileName":"testaspnet.xml","scannerName":"Acunetix WVS"}],"infoVulnCount":9,"lowVulnCount":4,"mediumVulnCount":6,"highVulnCount":0,"criticalVulnCount":6,"totalVulnCount":25,"tags":[{"id":1,"name":"test","enterpriseTag":false,"tagForComment":false,"defaultJsonFilter":null}],"waf":null,"organization":{"id":1,"name":"team"}}}
+	denimgroup$ java -jar tfcli.jar --removeAppTag 30 6
+INFO [main] CommandLineParser.processTagRequest(439) | Removing TagId 6 from ApplicationId 30.
+INFO [main] CommandLineParser.printOutput(496) | Operation successful, printing JSON output.
+{"message":"","success":true,"responseCode":-1,"object":"Tag successfully removed from application"}
     ```
 
 ## Others
@@ -237,10 +238,10 @@ This method allows to update new name to a tag for the given tagId.
 
     #### Example:
     ```bash
-	denimgroup$ java -jar tfcli.jar --utg 33 newTagName
-    INFO [main] CommandLineParser.processTagRequest(381) | Updating name of TagId 33 to newTagName.
-INFO [main] CommandLineParser.printOutput(428) | Operation successful, printing JSON output.
-{"message":"","success":true,"responseCode":-1,"object":{"id":33,"name":"newTagName","tagForComment":true,"type":"COMMENT"}}
+	denimgroup$ java -jar tfcli.jar --update-tag 6 newTagName
+INFO [main] CommandLineParser.processTagRequest(449) | Updating name of TagId 6 to newTagName.
+INFO [main] CommandLineParser.printOutput(496) | Operation successful, printing JSON output.
+{"message":"","success":true,"responseCode":-1,"object":{"id":6,"name":"newTagName","type":"APPLICATION"}}
 
     ```  
 
@@ -417,44 +418,121 @@ The arguments can be combined, so `genericVulnerabilityIds=23,67 numberResults=1
 
 ```json
 {
-    "message": "",
-    "success": true,
-    "object": [{
-        "id": 1457,
-        "defect": {
-            "id": 5,
-            "nativeId": "THREAD-244",
-            "status": "Open",
-            "defectURL": "https://test.jira.com/browse/THREAD-244",
-            "bugImageName": "icn_bug_grn_stroke.png"
+  "message": "",
+  "success": true,
+  "responseCode": -1,
+  "object": [
+    {
+      "id": 471,
+      "defect": {
+        "id": 2,
+        "nativeId": "EXAMPLE-438",
+        "status": "Open",
+        "defectURL": "https://yourjiraproject.net/browse/EXAMPLE-438",
+        "statusUpdatedDate": null,
+        "opened": true
+      },
+      "genericVulnerability": {
+        "id": 78,
+        "name": "Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection')",
+        "displayId": 78
+      },
+      "genericSeverity": {
+        "id": 1,
+        "name": "High",
+        "intValue": 4,
+        "displayName": "High"
+      },
+      "originalGenericSeverity": {
+        "id": 1,
+        "name": "High",
+        "intValue": 4,
+        "displayName": "High"
+      },
+      "surfaceLocation": {
+        "id": 486,
+        "parameter": "fileName",
+        "path": "/demo/OSCommandInjection2.php",
+        "httpMethod": null,
+        "humanLocation": "http://example.url/demo/OSCommandInjection2.php"
+      },
+      "calculatedUrlPath": "/OSCommandInjection2.php",
+      "calculatedFilePath": "",
+      "active": true,
+      "isFalsePositive": false,
+      "hidden": false,
+      "openTime": 1309962639000,
+      "closeTime": null,
+      "findings": [
+        {
+          "id": 486,
+          "scannedDate": null,
+          "longDescription": null,
+          "attackString": null,
+          "attackRequest": "",
+          "attackResponse": "",
+          "rawFinding": "<vulnerability id=\"[4094]\" method=\"POST\" name=\"OS commanding vulnerability\" plugin=\"osCommanding\" severity=\"High\" url=\"http://example.url/demo/OSCommandInjection2.php\" var=\"fileName\">\n        OS Commanding was found at: \"http://example.url/demo/OSCommandInjection2.php\", using HTTP method POST. The sent post-data was: \"fileName=type+%25SYSTEMROOT%25%5Cwin.ini\". This vulnerability was found in the request with id 4094.\n    </vulnerability>",
+          "nativeId": "7defd04bac3089120e2187d1c28fccb3",
+          "displayId": null,
+          "surfaceLocation": {
+            "id": 486,
+            "parameter": "fileName",
+            "path": "/demo/OSCommandInjection2.php",
+            "httpMethod": null,
+            "humanLocation": "http://example.url/demo/OSCommandInjection2.php"
+          },
+          "staticPathInformation": null,
+          "entryPointLineNumber": -1,
+          "sourceFileLocation": null,
+          "hasStatisticsCounter": true,
+          "foundHAMEndpoint": false,
+          "dataFlowElements": [],
+          "calculatedUrlPath": "/OSCommandInjection2.php",
+          "calculatedFilePath": "",
+          "dependency": null,
+          "hidden": null,
+          "authenticationRequired": "UNKNOWN",
+          "firstFindingForVuln": true,
+          "markedFalsePositive": false,
+          "scannerName": "w3af",
+          "severity": "High",
+          "vulnerabilityType": "OS commanding vulnerability"
+        }
+      ],
+      "documents": [],
+      "grcControl": null,
+      "tags": [],
+      "path": "/OSCommandInjection2.php",
+      "staticFindings": [],
+      "vulnerabilityComments": [],
+      "parameter": "fileName",
+      "fullUrl": "http://example.url/demo/OSCommandInjection2.php",
+      "channelNames": ["w3af"],
+      "uri": "/organizations/30/applications/30/vulnerabilities/471",
+      "team": {
+        "id": 30,
+        "name": "TeamName"
+      },
+      "app": {
+        "id": 30,
+        "name": "Application",
+        "url": "http://testfire.net/",
+        "applicationCriticality": {
+          "id": 1,
+          "name": "Low"
         },
-        "genericVulnerability": {
-            "id": 79,
-            "name": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
-            "displayId": 79
-        },
-        "genericSeverity": {
-            "id": 1,
-            "intValue": 5
-        },
-        "active": false,
-        "isFalsePositive": false,
-        "hidden": false,
-        "documents": [],
-        "path": "/demo/EvalInjection2.php",
-        "parameter": "command",
-        "team": {
-            "id": 8,
-            "name": "Angular"
-        },
-        "vulnerabilityComments": [],
-        "vulnId": "1457",
-        "channelNames": ["IBM Rational AppScan", "Arachni", "w3af", "WebInspect"],
-        "app": {
-            "id": 17,
-            "name": "PHP Demo"
-        },
-        "dependency": null
-    }]
+        "projectName": "yourjiraproject",
+        "projectId": "EXAMPLE",
+        "component": null,
+        "useDefaultCredentials": true,
+        "useDefaultProject": false,
+        "svnRepositoryUrl": "null/trunk"
+      },
+      "dependency": null,
+      "vulnId": "471",
+      "dynamicFindings": [],
+      "authenticationRequired": "UNKNOWN"
+    }
+  ]
 }
 ```
