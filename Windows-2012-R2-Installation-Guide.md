@@ -8,7 +8,7 @@
 * Update your path and create a new JAVA_HOME environment variable.  
 
 ### Install Tomcat 7  
-* Download and run the Tomcat 7 Windows Service Installer located [here](supergsego.com/apache/tomcat/tomcat-7/v7.0.57/bin/apache-tomcat-7.0.57.exe).  
+* Download and run the Tomcat 7 Windows Service Installer located [here](supergsego.com/apache/tomcat/tomcat-7/v7.0.57/bin/apache-tomcat-7.0.57.exe) [here](http://http://supergsego.com/apache/tomcat/tomcat-7/v7.0.65/bin/apache-tomcat-7.0.65.exe)
 
 **Configuring Tomcat as a Windows Service**
 * Open a power shell  
