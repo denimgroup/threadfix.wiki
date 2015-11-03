@@ -31,6 +31,7 @@ Please use the below links to find out more information about ThreadFix, get ste
    * [IDE Plugins](https://github.com/denimgroup/threadfix/wiki/IDE-Plugins)
      * [Eclipse IDE Plugin](https://github.com/denimgroup/threadfix/wiki/Eclipse-IDE-Plugin)
      * [IntelliJ IDEA Plugin](https://github.com/denimgroup/threadfix/wiki/IntelliJ-IDEA-Plugin)
+     * [Visual Studio Plugin](https://github.com/denimgroup/threadfix/wiki/Visual-Studio-IDE-Plugin)
    * [Sonar Plugin](https://github.com/denimgroup/threadfix/wiki/Using-the-Sonar-Plugin)
  
 #### Developing for ThreadFix
