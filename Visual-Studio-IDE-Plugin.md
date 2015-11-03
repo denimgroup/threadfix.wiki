@@ -32,3 +32,20 @@ In order to configure ThreadFix, click the **Tools** menu in Visual Studio and s
 In the **ThreadFix** menu select **Import Markers**.
 
 ![VisualStudioPlugin3.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/visual_studio_plugin/threadfix-plugin-select-apps.png)
+
+Choose the applications that you have open in Visual Studio from the list.
+
+## Tool Window
+The tool window is opened automatically after an import or by selecting the **ThreadFix** menu and clicking **Show Tool Window**. A window will pop up showing Vulnerabilities from ThreadFix similar to this:
+
+![VisualStudioPlugin4.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/visual_studio_plugin/threadfix-plugin-tool-window.png)
+
+The input box at the top of the window can be used to filter vulnerabilities by file name.
+
+**Markers**
+
+Double click on a vulnerability in the tool window in order to bring up a marker on the source code
+
+It will look similar to this:
+
+![VisualStudioPlugin5.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/visual_studio_plugin/threadfix-plugin-markers.png)
