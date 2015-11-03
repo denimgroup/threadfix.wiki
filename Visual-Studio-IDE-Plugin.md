@@ -1,1 +1,19 @@
-Placeholder
+## First steps
+
+In order to use the Visual Studio Plugin make sure to have the following requisites setup.
+* 	Have a Team with an Application setup in ThreadFix
+* 	Have source code for an Application linked in ThreadFix
+* 	Have a vulnerability scan for the Application uploaded to ThreadFix
+
+## Installation
+
+*	Build or Download a release build of the ThreadFix plugin for Visual Studio
+*	Double click threadfix-plugin.vsix file
+*	Click install button on the installer
+*	Restart Visual Studio
+
+"ThreadFix" will now show up in the menu bar at the top of the Visual Studio application
+
+Click the menu and you should see
+
+![VisualStudioPlugin1.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/visual_studio_plugin/threadfix-plugin-menu.png)
