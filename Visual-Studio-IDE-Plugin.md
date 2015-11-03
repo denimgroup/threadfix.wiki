@@ -17,3 +17,18 @@ In order to use the Visual Studio Plugin make sure to have the following requisi
 Click the menu and you should see
 
 ![VisualStudioPlugin1.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/visual_studio_plugin/threadfix-plugin-menu.png)
+
+## Configure
+In order to configure ThreadFix, click the **Tools** menu in Visual Studio and select **Options**.
+
+![VisualStudioPlugin2.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/visual_studio_plugin/threadfix-plugin-settings.png)
+
+*	Find the ThreadFix settings in the Options menu.
+*	Enter the API key used to access ThreadFix
+*	Enter the location ThreadFix is running at (Api Url)
+
+## Import Vulnerabilities
+
+In the **ThreadFix** menu select **Import Markers**.
+
+![VisualStudioPlugin3.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/visual_studio_plugin/threadfix-plugin-select-apps.png)
