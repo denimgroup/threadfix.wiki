@@ -84,7 +84,7 @@ With the connections established to the MySQL and SQL Server databases, migrate 
 * Right click on your MySQL ThreadFix database.
 * Click on Convert Schema and wait until the process finishes successfully.
 * Right click on the SQL Server database and click on Synchronize with Database and wait until it finishes successfully.
-* Right click on the MySQL ThreadFix database and click on Migrate Data.
+* Right click on the MySQL ThreadFix database and click on *Migrate Data*.
 * The migration should finish successfully.
 
 
