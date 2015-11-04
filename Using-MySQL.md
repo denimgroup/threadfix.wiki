@@ -87,7 +87,5 @@ With the connections established to the MySQL and SQL Server databases, migrate 
 * Right click on the MySQL ThreadFix database and click on Migrate Data.
 * The migration should finish successfully.
 
-* 
-
 
 
