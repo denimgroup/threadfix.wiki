@@ -64,3 +64,7 @@ ALTER TABLE Application ENGINE = InnoDB;
 ALTER TABLE RemoteProviderType ENGINE = InnoDB;
 ALTER TABLE VulnerabilityComment ENGINE = InnoDB;
 ```
+
+#  Migrating to SQL Server
+
+This section is under construction.
