@@ -67,28 +67,7 @@ ALTER TABLE VulnerabilityComment ENGINE = InnoDB;
 
 #  Migrating to SQL Server
 
-To migrate your MySQL ThreadFix database, you can use the following application:
 
-* Microsoft SQL Server Migration Assistant v6.0 for MySQL [available here] (https://www.microsoft.com/en-us/download/details.aspx?id=43688)
-
-After installing the SQL Server Migration Assistant, open the application and create a new project, select the SQL Server you want to migrate to (SQL Server 2014) when creating the new project.
-
-Now connect to your MySQL database by clicking on `Connect to MySQL` in the toolbar. Enter the details of your MySQL server and click Connect. 
-
-After the connection to your MySQL database was successfully established, click on `Connect to SQL Server` on the toolbar and enter the details of for the connection and click on Connect. 
-
-Both connections should have been successfully established, if that is not the case, check your credentials and try to connect again.
-
-With the connections established to the MySQL and SQL Server databases, migrate your database using the SQL Server Migration Assistant as follows:
- 
-* Expand your MySQL connection (i.e., localhost:3306) and `Databases` directory by clicking on `+`.
-* Select the ThreadFix database.
-* Right click on your MySQL ThreadFix database.
-* Click on `Convert Schema` and wait until the process finishes successfully.
-* Expand the SQL Server connection (i.e., your.server.address:1433) by clicking on the `+` next to the connection address, expand Databases, and select the ThreadFix database. 
-* Right click on Databases for the MySQL Server connection, and click on `Synchronize with Database` and wait until it finishes successfully.
-* Right click on the MySQL ThreadFix database and click on `Migrate Data`.
-* The migration should finish successfully.
 
 
 
