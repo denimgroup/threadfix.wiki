@@ -74,6 +74,9 @@ MySQL:
   * jdbc.password (MySQL password)
   * hibernate.hbm2ddl.auto
 
+SQL Server:
+* See instructions on SQL Server configuration [here](https://github.com/denimgroup/threadfix/wiki/SQL-Server-Configuration).
+
 ### Logging Configuration
 You change to location of where ThreadFix logs by using your preferred text editor and modifying the correct parameter in the 'log4j.xml' file. Located: `/var/lib/tomcat7/webapps/threadfix/WEB-INF/classes`
 * `<param name="file" value="LOG LOCATION" />`
