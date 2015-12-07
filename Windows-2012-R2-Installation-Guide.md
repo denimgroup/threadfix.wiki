@@ -58,7 +58,6 @@ A sample call would be:
 `"C:\Program Files\MySQL\MySQL Server 5.1\bin\mysqld" --install`  
 * More information can be found [here](https://dev.mysql.com/doc/refman/5.1/en/windows-start-service.html).
 
-
 ## Install ThreadFix  
 If you have the ‘Monitor Tomcat’ application running you can right click on the icon in the taskbar and stop the service.  
 * Copy the threadfix.war file to the 'webapps' folder of Tomcat.  
@@ -83,6 +82,9 @@ Fields that require modification:
 * jdbc.username(MySQL username)  
 * jdbc.password(MySQL password)  
 * hibernate.hbm2ddl.auto(`update` to `create`)  
+
+SQL Server:
+* See instructions on SQL Server configuration [here](https://github.com/denimgroup/threadfix/wiki/SQL-Server-Configuration).
 
 **NOTE: After ThreadFix has started successfully change the option back to ‘update’! If the ‘create’ option is still in place the database will be scratched each time ThreadFix is started.**   
 
