@@ -6,7 +6,7 @@ If your Tomcat server hangs while deploying, it may be that the permissions rela
 
 `sudo chown -R tomcat7:tomcat7 /var/lib/tomcat7`
 
-Restart your server after running this command.
+Restart your server after running this command. (`sudo service tomcat7 restart`)
 
 
 
