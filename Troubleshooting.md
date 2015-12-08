@@ -1,5 +1,3 @@
-# Troubleshooting
-
 This section provides troubleshooting options to some possible environment issues you may run into while setting up ThreadFix.
 
 ## Tomcat Doesn't Have Proper Permissions
