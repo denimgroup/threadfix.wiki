@@ -4,7 +4,9 @@ This section provides troubleshooting options to some possible environment issue
 
 If your Tomcat server hangs while deploying, it may be that the permissions related to Tomcat are configured incorrectly.  Running the following command on Linux systems can resolve the issue by correcting ownership of the Tomcat directory:
 
-`chown -R tomcat7:tomcat7 /var/lib/tomcat7`
+`sudo chown -R tomcat7:tomcat7 /var/lib/tomcat7`
+
+Restart your server after running this command.
 
 
 
