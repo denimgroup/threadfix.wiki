@@ -110,7 +110,7 @@ If you look at defectDescription.vm, you can find the section that provides all 
 #end
 ```
 The general information includes the Vulnerability Type for the submitted vulnerability, or for the first vulnerability you submit multiple vulnerabilities for a single defect.  The general information will also include Scanner Detail information if you check the corresponding box when you submit your defects.
-Following that, the defect description lists each vulnerability and details about them.  Dynamic findings, Static Findings, and DependencyCheck findings all provide different information sets to make the defect description more useful.  The final section lists Custom Text for each vulnerability type, which you can configure in ThreadFix from the Customize ThreadFix Vulnerability Types page.
+Following that, the defect description lists each vulnerability and details about them.  Dynamic findings, static findings, and DependencyCheck findings all provide different information sets to make the defect description more useful.  The final section lists Custom Text for each vulnerability type, which you can configure in ThreadFix from the Customize ThreadFix Vulnerability Types page.
 
 You may choose to include additional information for each vulnerability.  At the top of defectDescription.vm, change `#set( $addFindingsDetails=false )` from false to true.  This adds the following section to each vulnerability:
 ```code
