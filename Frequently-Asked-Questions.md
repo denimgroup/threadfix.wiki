@@ -59,7 +59,7 @@ The Community Edition is freely available under the Mozilla Public License (MPL)
 Contact Denim Group to schedule a demo [here](http://www.threadfix.org/product-tour/schedule-a-demo/).
 
 #### Where do I download the software?
-Most users start out with the ThreadFix 2.1 Community Edition. A ZIP download is available on our [download page](http://www.threadfix.org/download/). For development purposes, or if you’d like to track the progress of development, visit our [ThreadFix Community GitHub project page](https://github.com/denimgroup/threadfix/).
+Most users start out with the ThreadFix Community Edition. A ZIP download is available on our [download page](http://www.threadfix.org/download/). For development purposes, or if you’d like to track the progress of development, visit our [ThreadFix Community GitHub project page](https://github.com/denimgroup/threadfix/).
 
 #### Is there an Open Source version of ThreadFix?
 Yes, our ThreadFix Community Edition is open source and is available under a Mozilla Public License (MPL) 2.0. You can track development progress on the [ThreadFix Community GitHub project page](https://github.com/denimgroup/threadfix/). If you are interested in contributing to the ThreadFix open source project, please send a project contributor request to [support@threadfix.org](mailto:support@threadfix.org). We will email you a software contributor agreement. Please review, sign, and email back to [support@threadfix.org](mailto:support@threadfix.org).
