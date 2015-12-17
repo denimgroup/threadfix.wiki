@@ -24,4 +24,8 @@ ThreadFix users can designate which fields are included in exported CSV files.  
 
 For example, `csvExportFields=CWE ID, Path, Parameter` will only include those three fields in the exported file.  These changes are reflected in CSV reports generated in the Analytics section, such as the "OWASP Top 10" and "Vulnerability Search" reports.
 
-![CSV with Custom Fields](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/custom_properties/CsvFields.PNG)
+![CSV with Custom Fields](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/custom_properties/CsvFields.PNG)  
+
+
+## Scratch Space
+ThreadFix will use the scratch space defined here to temporarily store reports during parsing.
