@@ -40,12 +40,12 @@ ThreadFix Community Edition comes packaged with an HSQL database. Most productio
 #### What are the System Requirements?
 ThreadFix currently runs on most modern Windows, Mac, and Linux platforms. ThreadFix is a [JEE](http://en.wikipedia.org/wiki/Java_Platform,_Enterprise_Edition) based application using the Java Spring framework and Hibernate. ThreadFix requires Java 8, and is most thoroughly tested with the Tomcat 7 servlet engine.  
 
-##### Recommended Application Server Specifications:  
+##### Recommended Minimum Application Server Specifications:  
 * Ubuntu 12+ (most supported OS)
 * 80GB disk space  
 * 16GB RAM 
 
-#####Recommended Database Server Specifications:
+##### Recommended Minimum Database Server Specifications:
 * Ubuntu 12+ (most supported OS)
 * 250GB disk space  
 * 8GB RAM 
