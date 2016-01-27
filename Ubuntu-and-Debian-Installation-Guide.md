@@ -53,6 +53,12 @@ Navigate to the directory where you have placed the ThreadFix WAR file. Copy 'th
 If tomcat is running the war will be exploded automatically. However, if tomcat is not running you can manually unpack the war. Navigate to the 'webapps' folder, located: `/var/lib/tomcat7/webapps`. Run the following command to explode the WAR.
 * `unzip threadfix.war -d threadfix`
 
+### ESAPI Configuration
+Change the master key (`Encryptor.MasterKey`) and master salt (`Encryptor.MasterSalt`) in the ESAPI.properties file, located: `//TOMCAT_HOME/webapps/threadfix/WEB-INF/classes/ESAPI.properties`. More information [here](https://github.com/denimgroup/threadfix/blob/e5c10d9ca524b3e11c6a49b108c03e30fd347bd7/threadfix-main/src/main/java/ESAPI.properties#L120). 
+
+To generate a new master key and salt run the following command.  
+`java -classpath esapi.jar org.owasp.esapi.reference.crypto.JavaEncryptor`  
+
 **For Enterprise Customers**
 After the WAR has been exploded navigate to the 'classes' folder, located: `/var/lib/tomcat7/webapps/threadfix/WEB-INF/classes`, and add your ThreadFix license. You can use a simple cp command (`cp <source> <destination>`) to copy the license quickly.
 
@@ -140,7 +146,7 @@ You should also change the Java memory settings for Tomcat. Change the memory op
 
     JAVA_OPTS="-Djava.awt.headless=true -Xmx128m -XX:+UseConcMarkSweeGC"
 
-We recommend 4GB (`-Xmx4096m`) minimum.
+We recommend 8GB (`-Xmx8g`) minimum.
 
 ### Temporary scratch folder
 By default, ThreadFix will store temporary files in `/etc/threadfix/scratch`. If you would like to use another directory for ThreadFix's temporary scratch folder, simply add `-Dthreadfix.scratchFolder=<Path/to/Scratch/Folder>`, where `<Path/to/Scratch/folder>` is the location where temp files will be stored during scan uploads. The full JAVA_OPTS will then be:
