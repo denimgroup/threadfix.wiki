@@ -59,7 +59,7 @@ Change the master key (`Encryptor.MasterKey`) and master salt (`Encryptor.Master
 To generate a new master key and salt run the following command.  
 `java -classpath esapi.jar org.owasp.esapi.reference.crypto.JavaEncryptor`  
 
-**For Enterprise Customers**
+### For Enterprise Customers
 After the WAR has been exploded navigate to the 'classes' folder, located: `/var/lib/tomcat7/webapps/threadfix/WEB-INF/classes`, and add your ThreadFix license. You can use a simple cp command (`cp <source> <destination>`) to copy the license quickly.
 
 ### Database Configuration
