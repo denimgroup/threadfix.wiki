@@ -61,7 +61,13 @@ A sample call would be:
 ## Install ThreadFix  
 If you have the ‘Monitor Tomcat’ application running you can right click on the icon in the taskbar and stop the service.  
 * Copy the threadfix.war file to the 'webapps' folder of Tomcat.  
-*Start the Tomcat service by right clicking on the 'Monitor Tomcat' icon in the taskbar and selecting the 'Start service' option. Starting Tomcat will explode the threadfix.war file.  
+*Start the Tomcat service by right clicking on the 'Monitor Tomcat' icon in the taskbar and selecting the 'Start service' option. Starting Tomcat will explode the threadfix.war file.
+
+**ESAPI Configuration**
+Change the master key (`Encryptor.MasterKey`) and master salt (`Encryptor.MasterSalt`) in the ESAPI.properties file, located: `//TOMCAT_HOME/webapps/threadfix/WEB-INF/classes/ESAPI.properties`. More information [here](https://github.com/denimgroup/threadfix/blob/e5c10d9ca524b3e11c6a49b108c03e30fd347bd7/threadfix-main/src/main/java/ESAPI.properties#L120). 
+
+To generate a new master key and salt run the following command.  
+`java -classpath esapi.jar org.owasp.esapi.reference.crypto.JavaEncryptor`    
 
 **For Enterprise Customers**  
 After the WAR has been exploded navigate to the 'classes' folder, located: `<Tomcat_Directory>/webapps/threadfix/WEB-INF/classes`, and copy your ThreadFix license to this folder.  
