@@ -12,7 +12,7 @@ First of all, you must have data in the CSV or Excel formats.
 
 Second, the file must contain a unique ID for each vulnerability. This can just be the line number, but the SSVL format requires a `NativeID`. This can be your external tool's ID or your internal tracking ID. As long as the ID maintains consistency between runs, ThreadFix will be able to track the vulnerabilities just like normal scanner exports.
 
-Third, the SSVL Converter tool requires that vulnerability types be in the [numeric CWE format](http://cwe.mitre.org/). If you have text names for vulnerabilities, you will need to convert them to numbers in order to get that information into ThreadFix.
+Third, the SSVL Converter tool requires that vulnerability types be in the [numeric CWE format](http://cwe.mitre.org/). If you have text names for vulnerabilities, you will need to convert them to numbers in order to get that information into ThreadFix. The SSVL Converter also expects, by default, the date format 'dd/MM/yyyy'. If you wish to convert using a different date format a configuration file defining this format must be provided.
 
 Lastly, your Java version should be at least 8.
 
