@@ -47,7 +47,7 @@ Please use the below links to find out more information about ThreadFix, get ste
      * [Command Line Interface](https://github.com/denimgroup/threadfix/wiki/Command-Line-Interface)
    * **Plugin Development**
      * [ThreadFix Event Model](https://github.com/denimgroup/threadfix/wiki/ThreadFix-Event-Model)
-     * [Report Plugin Developemt](https://github.com/denimgroup/threadfix/wiki/Report-Plugin-Developemt)
+     * [Report Plugin Developemt](https://github.com/denimgroup/threadfix/wiki/Report-Plugin-Development)
      * [Scanner Plugin Development](https://github.com/denimgroup/threadfix/wiki/Scanner-Plugin-Development)
      * [Remote Provider Plugin Development](https://github.com/denimgroup/threadfix/wiki/Remote-Provider-Plugin-Development)
      * [Defect Tracker Plugin Development](https://github.com/denimgroup/threadfix/wiki/Defect-Tracker-Plugin-Development)
