@@ -1,7 +1,7 @@
 ## Required Software  
 * Java 8 (Recommended) / Java 7 (Minimum Required)
 * Tomcat 7 (Required)
-* MySQL (Optional, Highly Recommended)  
+* MySQL (Optional, Highly Recommended) / 5.5.3 (Minimum Required)  
 
 ### Install Java 8
 * Download and install the latest JDK for Windows x64. [here] (http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)  
