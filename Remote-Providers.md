@@ -22,6 +22,8 @@ QualysGuard WAS integration has been improved and will now import all of the sca
 
 To use the QualysGuard integration, [follow these steps](#configuring-qualysguard) using your QualysGuard username and password.
 
+Note: QualysGuard integration requires a QualysGuard Enterprise subscription package. 
+
 ## [WhiteHat Sentinel](https://www.whitehatsec.com/sentinel_services/sentinel_services.html) 
 
 To get started using the Sentinel integration, follow the steps below using your WhiteHat supplied API key.
