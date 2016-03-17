@@ -30,28 +30,17 @@
 
 **Change 'threadfix' and 'tfpass' to a more secure username and password**  
 
-More information on creating users and their permissions in MySQL can be found [here](dev.mysql.com/doc/refman/4.1/en/adding-users.html).  
+More information on creating users and their permissions in MySQL can be found [here](http://dev.mysql.com/doc/refman/5.7/en/create-user.html).  
 
 #### Update MySQL Character Set
 MySQL does not, by default, support the full Unicode character set. ThreadFix requires the MySQL character set to updated to utf8mb4. Set by step instructions on that process can be found [here](https://mathiasbynens.be/notes/mysql-utf8mb4).
 
-**Configuring MySQL as a Windows Service**
-* Shut down your MySQL instance.  One way of accomplishing this is:
-`mysqladmin -u root -p shutdown`
-And then entering your root MySQL password in.
-* Next, run the following code, making sure to include the _full_ path to the mysqld executable, not a relative path:  
-`<Full Path to mysqld> --install`  
-A sample call would be:  
-`"C:\Program Files\MySQL\MySQL Server 5.1\bin\mysqld" --install`  
-* More information can be found [here](https://dev.mysql.com/doc/refman/5.1/en/windows-start-service.html).
-
 ## Install ThreadFix  
-If you have the ‘Monitor Tomcat’ application running you can right click on the icon in the taskbar and stop the service.  
-* Copy the threadfix.war file to the 'webapps' folder of Tomcat.  
-*Start the Tomcat service by right clicking on the 'Monitor Tomcat' icon in the taskbar and selecting the 'Start service' option. Starting Tomcat will explode the threadfix.war file.
+If you have the ‘Monitor Tomcat’ application running you can right click on the icon in the taskbar and stop the service.  Note that it is important Tomcat has stopped before proceeding with the following steps.
+* After unzipping the ThreadFix zip file move its contents to the 'webapps' folder of Tomcat.  
 
 **ESAPI Configuration**
-Change the master key (`Encryptor.MasterKey`) and master salt (`Encryptor.MasterSalt`) in the ESAPI.properties file, located: `//TOMCAT_HOME/webapps/threadfix/WEB-INF/classes/ESAPI.properties`. More information [here](https://github.com/denimgroup/threadfix/blob/e5c10d9ca524b3e11c6a49b108c03e30fd347bd7/threadfix-main/src/main/java/ESAPI.properties#L120). 
+Change the master key (`Encryptor.MasterKey`) and master salt (`Encryptor.MasterSalt`) in the ESAPI.properties file, located: `//CATALINA_HOME/webapps/threadfix/WEB-INF/classes/ESAPI.properties`. More information [here](https://github.com/denimgroup/threadfix/blob/e5c10d9ca524b3e11c6a49b108c03e30fd347bd7/threadfix-main/src/main/java/ESAPI.properties#L120). 
 
 To generate a new master key and salt run the following command.  
 `java -classpath esapi.jar org.owasp.esapi.reference.crypto.JavaEncryptor`    
