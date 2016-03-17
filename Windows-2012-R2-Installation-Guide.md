@@ -18,8 +18,7 @@
 * If you wish to designate a scratch folder for storing temporary files during scan upload, you may add "`-Dthreadfix.scratchFolder=<Path/to/Scratch/Folder>`" to the Java options.
 
 ### Install MySQL(optional)  
-* Download and install the latest version of MySQL [here](https://dev.mysql.com/downloads/mysql/).  
-* After the installation is complete create a new user for ThreadFix. We do not recommend, for security reasons, that root credentials are used for ThreadFix.  
+* Download and install the latest version of MySQL [here](https://dev.mysql.com/downloads/mysql/).   
 
 ## Install ThreadFix  
 If you have the ‘Monitor Tomcat’ application running you can right click on the icon in the taskbar and stop the service.  Note that it is important Tomcat has stopped before proceeding with the following steps.
