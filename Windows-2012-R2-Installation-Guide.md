@@ -21,6 +21,44 @@
 * Download and install the latest version of MySQL [here](https://dev.mysql.com/downloads/mysql/).  
 * After the installation is complete create a new user for ThreadFix. We do not recommend, for security reasons, that root credentials are used for ThreadFix.  
 
+## Install ThreadFix  
+If you have the ‘Monitor Tomcat’ application running you can right click on the icon in the taskbar and stop the service.  Note that it is important Tomcat has stopped before proceeding with the following steps.
+* After unzipping the ThreadFix zip file move its contents to the 'webapps' folder of Tomcat.  
+
+**ESAPI Configuration**
+Change the master key (`Encryptor.MasterKey`) and master salt (`Encryptor.MasterSalt`) in the ESAPI.properties file, located: `//CATALINA_HOME/webapps/threadfix/WEB-INF/classes/ESAPI.properties`. More information [here](https://github.com/denimgroup/threadfix/blob/e5c10d9ca524b3e11c6a49b108c03e30fd347bd7/threadfix-main/src/main/java/ESAPI.properties#L120). 
+
+To generate a new master key and salt, make sure you are in the `//CATALINA_HOME/webapps/threadfix/WEB-INF/classes/` directory and run the following command:
+  
+`java -classpath ..\lib\esapi-2.1.0-SNAPSHOT.jar;..\lib\log4j-1.2.17.jar org.owasp.esapi.reference.crypto.JavaEncryptor`    
+
+**For Enterprise Customers**  
+Copy your ThreadFix license to the `//CATALINA_HOME/webapps/threadfix/WEB-INF/classes/` directory.  
+
+**Database Configuration**  
+Now that the license file has been added to the correct location we need to set the database to create. Use your preferred text editor and modify the “jdbc.properties” file. (`CATALINA_HOME/webapps/threadfix/WEB-INF/classes/jdbc.properties`).  
+
+**NOTE: After ThreadFix has started successfully change the option back to ‘update’! If the ‘create’ option is still in place the database will be scratched each time ThreadFix is started.**  
+
+HSQL:  
+* Simply change the `hibernate.hbm2ddl.auto` from `update` to `create`.  
+
+MySQL:
+If you are planning on using a MySQL database you will need to take a few more steps. First, create a backup of the current jdbc.properties. After you have created a backup copy of the properties, rename the jdbc.properties.mysql to jdbc.properties.
+
+Fields that require modification:  
+* jdbc.url(If your MySQL instance is on the same machine as Tomcat leave as localhost, otherwise modify to the correct url)  
+* jdbc.username(MySQL username)  
+* jdbc.password(MySQL password)  
+* hibernate.hbm2ddl.auto(`update` to `create`)  
+
+**The following commands can be run as the root user either through the MySQL Workbench or the command prompt.**
+
+Update MySQL Character Set and Create the threadfix database:
+MySQL does not, by default, support the full Unicode character set. ThreadFix requires the MySQL character set to updated to utf8mb4. Running the following command that will create the threadfix database and set the correct encoding:
+
+CREATE DATABASE threadfix CHARACTER SET = utf8mb4 COLLATE = utf8mb4_unicode_ci;
+
 **Create a new user by using the following commands.**  
 * `CREATE USER ‘threadfix’@‘localhost’ IDENTIFIED BY ‘tfpass’;`  
 * `CREATE USER ‘threadfix’@‘%’ IDENTIFIED BY ‘tfpass’;`  
@@ -31,39 +69,6 @@
 **Change 'threadfix' and 'tfpass' to a more secure username and password**  
 
 More information on creating users and their permissions in MySQL can be found [here](http://dev.mysql.com/doc/refman/5.7/en/create-user.html).  
-
-#### Update MySQL Character Set
-MySQL does not, by default, support the full Unicode character set. ThreadFix requires the MySQL character set to updated to utf8mb4. Set by step instructions on that process can be found [here](https://mathiasbynens.be/notes/mysql-utf8mb4).
-
-## Install ThreadFix  
-If you have the ‘Monitor Tomcat’ application running you can right click on the icon in the taskbar and stop the service.  Note that it is important Tomcat has stopped before proceeding with the following steps.
-* After unzipping the ThreadFix zip file move its contents to the 'webapps' folder of Tomcat.  
-
-**ESAPI Configuration**
-Change the master key (`Encryptor.MasterKey`) and master salt (`Encryptor.MasterSalt`) in the ESAPI.properties file, located: `//CATALINA_HOME/webapps/threadfix/WEB-INF/classes/ESAPI.properties`. More information [here](https://github.com/denimgroup/threadfix/blob/e5c10d9ca524b3e11c6a49b108c03e30fd347bd7/threadfix-main/src/main/java/ESAPI.properties#L120). 
-
-To generate a new master key and salt run the following command.  
-`java -classpath esapi.jar org.owasp.esapi.reference.crypto.JavaEncryptor`    
-
-**For Enterprise Customers**  
-After the WAR has been exploded navigate to the 'classes' folder, located: `<Tomcat_Directory>/webapps/threadfix/WEB-INF/classes`, and copy your ThreadFix license to this folder.  
-
-**Database Configuration**  
-Now that the license file has been added to the correct location we need to set the database to create. Use your preferred text editor and modify the file “jdbc.properties”. (`<Tomcat_Directory>/webapps/threadfix/WEB-INF/classes/jdbc.properties`).  
-
-**NOTE: After ThreadFix has started successfully change the option back to ‘update’! If the ‘create’ option is still in place the database will be scratched each time ThreadFix is started.**  
-
-HSQL:  
-* Simply change the `hibernate.hbm2ddl.auto` from `update` to `create`.  
-
-MySQL:  
-If you are planning on using a MySQL database you will need to take a few more steps. First, create a backup of the current jdbc.properties. After you have created a backup copy of the properties, rename the jdbc.properties.mysql to jdbc.properties.  
-
-Fields that require modification:  
-* jdbc.url(If your MySQL instance is on the same machine as Tomcat leave as localhost, otherwise modify to the correct url)  
-* jdbc.username(MySQL username)  
-* jdbc.password(MySQL password)  
-* hibernate.hbm2ddl.auto(`update` to `create`)  
 
 SQL Server:
 * See instructions on SQL Server configuration [here](https://github.com/denimgroup/threadfix/wiki/SQL-Server-Configuration).
