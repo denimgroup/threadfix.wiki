@@ -46,7 +46,7 @@ HSQL:
 MySQL:
 * If you are planning on using a MySQL database you will need to take a few more steps. First, create a backup of the current jdbc.properties. After you have created a backup copy of the properties, rename the jdbc.properties.mysql to jdbc.properties.
 
-Fields that require modification:  
+*Fields that require modification:*  
 * jdbc.url(If your MySQL instance is on the same machine as Tomcat leave as localhost, otherwise modify to the correct url)  
 * jdbc.username(MySQL username)  
 * jdbc.password(MySQL password)  
@@ -54,8 +54,8 @@ Fields that require modification:
 
 **The following commands can be run as the root user either through the MySQL Workbench or the command prompt.**
 
-Update MySQL Character Set and Create the threadfix database:
-MySQL does not, by default, support the full Unicode character set. ThreadFix requires the MySQL character set to updated to utf8mb4. Running the following command that will create the threadfix database and set the correct encoding:
+*Update MySQL Character Set and Create the threadfix database:*
+* MySQL does not, by default, support the full Unicode character set. ThreadFix requires the MySQL character set to updated to utf8mb4. Running the following command that will create the threadfix database and set the correct encoding:
 
 CREATE DATABASE threadfix CHARACTER SET = utf8mb4 COLLATE = utf8mb4_unicode_ci;
 
@@ -76,12 +76,12 @@ SQL Server:
 **NOTE: After ThreadFix has started successfully change the option back to ‘update’! If the ‘create’ option is still in place the database will be scratched each time ThreadFix is started.**   
 
 **Logging Configuration**  
-You change to location of where ThreadFix logs by using your preferred text editor and modifying the correct parameter in the 'log4j.xml' file. Located: `<Tomcat_Directory>/webapps/threadfix/WEB-INF/classes`  
+You change to location of where ThreadFix logs by using your preferred text editor and modifying the correct parameter in the 'log4j.xml' file, located in the `CATALINA_HOME/webapps/threadfix/WEB-INF/classes` directory
 * `<param name="file" value="LOG LOCATION" />`  
 
 ## Running ThreadFix  
 * Stop and restart the Tomcat service using the 'Monitor Tomcat' application.   
-* Wait for ThreadFix to start completely. (“INFO: Server startup in Xms” will appear in the logs.)  
+* Wait for ThreadFix to start completely. (“INFO: Server startup in Xms” will appear in the **catalina.out** log file.)  
 
 Now that ThreadFix is started open your web browser and navigate to http://localhost:8080/threadfix  
 
