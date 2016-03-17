@@ -5,23 +5,15 @@
 
 ### Install Java 8
 * Download and install the latest JDK for Windows x64. [here] (http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)  
-* Create a new JAVA_HOME environment variable and append, ";%JAVA_HOME%\bin", without the quotes to you PATH variable   
+* Create a new JAVA_HOME environment variable and append, ";%JAVA_HOME%\bin", without the quotes to your PATH variable   
 
 ### Install Tomcat 7  
-* Download and run the Tomcat 7 Windows Service Installer located [here](supergsego.com/apache/tomcat/tomcat-7/v7.0.57/bin/apache-tomcat-7.0.57.exe) [here](http://supergsego.com/apache/tomcat/tomcat-7/v7.0.65/bin/apache-tomcat-7.0.65.exe)
+* Download and run the Tomcat 7 Windows Service Installer located [here](https://tomcat.apache.org/download-70.cgi)
 
 **Configuring Tomcat as a Windows Service**
 * Open a power shell  
 * Run the following command from your Tomcat 'bin' directory.
-
-```
-tomcat7 //IS//Tomcat7 --DisplayName="Apache Tomcat 7" --Install=“<Tomcat_Directory>\bin\Tomcat7.exe" --Jvm=auto -StartMode=jvm --StopMode=jvm --StartClass=org.apache.catalina.startup.Bootstrap --StartParams=start --StopClass=org.apache.catalina.startup.Bootstrap —StopParams=stop
-```
-
-For more information visit the reference link [here](https://tomcat.apache.org/tomcat-7.0-doc/windows-service-howto.html).  
-
-You can verify that Tomcat is running as a service by opening your Services Window.  
-
+  
 **Tomcat Configuration**  
 * Run the 'Monitor Tomcat' application that was installed with Tomcat.  
 * Right click on the feather and cog icon that appears in your taskbar and select 'configure'.  
