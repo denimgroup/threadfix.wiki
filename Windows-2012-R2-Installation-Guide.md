@@ -46,10 +46,10 @@ MySQL:
 * If you are planning on using a MySQL database you will need to take a few more steps. First, create a backup of the current jdbc.properties. After you have created a backup copy of the properties, rename the jdbc.properties.mysql to jdbc.properties.
 
 *Fields that require modification:*  
-* jdbc.url(If your MySQL instance is on the same machine as Tomcat leave as localhost, otherwise modify to the correct url)  
-* jdbc.username(MySQL username)  
-* jdbc.password(MySQL password)  
-* hibernate.hbm2ddl.auto(`update` to `create`)  
+* jdbc.url (If your MySQL instance is on the same machine as Tomcat leave as localhost, otherwise modify to the correct url)  
+* jdbc.username (MySQL username)  
+* jdbc.password (MySQL password)  
+* hibernate.hbm2ddl.auto (`update` to `create`)  
 
 **The following commands can be run as the root user either through the MySQL Workbench or the command prompt.**
 
@@ -79,7 +79,7 @@ You change to location of where ThreadFix logs by using your preferred text edit
 * `<param name="file" value="LOG LOCATION" />`  
 
 ## Running ThreadFix  
-* Stop and restart the Tomcat service using the 'Monitor Tomcat' application.   
+* Start the Tomcat service using the 'Monitor Tomcat' application.   
 * Wait for ThreadFix to start completely. (“INFO: Server startup in Xms” will appear in the **catalina.out** log file.)  
 
 Now that ThreadFix is started open your web browser and navigate to http://localhost:8080/threadfix  
