@@ -9,21 +9,16 @@
 
 ### Install Tomcat 7  
 * Download and run the Tomcat 7 Windows Service Installer located [here](https://tomcat.apache.org/download-70.cgi)
-
-**Configuring Tomcat as a Windows Service**
-* Open a power shell  
-* Run the following command from your Tomcat 'bin' directory.
   
 **Tomcat Configuration**  
 * Run the 'Monitor Tomcat' application that was installed with Tomcat.  
 * Right click on the feather and cog icon that appears in your taskbar and select 'configure'.  
 * Click on the 'Java' tab and make sure that the Java Classpath matches the location of where you have previously installed Java 8.  
 * In this tab you can change your memory options for Tomcat. We recommend a minimum of 8GB (8g).
-* If you wish to designate a scratch folder for storing temporary files during scan upload, you may add "`-Dthreadfix.scratchFolder=<Path/to/Scratch/Folder>`".  Alternatively, you may add the following line to the catalina.bat file (located in the "bin" folder of your Tomcat installation) after the line that says "setlocal" near the beginning of the script: 
-`set "CATALINA_OPTS=%CATALINA_OPTS% -Dthreadfix.scratchFolder=<Path/to/Scratch/Folder>"`
+* If you wish to designate a scratch folder for storing temporary files during scan upload, you may add "`-Dthreadfix.scratchFolder=<Path/to/Scratch/Folder>`" to the Java options.
 
 ### Install MySQL(optional)  
-* Download and install the latest version of MySQL.  
+* Download and install the latest version of MySQL [here](https://dev.mysql.com/downloads/mysql/).  
 * After the installation is complete create a new user for ThreadFix. We do not recommend, for security reasons, that root credentials are used for ThreadFix.  
 
 **Create a new user by using the following commands.**  
