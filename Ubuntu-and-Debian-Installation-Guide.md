@@ -101,9 +101,13 @@ To change to the location of where ThreadFix logs, using your preferred text edi
 ## Running ThreadFix:
 To start tomcat and ThreadFix use the command:
 * `sudo service tomcat7 start`
-* To tail the log file that you have designated in your logging configuration, normally 'threadfix.log'.
+
+To tail the log file that you have designated in your logging configuration, normally 'threadfix.log'.
+
 * `tail -f <Path to log file>`
+
 Wait for ThreadFix to start completely.
+
 * `INFO: Server startup in X ms` will be your indicator
 
 Now that ThreadFix is started open your web browser and navigate to [`http://localhost:8080/threadfix`](http://localhost:8080/threadfix)
