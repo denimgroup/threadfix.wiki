@@ -54,7 +54,7 @@ MySQL:
 **The following commands can be run as the root user either through the MySQL Workbench or the command prompt.**
 
 *Update MySQL Character Set and Create the threadfix database:*
-* MySQL does not, by default, support the full Unicode character set. ThreadFix requires the MySQL character set to updated to utf8mb4. Running the following command that will create the threadfix database and set the correct encoding:
+* MySQL does not, by default, support the full Unicode character set. ThreadFix requires the MySQL character set to updated to utf8mb4. Running the following command will create the threadfix database and set the correct encoding:
 
 CREATE DATABASE threadfix CHARACTER SET = utf8mb4 COLLATE = utf8mb4_unicode_ci;
 
