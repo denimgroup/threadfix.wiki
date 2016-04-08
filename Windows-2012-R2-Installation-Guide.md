@@ -22,7 +22,7 @@
 
 ## Install ThreadFix  
 If you have the ‘Monitor Tomcat’ application running you can right click on the icon in the taskbar and stop the service.  Note that it is important Tomcat has stopped before proceeding with the following steps.
-* After unzipping the ThreadFix zip file move its contents to the 'webapps' folder of Tomcat.  
+* After unzipping the ThreadFix zip file, move the threadfix folder to the 'webapps' folder of Tomcat.  
 
 **ESAPI Configuration**
 Change the master key (`Encryptor.MasterKey`) and master salt (`Encryptor.MasterSalt`) in the ESAPI.properties file, located: `//CATALINA_HOME/webapps/threadfix/WEB-INF/classes/ESAPI.properties`. More information [here](https://github.com/denimgroup/threadfix/blob/e5c10d9ca524b3e11c6a49b108c03e30fd347bd7/threadfix-main/src/main/java/ESAPI.properties#L120). 
