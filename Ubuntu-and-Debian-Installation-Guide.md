@@ -1,5 +1,5 @@
 # Installing ThreadFix Manually
-These instructions have been confirmed for Ubuntu 12.04
+These instructions have been confirmed for Ubuntu 14.04
 
 ## Required and recommended software:
 * Java 8 (Recommended) / Java 7 (Required)
@@ -15,43 +15,50 @@ sudo add-apt-repository ppa:webupd8team/java
 sudo apt-get update
 sudo apt-get install oracle-java8-installer
 ```
-
-If you already have Java installed make sure you are running Java 8. You can check which version of Java you are using by running the command: `java -version`
-
-_Note: if you are unable to access external PPAs use Java 7._
-
-### Install Tomcat 7
+### Install Tomcat 7:
 Run the command: `sudo apt-get install tomcat7`
 
 After installing tomcat change the configuration to ensure tomcat is using the correct version of java and has enough memory. Open the 'tomcat7' file located `/etc/default/tomcat7` using a text editor and change the following lines.
-* Uncomment out the line `JAVA_HOME=/usr/lib/jvm/openjdk-6-jdk` and use the location of your Java 8 installation.
+* Uncomment the line `JAVA_HOME=/usr/lib/jvm/openjdk-6-jdk` and use the location of your Java 8 installation.
 * Change the memory option on the line `JAVA_OPTS="-Djava.awt.headless=true -Xmx128m -XX:+UseConcMarkSweeGC"`. We recommend 8GB(`-Xmx8g`) minimum.
-* If you have not installed Tomcat as a service you will need to modify/create a setenv.sh script that will run on Tomcat's start up. More info [here.](https://tomcat.apache.org/tomcat-7.0-doc/RUNNING.txt)
-* If you wish to designate a specific location for ThreadFix's temporary scratch folder, simply add "`-Dthreadfix.scratchFolder=<Path/to/Scratch/Folder>`", where "`<Path/to/Scratch/folder>`" is the location where temp files will be stored during scan uploads.  The full JAVA_OPTS will then be: `JAVA_OPTS="-Djava.awt.headless=true -Xmx128m -XX:+UseConcMarkSweeGC -Dthreadfix.scratchFolder=<Path/to/Scratch/Folder>"`
+* If you wish to designate a specific location for ThreadFix's temporary scratch folder, simply add "`-Dthreadfix.scratchFolder=<Path/to/Scratch/Folder>`", where "`<Path/to/Scratch/folder>`" is the location where temp files will be stored during scan uploads.  The full JAVA_OPTS will then be: `JAVA_OPTS="-Djava.awt.headless=true -Xmx8g -XX:+UseConcMarkSweeGC -Dthreadfix.scratchFolder=<Path/to/Scratch/Folder>"`
 
-To ensure that Tomcat starts correctly make sure that the `tomcat` users owns all the required folders. This can be done using the following command.  
-`chown -R tomcat:tomcat <TOMCAT_HOME>`
+To ensure ActiveMQ is capable of creating its necessary files and directories upon ThreadFix starting, run the following command: 
+`sudo chown tomcat7:tomcat7 /var/lib/tomcat7/`
 
 ### Installing MySQL (Highly Recommended)
-Run the command: `sudo apt-get install mysql-server` and `sudo apt-get install mysql-client`
+Run the command: `sudo apt-get install mysql-server`
 
-You will be prompted during installation to create a password for the 'root' user. Do not forget this.
+You will be prompted during installation to create a password for the 'root' user. Keep this password in a secure location.
 
 Start up the MySQL command-line-interface by running the following:
 * `mysql -u root -p`
 
-#### Create a MySQL user for ThreadFix
-You will be prompted for the password which you assigned to the root user. Then, create a new user, specifically for ThreadFix, in MySQL. To create a new user run the [following commands](https://github.com/denimgroup/threadfix/wiki/Using-MySQL#mysql-configuration) while in the the MySQL command-line-interface.
 
-After you have finished creating a new user, or at any time, enter `Ctrl + C` to exit the MySQL command-line-interface.
+*Update MySQL Character Set and Create the threadfix database:*
+* MySQL does not, by default, support the full Unicode character set. ThreadFix requires the MySQL character set to updated to utf8mb4. Running the following command that will create the threadfix database and set the correct encoding:
+
+CREATE DATABASE threadfix CHARACTER SET = utf8mb4 COLLATE = utf8mb4_unicode_ci;
+
+**Create a new user by using the following commands.**  
+* `CREATE USER ‘threadfix’@‘localhost’ IDENTIFIED BY ‘tfpass’;`  
+* `CREATE USER ‘threadfix’@‘%’ IDENTIFIED BY ‘tfpass’;`  
+* `GRANT ALL PRIVILEGES ON threadfix.* TO ‘threadfix’@‘localhost’ IDENTIFIED BY ‘tfpass’;`  
+* `GRANT ALL PRIVILEGES ON threadfix.* TO ‘threadfix’@‘%’ IDENTIFIED BY ‘tfpass’;`  
+* `FLUSH PRIVILEGES;`  
+
+**Change 'threadfix' and 'tfpass' to a more secure username and password**  
+
+More information on creating users and their permissions in MySQL can be found [here](http://dev.mysql.com/doc/refman/5.7/en/create-user.html). 
+
+After you have finished creating a new user, or at any time, enter `exit` to exit the MySQL command-line-interface.
 
 # Installing ThreadFix
-Navigate to the directory where you have placed the ThreadFix WAR file. Copy 'threadfix.war' to the tomcat7 webapps folder. You can use a simple cp command.
-* `cp threadfix.war /var/lib/tomcat7/webapps`
+Run the following command to stop Tomcat: `sudo service tomcat7 stop`
+Note that it is important Tomcat has stopped before proceeding with the following steps.
+Navigate to the directory where you have placed the ThreadFix zip file. After unzipping the ThreadFix zip file, copy the 'threadfix' folder to the 'webapps' folder of Tomcat.
 
-### WAR Relocation
-If tomcat is running the war will be exploded automatically. However, if tomcat is not running you can manually unpack the war. Navigate to the 'webapps' folder, located: `/var/lib/tomcat7/webapps`. Run the following command to explode the WAR.
-* `unzip threadfix.war -d threadfix`
+* `cp -a threadfix /var/lib/tomcat7/webapps`
 
 ### ESAPI Configuration
 Change the master key (`Encryptor.MasterKey`) and master salt (`Encryptor.MasterSalt`) in the ESAPI.properties file, located: `//TOMCAT_HOME/webapps/threadfix/WEB-INF/classes/ESAPI.properties`. More information [here](https://github.com/denimgroup/threadfix/blob/e5c10d9ca524b3e11c6a49b108c03e30fd347bd7/threadfix-main/src/main/java/ESAPI.properties#L120). 
