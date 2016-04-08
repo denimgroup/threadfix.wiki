@@ -54,17 +54,20 @@ More information on creating users and their permissions in MySQL can be found [
 After you have finished creating a new user, or at any time, enter `exit` to exit the MySQL command-line-interface.
 
 # Installing ThreadFix
-Run the following command to stop Tomcat: `sudo service tomcat7 stop`
-Note that it is important Tomcat has stopped before proceeding with the following steps.
+Run the following command to stop Tomcat: `sudo service tomcat7 stop`.
+
+* Note that it is important Tomcat has stopped before proceeding with the following steps.
+
 Navigate to the directory where you have placed the ThreadFix zip file. After unzipping the ThreadFix zip file, copy the 'threadfix' folder to the 'webapps' folder of Tomcat.
 
 * `cp -a threadfix /var/lib/tomcat7/webapps`
 
 ### ESAPI Configuration
-Change the master key (`Encryptor.MasterKey`) and master salt (`Encryptor.MasterSalt`) in the ESAPI.properties file, located: `//TOMCAT_HOME/webapps/threadfix/WEB-INF/classes/ESAPI.properties`. More information [here](https://github.com/denimgroup/threadfix/blob/e5c10d9ca524b3e11c6a49b108c03e30fd347bd7/threadfix-main/src/main/java/ESAPI.properties#L120). 
+Change the master key (`Encryptor.MasterKey`) and master salt (`Encryptor.MasterSalt`) in the ESAPI.properties file, located: `//CATALINA_HOME/webapps/threadfix/WEB-INF/classes/ESAPI.properties`. More information [here](https://github.com/denimgroup/threadfix/blob/e5c10d9ca524b3e11c6a49b108c03e30fd347bd7/threadfix-main/src/main/java/ESAPI.properties#L120). 
 
-To generate a new master key and salt run the following command.  
-`java -classpath esapi.jar org.owasp.esapi.reference.crypto.JavaEncryptor`  
+To generate a new master key and salt, make sure you are in the `//CATALINA_HOME/webapps/threadfix/WEB-INF/classes/` directory and run the following command:
+  
+`java -classpath ../lib/esapi-2.1.0-SNAPSHOT.jar;../lib/log4j-1.2.17.jar org.owasp.esapi.reference.crypto.JavaEncryptor`  
 
 ### For Enterprise Customers
 After the WAR has been exploded navigate to the 'classes' folder, located: `/var/lib/tomcat7/webapps/threadfix/WEB-INF/classes`, and add your ThreadFix license. You can use a simple cp command (`cp <source> <destination>`) to copy the license quickly.
@@ -91,16 +94,15 @@ SQL Server:
 * See instructions on SQL Server configuration [here](https://github.com/denimgroup/threadfix/wiki/SQL-Server-Configuration).
 
 ### Logging Configuration
-You change to location of where ThreadFix logs by using your preferred text editor and modifying the correct parameter in the 'log4j.xml' file. Located: `/var/lib/tomcat7/webapps/threadfix/WEB-INF/classes`
+To change to the location of where ThreadFix logs, using your preferred text editor modify the correct parameter in the 'log4j.xml' file located: `/var/lib/tomcat7/webapps/threadfix/WEB-INF/classes`
+
 * `<param name="file" value="LOG LOCATION" />`
 
 ## Running ThreadFix:
-Tail the log file that you have designated in your logging configuration.
-* `tail -f <log file>`
-If tomcat is already running use the command:
-* `sudo service tomcat7 restart`
-If tomcat is not currently running use the command:
-* `sudo service tomcat7`
+To start tomcat and ThreadFix use the command:
+* `sudo service tomcat7 start`
+To tail the log file that you have designated in your logging configuration, normally 'threadfix.log'.
+* `tail -f <Path to log file>`
 Wait for ThreadFix to start completely.
 * `INFO: Server startup in X ms` will be your indicator
 
