@@ -4,7 +4,7 @@ These instructions have been confirmed for Ubuntu 14.04
 ## Required and recommended software:
 * Java 8 (Recommended) / Java 7 (Required)
 * Tomcat 7  (Required)
-* MySQL  (Highly Recommended)
+* MySQL  (Optional, Highly Recommended) / 5.5.3 (Minimum Required) 
 
 ### Install Java 8:
 Java 8 can be obtained from the official Oracle [download page](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html).
