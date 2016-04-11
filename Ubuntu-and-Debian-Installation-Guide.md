@@ -74,7 +74,7 @@ To generate a new master key and salt, make sure you are in the `//CATALINA_HOME
 After the WAR has been exploded navigate to the 'classes' folder, located: `/var/lib/tomcat7/webapps/threadfix/WEB-INF/classes`, and add your ThreadFix license. You can use a simple cp command (`cp <source> <destination>`) to copy the license quickly.
 
 ### Database Configuration
-We need to change the database to create on the initial run of ThreadFix. We also need to modify credentials if you are using MySQL instead of HSQL. Use your preferred text editor and modify the file "
+We need to change the database to create on the initial run of ThreadFix. We also need to modify credentials if you are using MySQL instead of HSQL. Use your preferred text editor and modify the `jdbc.properties` file
 
 **After ThreadFix has started successfully change the create option back to update! If the create option is still in place the database will be scratched each time ThreadFix is started.**
 
@@ -101,6 +101,7 @@ To change to the location of where ThreadFix logs, using your preferred text edi
 
 ## Running ThreadFix:
 To start tomcat and ThreadFix use the command:
+
 * `sudo service tomcat7 start`
 
 To tail the log file that you have designated in your logging configuration, normally 'threadfix.log'.
@@ -111,9 +112,10 @@ Wait for ThreadFix to start completely.
 
 * `INFO: Server startup in X ms` will be your indicator
 
-Now that ThreadFix is started open your web browser and navigate to [`http://localhost:8080/threadfix`](http://localhost:8080/threadfix)
+Now that ThreadFix has started open your web browser and navigate to [`http://localhost:8080/threadfix`](http://localhost:8080/threadfix)
 
 The ThreadFix login page will appear.
-* Username: `user`
-* Password: `password`
+* The Username is: `user`
+* The Password is: `password`
+
 **Change default login credentials as soon as possible**
