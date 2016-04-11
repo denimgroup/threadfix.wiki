@@ -54,7 +54,7 @@ More information on creating users and their permissions in MySQL can be found [
 
 After you have finished creating a new user, or at any time, enter `exit` to exit the MySQL command-line-interface.
 
-# Installing ThreadFix
+## Installing ThreadFix
 Run the following command to stop Tomcat: `sudo service tomcat7 stop`.
 
 * Note that it is important Tomcat has stopped before proceeding with the following steps.
