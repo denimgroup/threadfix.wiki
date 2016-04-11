@@ -115,7 +115,7 @@ Wait for ThreadFix to start completely.
 Now that ThreadFix has started open your web browser and navigate to [`http://localhost:8080/threadfix`](http://localhost:8080/threadfix)
 
 The ThreadFix login page will appear.
-* The Username is: `user`
-* The Password is: `password`
+* The default Username is: `user`
+* The default Password is: `password`
 
 **Change default login credentials as soon as possible**
