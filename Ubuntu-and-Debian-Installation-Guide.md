@@ -16,7 +16,7 @@ sudo apt-get update
 sudo apt-get install oracle-java8-installer
 ```
 ### Install Tomcat 7:
-Run the command: `sudo apt-get install tomcat7`
+Run the following command: `sudo apt-get install tomcat7`
 
 After installing tomcat change the configuration to ensure tomcat is using the correct version of java and has enough memory. Open the 'tomcat7' file located `/etc/default/tomcat7` using a text editor and change the following lines.
 * Uncomment the line `JAVA_HOME=/usr/lib/jvm/openjdk-6-jdk` and use the location of your Java 8 installation.
@@ -27,7 +27,7 @@ To ensure ActiveMQ is capable of creating its necessary files and directories up
 `sudo chown tomcat7:tomcat7 /var/lib/tomcat7/`
 
 ### Installing MySQL (Highly Recommended)
-Run the command: `sudo apt-get install mysql-server`
+Run the following command: `sudo apt-get install mysql-server`
 
 You will be prompted during installation to create a password for the 'root' user. Keep this password in a secure location.
 
