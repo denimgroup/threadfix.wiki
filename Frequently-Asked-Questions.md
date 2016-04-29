@@ -5,7 +5,7 @@ Here are some frequently asked questions about ThreadFix
  * [What tools does ThreadFix integrate with?](#what-tools-does-threadfix-integrate-with)
  * [How is ThreadFix deployed?](#how-is-threadfix-deployed)
  * [Which databases does ThreadFix work with?](#which-databases-does-threadfix-work-with)
- * [What are the System Requirements?](#is-threadfix-available-for-purchase)
+ * [What are the System Requirements?](#what-are-the-system-requirements)
  * [Is ThreadFix available for purchase?](#is-threadfix-available-for-purchase)
  * [How do I schedule a demo?](#how-do-i-schedule-a-demo)
  * [Where do I download the software?](#where-do-i-download-the-software)
