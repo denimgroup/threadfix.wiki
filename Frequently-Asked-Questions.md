@@ -53,7 +53,7 @@ ThreadFix currently runs on most modern Windows, Mac, and Linux platforms. Threa
 _Note these specifications are for Enterprise level deployments_
 
 #### Is ThreadFix available for purchase?
-The Community Edition is freely available under the Mozilla Public License (MPL) 2.0. ThreadFix Enterprise is a commercial product with expanded features intended for multi-user deployments. Visit our [pricing page](http://www.threadfix.org/pricing/) to compare features.
+The Community Edition is freely available under the Mozilla Public License (MPL) 2.0. ThreadFix Enterprise is a commercial product with expanded features intended for multi-user deployments. Visit our [website](http://www.threadfix.it/features/) to view features.
 
 #### How do I schedule a demo?
 Contact Denim Group to schedule a demo [here](http://www.threadfix.org/product-tour/schedule-a-demo/).
