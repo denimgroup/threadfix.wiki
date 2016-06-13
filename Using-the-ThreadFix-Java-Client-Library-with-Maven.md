@@ -52,4 +52,4 @@ Below is an example of how you could use the 'threadfix-cli' classes in your pro
 
 The above code will output all team objects that exist in the ThreadFix installation your specified in the 'ThreadFixRestClientImpl' method.
 
-For more information on the ThreadFix CLI, consult the wiki page [ThreadFix CLI](https://github.com/denimgroup/threadfix/wiki/Command-Line-Interface) and feel free to browse the source-code [ThreadFix CLI Source](https://github.com/denimgroup/threadfix/tree/dev/threadfix-cli).
+For more information on the ThreadFix CLI, consult the wiki page [ThreadFix CLI](https://github.com/denimgroup/threadfix/wiki/Command-Line-Interface) and feel free to browse the source-code [ThreadFix CLI Source](https://github.com/denimgroup/threadfix/tree/master/threadfix-cli).
