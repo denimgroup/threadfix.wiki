@@ -67,7 +67,7 @@ There are two ways to setup scanners:
 
 	* `java -jar scanagent.jar -cs`, then Scan Agent will display a dialog for you to choose Scanner.
 
-![scan_agent_tf_config1.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/scan_agent/scan_agent_tf_config1.png)
+![scan-agent-nessus-config1.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/scan_agent/scan-agent-nessus-config1.png)
 	
 	* `java -jar scanagent.jar -cs <Scanner Name>`. Below are details for each scanner.
  
@@ -105,6 +105,8 @@ There are two ways to setup scanners:
 ### Nessus
 
 `java -jar scanagent.jar -cs nessus`
+
+![scan-agent-nessus-config1.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/scan_agent/scan-agent-nessus-config2.png)
 
 ## Queue Scan
 
