@@ -56,6 +56,12 @@ This file is created in order for the scanner to have access to an appropriate l
   _For an Acunetix configuration file, choose the 'Save Scan Results' option and change the name of the resulting file to `acunetix.scanagtcfg`._
  6. Upload the config file under the 'Files' tab on the application page in your active ThreadFix instance. 
 
+##### Setup for Nessus
+
+1. Create a text configuration file with any name, such as `config.txt`.
+2. The file only needs to contain the following line, `scanName=<The name of the Scan in Nessus>`.
+3. Upload the config file under the 'Files' tab on the application page in your active ThreadFix instance.
+
 ### Configuring Scanner
 There are two ways to setup scanners:
 
