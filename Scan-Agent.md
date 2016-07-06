@@ -23,16 +23,6 @@ This is an introduction to the Scan Agent feature in ThreadFix Enterprise. Below
  * [Nessus](http://www.tenable.com/products/nessus-vulnerability-scanner)
  * Support for additional scanners will be available later this year, sign up for our ThreadFix Newsletter [here](http://www.threadfix.org/news/newsletters/) to stay up to date on all the latest news and new features. 
 
-# Details
-
-The scan agent zip contains three components:
- * `scanagent.jar`
- * `scanagent.properties`
- * `zapStarter.jar` if you are running ZAP.
- * `burp-agent.jar` if you are running Burp.
-
-_Note: All three components must be in the same directory for the scan agent to work properly._
-
 #Usage
 
 ## Configure ThreadFix
