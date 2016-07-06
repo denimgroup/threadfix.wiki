@@ -96,6 +96,10 @@ There are two ways to setup scanners:
 
 ![scan_agent_webinspect_config.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/scan_agent/scan_agent_webinspect_config.png)
 
+### Nessus
+
+`java -jar scanagent.jar -cs nessus`
+
 ## Queue Scan
 
 Navigate to the application in ThreadFix that a scan should be queued up for.
