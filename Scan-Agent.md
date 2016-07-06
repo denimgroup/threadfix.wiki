@@ -40,9 +40,9 @@ This process will udpate the 'scanagent.properties' file in your working directo
 
 ### Creating config file
 
-This file is created in order for the scanner to have access to an appropriate login sequence, and other relevant data for scanning an application.
+This file is created in order for the scanner to have access to an appropriate login sequence, and other relevant data for scanning an appl9ication.
 
-##### Base Setup for Each Scanner
+##### Base Setup for Each Scanner (Except Nessus)
 
  1. Connect scanner to application URL (ZAP and Burp require proxy setup). 
  2. Configure login sequence for URL if necessary.
