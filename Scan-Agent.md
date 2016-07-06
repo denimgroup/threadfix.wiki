@@ -20,6 +20,7 @@ This is an introduction to the Scan Agent feature in ThreadFix Enterprise. Below
  * [OWASP Zed Attack Proxy](https://code.google.com/p/zaproxy/)
  * [Acunetix Web Vulnerability Scanner](http://www.acunetix.com/vulnerability-scanner/)
  * [WebInspect](http://www8.hp.com/us/en/software-solutions/webinspect-dynamic-analysis-dast/)
+ * [Nessus](http://www.tenable.com/products/nessus-vulnerability-scanner)
  * Support for additional scanners will be available later this year, sign up for our ThreadFix Newsletter [here](http://www.threadfix.org/news/newsletters/) to stay up to date on all the latest news and new features. 
 
 # Details
