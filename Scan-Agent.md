@@ -106,7 +106,7 @@ There are two ways to setup scanners:
 
 `java -jar scanagent.jar -cs nessus`
 
-![scan-agent-nessus-config1.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/scan_agent/scan-agent-nessus-config2.png)
+![scan-agent-nessus-config2.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/scan_agent/scan-agent-nessus-config2.png)
 
 ## Queue Scan
 
