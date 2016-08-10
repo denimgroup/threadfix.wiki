@@ -5,14 +5,17 @@ This page describes the ThreadFix remote providers which allow import of scans.
 Remote Providers are an interface that ThreadFix uses to import scans from SaaS platforms such as QualysGuard WAS, Veracode, WhiteHat Sentinel. The interface is accessible through the Configuration menu under Remote Providers. More setup information is available below.
 
 ## Support Table 
-| Scanner Name                            | Alpha | Beta | Stable | Vendor-supported |
-| :-------------------------------------- | :---- | :--- | ------ | :--------------- |
-| [QualysGuard WAS](#qualysguard-was)     |       |      |    ✔   |                  |
-| [WhiteHat Sentinel](#whitehat-sentinel) |       |      |    ✔   |                  |
-| [Veracode](#veracode)                   |       |      |    ✔   |                  |
-| Hailstorm                               |       |      |    ✔   |                  |
-| Sonatype                                |       |      |    ✔   |                  |
-| Contrast                                |       |      |    ✔   |                  |
+| Scanner Name                            | Alpha | Beta | Stable | Vendor-supported | Enterprise |
+| :-------------------------------------- | :---- | :--- | ------ | :--------------- | :--------- |
+| [QualysGuard WAS](#qualysguard-was)     |       |      |    ✔   |                  |            |
+| [WhiteHat Sentinel](#whitehat-sentinel) |       |      |    ✔   |                  |            |
+| [Veracode](#veracode)                   |       |      |    ✔   |                  |            |
+| Trustwave Hailstorm                     |       |      |    ✔   |                  |            |
+| Sonatype                                |       |      |    ✔   |                  |            |
+| Contrast                                |       |      |    ✔   |                  |            |
+| CheckMarx                               |       |      |    ✔   |                  |      ✔     |
+| Black Duck                              |       |      |    ✔   |                  |      ✔     |
+| IBM Security AppScan Enterprise         |       |      |    ✔   |                  |      ✔     |
 
 # Scanners 
 
