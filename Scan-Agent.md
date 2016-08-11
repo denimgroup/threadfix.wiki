@@ -22,7 +22,7 @@ This is an introduction to the Scan Agent feature in ThreadFix Enterprise. Below
  * [WebInspect](http://www8.hp.com/us/en/software-solutions/webinspect-dynamic-analysis-dast/)
  * [Nessus](http://www.tenable.com/products/nessus-vulnerability-scanner)
  * [AppSpider](https://www.rapid7.com/products/appspider)
- * Support for additional scanners will be available later this year, sign up for our ThreadFix Newsletter [here](http://www.threadfix.org/news/newsletters/) to stay up to date on all the latest news and new features. 
+ * Support for additional scanners will be available soon. Sign up for our ThreadFix Newsletter [here](http://www.threadfix.org/news/newsletters/) to stay up to date on all the latest news and new features. 
 
 #Usage
 
