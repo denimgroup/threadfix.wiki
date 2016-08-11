@@ -18,6 +18,7 @@ Once we had the environment running, the testing loop was as follows:
 
 | Scanner Name                                  | Version | Under Development | Beta | Release | Vendor Certified |
 | --------------------------------------------- |:-------:|:-----------------:|:----:|:-------:|:----------------:|
+| [Barracuda](https://www.barracuda.com/products/webapplicationfirewall)|         |                   |      |    ✔    | ✔                 |
 | [DenyAll rWeb](#denyall-rweb)                 |         |                   |      |    ✔    |                  |
 | [F5 BIG-IP ASM](#f5-big-ip-asm)               |         |                   |      |    ✔    |                  |
 | [Imperva SecureSphere](#imperva-securesphere) |         |                   |      |    ✔    |         ✔        | 
