@@ -387,7 +387,7 @@ curl --insecure -H 'Accept: application/json' -X POST --data 'frameworkType=NONE
  * [API Auth Error](https://github.com/denimgroup/threadfix/wiki/ThreadFix-REST-Interface-Responses#api-auth-error)
 
 ### Notes
-The range of possible frameworkType values will increase over time as more frameworks are added to ThreadFix. If you are interested in ThreadFix support for a new framework, please let us know! User feedback can help us to prioritize features. Email us at [support@threadfix.com](mailto:support@threadfix.com).
+The range of possible frameworkType values will increase over time as more frameworks are added to ThreadFix. If you are interested in ThreadFix support for a new framework, please let us know! User feedback can help us to prioritize features. Email us at [support@threadfix.it](mailto:support@threadfix.it).
 
 ### Set WAF
 
