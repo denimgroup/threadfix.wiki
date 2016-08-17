@@ -67,4 +67,4 @@ Relevant dependencies to have defined in your `pom.xml`:
 In order to access ThreadFix data, like scans, vulnerabilities, etc, you can use the service methods we've written. You can find these service interfaces in the `threadfix-service-interfaces` module. You can find the data entities the service methods return defined in the `threadfix-entities` module. If you plan to write some of your own services and you need DAO access, make sure to include the `threadfix-data-access` module in your `pom.xml`. To find examples on how we handle data access in ThreadFix application, check out some of the controllers in the threadfix-main module (e.g. `TeamDetailPageController.java`).
 
 ## How To Contribute
-Interested in contributing a report to ThreadFix? Email us at [support@threadfix.com](mailto:support@threadfix.org) for how to submit.
+Interested in contributing a report to ThreadFix? Email us at [support@threadfix.it](mailto:support@threadfix.it) for how to submit.
