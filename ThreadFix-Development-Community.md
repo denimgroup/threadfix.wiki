@@ -39,4 +39,4 @@ See more about how [Samsung is using ThreadFix and contributing back to the proj
 ![logo_intellij_idea.gif] (https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/tf_dev_community/logo_intellij_idea.gif)
 
 ## How Can I Become a ThreadFix Community Contributor?
-If you or your organization would like get involved in the ThreadFix project, please contact support@threadfix.org or call 210-572-4400 for more details.
+If you or your organization would like get involved in the ThreadFix project, please contact support@threadfix.it or call 210-572-4400 for more details.
