@@ -94,4 +94,4 @@ The format for the severities section is Name, Code, ThreadFix Severity ID. The 
 File that contains a project's dependencies. The provided `pom.xml` has some basic dependencies, namely spring and threadfix related for any controllers, services, or entities you may want to write/access. Add or delete dependencies as you see fit.
 
 ## How To Contribute
-Interested in contributing a Remote Provider plugin to ThreadFix? Email us at [support@threadfix.com](mailto:support@threadfix.org) for how to submit.
+Interested in contributing a Remote Provider plugin to ThreadFix? Email us at [support@threadfix.it](mailto:support@threadfix.it) for how to submit.
