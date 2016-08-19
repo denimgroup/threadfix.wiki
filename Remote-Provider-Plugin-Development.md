@@ -15,7 +15,7 @@ There are a few things you need to do before you can start to write or edit Remo
 
 ### Sample Files
 
-We have included a sample Remote Provider plugin implementation in the [`threadfix-plugin-examples/remote-provider`](https://github.com/denimgroup/threadfix/tree/stable/threadfix-plugin-examples) directory found in the ThreadFix git repository. In it you will find the following files:
+We have included a sample Remote Provider plugin implementation in the [`threadfix-plugin-examples/remote-provider`](https://github.com/denimgroup/threadfix/tree/master/threadfix-plugin-examples) directory found in the ThreadFix git repository. In it you will find the following files:
 
 * `SampleRemoteProvider.java`
 * `SampleRemoteProviderMappingsUpdater.java`
