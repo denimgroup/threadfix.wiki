@@ -11,7 +11,7 @@ There are a few things you need to do before you can start to write or edit WAF 
 
 ### Sample Files
 
-We have included a sample WAF plugin implementation in the [`threadfix-plugin-examples/waf`](https://github.com/denimgroup/threadfix/tree/stable/threadfix-plugin-examples) directory found in the ThreadFix git repository. In it you will find the following files:
+We have included a sample WAF plugin implementation in the [`threadfix-plugin-examples/waf`](https://github.com/denimgroup/threadfix/tree/master/threadfix-plugin-examples/waf) directory found in the ThreadFix git repository. In it you will find the following files:
 
 * `SampleWAF.java`
 * `SampleImporterUpdater.java`
