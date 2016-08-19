@@ -11,7 +11,7 @@ There are a few things you need to do before you can start to write or edit defe
 
 ### Sample Files
 
-We have included a sample Defect tracker plugin implementation in the [`threadfix-plugin-examples/defect-tracker`](https://github.com/denimgroup/threadfix/tree/stable/threadfix-plugin-examples) directory found in the ThreadFix git repository. In it you will find the following files:
+We have included a sample Defect tracker plugin implementation in the [`threadfix-plugin-examples/defect-tracker`](https://github.com/denimgroup/threadfix/tree/master/threadfix-plugin-examples) directory found in the ThreadFix git repository. In it you will find the following files:
 
 * `SampleTracker.java`
 * `SampleTrackerUpdater.java`
