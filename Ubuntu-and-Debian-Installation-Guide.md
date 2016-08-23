@@ -39,13 +39,6 @@ sudo mkdir /opt/tomcat
 sudo tar xvf apache-tomcat-7*tar.gz -C /opt/tomcat --strip-components=1
 ```
 
-**Update Permissions**  
-```
-cd /opt
-```   
-```
-sudo chown -R tomcat:tomcat tomcat
-```
 
 **Setup init script**  
 Create `tomcat.conf` file in the `init.d` directory.  
@@ -93,6 +86,14 @@ After you have finished creating a new user, or at any time, enter `exit` to exi
 Navigate to the directory where you have placed the ThreadFix zip file. After unzipping the ThreadFix zip file, copy the 'threadfix' folder to the 'webapps' folder of Tomcat.
 
 * `cp -a threadfix /opt/tomcat/webapps`
+
+**Update Permissions**  
+```
+cd /opt
+```   
+```
+sudo chown -R tomcat:tomcat tomcat
+```
 
 ### ESAPI Configuration
 Change the master key (`Encryptor.MasterKey`) and master salt (`Encryptor.MasterSalt`) in the ESAPI.properties file, located: `//CATALINA_HOME/webapps/threadfix/WEB-INF/classes/ESAPI.properties`. More information [here](https://github.com/denimgroup/threadfix/blob/e5c10d9ca524b3e11c6a49b108c03e30fd347bd7/threadfix-main/src/main/java/ESAPI.properties#L120). 
