@@ -100,7 +100,9 @@ Optionally, you can change the master key (`Encryptor.MasterKey`) and master sal
 
 To generate a new master key and salt, make sure you are in the `//CATALINA_HOME/webapps/threadfix/WEB-INF/classes/` directory and run the following command:
   
-`java -classpath ../lib/esapi-2.1.0-SNAPSHOT.jar;../lib/log4j-1.2.17.jar org.owasp.esapi.reference.crypto.JavaEncryptor`  
+`java -classpath ../lib/esapi-2.1.0-SNAPSHOT.jar:../lib/log4j-1.2.17.jar org.owasp.esapi.reference.crypto.JavaEncryptor` 
+
+You can paste these into your ESAPI.properties before launching ThreadFix for the first time and all encrypted values will use this key and salt instead.
 
 ### For Enterprise Customers
 After the WAR has been exploded navigate to the 'classes' folder, located: `//CATALINA_HOME/webapps/threadfix/WEB-INF/classes`, and add your ThreadFix license. You can use a simple cp command (`cp <source> <destination>`) to copy the license quickly.
