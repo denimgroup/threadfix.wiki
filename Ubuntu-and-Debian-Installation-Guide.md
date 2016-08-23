@@ -53,7 +53,7 @@ Create `tomcat.conf` file in the `init.d` directory.
 sudo nano /etc/init/tomcat.conf
 ```
 
-Copy the Tomcat init script from last section of this guide and paste it into the newly created `tomcat.conf` file. 
+Copy the Tomcat init script from last section of this guide, replacing <JAVA_HOME> with your own, and paste it into the newly created `tomcat.conf` file. 
 	
 Reload upstart configuration.  
 ```
