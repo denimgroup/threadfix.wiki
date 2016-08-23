@@ -170,6 +170,7 @@ The ThreadFix login page will appear.
         env JAVA_OPTS="-Djava.awt.headless=true -Djava.security.egd=file:/dev/./urandom"
         env CATALINA_OPTS="-Xms512M -Xmx4G -server -XX:+UseParallelGC"
 
+        chdir /opt/tomcat
         exec $CATALINA_HOME/bin/catalina.sh run
 
         # cleanup temp directory after stop
