@@ -18,7 +18,7 @@ sudo apt-get install oracle-java8-installer
 ### Install and Configure Tomcat 7:
 Create a tomcat group.  
 ```
-sudo group2add tomcat
+sudo groupadd tomcat
 ```
 
 Create a threadfix user to run Tomcat.
