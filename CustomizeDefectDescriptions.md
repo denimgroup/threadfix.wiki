@@ -10,6 +10,10 @@ ThreadFix uses a Velocity template to generate defect descriptions. Velocity has
 
 In the folder `tomcat/webapps/threadfix/velocityTemplates`, there are 3 templates. The one we want is named defectDescription.vm. If you edit this file, ThreadFix will use the updated version when it generates descriptions for defects.
 
+### ThreadFix 2.4.1 Changes
+
+Starting in ThreadFix 2.4.1, you can have multiple defect templates defined at once.  The original template is located at `tomcat/webapps/threadfix/velocityTemplates/defect` with the new name Classic_Description.vm.  You can place your own files in this directory with whatever changes you want.  When you submit a defect through the ThreadFix UI, you can choose between any template file in this directory.
+
 ## Samples
 
 ### Default Template
