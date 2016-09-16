@@ -35,6 +35,8 @@ Denim Group would like recognize the following organizations and individuals for
 
    ThreadFix includes a plugin that integrates vulnerability results with [JetBrains IntelliJ IDEA] (http://www.jetbrains.com/idea), allowing development teams to view and resolve vulnerabilities directly through their IDE.
 
+   See more about how our developers have used IntelliJ IDEA to make ThreadFix better on our blog [here](https://www.denimgroup.com/blog/denim_group/2015/05/intellij-tips.html), [here](https://www.denimgroup.com/blog/denim_group/2015/05/java-frame-debugging-tips.html), and [here](https://www.denimgroup.com/blog/denim_group/2015/07/intellij-smart-debugging.html).
+
 
 ## How Can I Become a ThreadFix Community Contributor?
 If you or your organization would like get involved in the ThreadFix project, please contact support@threadfix.it or call 210-572-4400 for more details.
