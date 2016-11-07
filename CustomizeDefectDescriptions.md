@@ -4,7 +4,7 @@ Users can configure defect templates in ThreadFix 2.3. This page will describe t
 
 ## Velocity Templates
 
-ThreadFix uses a Velocity template to generate defect descriptions. Velocity has a user guide at [this link](https://velocity.apache.org/engine/releases/velocity-1.5/user-guide.html). 
+ThreadFix uses a Velocity template to generate defect descriptions. Velocity has a user guide at [this link](https://velocity.apache.org/engine/releases/velocity-1.7/user-guide.html). 
 
 ## Finding the Defect Description Template
 
