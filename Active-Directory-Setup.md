@@ -16,4 +16,4 @@ This account should have the privilege of Domain Administrator.
 Simply the password credential associated with the account named above.  
 
 4. URL  
-The URL for the LDAP server.  If you are connecting using LDAPS make sure the URL has the appropriate port: `ldaps://my-ldap-server:636/` and ensure that any certificates are valid and in their appropriate locations. 
+The URL for the AD server.  If you are connecting using LDAPS make sure the URL has the appropriate port: `ldaps://my-ldap-server:636/` and ensure that any certificates are valid and in their appropriate locations. 
