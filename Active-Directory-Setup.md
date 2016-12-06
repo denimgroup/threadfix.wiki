@@ -1,8 +1,8 @@
 ### Setup  
 
-_Note: LDAP is an Enterprise feature. For more information visit the [ThreadFix](http://www.threadfix.org/) website._   
+_Note: Active Directory (AD) authentication support is an Enterprise feature. For more information visit the [ThreadFix](http://www.threadfix.org/) website._   
 
-Setting up ThreadFix to authenticate with LDAP can be done through the System Settings page. Once navigated to the System Settings page expand the “LDAP Settings” section. In order for an LDAP user to successfully authenticate the four fields, shown below, need to be filled with valid credentials.  
+Setting up ThreadFix to authenticate with AD can be done through the System Settings page. Once navigated to the System Settings page expand the “LDAP Settings” section. In order for an AD user to successfully authenticate the four fields, shown below, need to be filled with valid credentials.  
 
 ![](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/ldap_settings.png)
 
