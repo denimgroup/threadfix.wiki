@@ -37,19 +37,14 @@ Copy your ThreadFix license to the `//CATALINA_HOME/webapps/threadfix/WEB-INF/cl
 **Database Configuration**  
 Now that the license file has been added to the correct location we need to set the database to create. Use your preferred text editor and modify the “jdbc.properties” file. (`CATALINA_HOME/webapps/threadfix/WEB-INF/classes/jdbc.properties`).  
 
-**NOTE: After ThreadFix has started successfully change the option back to ‘update’! If the ‘create’ option is still in place the database will be scratched each time ThreadFix is started.**  
-
-HSQL:  
-* Simply change the `hibernate.hbm2ddl.auto` from `update` to `create`.  
-
 MySQL:
-* If you are planning on using a MySQL database you will need to take a few more steps. First, create a backup of the current jdbc.properties. After you have created a backup copy of the properties, rename the jdbc.properties.mysql to jdbc.properties.
+You will need to update your jdbc.properties file located in your `//CATALINA_HOME/webapps/threadfix/WEB-INF/classes/` directory
 
 *Fields that require modification:*  
 * jdbc.url (If your MySQL instance is on the same machine as Tomcat leave as localhost, otherwise modify to the correct url)  
 * jdbc.username (MySQL username)  
-* jdbc.password (MySQL password)  
-* hibernate.hbm2ddl.auto (`update` to `create`)  
+* jdbc.password (MySQL password)
+* ensure the lines you want to apply to your database connection are uncommented
 
 **The following commands can be run as the root user either through the MySQL Workbench or the command prompt.**
 
