@@ -1,13 +1,13 @@
 ## Required Software  
-* Java 8 (Recommended) / Java 7 (Minimum Required)
-* Tomcat 7 (Required)
+* Java 8 (Recommended)
+* Tomcat 7 or 8 (Required)
 * MySQL (Optional, Highly Recommended) / 5.5.3 (Minimum Required)  
 
 ### Install Java 8
 * Download and install the latest JDK for Windows x64. [here] (http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)  
 * Create a new JAVA_HOME environment variable and append, ";%JAVA_HOME%\bin", without the quotes to your PATH variable   
 
-### Install Tomcat 7  
+### Install Tomcat 7 or Tomcat 8 
 * Download and run the Tomcat 7 Windows Service Installer located [here](https://tomcat.apache.org/download-70.cgi)
   
 **Tomcat Configuration**  
