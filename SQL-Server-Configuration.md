@@ -24,6 +24,12 @@ If you do not already have a `threadfix` database in your SQL Server, then you w
 * Enter the name of the database `threadfix` and click OK.
 * Create a username in the database for the ThreadFix application and grant full privileges to this user.
 
+Finally, in your Database Properties settings, ensure the following two values have been set to "true":
+ * Allow Snapshot Isolation
+ * Is Read Committed Snapshot On
+
+
+
 # Configuring ThreadFix to Connect to Your SQL Server Database
 
 Go the `threadfix\WEB-INF\classes\` folder of Tomcat (where the application was installed), and edit the file `jdbc.properties`. To use a SQL Server connection, comment all existing connections (use `#` in front of each line) and use the following settings to connect to your SQL Server:
