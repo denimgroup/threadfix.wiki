@@ -1,5 +1,5 @@
 ## Required Software  
-* Java 8 (Recommended)
+* Java 8 (Required)
 * Tomcat 7 or 8 (Required)
 * MySQL (Optional, Highly Recommended) / 5.5.3 (Minimum Required)  
 
