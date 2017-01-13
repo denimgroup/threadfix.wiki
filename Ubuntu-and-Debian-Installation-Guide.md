@@ -1,5 +1,5 @@
 # Installing ThreadFix Manually
-These instructions have been confirmed for Ubuntu 14.04
+These instructions have been confirmed for Ubuntu 12.04 and 14.04
 
 ## Required and recommended software:
 * Java 8 (Recommended) / Java 7 (Required)
