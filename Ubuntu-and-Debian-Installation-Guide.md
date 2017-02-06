@@ -69,13 +69,14 @@ Start up the MySQL command-line-interface by running the following:
 CREATE DATABASE threadfix CHARACTER SET = utf8mb4 COLLATE = utf8mb4_unicode_ci;
 
 **Create a new user by using the following commands.**  
-* `CREATE USER ‘threadfix’@‘localhost’ IDENTIFIED BY ‘tfpass’;`  
-* `CREATE USER ‘threadfix’@‘%’ IDENTIFIED BY ‘tfpass’;`  
-* `GRANT ALL PRIVILEGES ON threadfix.* TO ‘threadfix’@‘localhost’ IDENTIFIED BY ‘tfpass’;`  
-* `GRANT ALL PRIVILEGES ON threadfix.* TO ‘threadfix’@‘%’ IDENTIFIED BY ‘tfpass’;`  
-* `FLUSH PRIVILEGES;`  
+**Change 'threadfix' and 'tfpass' to a more secure username and password**
 
-**Change 'threadfix' and 'tfpass' to a more secure username and password**  
+* `CREATE USER 'threadfix'@'localhost' IDENTIFIED BY 'tfpass';`  
+* `CREATE USER 'threadfix'@'%' IDENTIFIED BY 'tfpass';`  
+* `GRANT ALL PRIVILEGES ON threadfix.* TO 'threadfix'@'localhost' IDENTIFIED BY 'tfpass';`  
+* `GRANT ALL PRIVILEGES ON threadfix.* TO 'threadfix'@'%' IDENTIFIED BY 'tfpass';`  
+* `FLUSH PRIVILEGES;`  
+  
 
 More information on creating users and their permissions in MySQL can be found [here](http://dev.mysql.com/doc/refman/5.7/en/create-user.html). 
 
