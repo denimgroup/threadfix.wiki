@@ -28,7 +28,7 @@ sudo useradd -s /bin/false -g tomcat -d /opt/tomcat tomcat
 
 Download the latest Tomcat binary [here](http://tomcat.apache.org/download-70.cgi).
 ```
-wget http://www-us.apache.org/dist/tomcat/tomcat-7/v7.0.70/bin/apache-tomcat-7.0.70.tar.gz
+wget http://apache.mirrors.hoobly.com/tomcat/tomcat-7/v7.0.75/bin/apache-tomcat-7.0.75.tar.gz
 ```
 
 Create a directory to install Tomcat and extract to the new directory.  
