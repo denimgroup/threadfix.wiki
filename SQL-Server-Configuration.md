@@ -35,8 +35,8 @@ Finally, in your Database Properties settings, ensure the following two values h
 Go the `threadfix\WEB-INF\classes\` folder of Tomcat (where the application was installed), and edit the file `jdbc.properties`. To use a SQL Server connection, comment all existing connections (use `#` in front of each line) and use the following settings to connect to your SQL Server:
 
 ```
-jdbc.driverClassName=net.sourceforge.jtds.jdbc.Driver
-jdbc.url=jdbc:jtds:sqlserver://127.0.0.1:1433/threadfix;integratedSecurity=false
+jdbc.driverClassName=com.microsoft.sqlserver.jdbc.SQLServerDriver
+jdbc.url=jdbc:sqlserver://<SQL_SERVER_ADDRESS>:1433;databaseName=threadfix;integratedSecurity=false
 jdbc.username=user
 jdbc.password=
 hibernate.dialect=org.hibernate.dialect.SqlServer2012Dialect
@@ -46,6 +46,8 @@ hibernate.globally_quoted_identifiers=true
 
 # For debugging
 hibernate.show_sql=false
+hibernate.generate_statistics=false
+
 ```
 
 In the above settings, replace `127.0.0.1` with the address or host name of your SQL Server, and enter the user and password for the `threadfix` database user in the jdbc.username and jdbc.password fields respectively.
