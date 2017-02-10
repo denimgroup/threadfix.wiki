@@ -67,7 +67,7 @@ Start up the MySQL command-line-interface by running the following:
 
 * MySQL does not, by default, support the full Unicode character set. ThreadFix requires the MySQL character set to be updated to utf8mb4. Running the following command will create the threadfix database and set the correct encoding:
 
-CREATE DATABASE threadfix CHARACTER SET = utf8mb4 COLLATE = utf8mb4_unicode_ci;
+`CREATE DATABASE threadfix CHARACTER SET = utf8mb4 COLLATE = utf8mb4_unicode_ci;`
 
 **Create a new user by using the following commands.**  
 **Change 'threadfix' and 'tfpass' to a more secure username and password**
