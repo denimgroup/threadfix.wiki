@@ -11,6 +11,7 @@ Java 8 can be obtained from the official Oracle [download page](http://www.oracl
 
 Alternatively, you can install it via a PPA repository.  Open up a terminal and enter the following commands.
 ```
+sudo apt-get install software-properties-common
 sudo add-apt-repository ppa:webupd8team/java
 sudo apt-get update
 sudo apt-get install oracle-java8-installer
