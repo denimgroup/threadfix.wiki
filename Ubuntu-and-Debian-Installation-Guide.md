@@ -87,7 +87,8 @@ After you have finished creating a new user, or at any time, enter `exit` to exi
 
 Navigate to the directory where you have placed the ThreadFix zip file. After unzipping the ThreadFix zip file, copy the 'threadfix' folder to the 'webapps' folder of Tomcat.
 
-* `cp -a threadfix /opt/tomcat/webapps`
+* `unzip ThreadFix*`
+* `sudo cp -a threadfix /opt/tomcat/webapps`
 
 **Update Permissions**  
 ```
