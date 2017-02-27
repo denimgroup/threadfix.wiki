@@ -9,6 +9,7 @@
 
 ### Install Tomcat 7 or Tomcat 8 
 * Download and run the Tomcat 7 Windows Service Installer located [here](https://tomcat.apache.org/download-70.cgi)
+***NOTE: You must use Tomcat 7.0.59 or newer.  Older version of Tomcat are not compatible with ThreadFix
   
 **Tomcat Configuration**  
 * Run the 'Monitor Tomcat' application that was installed with Tomcat.  
