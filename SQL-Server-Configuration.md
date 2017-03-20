@@ -18,6 +18,8 @@ Open SSMS and in the `Connect to Server` dialog window (if this window does not 
 
 Server type is set to `Database Engine`, `Server Name` is the IP address or host name of your SQL Server database, `Authentication` is set to `SQL Server Authentication`, then enter the Login and Password for your SQL Server. Finally click on `Connect` and you should see your Database in the Object Explorer in SSMS.
 
+**Note:** ThreadFix currently does not support Windows Authentication for SQL Server database access.
+
 If you do not already have a `threadfix` database in your SQL Server, then you will need to create one prior to starting the ThreadFix application. You can do this from SSMS once you are connected to the server. Follow the next steps in case you need to create the `threadfix` database.
 
 * From SSMS, in the Object Explorer, right click on the `Databases` folder and click on `New Database`.
