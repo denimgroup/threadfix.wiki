@@ -44,7 +44,7 @@ sudo tar xvf apache-tomcat-7*tar.gz -C /opt/tomcat --strip-components=1
 **Setup init script**  
 Create `tomcat.conf` file in the `init.d` directory.  
 ```
-sudo nano /etc/init/tomcat.conf
+sudo nano /etc/init.d/tomcat.conf
 ```
 
 Copy the Tomcat init script from last section of this guide, replacing \<JAVA_HOME\> with your own, and paste it into the newly created `tomcat.conf` file.  Example JAVA_HOME: /usr/lib/jvm/java-8-oracle/jre
