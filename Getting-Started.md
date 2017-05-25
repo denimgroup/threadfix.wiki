@@ -63,7 +63,7 @@ To set up a WAF, click the configuration cog in the right corner of the header b
 
 ### Configuring a Defect Tracker 
 
-To set up a Defect Tracker, click the configuration cog in the right corner of the header bar to reveal the configuration pages, then click “Defect Trackers”, then “Create New Defect Tracker”. Fill out the form and click “Create Defect Tracker”.
+To set up a Defect Tracker, click the configuration cog in the right corner of the header bar to reveal the configuration pages, then click “Integrations”, then click “Defect Trackers”, then “Create New Tracker”. Fill out the form and click “Create Defect Tracker”.
 
 ![2defectTracker.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/getting_started/2defectTracker.png)
 
