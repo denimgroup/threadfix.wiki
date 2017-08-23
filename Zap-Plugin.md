@@ -66,3 +66,8 @@ Once it is complete you can [export the scan to ThreadFix](#threadfix-export-sca
   5. The finished product.
 
    ![8_zapshowscan.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/zap_plugin/8_zapshowscan.png)
+
+## Additional Notes
+ * The OWASP Zap log file can usually be found in Users/{User Name}/OWASP ZAP/zap.txt
+ * Run OWASP Zap as administrator or make sure it has the necessary permissions to avoid any issues. 
+
