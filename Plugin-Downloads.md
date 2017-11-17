@@ -1,3 +1,5 @@
+[![](https://github.com/denimgroup/threadfix/blob/master/docs/wiki/img/Wiki%20Banner.png)](https://www.threadfix.it/threadfix-community-campaign/)
+
 As of [ThreadFix 2.2](http://www.threadfix.org/download/), we've started hosting all plugin downloads in the ThreadFix application itself. You can find them all on the Tools page.
 
   1. To get there, click on the white configuration cog in the rightmost section of the header and click "Download Tools."
