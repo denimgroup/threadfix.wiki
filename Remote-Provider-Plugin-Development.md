@@ -1,3 +1,5 @@
+[![](https://github.com/denimgroup/threadfix/blob/master/docs/wiki/img/Wiki%20Banner.png)](https://www.threadfix.it/threadfix-community-campaign/)
+
 This is a walkthrough on how to implement your own Remote Provider plugin for ThreadFix. Much of the information presented here is similar to the creation of a scanner plugin.
 
 ## Getting Started
