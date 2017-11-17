@@ -1,3 +1,5 @@
+[![](https://github.com/denimgroup/threadfix/blob/master/docs/wiki/img/Wiki%20Banner.png)](https://www.threadfix.it/threadfix-community-campaign/)
+
 ## First steps
 
 In order to use the IntelliJ Plugin make sure to have the following requisites setup.
