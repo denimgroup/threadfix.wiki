@@ -1,3 +1,5 @@
+[![](https://github.com/denimgroup/threadfix/blob/master/docs/wiki/img/Wiki%20Banner.png)](https://www.threadfix.it/threadfix-community-campaign/)
+
 This page provides a description of the various reports and research tools provided in ThreadFix.  These can be viewed by clicking the _Analytics_ link in the site header.
 
 #Trending
