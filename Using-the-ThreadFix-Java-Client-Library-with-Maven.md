@@ -1,3 +1,5 @@
+[![](https://github.com/denimgroup/threadfix/blob/master/docs/wiki/img/Wiki%20Banner.png)](https://www.threadfix.it/threadfix-community-campaign/)
+
 # Maven Central Repository
 
 As of ThreadFix 2.2.0, the team at Denim Group has begun hosting select child-modules of the ThreadFix project for access on the Maven Central Repository. Below is a guide of how to access these dependencies, and an example use case. 
