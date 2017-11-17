@@ -1,3 +1,5 @@
+[![](https://github.com/denimgroup/threadfix/blob/master/docs/wiki/img/Wiki%20Banner.png)](https://www.threadfix.it/threadfix-community-campaign/)
+
 If you decide to use a MySQL database for ThreadFix, there are numerous configuration options. We will show two common options below.
 # Configurations 
 Supported DBS:  
