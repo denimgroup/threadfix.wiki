@@ -1,3 +1,5 @@
+[![](https://github.com/denimgroup/threadfix/blob/master/docs/wiki/img/Wiki%20Banner.png)](https://www.threadfix.it/threadfix-community-campaign/)
+
 This page walks you through getting started with the ThreadFix Scan Agent, a new feature available in ThreadFix Enterprise Edition.
 
 # Introduction 
