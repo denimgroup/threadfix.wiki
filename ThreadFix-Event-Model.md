@@ -1,3 +1,5 @@
+[![](https://github.com/denimgroup/threadfix/blob/master/docs/wiki/img/Wiki%20Banner.png)](https://www.threadfix.it/threadfix-community-campaign/)
+
 # ThreadFix Event Model
 
 As part of our 2.2 development efforts, we are introducing the ThreadFix event model. ThreadFix events allow users to develop plugins to modify various parts of the system in a maintainable way. ThreadFix plugins are Spring components, so to install a plugin the user just drops JAR files containing the plugin classes into the lib folder. This feature will be included in the 2.2i4 development ThreadFix release.
