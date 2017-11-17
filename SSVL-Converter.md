@@ -1,3 +1,5 @@
+[![](https://github.com/denimgroup/threadfix/blob/master/docs/wiki/img/Wiki%20Banner.png)](https://www.threadfix.it/threadfix-community-campaign/)
+
 # Goal
 
 Denim Group created the SSVL Converter tool to allow organizations with existing scanner data in non-ThreadFix-supported formats to import that data to ThreadFix. If your team uses Excel or other spreadsheets to store data, the SSVL Converter tool can help ease the ThreadFix adoption process.
