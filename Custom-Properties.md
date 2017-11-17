@@ -1,3 +1,5 @@
+[![](https://github.com/denimgroup/threadfix/blob/master/docs/wiki/img/Wiki%20Banner.png)](https://www.threadfix.it/threadfix-community-campaign/)
+
 You can set certain custom properties by modifying the `custom.properties` file located in `threadfix/threadfix-main/src/main/resources/`, or for WAR deployments, in `tomcat/webapps/threadfix/WEB-INF/classes/`.
 
 ## VersionOne
