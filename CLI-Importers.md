@@ -1,3 +1,5 @@
+[![](https://github.com/denimgroup/threadfix/blob/master/docs/wiki/img/Wiki%20Banner.png)](https://www.threadfix.it/threadfix-community-campaign/)
+
 ## Introduction 
 Below is a basic introductory walkthrough of the CLI Importers artifact. More detailed walkthroughs will be added as development continues.
 
