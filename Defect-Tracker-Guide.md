@@ -1,3 +1,5 @@
+[![](https://github.com/denimgroup/threadfix/blob/master/docs/wiki/img/Wiki%20Banner.png)](https://www.threadfix.it/threadfix-community-campaign/)
+
 #Defect Tracker Guide (Using JIRA)  
 ## Setup Defect Tracker  
 There are two steps that you must complete before submitting a defect from ThreadFix. First, create a defect tracker within ThreadFix. Second, attach that newly created defect tracker to an application of your choice.  The following instructions will be a guide covering those steps.  
