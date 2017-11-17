@@ -1,3 +1,5 @@
+[![](https://github.com/denimgroup/threadfix/blob/master/docs/wiki/img/Wiki%20Banner.png)](https://www.threadfix.it/threadfix-community-campaign/)
+
 Denim Group would like recognize the following organizations and individuals for their continued support and contributions to the ThreadFix project. 
 
 ## Contributing Organizations
