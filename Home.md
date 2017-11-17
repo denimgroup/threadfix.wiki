@@ -1,3 +1,4 @@
+[![](https://github.com/denimgroup/threadfix/blob/master/docs/wiki/img/Wiki%20Banner.png)](https://www.threadfix.it/threadfix-community-campaign/)
 
 # Welcome to the ThreadFix wiki!
 Please use the below links to find out more information about ThreadFix, get step-by-step setup instructions for various features, find out if your organization uses one (or more) of the 20+ supported tools, test drive our latest beta features, file a bug or feature requests, and view the organizations that have become project contributors. We welcome all input and feedback.
