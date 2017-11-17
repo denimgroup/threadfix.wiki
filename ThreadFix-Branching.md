@@ -1,3 +1,5 @@
+[![](https://github.com/denimgroup/threadfix/blob/master/docs/wiki/img/Wiki%20Banner.png)](https://www.threadfix.it/threadfix-community-campaign/)
+
 # ThreadFix Branching
 
 There are two main branches in the ThreadFix repository: stable and dev. Stable contains the code from the last major release, and dev contains code for the next major release. When we publish minor stable or dev releases, we push a tag to the commit used to generate the release. When we release major releases, stable will move to dev and dev will keep moving forward with the next set of updates. 
