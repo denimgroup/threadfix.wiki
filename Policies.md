@@ -1,3 +1,5 @@
+[![](https://github.com/denimgroup/threadfix/blob/master/docs/wiki/img/Wiki%20Banner.png)](https://www.threadfix.it/threadfix-community-campaign/)
+
 This page covers the functionality and some sample use cases of ThreadFix's "Policies" feature.
 
 # Introduction
@@ -61,4 +63,3 @@ This also shows up on the application detail page.
 Now let's say our team has been closing out vulnerabilities and they've managed to eliminate the two critical vulnerabilities in our application.  Once these are closed, our application detail page will now reflect the "Passing" status.
 
 As will our Policies Page.
-
