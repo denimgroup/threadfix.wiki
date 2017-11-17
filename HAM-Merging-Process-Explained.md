@@ -1,3 +1,5 @@
+[![](https://github.com/denimgroup/threadfix/blob/master/docs/wiki/img/Wiki%20Banner.png)](https://www.threadfix.it/threadfix-community-campaign/)
+
 ## Setup
 
 The important step in configuring HAM is to tell ThreadFix where the source code is. You can specify either the file path or the Git URL, branch, and authentication. You can adjust these settings at any time by going to the Application page, clicking Action, then clicking Edit/Delete. More information on configuring HAM can be found [here](https://github.com/denimgroup/threadfix/wiki/Hybrid-Analysis-Mapping-Configuration).
@@ -210,5 +212,4 @@ public class FindingMatcher {
 }
 
 ```
-
 
