@@ -1,3 +1,5 @@
+[![](https://github.com/denimgroup/threadfix/blob/master/docs/wiki/img/Wiki%20Banner.png)](https://www.threadfix.it/threadfix-community-campaign/)
+
 # Introduction
 
 This guide describes the process of writing new integration for ThreadFix's HAM system. The guide still needs more work, and feedback would be much appreciated.
