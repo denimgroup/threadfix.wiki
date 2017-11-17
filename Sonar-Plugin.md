@@ -1,3 +1,5 @@
+[![](https://github.com/denimgroup/threadfix/blob/master/docs/wiki/img/Wiki%20Banner.png)](https://www.threadfix.it/threadfix-community-campaign/)
+
 # Installation
 
 The ThreadFix SonarQube plugin can be downloaded from the "Download Tools" page inside of ThreadFix.  This is located under the cog menu in the top-right corner.
