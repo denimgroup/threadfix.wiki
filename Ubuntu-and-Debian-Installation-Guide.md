@@ -1,3 +1,5 @@
+[![](https://github.com/denimgroup/threadfix/blob/master/docs/wiki/img/Wiki%20Banner.png)](https://www.threadfix.it/threadfix-community-campaign/)
+
 # Installing ThreadFix Manually
 These instructions have been confirmed for Ubuntu 12.04 and 14.04
 
