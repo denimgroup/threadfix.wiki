@@ -1,3 +1,5 @@
+[![](https://github.com/denimgroup/threadfix/blob/master/docs/wiki/img/Wiki%20Banner.png)](https://www.threadfix.it/threadfix-community-campaign/)
+
 ThreadFix employs several useful tools and testing techniques when performing quality assurance testing on the application.  These processes are always expanding to meet the evolving needs of our project. 
 
 ## Table of Contents
