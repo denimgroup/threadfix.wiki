@@ -1,3 +1,5 @@
+[![](https://github.com/denimgroup/threadfix/blob/master/docs/wiki/img/Wiki%20Banner.png)](https://www.threadfix.it/threadfix-community-campaign/)
+
 -= Supported CWE identifiers =
 -A complete listing of the CWE identifiers supported by !ThreadFix v1.2 (and the current set of integrated scanners) can be found by viewing [http://cwe.mitre.org/data/index.html CWE 2.5]. !ThreadFix allows for manual entry of vulnerabilities, allowing for complete coverage/support of all CWE identifiers found in [http://cwe.mitre.org/data/index.html CWE 2.5]. 
 -
