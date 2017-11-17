@@ -1,3 +1,5 @@
+[![](https://github.com/denimgroup/threadfix/blob/master/docs/wiki/img/Wiki%20Banner.png)](https://www.threadfix.it/threadfix-community-campaign/)
+
 This page covers adding certificates to the Java cacerts keystore.
 
 #  Importing Self-Signed Certificates
