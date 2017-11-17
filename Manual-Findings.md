@@ -1,3 +1,5 @@
+[![](https://github.com/denimgroup/threadfix/blob/master/docs/wiki/img/Wiki%20Banner.png)](https://www.threadfix.it/threadfix-community-campaign/)
+
 Importing vulnerabilities from scanner files is quick and convenient, but ThreadFix also allows you to easily add manual vulnerabilities to your applications for tracking.  This guide details the process for creating static or dynamic findings and how can you interact with these vulnerabilities once you have created them.
 
 #Creating Manual Findings
