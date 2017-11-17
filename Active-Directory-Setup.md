@@ -1,3 +1,5 @@
+[![](https://github.com/denimgroup/threadfix/blob/master/docs/wiki/img/Wiki%20Banner.png)](https://www.threadfix.it/threadfix-community-campaign/)
+
 ### Setup  
 
 _Note: Active Directory (AD) authentication support is an Enterprise feature. For more information visit the [ThreadFix](http://www.threadfix.org/) website._   
