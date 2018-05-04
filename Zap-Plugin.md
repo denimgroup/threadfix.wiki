@@ -16,7 +16,7 @@ Install and Launch
 
   1. Go to File > Load Add-On File > choose threadfix-release-1.zap.  **Note:** The plugin file **must** be named _threadfix-release-#.zap_, where "#" is some number.  This should be the default name when you download/grab the plugin.
 
-    ![9_zaploadon.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/zap_plugin/9_zaploadon.png)
+![9_zaploadon.png](https://raw.githubusercontent.com/wiki/denimgroup/threadfix/img/zap_plugin/9_zaploadon.png)
 
   2. Notice under the Tools menu there are two new ThreadFix options:
     * ThreadFix: Export Scan
