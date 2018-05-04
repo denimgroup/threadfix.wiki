@@ -1,4 +1,4 @@
-##If you're interested in another topic, here are some links:   
+## If you're interested in another topic, here are some links:   
 
  * [Learn about ThreadFix](https://github.com/denimgroup/threadfix/wiki/Frequently-Asked-Questions)
  * [Try ThreadFix Out](https://github.com/denimgroup/threadfix/wiki/Home#running-threadfix)
